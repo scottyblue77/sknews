@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T20:05:26Z",
+ "generatedAt": "2026-11-28T21:05:26Z",
  "articles": [
   {
    "id": "044db0cd4d2dfbce",
@@ -548,6 +548,22 @@
    "via": "https://www.teslarati.com/feed/",
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/01/elon-musk-optimus-robot-factory-mass-production-Medium.jpeg",
+   "imgTried": true
+  },
+  {
+   "id": "6aa2231750eaea41",
+   "title": "Ethereum Kurs Dollar (ETH/USD) - Kurs & Rechner",
+   "url": "https://coinmarketcap.com/de/currencies/ethereum/eth/usd/",
+   "source": "coinmarketcap",
+   "topic": "crypto",
+   "published": "2026-11-27T16:00:00Z",
+   "fetchedAt": "2026-11-28T21:05:26Z",
+   "summary": "Diese Tabelle zeigt den Verlauf der Umrechnungskurse von ETH in USD für jeden Tag der Vorwoche an. Diese Kursverläufe werden ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://s2.coinmarketcap.com/static/cloud/img/splash_600x315_1.png?_=9097562",
    "imgTried": true
   },
   {
@@ -11161,21 +11177,6 @@
    "via": "https://www.teslarati.com/feed/",
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/11/tesla-cybercab-starlink-side-by-side.jpg"
-  },
-  {
-   "id": "e945cc96eb93d4c8",
-   "title": "S&P 500 & US Börse unter Druck: Zinsangst und FOMC-Protokolle überschatten Nvidia-Zahlen",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQejc4MzVBWW1PYjJWajZNelZacUVXM21GSVBIWlF4Um84dXlZNUdMMHJPcmRmZXEzTExaY25VNV9SSUVVbmxTWEc0MGtkeVN5NG5YT0RXM3dnZWNFQWQxUEhVVUJOMUxVSDJXTHlmakJ5RUhST3dCUTVwU3VZejByYkUyS2g3NHR5dkFUWXNHYVB0dmg1MlhiV1djZzlFclJIejRaSTFNMlJSeEdFTEgtZ1hYVGI1Q2cwOVB5bjdTdXNOeXQ3cTNIS3ZPbERhYWtDa3FR?oc=5",
-   "source": "XTB.com",
-   "topic": "aktien",
-   "published": "2026-11-18T16:15:00Z",
-   "fetchedAt": "2026-11-22T11:33:58Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
   }
  ]
 }
