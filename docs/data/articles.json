@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T21:05:26Z",
+ "generatedAt": "2026-11-28T22:05:26Z",
  "articles": [
   {
    "id": "044db0cd4d2dfbce",
@@ -118,6 +118,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8H5C1A6GBRN04YFGTX7SKRM/justin-sun-vs-trump.jpg"
+  },
+  {
+   "id": "51ba7a7f732efd39",
+   "title": "Iran soll Starlink-Netz für Kriegs-Angriffe nutzen",
+   "url": "https://www.msn.com/de-at/nachrichten/other/iran-soll-starlink-netz-f%C3%BCr-kriegs-angriffe-nutzen/ar-AA2ir6eu",
+   "source": "oe24.at via MSN",
+   "topic": "spacex",
+   "published": "2026-11-28T13:17:03Z",
+   "fetchedAt": "2026-11-28T22:05:26Z",
+   "summary": "Musk stinksauer ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.TQZ4Om81OA0bJo-gqxmBdA&pid=News"
   },
   {
    "id": "2df49c2f0226971b",
@@ -11164,19 +11179,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7QP748ANKPH8QB50GJRMQ92/hi-what-is-impermanent-loss-and-how-to-avoid-it2-1-1280x853.webp"
-  },
-  {
-   "id": "200bf8dbedf89101",
-   "title": "Tesla gears up Cybercab with Starlink for public debut, but with notable changes",
-   "url": "https://www.teslarati.com/tesla-gears-up-cybercab-starlink-for-public-debut-notable-changes/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-11-18T16:30:43Z",
-   "fetchedAt": "2026-11-18T21:56:50Z",
-   "summary": "Tesla is gearing up Cybercab, its all-electric and fully autonomous ride-hailing vehicle, for a very public debut as it plans to start customer deliveries in December. However, the units that rolled out of Gigafactory Texas this morning seem to differ from what we have seen previ",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/11/tesla-cybercab-starlink-side-by-side.jpg"
   }
  ]
 }
