@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T22:05:26Z",
+ "generatedAt": "2026-11-28T23:05:30Z",
  "articles": [
   {
    "id": "044db0cd4d2dfbce",
@@ -146,6 +146,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/14060945bd73c6a85d70f22a3dae78ed83576fe3-3534x2586.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "6630109d70832cb3",
+   "title": "„Es gibt Einsätze, die wir nicht mehr durchführen können“: Starlink-Drosselung behindert die ukrainischen Truppen",
+   "url": "https://www.msn.com/de-de/nachrichten/other/es-gibt-eins%C3%A4tze-die-wir-nicht-mehr-durchf%C3%BChren-k%C3%B6nnen-starlink-drosselung-behindert-die-ukrainischen-truppen/ar-AA2irpOF",
+   "source": "Tagesspiegel via MSN",
+   "topic": "spacex",
+   "published": "2026-11-28T10:52:31Z",
+   "fetchedAt": "2026-11-28T23:05:30Z",
+   "summary": "Die Einschränkungen von Elon Musks Satellitennetzwerk treffen die Ukraine erheblich. Experten warnen vor Vorteilen für Russland. Und: Eine vollwertige Alternative zu Starshield gibt es bislang nicht.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.S07yEqgDUIqt0rNrEUyK6w&pid=News"
   },
   {
    "id": "19ac06fb2ca313a4",
@@ -11166,19 +11181,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7PGAVAC26A920BS70GX2Q7N/polymarket.jpg"
-  },
-  {
-   "id": "961304b12d14b83f",
-   "title": "Bitcoin, stocks wobble as Fed’s Waller talks of ‘shock’ 50-point rate hike",
-   "url": "https://cointelegraph.com/markets/bitcoin-stocks-wobble-waller-talks-shock-50-point-rate-hike?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-18T16:34:20Z",
-   "fetchedAt": "2026-11-18T21:56:50Z",
-   "summary": "Bitcoin price action dropped below $63,000 after fresh hawkish comments from the Fed as Nvidia earnings optimism faded.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7QP748ANKPH8QB50GJRMQ92/hi-what-is-impermanent-loss-and-how-to-avoid-it2-1-1280x853.webp"
   }
  ]
 }
