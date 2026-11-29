@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T08:47:29Z",
+ "generatedAt": "2026-11-29T09:05:17Z",
  "articles": [
   {
    "id": "9ff211abcc2ebc30",
@@ -8652,6 +8652,21 @@
    "image": "https://www.bing.com/th?id=ONUT.EtvErC_oPy8QeshXw3b6EQ&pid=News"
   },
   {
+   "id": "af123b5d9b4774bb",
+   "title": "Wie tief wird der Bitcoin-Kurs fallen? Analysten geben Prognosen ab",
+   "url": "https://de.finance.yahoo.com/nachrichten/tief-bitcoin-kurs-fallen-analysten-034802341.html",
+   "source": "Yahoo Finanzen",
+   "topic": "crypto",
+   "published": "2026-11-20T19:48:00Z",
+   "fetchedAt": "2026-11-29T09:05:17Z",
+   "summary": "Bitcoin hat die 60.000-USD-Marke unterschritten. Erfahren Sie, wie tief Analysten von Wintermute, Cowen und Rekt Capital den BTC-Kurs sehen.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.yyKA8gVTy-aCJhUOJvKcYA&pid=News"
+  },
+  {
    "id": "cf581ff78a34e44e",
    "title": "Wrapped Monero token crashes 99.8% amid suspected $13.5M exploit",
    "url": "https://cointelegraph.com/news/wrapped-monero-token-crashes-998-amid-suspected-135m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11221,20 +11236,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7R6WEJ8WD3YY7VF1JPW7MH8/sponsor-screen-traid-bitcoin.jpg"
-  },
-  {
-   "id": "c327be995dbaf0ae",
-   "title": "Tesla’s Cybercab fleet just had its biggest day ever",
-   "url": "https://www.teslarati.com/teslas-cybercab-fleet-just-had-its-biggest-day-ever/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-11-19T05:54:57Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Tesla registered a record 200 Cybercabs in one day, and Dallas could be next up. The post Tesla’s Cybercab fleet just had its biggest day ever appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2025/08/cybercab-unveiling-1000x600.jpg",
-   "imgTried": true
   }
  ]
 }
