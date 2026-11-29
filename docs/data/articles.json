@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T08:05:09Z",
+ "generatedAt": "2026-11-29T08:47:29Z",
  "articles": [
   {
    "id": "9ff211abcc2ebc30",
@@ -13,6 +13,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8K4S4JASSB2XJ1DC8S8CKYD/elon-striped-bg.jpg"
+  },
+  {
+   "id": "7638c27237534a81",
+   "title": "\"Washington Post\": Iran nutzte amerikanisches \"Starlink\"-Satellitensystem bei Angriffen auf US-Truppen",
+   "url": "https://www.deutschlandfunk.de/washington-post-iran-nutzte-amerikanisches-starlink-satellitensystem-bei-angriffen-auf-us-truppen-100.html",
+   "source": "Deutschlandfunk",
+   "topic": "spacex",
+   "published": "2026-11-28T23:41:00Z",
+   "fetchedAt": "2026-11-29T08:47:29Z",
+   "summary": "Das iranische Militär hat einem Medienbericht zufolge den Satelliten-Internetdienst Starlink des amerikanischen Unternehmen \"SpaceX\" bei Angriffen auf US-Streitkräfte genutzt.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ElAT-pmSznsMJEM6DEIhZw&pid=News"
   },
   {
    "id": "4adb3edba3a22514",
@@ -11220,19 +11235,6 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2025/08/cybercab-unveiling-1000x600.jpg",
    "imgTried": true
-  },
-  {
-   "id": "db3caf2f8c7a2667",
-   "title": "Ethereum block builders received the most in a $3.4 million vault hack, data shows",
-   "url": "https://www.coindesk.com/tech/2026/11/19/ethereum-block-builders-received-the-most-in-a-usd3-4-million-vault-hack-data-shows",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T05:39:06Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "An automated trading bot copied the attack on K3 Capital's sBOLD vault, taking more than half the funds and paying most of its proceeds to get its transactions processed first.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/49077f3ae23a34060a80b384790794ebb4c25687-2560x1707.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
