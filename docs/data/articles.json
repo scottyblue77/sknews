@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T23:05:30Z",
+ "generatedAt": "2026-11-29T00:05:31Z",
  "articles": [
   {
    "id": "044db0cd4d2dfbce",
@@ -105,6 +105,19 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/abc7d1dd01270fb8f15f16714372cfa1dcf787a9-2400x1600.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "8d0ef0663a403e48",
+   "title": "Palantir-Chef rechnet ab: „Wir können nicht investieren, wenn das Gegenüber ein Halbidiot ist“",
+   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/palantir-chef-karp-wir-koennen-nicht-investieren-wenn-der-gegenueber-ein-halbidiot-ist-accg-201725705.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-11-28T13:49:59Z",
+   "fetchedAt": "2026-11-29T00:05:31Z",
+   "summary": "Alex Karp kritisiert Deutschland und einige Nachbarländer scharf dafür, seine Sicherheitssoftware nicht einzusetzen und warnt vor einer ernsten Krise in Europa. Nun soll Polen zum Technologie-Hub ausgebaut werden.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/4fafbe07809f/w3425h1927x0y118/202611/6bad11fa-3159-4754-a604-a493f7d59ef5/klare-worte-palantir-chef-alex.webp"
   },
   {
    "id": "aeeed7b25a1a5f28",
@@ -1363,6 +1376,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "2c7f05fd2b96dcc2",
+   "title": "Bitcoin legt erneut zu: Vor erstem Wochenplus nach sieben Wochen – die Wende?",
+   "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-legt-erneut-zu-vor-erstem-wochenplus-nach-sieben-wochen-die-wende-20453953.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-11-27T01:15:00Z",
+   "fetchedAt": "2026-11-29T00:05:31Z",
+   "summary": "Bitcoin erholt sich auf 61.799 Dollar, nachdem er in den letzten Wochen gefallen war. Anleger zeigen wieder Interesse, doch der Markt bleibt fragil.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Gq-WJymapufZmEd8I1sZSg&pid=News"
   },
   {
    "id": "65d5e148f1d7cde2",
@@ -11155,32 +11183,6 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2025/05/elon-musk-giga-texas-sec-duffy-1000x600.jpeg",
    "imgTried": true
-  },
-  {
-   "id": "5da7779e24d10d6c",
-   "title": "$25M Ethereum MEV acquittal tests criminal enforcement limits",
-   "url": "https://cointelegraph.com/news/25m-ethereum-mev-acquittal-tests-criminal-enforcement-limits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-18T17:05:04Z",
-   "fetchedAt": "2026-11-18T21:56:50Z",
-   "summary": "BlackRock’s staked Ether ETF earns a cut of what traders pay for priority on Ethereum, the acquittal left the legal risk to that income unresolved.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7QHP33KYEEN9JBBBFRAHBHY/hi-what-is-mev-a-beginners-guide-to-ethereums-invisible-tax.jpg"
-  },
-  {
-   "id": "6025a4d906c4b36a",
-   "title": "Polymarket US takes rapid-fire crypto trading format to oil, natural gas",
-   "url": "https://cointelegraph.com/news/polymarket-us-takes-rapid-fire-crypto-trading-format-oil-natural-gas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-18T17:00:00Z",
-   "fetchedAt": "2026-11-18T21:56:50Z",
-   "summary": "Polymarket US said it attracted more than 300,000 traders to its short-duration crypto markets in six weeks and is now expanding the format to energy commodities.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7PGAVAC26A920BS70GX2Q7N/polymarket.jpg"
   }
  ]
 }
