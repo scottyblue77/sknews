@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T00:39:36Z",
+ "generatedAt": "2026-11-29T01:05:25Z",
  "articles": [
   {
    "id": "044db0cd4d2dfbce",
@@ -39,6 +39,22 @@
    "via": "https://www.teslarati.com/feed/",
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/10/spacex-starmind-satellite-safety-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "e1574b86429f43e0",
+   "title": "\"Washington Post\": Iran nutzte Starlink bei Angriffen auf US-Truppen",
+   "url": "https://www.msn.com/de-de/technik/software/washington-post-iran-nutzte-starlink-bei-angriffen-auf-us-truppen/ar-AA2irAst",
+   "source": "Reuters via MSN",
+   "topic": "spacex",
+   "published": "2026-11-28T16:38:00Z",
+   "fetchedAt": "2026-11-29T01:05:25Z",
+   "summary": "San Francisco, 29. Nov (Reuters) - Der Iran hat einem Medienbericht zufolge den Satelliten-Internetdienst Starlink von SpaceX bei Angriffen auf US-Streitkräfte genutzt. Dies sei geschehen, nachdem die ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "",
    "imgTried": true
   },
   {
@@ -1331,6 +1347,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "9743df34886a7330",
+   "title": "Ethereum kaufen: Eine Schritt für Schritt Anleitung",
+   "url": "https://www.wiwo.de/vergleich/ethereum-kaufen/",
+   "source": "WirtschaftsWoche",
+   "topic": "crypto",
+   "published": "2026-11-27T02:16:00Z",
+   "fetchedAt": "2026-11-29T01:05:25Z",
+   "summary": "Ethereum Kauf: Ist das Geld auf dem Verrechnungskonto eingegangen, können Anleger ihre ersten Ether kaufen. Dafür auf „Kaufen“ klicken, Ethereum auswählen und noch die gewünschte Menge festlegen.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Gam29GiqY8ETTZ9YFHiW0A&pid=News"
   },
   {
    "id": "389098d838461742",
@@ -11156,33 +11187,6 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "a8661c687b0058b4",
-   "title": "Enthüllungen: Deutsche Bank im Stresstest",
-   "url": "https://www.faz.net/aktuell/finanzen/deutsche-bank-im-datenleck-stresstest-kann-christian-sewing-bleiben-201694095.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-18T17:18:16Z",
-   "fetchedAt": "2026-11-18T21:56:50Z",
-   "summary": "Die Enthüllungen aus dem Datenleck erschüttern die Deutsche Bank. Vieles reicht weit zurück. Kann sich Christian Sewing halten?",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/945a4bd0cc53/w8148h4583x0y324/202605/43601.0.2156974530/alexander-wynaendts-links-und.webp"
-  },
-  {
-   "id": "f19ce01e7054d2a0",
-   "title": "Sean Duffy fires back at Elon Musk over free Starlink",
-   "url": "https://www.teslarati.com/sean-duffy-elon-musk-free-starlink/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-11-18T17:06:39Z",
-   "fetchedAt": "2026-11-18T21:56:50Z",
-   "summary": "Sean Duffy says the FAA picked a ground network over Starlink, and Musk isn't impressed. The post Sean Duffy fires back at Elon Musk over free Starlink appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2025/05/elon-musk-giga-texas-sec-duffy-1000x600.jpeg",
-   "imgTried": true
   }
  ]
 }
