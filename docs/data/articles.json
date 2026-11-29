@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-11-29T11:05:09Z",
+ "generatedAt": "2026-11-29T12:05:09Z",
  "articles": [
+  {
+   "id": "09102797ba39fa4b",
+   "title": "AI agents can already move money — who is accountable when they get it wrong?",
+   "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-11-29T11:30:00Z",
+   "fetchedAt": "2026-11-29T12:05:09Z",
+   "summary": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86STMDET0X5JZYXJXFQJM9E/hi-trading-bots-vs-ai-agents-everything-you-need-to-know2.jpg"
+  },
   {
    "id": "ffb979a6ad78dab6",
    "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
@@ -52,6 +65,51 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8K4S4JASSB2XJ1DC8S8CKYD/elon-striped-bg.jpg"
+  },
+  {
+   "id": "ee0ae1dd3612483e",
+   "title": "Iran soll Starlink für Angriffe auf US-Truppen benutzt haben",
+   "url": "https://www.msn.com/de-ch/technologie/allgemein/iran-soll-starlink-f%C3%BCr-angriffe-auf-us-truppen-benutzt-haben/ar-AA2iscXh",
+   "source": "DER SPIEGEL via MSN",
+   "topic": "spacex",
+   "published": "2026-11-29T03:27:18Z",
+   "fetchedAt": "2026-11-29T12:05:09Z",
+   "summary": "Elon Musks Satellitendienst wurde laut »Washington Post« vom iranischen Militär für Attacken auf US-Ziele eingesetzt. Demnach soll der Techmogul äußerst ungehalten auf diese Neuigkeit reagiert haben.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.9SGP6SC8XLB2ymHw8uJ_lg&pid=News"
+  },
+  {
+   "id": "beee43c82b370f9b",
+   "title": "Tesla FSD v15 erkennt Schlaglöcher und Tiere besser",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-schlagloecher-tiere-erkennung",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-11-29T03:10:00Z",
+   "fetchedAt": "2026-11-29T12:05:09Z",
+   "summary": "Tesla startet den begrenzten Rollout von FSD Supervised v15 mit einer umfassend überarbeiteten Fahrsoftware. Schlaglöcher, Tiere, Gegenstände und Wasser auf der Fahrbahn sollen zuverlässiger erkannt ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.2BVI0MpSBTGsvzh-DXD1Bg&pid=News"
+  },
+  {
+   "id": "9c300f5efea542c2",
+   "title": "Elon Musk sauer: Wurde Starlink US-Soldaten im Iran-Krieg zum Verhängnis?",
+   "url": "https://www.waz.de/politik/article413806567/starlink-wurde-musks-technologie-us-soldaten-im-iran-krieg-zum-verhaengnis.html",
+   "source": "Westdeutsche Allgemeine Zeitung",
+   "topic": "spacex",
+   "published": "2026-11-29T02:13:00Z",
+   "fetchedAt": "2026-11-29T12:05:09Z",
+   "summary": "Geheimbericht: Amerikas Gegner im Nahen Osten sollen von SpaceX-Technik profitiert haben. Das Pentagon gibt sich ahnungslos.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.O0jqj1fdcBdC5p-LDS1d2w&pid=News"
   },
   {
    "id": "8fdc5a308b35f6b3",
@@ -576,6 +634,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/14060945bd73c6a85d70f22a3dae78ed83576fe3-3534x2586.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "3903337d20ece678",
+   "title": "Iran nutzte laut „Washington Post“ Starlink bei Angriffen auf US-Truppen",
+   "url": "https://www.sueddeutsche.de/politik/liveblog-iran-angriffe-starlink-usa-li.3586371",
+   "source": "Süddeutsche Zeitung",
+   "topic": "spacex",
+   "published": "2026-11-28T11:17:00Z",
+   "fetchedAt": "2026-11-29T12:05:09Z",
+   "summary": "Iran soll das US-amerikanische Satellitennetzwerk des Unternehmers Elon Musk für Angriffe auf US-Streitkräfte genutzt haben. In Israel laufen Koalitionsverhandlungen.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ZZc4ybjNGt_hqpJ_Fd0Vsg&pid=News"
   },
   {
    "id": "4ee6e63b940f3730",
@@ -11179,76 +11252,6 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/7c093710-25e3-46cd-92d0-c7aa93a298d6_w520_r2.08_fpx50_fpy50.jpg"
-  },
-  {
-   "id": "5cfcb0fdbbfd3318",
-   "title": "Deutsche Bank Leak: Tricksereien und Mauscheleien für Aktienkurspflege offenbart",
-   "url": "https://www.manager-magazin.de/finanzen/geldanlage/deutsche-bank-leak-tricksereien-und-mauscheleien-fuer-aktienkurspflege-offenbart-a-31356826-dd99-416f-b833-53b9a2739e6a#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-19T10:06:00Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "Absprachen im Analysten-Call, Feilschen mit Ratingagenturen: Deutschlands größtes Geldhaus setzte bei der Aktienkurspflege offenbar auch auf Tricksereien und Mauscheleien. Das zeigen interne Chats und E-Mails.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/7c093710-25e3-46cd-92d0-c7aa93a298d6_w520_r2.08_fpx50_fpy50.jpg"
-  },
-  {
-   "id": "bf721214c3e6c05a",
-   "title": "Dax höher erwartet - Anthropic und Trump-Xi-Putin-Treffen im Blick",
-   "url": "https://www.reuters.com/de/unternehmen/dax-hher-erwartet-anthropic-und-trump-xi-putin-treffen-im-blick-2026-11-19/",
-   "source": "Reuters",
-   "topic": "aktien",
-   "published": "2026-11-19T10:05:00Z",
-   "fetchedAt": "2026-11-19T21:34:18Z",
-   "summary": "Der Dax wird am Donnerstag der Kursentwicklung an den Terminmärkten zufolge höher in den Handel starten. ​Am Mittwoch hatte der deutsche Leitindex 1,2 Prozent ‌tiefer bei 25.736,24 Punkten geschlossen ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "ec55a121cd6b949c",
-   "title": "Marktbericht: Anthropic-Börsengang schiebt DAX an",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-anthropic-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-11-19T09:31:32Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Der DAX startet nach den gestrigen Kursverlusten einen Erholungsversuch und legt im frühen Handel zu. Der Optimismus vor dem Anthropic-Börsengang in den USA macht Anleger mutiger.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://images.tagesschau.de/image/637010d4-8a67-4354-8847-b316454ab453/AAABocSOaSA/AAABnSSvrFg/16x9-big/boerse-572.jpg?width=1920"
-  },
-  {
-   "id": "fc9bd71fe0530cf3",
-   "title": "Vor Übernahme: Bundesregierung und Unicredit verständigen sich über Commerzbank",
-   "url": "https://www.faz.net/aktuell/finanzen/bundesregierung-und-unicredit-verstaendigen-sich-ueber-commerzbank-accg-201697258.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-19T09:01:39Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Unicredit-Chef Orcel verspricht einen dauerhaften Sitz in Frankfurt und eine bleibende Börsennotierung. Die Bundesregierung verzichtet auf eigene Aufsichtsräte, schlägt aber zwei Namen vor.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/ab1941d7895c/w4800h2700x0y500/202611/69e56e3a-dfd5-45e0-94bb-51440b60aa2a/unicredit-nimmt-bei-der.webp"
-  },
-  {
-   "id": "d078f9acca2d56fa",
-   "title": "Singapore settles $77.5M tokenized bill sale with wholesale CBDC",
-   "url": "https://cointelegraph.com/news/mas-issues-77m-tokenized-bills-singapore-dollar-test-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-19T08:54:58Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "MAS issued the bills directly on its test network, which it plans to rename SG Digital Ledger and use for settlement beyond the trials.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SBSNHRTPW4ZMZ1E8HFB32H/news-crypto-studio-breaking-news-2.jpg"
   }
  ]
 }
