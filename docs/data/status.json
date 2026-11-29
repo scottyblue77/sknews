@@ -1,8 +1,10 @@
 {
- "lastRun": "2026-11-29T00:05:31Z",
- "added": 34,
+ "lastRun": "2026-11-29T00:39:36Z",
+ "added": 31,
  "total": 800,
- "errors": {},
+ "errors": {
+  "Feed https://www.teslaoracle.com/feed/": "kein RSS-Feed auf der Seite gefunden"
+ },
  "videos": {
   "geminiKey": false,
   "analysed": 0,
