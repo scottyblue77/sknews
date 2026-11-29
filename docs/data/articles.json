@@ -1,6 +1,36 @@
 {
- "generatedAt": "2026-11-29T06:05:09Z",
+ "generatedAt": "2026-11-29T07:05:09Z",
  "articles": [
+  {
+   "id": "639aed6f4f3e686d",
+   "title": "Iran nutze wohl Starlink für Angriffe auf US-Armee",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/iran-nutze-wohl-starlink-f%C3%BCr-angriffe-auf-us-armee/ar-AA2isbtE",
+   "source": "Blick via MSN",
+   "topic": "spacex",
+   "published": "2026-11-28T22:49:41Z",
+   "fetchedAt": "2026-11-29T07:05:09Z",
+   "summary": "Der Iran könnte Starlink bei Angriffen auf US-Truppen genutzt haben. Laut «Washington Post» erfuhr Elon Musk Anfang März von zwei Fällen unerlaubter Nutzung, die wohl mit dem iranischen Vorgehen zusam ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Q7piPbXAYLdkk2feU4e6eA&pid=News"
+  },
+  {
+   "id": "b9b931c8f7f50026",
+   "title": "Bund setzt auf Elon Musks Starlink – und weckt damit Sicherheitsbedenken",
+   "url": "https://www.bluewin.ch/de/news/politik/bund-starlink-elon-musk-auslandsvertretungen-sicherheit-li.3690923",
+   "source": "bluewin",
+   "topic": "spacex",
+   "published": "2026-11-28T22:29:00Z",
+   "fetchedAt": "2026-11-29T07:05:09Z",
+   "summary": "Der Bund will Starlink und Oneweb als Standarddienst für rund 170 Schweizer Auslandsvertretungen beschaffen. In der Politik gibt es Sicherheitsbedenken.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT._CJIholJE6203oviTjLW1A&pid=News"
+  },
   {
    "id": "a9aa3831824d2f7f",
    "title": "Iran: Militär soll Starlink für Angriffe auf US-Truppen genutzt haben",
@@ -375,6 +405,21 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127-Night-Owls-Never-Sleep.jpg"
+  },
+  {
+   "id": "092471646d9f78c5",
+   "title": "AfD-Chef: „Ich habe mich schon mit CEOs von Dax‑Unternehmen getroffen“",
+   "url": "https://www.handelsblatt.com/politik/deutschland/afd-chef-ich-habe-mich-schon-mit-ceos-von-daxunternehmen-getroffen/100272717.html",
+   "source": "Handelsblatt",
+   "topic": "aktien",
+   "published": "2026-11-28T09:59:00Z",
+   "fetchedAt": "2026-11-29T07:05:09Z",
+   "summary": "AfD-Chef Tino Chrupalla spricht im Handelsblatt-Interview über geheime Treffen mit Konzernchefs, Deals mit CDU-Abgeordneten und einen „Haarriss“ im Verhältnis zu Alice Weidel.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.q_1X4j0PtID9TdclGOexzw&pid=News"
   },
   {
    "id": "219f59445d0a39eb",
@@ -11160,45 +11205,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7R7EK1MNWSD45EFCA2JN3ZP/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.png"
-  },
-  {
-   "id": "4826b8b73919282f",
-   "title": "Vulcan failure investigation focuses on ‘inadequate fuel supply’ to booster engines",
-   "url": "https://spaceflightnow.com/2026/11/18/vulcan-failure-investigation-focuses-on-inadequate-fuel-supply-to-booster-engines/",
-   "source": "spaceflightnow.com",
-   "topic": "spacex",
-   "published": "2026-11-18T21:11:37Z",
-   "fetchedAt": "2026-11-18T21:56:50Z",
-   "summary": "United Launch Alliance said Wednesday that a preliminary review of flight data points to an inadequate supply of fuel to the Blue Origin-manufactured engines of its Vulcan rocket, rather than a problem with the engines themselves, as the reason Sunday's launch fell short of orbit",
-   "via": "https://spaceflightnow.com/feed/",
-   "matched": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261118-Vulcan-Wide.jpg"
-  },
-  {
-   "id": "372aa591d8fbd2b7",
-   "title": "Bain Capital Crypto leads $110M Variational round at $1.5B valuation",
-   "url": "https://cointelegraph.com/news/variational-series-b-bain-capital-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-18T20:32:06Z",
-   "fetchedAt": "2026-11-18T21:56:50Z",
-   "summary": "Variational raised $110 million at a $1.5 billion valuation to expand Omni’s derivatives markets and increase trading limits.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7R0D2KWR63KE06GWG9BD8K1/hi-sp-bitcoin-funding-stays-negative-1.png"
-  },
-  {
-   "id": "d18f624375ebbb8d",
-   "title": "Binance says it obtained $6.5B worldwide freezing order after hack",
-   "url": "https://cointelegraph.com/news/binance-says-won-65b-worldwide-freezing-order-after-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-18T20:20:37Z",
-   "fetchedAt": "2026-11-18T21:56:50Z",
-   "summary": "The court orders allow legal notices to be served via blockchain and provide for a continuously updated list of 26,000 wallet addresses linked to stolen assets, Binance’s lawyers said.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7R2ZP1K5NGA1TMSVV7XWE7F/hi-the-aftermath-of-binance-consequences-of-cryptos-ongoing-regulatory-process.jpg"
   }
  ]
 }
