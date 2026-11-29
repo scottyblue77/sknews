@@ -1,6 +1,21 @@
 {
- "generatedAt": "2026-11-29T03:05:34Z",
+ "generatedAt": "2026-11-29T04:05:28Z",
  "articles": [
+  {
+   "id": "a9aa3831824d2f7f",
+   "title": "Iran: Militär soll Starlink für Angriffe auf US-Truppen genutzt haben",
+   "url": "https://www.msn.com/de-de/nachrichten/other/iran-milit%C3%A4r-soll-starlink-f%C3%BCr-angriffe-auf-us-truppen-genutzt-haben/ar-AA2irLss",
+   "source": "DER SPIEGEL via MSN",
+   "topic": "spacex",
+   "published": "2026-11-28T20:02:00Z",
+   "fetchedAt": "2026-11-29T04:05:28Z",
+   "summary": "Elon Musks Satellitendienst wurde laut »Washington Post« vom iranischen Militär für Attacken auf US-Ziele eingesetzt. Demnach soll der Techmogul äußerst ungehalten auf diese Neuigkeit reagiert haben.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ORMS.db7ebde5e23bacec7252340341b84ae4&pid=News"
+  },
   {
    "id": "044db0cd4d2dfbce",
    "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
@@ -520,6 +535,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pb-WSwx9UL_dGWaxqpfcsg&pid=News"
+  },
+  {
+   "id": "9a8c2420d3da58d3",
+   "title": "SpaceX-Aktie fällt um fast 37 % von Höchstständen nach Börsengang: Kann SPCX 2027 auf 200 $ zurückkehren?",
+   "url": "https://www.tradingkey.com/de/analysis/stocks/us-stocks/262326490-spacex-stock-slides-post-ipo-peak-can-spcx-reclaim-200-by-2027-tradingkey",
+   "source": "tradingkey",
+   "topic": "spacex",
+   "published": "2026-11-27T23:31:00Z",
+   "fetchedAt": "2026-11-29T04:05:28Z",
+   "summary": "TradingKey – Ein Rückblick auf die Performance der SpaceX-Aktie im Jahr 2026 sowie ein Ausblick auf die Trends der SpaceX-Aktie im Jahr 2027.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.jamvBYe8f2KV7nthlu84xQ&pid=News"
   },
   {
    "id": "1e5683fe07925969",
@@ -11164,36 +11194,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/144c81667e77/w4500h2531x0y234/202611/7427ba05-bfb4-437c-bdf9-f82870543720/auch-das-noch-systemausfall.webp"
-  },
-  {
-   "id": "5e29cfaa13447772",
-   "title": "S&P 500 aktuell: S&P 500 bewegt sich am Nachmittag im Plus",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGtPd2NFV2RsOVY4LTVaODc4R0lkM0ZVdzY2RENtZUVQQm5NUVp5d25SMXdSaTM5Z1ZLYm1YTUJpZ3hzd1dLODRZd2wtV2cyeHJaZ3Z3NzR5ckVhQVRlSk1sMnVDQklIbktDVHRkUlJXZFRGYS1TMFF2SndLUkF0b19SRHZvTVRDeU51RklncTExYzBhM25yTmtKRUFkajBMaUdzVm9kQ0ZNNFlk?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-18T19:02:31Z",
-   "fetchedAt": "2026-11-22T11:33:58Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "5602acb3aa73a0aa",
-   "title": "S&P 500: Es wird eng",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRzRMVWtRb0h2YlVzS3dIb0RWSzdJTC1JY2NXUzNmbzlsbHVRVlI2dnA4VXFrOXVYMEhJTjlzeHJ2XzhzNTFTT2dxVDJrVkliOXUyM1FOLVlpN2VqVm1SNUcxTTZhSnpKQkNYWG5JNDZDNDUxMWxsV3d3YzZVTzgyNHFOTGlpUzRRaGNlWU5NUldhUQ?oc=5",
-   "source": "Der Aktionär",
-   "topic": "aktien",
-   "published": "2026-11-18T19:00:00Z",
-   "fetchedAt": "2026-11-22T11:33:58Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
   }
  ]
 }
