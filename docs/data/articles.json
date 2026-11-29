@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T01:05:25Z",
+ "generatedAt": "2026-11-29T02:05:26Z",
  "articles": [
   {
    "id": "044db0cd4d2dfbce",
@@ -40,6 +40,51 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/10/spacex-starmind-satellite-safety-1000x600.jpg",
    "imgTried": true
+  },
+  {
+   "id": "0e7445e50647ea7e",
+   "title": "Bund setzt auf Starlink – Iran soll Dienst missbraucht haben",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/bund-setzt-auf-starlink-iran-soll-dienst-missbraucht-haben/ar-AA2ishBf",
+   "source": "20 Minuten via MSN",
+   "topic": "spacex",
+   "published": "2026-11-28T17:26:49Z",
+   "fetchedAt": "2026-11-29T02:05:26Z",
+   "summary": "Der Bund will Starlink als Standarddienst beschaffen. Rund 170 Schweizer Auslandsvertretungen sollen davon profitieren.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.aN4k5k7EdjEa-h5Vp0OWig&pid=News"
+  },
+  {
+   "id": "bfae1b3423507118",
+   "title": "Musk angeblich wütend – Iran nutzte Starlink gegen US-Truppen",
+   "url": "https://www.msn.com/de-de/technik/technologieunternehmen/musk-angeblich-w%C3%BCtend-iran-nutzte-starlink-gegen-us-truppen/ar-AA2irKOo",
+   "source": "WELT via MSN",
+   "topic": "spacex",
+   "published": "2026-11-28T17:08:11Z",
+   "fetchedAt": "2026-11-29T02:05:26Z",
+   "summary": "Die US-Regierung hat Tausende Starlink-Terminals in den Iran schmuggeln lassen. Nun kam heraus, dass der Iran den ⁠Satelliten-Internetdienst militärisch genutzt hat – gegen die USA.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.xoLJkCPQgzMe1y1_lRz3Qg&pid=News"
+  },
+  {
+   "id": "42dee1b750a86795",
+   "title": "Nur noch diese Woche: 4 Heldentaten + 1 Titel verschwinden aus World of Warcraft: Midnight",
+   "url": "https://www.msn.com/de-at/gaming/allgemein/nur-noch-diese-woche-4-heldentaten-1-titel-verschwinden-aus-world-of-warcraft-midnight/vi-AA2irIbG",
+   "source": "YouTube via MSN",
+   "topic": "wow",
+   "published": "2026-11-28T16:40:02Z",
+   "fetchedAt": "2026-11-29T02:05:26Z",
+   "summary": "Wer in Zereth Mortis fliegen möchte, muss sich gedulden, bis die Kampagne fast vor dem Ende steht. Aber: Fünf der nötigen sechs Erfolge aus World of Warcraft: Shadowlands könnt ihr schon jetzt abschli ...",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wWiF3RguIoixqSFxwPLa_g&pid=News"
   },
   {
    "id": "e1574b86429f43e0",
@@ -11148,45 +11193,6 @@
    ],
    "image": "https://images.onvista.com/onvista-media/image/upload/w_1200,f_webp/v1/article/ycrt70jvgt3schye4js1",
    "imgTried": true
-  },
-  {
-   "id": "a70273431099e073",
-   "title": "NASA’s Voyager 1 is one light-day from Earth",
-   "url": "https://spaceflightnow.com/2026/11/18/nasas-voyager-1-is-one-light-day-from-earth/",
-   "source": "spaceflightnow.com",
-   "topic": "spacex",
-   "published": "2026-11-18T17:46:40Z",
-   "fetchedAt": "2026-11-18T21:56:50Z",
-   "summary": "NASA's Voyager 1 spacecraft became the first human-made object to reach a distance of one light-day from Earth early Wednesday, crossing the threshold at 5:16:07 a.m. EST (10:16:07 UTC) as it sped away from the sun at nearly 38,000 mph.",
-   "via": "https://spaceflightnow.com/feed/",
-   "matched": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261118-Voyager.jpg"
-  },
-  {
-   "id": "022d6585b7e8d433",
-   "title": "A $1.5 billion crypto startup is taking on Hyperliquid with a Wall Street playbook",
-   "url": "https://www.coindesk.com/business/2026/11/18/a-usd1-5-billion-crypto-startup-is-taking-on-hyperliquid-with-a-wall-street-playbook",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-18T17:22:03Z",
-   "fetchedAt": "2026-11-18T21:56:50Z",
-   "summary": "Variational and its investors are betting that the future of onchain trading will look more like a traditional brokerage than a crypto exchange.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/2180f062d339af02b2052281b305e8f75b13fdef-1920x1281.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "372a87a7d62c6a3f",
-   "title": "Börse: Dax erholt sich, Nvidia-Zahlen stützen Tech-Werte, Anthropic im Fokus",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-schwaecher-erwartet-anthropic-und-konjunkturdaten-im-fokus-a-d6678b6b-51c0-4976-84c4-ff4983b21f9e#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-18T17:20:00Z",
-   "fetchedAt": "2026-11-28T12:05:11Z",
-   "summary": "Der deutsche Leitindex rutscht am Nachmittag immer stärker ab und schließt unter einer wichtigen Marke. An der Wall Street hält die anfängliche Stabilität ebenfalls nicht lange.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   }
  ]
 }
