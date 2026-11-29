@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-11-29T19:05:08Z",
+ "generatedAt": "2026-11-29T20:05:13Z",
  "articles": [
+  {
+   "id": "b49f9b2c243fa56a",
+   "title": "Users note quirks and flaws in the FSD v15 Tesla Reality View",
+   "url": "https://www.teslaoracle.com/2026/11/29/users-note-quirks-and-flaws-in-the-fsd-v15-tesla-reality-view/",
+   "source": "teslaoracle.com",
+   "topic": "tesla",
+   "published": "2026-11-29T19:19:01Z",
+   "fetchedAt": "2026-11-29T20:05:13Z",
+   "summary": "It has been about a week since Tesla (TSLA) began the rollout of FSD v15 to early access users. Since then, users of the latest self-driving AI technology have posted reviews, creating a sizeable chunk of feedback data. In most traffic scenarios, FSD v15 has performed much better",
+   "via": "https://www.teslaoracle.com/feed/",
+   "matched": [],
+   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/11/Tesla-FSD-v15-Summon-Issue-Blank-Screen-1024x576.jpg"
+  },
   {
    "id": "8c23eb3a27ce89f9",
    "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
@@ -39,6 +52,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/d3b0012ee91ace25714d9cd726e345705bb5bdd1-3000x1688.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "e56fc58effcf19e0",
+   "title": "Tesla FSD in Deutschland: EU-Abstimmung am 15. Dezember möglich",
+   "url": "https://www.netz-trends.de/tesla-fsd-eu-abstimmung-dezember-2026/",
+   "source": "Netz-Trends",
+   "topic": "tesla",
+   "published": "2026-11-29T11:55:00Z",
+   "fetchedAt": "2026-11-29T20:05:13Z",
+   "summary": "Tesla FSD in Deutschland: Der EU-Ausschuss berät am 15. Dezember über Tesla Assisted Driving, eine Abstimmung ist möglich. Deutschland fehlt bisher.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.gzfUHUETz5CpOH9IVQgTsA&pid=News"
   },
   {
    "id": "09102797ba39fa4b",
@@ -11240,32 +11268,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg"
-  },
-  {
-   "id": "2bbc0025a938add1",
-   "title": "Trump Media wants to clear $884 million of debt without selling its bitcoin",
-   "url": "https://www.coindesk.com/markets/2026/11/19/trump-media-wants-to-clear-usd884-million-of-debt-without-selling-its-bitcoin",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T12:40:12Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "The Truth Social owner bought back $100 million of convertible notes this week. Holders of the rest can demand cash on Nov. 30, and its bitcoin is worth just under $1 billion.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/13cd4f14be950fbfb70e6dc6ab16bf0fdc1d8647-4533x2550.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "82f948abc53be4d7",
-   "title": "GTA VI publisher racks up nearly 3x Nvidia’s tokenized stock volume",
-   "url": "https://cointelegraph.com/news/gta-vi-launch-tokenized-ttwo-trade-triple-nvidia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-19T12:33:46Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Tokenized Take-Two shares drew $249.5 million in DEX volume Wednesday, nearly three times the $88.1 million for tokenized Nvidia shares.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SPBXY6CFFGCX5R0FEQQY76/gta111111.png"
   }
  ]
 }
