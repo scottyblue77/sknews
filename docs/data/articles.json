@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-11-29T18:05:18Z",
+ "generatedAt": "2026-11-29T19:05:08Z",
  "articles": [
+  {
+   "id": "8c23eb3a27ce89f9",
+   "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+   "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-11-29T18:27:05Z",
+   "fetchedAt": "2026-11-29T19:05:08Z",
+   "summary": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/089bca49d9f5290ea633539b959092655e4d5dd0-1250x654.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "0c0902ea10ffebb7",
    "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
@@ -1840,6 +1853,22 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/65b2a1124afd/w3464h1948x0y65/202606/43f31cd974-709d-11f1-8cd2-b7972136c329/ulrich-stephan-ist.webp"
+  },
+  {
+   "id": "60f33be288a575e3",
+   "title": "Tesla Aktie News: Tesla am Nachmittag mit grünen Vorzeichen",
+   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-20-05-2026-11202033",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-11-27T08:11:00Z",
+   "fetchedAt": "2026-11-29T19:05:08Z",
+   "summary": "Die Aktie von Tesla gehört am Mittwochnachmittag zu den Verlierern des Tages. Die Tesla-Aktie musste zuletzt Verluste hinnehmen.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "4f4e9ccc15c576e1",
@@ -11237,32 +11266,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SPBXY6CFFGCX5R0FEQQY76/gta111111.png"
-  },
-  {
-   "id": "7cb686c154d87630",
-   "title": "Bitcoin ETF outflows show waning crypto appetite ahead of Anthropic's Nasdaq debut",
-   "url": "https://www.coindesk.com/daybook-us/2026/11/19/bitcoin-etf-outflows-show-waning-crypto-appetite-ahead-of-anthropic-s-nasdaq-debut",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T12:20:39Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Your day-ahead look for Nov. 19, 2026",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/26685777b02289720baed417998ab31c5110fd17-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "fb34c8ece50e11e1",
-   "title": "Bitcoin holds above $63,750 but Fed rate-hike threats loom large",
-   "url": "https://www.coindesk.com/markets/2026/11/19/bitcoin-holds-above-usd63-750-but-fed-rate-hike-threats-loom-large",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T12:08:06Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Bitcoin ETFs saw more than $300 million in outflows Wednesday, with attention now turning to Anthrophic's $100 billion IPO.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/78ddba1fdf70d875d5aa32a91e2feba988b0741f-1496x846.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
