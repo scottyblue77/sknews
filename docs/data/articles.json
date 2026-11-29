@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T15:05:18Z",
+ "generatedAt": "2026-11-29T16:05:17Z",
  "articles": [
   {
    "id": "0c0902ea10ffebb7",
@@ -78,6 +78,21 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/fd0a19cd-c500-4abe-b3de-7354cb3186d1_w520_r2.08_fpx50_fpy48.96.jpg"
+  },
+  {
+   "id": "0b5766bbe22ea3b5",
+   "title": "Enthüllung über Starlink: Iran soll Musks Starlink im Krieg gegen USA genutzt haben",
+   "url": "https://taz.de/Iran-soll-Musks-Starlink-im-Krieg-gegen-USA-genutzt-haben/!6234260/",
+   "source": "taz",
+   "topic": "spacex",
+   "published": "2026-11-29T07:59:00Z",
+   "fetchedAt": "2026-11-29T16:05:17Z",
+   "summary": "Elon Musk sei „außer sich“ gewesen, als er von der Nutzung seines Dienstes erfuhr, heißt es in einem US-Medienbericht. Offiziell ist Starlink in Iran verboten.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.irsndJejiJcFss17ond8Aw&pid=News"
   },
   {
    "id": "9ff211abcc2ebc30",
@@ -288,6 +303,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "81d780f46a94dc13",
+   "title": "Bericht: Iran nutzte Starlink bei Angriffen auf US-Streitkräfte – Musk verärgert",
+   "url": "https://www.berliner-zeitung.de/article/bericht-iran-nutzte-starlink-bei-angriffen-gegen-us-streitkraefte-musk-veraergert-10646621",
+   "source": "Berliner Zeitung",
+   "topic": "spacex",
+   "published": "2026-11-29T00:00:00Z",
+   "fetchedAt": "2026-11-29T16:05:17Z",
+   "summary": "Der Iran soll Starlink laut einem Bericht bei Angriffen auf US-Streitkräfte genutzt haben. Auch das US-Militär soll einen SpaceX-Satellitendienst offenbar nicht vertragsgemäß eingesetzt haben.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.BhgHHMoQIj2nDKsjlLgk1Q&pid=News"
   },
   {
    "id": "ebbe9019dd4ae29b",
@@ -11233,32 +11263,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.cuk00ZBUsFJ1qpyYZHUVzw&pid=News"
-  },
-  {
-   "id": "5ca72a74d413aec3",
-   "title": "North Korean hackers used Sky's stablecoin system, putting billions at freeze risk",
-   "url": "https://www.coindesk.com/business/2026/11/19/north-korean-hackers-used-sky-s-stablecoin-system-putting-billions-at-freeze-risk",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T11:30:00Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Blockchain investigation traced $518 million in illicit-linked activity, including the 2025 Bybit hack, through a key reserve backing DAI and USDS tokens, putting Sky's institutional finance ambitions and open design on collision course.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/8d3913996d8637f1c2bafb345532b4b1480c2275-1191x670.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "33b6bc8c9958eae3",
-   "title": "Sweden’s H100 could tap Bitcoin trading pool to fund share buybacks",
-   "url": "https://cointelegraph.com/news/swedens-h100-13m-q3-loss-share-buyback-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-19T11:19:58Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Shareholders will vote Dec. 7 on whether H100 can buy back up to 10% of its shares, potentially using a Bitcoin pool that lost about 30 BTC in Q3.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png"
   }
  ]
 }
