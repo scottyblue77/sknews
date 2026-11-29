@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T05:05:08Z",
+ "generatedAt": "2026-11-29T06:05:09Z",
  "articles": [
   {
    "id": "a9aa3831824d2f7f",
@@ -28,6 +28,21 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127_Cygnus_NG-25.jpeg"
+  },
+  {
+   "id": "54b385b888dc48d3",
+   "title": "USA wehrten wohl Drohnen an britischer Militärbasis ab",
+   "url": "https://www.msn.com/de-de/nachrichten/other/usa-wehrten-wohl-drohnen-an-britischer-milit%C3%A4rbasis-ab/ar-AA2ic2PH",
+   "source": "t-online via MSN",
+   "topic": "spacex",
+   "published": "2026-11-28T19:10:00Z",
+   "fetchedAt": "2026-11-29T06:05:09Z",
+   "summary": "Ein Hackerangriff auf die US-Luftwaffe könnte sensible Militärdaten gefährden. Alle Nachrichten im Newsblog.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Fe9sqLDRTElmFqhYv5FjFA&pid=News"
   },
   {
    "id": "2b3869e85a07e935",
@@ -100,6 +115,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.xoLJkCPQgzMe1y1_lRz3Qg&pid=News"
+  },
+  {
+   "id": "c9e123025093545e",
+   "title": "Hegseth-Bericht: Iran soll Starlink bei Angriffen auf US-Truppen genutzt haben",
+   "url": "https://www.welt.de/politik/ausland/article6b0b75f57df78695bac97543/hegseth-bericht-iran-soll-starlink-bei-angriffen-auf-us-truppen-genutzt-haben.html",
+   "source": "WELT",
+   "topic": "spacex",
+   "published": "2026-11-28T17:08:00Z",
+   "fetchedAt": "2026-11-29T06:05:09Z",
+   "summary": "Die US-Regierung hat Tausende Starlink-Terminals in den Iran schmuggeln lassen. Nun kam heraus, dass der Iran den ⁠Satelliten-Internetdienst militärisch genutzt hat – gegen die USA.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ohXGKxx4xh8Y-7ZGtlAiNw&pid=News"
   },
   {
    "id": "42dee1b750a86795",
@@ -371,6 +401,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/56098e6b931f/w3467h1950x0y357/202608/43601.0.2450376248/nicht-jede-schlechte-nachricht.webp"
+  },
+  {
+   "id": "c5347d92c4e4321f",
+   "title": "Tesla: Reality View ab FSD 15 für Europa vielleicht zu realistisch",
+   "url": "https://www.smartdroid.de/tesla-reality-view-ab-fsd-15-fuer-europa-vielleicht-zu-realistisch/",
+   "source": "SmartDroid.de",
+   "topic": "tesla",
+   "published": "2026-11-28T08:06:00Z",
+   "fetchedAt": "2026-11-29T06:05:09Z",
+   "summary": "Tesla hat gerade mit dem Update auf FSD 15 ein Videospiel-ähnliches Erlebnis namens Reality View eingeführt, dabei wird die Umgebung rund um das Fahrzeug ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.jkP5ZfOY-xLVaOYnvsOGbw&pid=News"
   },
   {
    "id": "8ba88ae059a8db20",
@@ -11154,46 +11199,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7R2ZP1K5NGA1TMSVV7XWE7F/hi-the-aftermath-of-binance-consequences-of-cryptos-ongoing-regulatory-process.jpg"
-  },
-  {
-   "id": "6704de6fdce9a75a",
-   "title": "Tesla Robotaxi takes over for Uber credits and loaners at Service locations",
-   "url": "https://www.teslarati.com/tesla-robotaxi-takes-over-uber-credits-loaners-service/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-11-18T20:03:42Z",
-   "fetchedAt": "2026-11-18T21:56:50Z",
-   "summary": "Tesla is now utilizing its in-house Robotaxi platform to give those waiting for their vehicles during Service visits rides instead of offering Uber credits or Loaner vehicles. Tesla owners in Austin who bring vehicles in for service are receiving in-app prompts to use the company",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2025/08/robotaxi-austin-launch-1536x1025-1-1-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "354e6b7fca832578",
-   "title": "Tesla update 2026.44.1 goes wide release with FSD v14.3 Lite (HW3), FSD v14.3.13 (HW4) and Charger Network View (Release Notes)",
-   "url": "https://www.teslaoracle.com/2026/11/18/tesla-update-2026-44-1-goes-wide-release-with-fsd-v14-3-lite-hw3-fsd-v14-3-13-hw4-and-charger-network-view-release-notes/",
-   "source": "teslaoracle.com",
-   "topic": "tesla",
-   "published": "2026-11-18T20:02:41Z",
-   "fetchedAt": "2026-11-18T21:56:50Z",
-   "summary": "Tesla has started the wide rollout of its over-the-air (OTA) software release version 2026.44.1. This update targets both legacy Hardware 3 (HW3) cars and the newer-generation Hardware 4 (HW4/AI4) global fleet of Tesla vehicles. The 2026.44.1 software update started rolling out y",
-   "via": "https://www.teslaoracle.com/feed/",
-   "matched": [],
-   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/11/Tesla-Update-2026.44.1-Screenshot-Charger-Network-1024x603.jpg"
-  },
-  {
-   "id": "58d00ae9e4d17dec",
-   "title": "Systemausfälle in den USA: „Wir sind vollständig von Softwaresystemen abhängig, die kaum noch jemand versteht“",
-   "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/nsa-microsoft-apple-wie-schlimm-steht-es-um-amerikas-digitale-infrastruktur-201695022.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-18T20:01:44Z",
-   "fetchedAt": "2026-11-21T19:16:25Z",
-   "summary": "Microsoft, Apple, die Flughäfen und nun der Geheimdienst NSA: Amerikas digitale Infrastruktur erlebt eine Serie schwerer Störungen. Was bedeutet das? Und wird durch KI alles noch schlimmer?",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/144c81667e77/w4500h2531x0y234/202611/7427ba05-bfb4-437c-bdf9-f82870543720/auch-das-noch-systemausfall.webp"
   }
  ]
 }
