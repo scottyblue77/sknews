@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-11-29T13:05:10Z",
+ "generatedAt": "2026-11-29T14:05:09Z",
  "articles": [
+  {
+   "id": "0c0902ea10ffebb7",
+   "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+   "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-11-29T13:18:00Z",
+   "fetchedAt": "2026-11-29T14:05:09Z",
+   "summary": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8KQ5K66T2B82JT01V6NF7SC/atm-cash.jpg"
+  },
   {
    "id": "6213f4e180f24018",
    "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
@@ -80,6 +93,36 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8K4S4JASSB2XJ1DC8S8CKYD/elon-striped-bg.jpg"
   },
   {
+   "id": "a28a4f2a3ca25775",
+   "title": "Irans Angriff auf US-Truppen: Ausgerechnet Musks Starlink steuerte die Drohnen",
+   "url": "https://www.msn.com/de-de/nachrichten/other/irans-angriff-auf-us-truppen-ausgerechnet-musks-starlink-steuerte-die-drohnen/ar-AA2itSNn",
+   "source": "DerWesten.de via MSN",
+   "topic": "spacex",
+   "published": "2026-11-29T05:17:31Z",
+   "fetchedAt": "2026-11-29T14:05:09Z",
+   "summary": "Einem Medienbericht zufolge soll Teheran das Satelliten-Internetsystem Starlink für militärische Operationen gegen US-Truppen eingesetzt haben.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Q2qptHn7hMSAT9vK_4_T1w&pid=News"
+  },
+  {
+   "id": "ebe429d9d64f8b9a",
+   "title": "Der Bund will Zugänge zu Elon Musks Starlink beschaffen",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/der-bund-will-zug%C3%A4nge-zu-elon-musks-starlink-beschaffen/ar-AA2isJPa",
+   "source": "Tages-Anzeiger via MSN",
+   "topic": "spacex",
+   "published": "2026-11-29T04:50:53Z",
+   "fetchedAt": "2026-11-29T14:05:09Z",
+   "summary": "Die Ausschreibung umfasst auch das europäische Netz OneWeb. Die Satellitenanschlüsse sollen die Bundesverwaltung krisenfester machen.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.SCR1hoCZtAkBkifsWTOURQ&pid=News"
+  },
+  {
    "id": "950d01eb61af9206",
    "title": "Starlink: Bund schreibt Satellitenanschlüsse für Botschaften aus",
    "url": "https://www.tagesanzeiger.ch/starlink-bund-schreibt-satellitenanschluesse-fuer-botschaften-aus-514714478629",
@@ -93,6 +136,36 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.w0oVynKVDnI0zap8Viq0aw&pid=News"
+  },
+  {
+   "id": "61bc95adb37c27c0",
+   "title": "Iran nutzte Starlink im Krieg gegen USA",
+   "url": "https://orf.at/stories/3449588/",
+   "source": "Österreichischer Rundfunk",
+   "topic": "spacex",
+   "published": "2026-11-29T04:27:00Z",
+   "fetchedAt": "2026-11-29T14:05:09Z",
+   "summary": "Der Iran hat einem Medienbericht zufolge den Satelliteninternetdienst Starlink von Elon Musks SpaceX bei Angriffen auf US-Streitkräfte genutzt. Das sei geschehen, nachdem die USA und Israel den Krieg ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.YPAywI0toTPMfyfHosNBTw&pid=News"
+  },
+  {
+   "id": "5572c034f0b7af3b",
+   "title": "Angriffe auf US-Stützpunkte: Iran nutzte offenbar Starlink – Elon Musk außer sich",
+   "url": "https://www.msn.com/de-de/technik/technologieunternehmen/angriffe-auf-us-st%C3%BCtzpunkte-iran-nutzte-offenbar-starlink-elon-musk-au%C3%9Fer-sich/ar-AA2itArB",
+   "source": "Kölner Stadt-Anzeiger via MSN",
+   "topic": "spacex",
+   "published": "2026-11-29T03:51:00Z",
+   "fetchedAt": "2026-11-29T14:05:09Z",
+   "summary": "Das Mullah-Regime soll zu Beginn des Irankrieges unberechtigterweise Starlink eingesetzt haben – für Attacken gegen die USA.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.sy8kdTJKKi4FrYglnhenDg&pid=News"
   },
   {
    "id": "ee0ae1dd3612483e",
@@ -277,6 +350,21 @@
    "image": "https://www.bing.com/th?id=ONUT._CJIholJE6203oviTjLW1A&pid=News"
   },
   {
+   "id": "4490181fa127671a",
+   "title": "Medienbericht Irans Mullahs nutzten Starlink im Krieg gegen USA – Musk sauer!",
+   "url": "https://nius.de/ausland/iran-starlink-krieg-usa-musk",
+   "source": "NIUS.de",
+   "topic": "spacex",
+   "published": "2026-11-28T20:07:00Z",
+   "fetchedAt": "2026-11-29T14:05:09Z",
+   "summary": "Der Iran soll einem Medienbericht zufolge das Satelliten-Internetsystem Starlink von Elon Musk für Angriffe gegen US-Streitkräfte genutzt haben.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ps-0G6sbsrc8TDHwW9Xpiw&pid=News"
+  },
+  {
    "id": "a9aa3831824d2f7f",
    "title": "Iran: Militär soll Starlink für Angriffe auf US-Truppen genutzt haben",
    "url": "https://www.msn.com/de-de/nachrichten/other/iran-milit%C3%A4r-soll-starlink-f%C3%BCr-angriffe-auf-us-truppen-genutzt-haben/ar-AA2irLss",
@@ -407,6 +495,21 @@
    "image": "https://www.bing.com/th?id=ONUT.ohXGKxx4xh8Y-7ZGtlAiNw&pid=News"
   },
   {
+   "id": "6a52ecfc3c4f9fa5",
+   "title": "Musk „außer sich vor Wut“: Iran nutzte Starlink im Krieg gegen USA",
+   "url": "https://www.mopo.de/news/politik-wirtschaft/musk-ausser-sich-vor-wut-iran-nutzte-starlink-im-krieg-gegen-usa/5110586",
+   "source": "Hamburger Morgenpost",
+   "topic": "spacex",
+   "published": "2026-11-28T16:44:00Z",
+   "fetchedAt": "2026-11-29T14:05:09Z",
+   "summary": "Elon Musk sei „außer sich“ gewesen, als er von der Nutzung seines Dienstes erfuhr. Auch das US-Militär soll gegen Bedingungen verstoßen haben.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.xCOIYmwF6W2e2ZcqJrei2g&pid=News"
+  },
+  {
    "id": "42dee1b750a86795",
    "title": "Nur noch diese Woche: 4 Heldentaten + 1 Titel verschwinden aus World of Warcraft: Midnight",
    "url": "https://www.msn.com/de-at/gaming/allgemein/nur-noch-diese-woche-4-heldentaten-1-titel-verschwinden-aus-world-of-warcraft-midnight/vi-AA2irIbG",
@@ -436,6 +539,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "5535cacb415af300",
+   "title": "Starlink: Iran soll Satellitennetz gegen US-Truppen genutzt haben",
+   "url": "https://winfuture.de/news,162992.html",
+   "source": "WinFuture.de",
+   "topic": "spacex",
+   "published": "2026-11-28T16:24:00Z",
+   "fetchedAt": "2026-11-29T14:05:09Z",
+   "summary": "Bereits im Januar kappte SpaceX in der Ukraine nach Hinweisen auf russische Drohnen mit Starlink-Terminals die Verbindung ab einer Geschwindigkeit von 70 km/h und führte im Februar eine Positivliste ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.DF1Rf3uEK7pvhfO8Ed4L5g&pid=News"
   },
   {
    "id": "541b938e9dfe97f4",
@@ -10683,6 +10801,19 @@
    "image": "https://images.tagesschau.de/image/daf543ea-b8c4-46bc-8df5-327236c4b94a/AAABofRDns8/AAABnSSvrFg/16x9-big/anthropic-142.jpg?width=1920"
   },
   {
+   "id": "a53b5b3eb8556037",
+   "title": "Evonik Aktie mit Kurssturz im Dax nach Absage von BASF, Anthropic stützt Nasdaq, SAP im Minus",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/dax-fest-im-plus-anthropic-boersengang-hebt-tech-laune-a-973819f2-af36-4b57-aa8f-3caf12abf1cf#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-11-19T16:48:00Z",
+   "fetchedAt": "2026-11-29T14:05:09Z",
+   "summary": "Der Rekordbörsengang vom Anthropic sorgt für Gewinne an der Nasdaq. Der Dax schließt dagegen klar im Minus. BASF stellt seine Bemühungen, Evonik zu übernehmen, ein. Die Evonik-Aktie taucht ab, ebenso wie die Titel von SAP.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
    "id": "8b94a0a4c339592e",
    "title": "80% weniger Spieler: World of Warcraft: Forever hat Mythic+ in Midnight endgültig begraben",
    "url": "https://www.msn.com/de-at/gaming/gaming-plattformen/80-weniger-spieler-world-of-warcraft-forever-hat-mythic-in-midnight-endg%C3%BCltig-begraben/vi-AA2hOVoH",
@@ -11130,130 +11261,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "87dd10a4aad357e8",
-   "title": "Fidelity S&P 500 Index Fund P Fonds",
-   "url": "https://www.finanzen.net/fonds/fidelity-sp-500-index-fund-p-ie00byx5mx67",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-11-19T11:10:00Z",
-   "fetchedAt": "2026-11-21T02:15:00Z",
-   "summary": "So investiert der Fidelity S&P 500 Index Fund EUR P Acc Fonds: Ziel des Fonds ist es, den Anlegern eine Gesamtrendite unter ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "f3ddc20942a80775",
-   "title": "Ethereum News: CoinShares trennt sich von allen ETH, Bitmine hält fast fünf Prozent des Angebots",
-   "url": "https://www.wallstreet-online.de/nachricht/21720897-ethereum-news-coinshares-trennt-eth-bitmine-haelt-prozent-angebots",
-   "source": "wallstreet-online",
-   "topic": "crypto",
-   "published": "2026-11-19T11:10:00Z",
-   "fetchedAt": "2026-11-25T01:05:13Z",
-   "summary": "Die Ethereum News dieser Woche handeln von Unternehmen, die ihre ETH-Bestände abbauen, während ein einzelner Großanleger weiter zukauft. Der Vermögensverwalter CoinShares bestätigte am 18. November de ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.uzZExT-YTjs8Nzl7E7HRJQ&pid=News"
-  },
-  {
-   "id": "10268d1e055ebb24",
-   "title": "Anthropic’s $107 billion sale set to top SpaceX’s IPO as tokenized stocks gain traction",
-   "url": "https://www.coindesk.com/markets/2026/11/19/anthropic-s-usd107-billion-raise-set-to-surpass-spacex-s-ipo-haul",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T11:06:13Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "The maker of Claude priced its Nasdaq debut at $83 a share for a $1.5 trillion fully diluted valuation, with the Nasdaq 100 down 14% from record highs.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/8fd95443e3e2c921397c19baef34ed692d264598-6000x3375.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "768b027c6ac3169a",
-   "title": "Financial firms must act now as quantum computers grow ‘highly advanced,’ IOSCO warns",
-   "url": "https://www.coindesk.com/tech/2026/11/19/banks-and-blockchains-lag-on-quantum-defense-as-encryption-risks-loom-watchdog-warns",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T10:55:29Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "No quantum computer can yet break widely used cryptography, but the securities watchdog says banks and blockchains face a yearslong security overhaul that many have barely begun.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/e87c2d1c3401c9d716f30b95b8ccef99c06082d2-2276x1707.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "e5565bcd337c43e3",
-   "title": "Tesla Cybercab: Reichweite und Garantiebedingungen bekanntgegeben",
-   "url": "https://www.notebookcheck.com/Tesla-Cybercab-Reichweite-und-Garantiebedingungen-bekanntgegeben.1454742.0.html",
-   "source": "Notebookcheck",
-   "topic": "tesla",
-   "published": "2026-11-19T10:53:00Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "Das Cybercab erhält ab Werk eine integrierte Starlink-Satellitenantenne. Tesla hat bereits die ersten Kaufeinladungen verschickt. Die darin genannten Angaben zur Reichweite, die übrigen technischen Da ...",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.aQcnZS6dO1JWMfmb_1mLsg&pid=News"
-  },
-  {
-   "id": "cbc71afe91859c5c",
-   "title": "Live updates: Bitcoin nears $64,000 as Anthropic’s record IPO lifts tech",
-   "url": "https://www.coindesk.com/markets/2026/11/19/live-updates-bitcoin-nears-usd64-000-as-anthropic-s-record-ipo-lifts-tech",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T10:48:26Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Nasdaq futures jumped nearly 2% with Anthropic shares indicated as much as 24% higher, and one analyst said IPO money could flow back into crypto.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/78ddba1fdf70d875d5aa32a91e2feba988b0741f-1496x846.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "a764658dc439e6d8",
-   "title": "Singapore settles $77.5 million tokenized bill sale in local CBDC",
-   "url": "https://www.coindesk.com/business/2026/11/19/singapore-settles-usd77-5-million-tokenized-bill-sale-in-local-cbdc",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T10:39:36Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "The central bank aims to expand this digital settlement network and test wider collateral use in 2027.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/b8d846e2133aa83a7cc8c40a8d6391ac0c3050bc-6192x4128.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "d99bcf76db13b0e9",
-   "title": "IOSCO warns quantum upgrades could slow blockchains, leave security gaps",
-   "url": "https://cointelegraph.com/news/iosco-quantum-blockchain-upgrades-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-19T10:32:05Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "A Solana test network ran about 90% slower with quantum-resistant signatures, and wallets that keep using older keys could remain vulnerable.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg"
-  },
-  {
-   "id": "9f68e7e69408508a",
-   "title": "Roundhill scraps Solana and XRP income ETFs as rival funds indicate low demand",
-   "url": "https://www.coindesk.com/markets/2026/11/19/roundhill-scraps-solana-and-xrp-income-etfs-as-rival-funds-attract-just-usd12-million",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T10:22:12Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Roundhill withdrew plans for two funds designed to generate income from SOL and XRP, highlighting the gap between billions invested in spot crypto ETFs and limited demand for more specialized strategies.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/7082c0bc8a09a5527ac657aa14cf9beac27d71a7-4096x2304.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
