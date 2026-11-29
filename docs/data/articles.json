@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T20:05:13Z",
+ "generatedAt": "2026-11-29T21:05:08Z",
  "articles": [
   {
    "id": "b49f9b2c243fa56a",
@@ -93,6 +93,36 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20CE9T36VRN8990HWRW8AJS/hi-ledger-is-in-deep-trouble-that-may-only-just-be-starting.jpg"
+  },
+  {
+   "id": "2df760c15f18a900",
+   "title": "Iran soll Starlink-Internet bei Angriffen auf US-Truppen verwendet haben",
+   "url": "https://www.msn.com/de-at/technik/technologieunternehmen/iran-soll-starlink-internet-bei-angriffen-auf-us-truppen-verwendet-haben/ar-AA2isTcb",
+   "source": "Die Presse via MSN",
+   "topic": "spacex",
+   "published": "2026-11-29T10:17:50Z",
+   "fetchedAt": "2026-11-29T21:05:08Z",
+   "summary": "Die „Washington Post“ berichtet, Elon Musk soll wütend reagiert haben. Der Einsatz des Satelliten-Internetdiensts in Krisengebieten wird kritisch beobachtet.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.sNSw1kDIMS3mrFNtnP50mQ&pid=News"
+  },
+  {
+   "id": "473ded7d93ffe35c",
+   "title": "Iran hatte laut SpaceX bei Angriffen auf US-Truppen keinen Zugriff auf Starlink",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/iran-hatte-laut-spacex-bei-angriffen-auf-us-truppen-keinen-zugriff-auf-starlink/ar-AA2itUPa",
+   "source": "DER SPIEGEL via MSN",
+   "topic": "spacex",
+   "published": "2026-11-29T10:06:00Z",
+   "fetchedAt": "2026-11-29T21:05:08Z",
+   "summary": "»Diese Meldung ist offensichtlich falsch«: Das US-Raumfahrtunternehmen SpaceX hat einen Bericht der »Washington Post« dementiert. Darin hieß es, Iran habe bei Attacken auf US-Streitkräfte Starlink ein ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.nsqsrYVnnHRrojzKHmvtAg&pid=News"
   },
   {
    "id": "1da9b6d8e662da00",
@@ -2205,6 +2235,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "d967ab4f62809820",
+   "title": "Mit Paypal Ethereum kaufen: Diese Möglichkeiten gibt es",
+   "url": "https://www.wiwo.de/vergleich/ethereum-kaufen-paypal/",
+   "source": "WirtschaftsWoche",
+   "topic": "crypto",
+   "published": "2026-11-27T02:18:00Z",
+   "fetchedAt": "2026-11-29T21:05:08Z",
+   "summary": "Einer der Anbieter, über die Anleger mittels Paypal Ethereum kaufen oder verkaufen können, ist eToro. Der Online Broker hat insgesamt über 150 Kryptowährungen im Sortiment. Dazu gesellen sich Aktien, ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Dp2IobKiLCZ-rIHJZ30GMg&pid=News"
   },
   {
    "id": "9743df34886a7330",
@@ -11229,45 +11274,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/e78d61253874/w4758h2676x0y203/angebote/c08b13e7-4c1a-462a-b230-5316d67bdbab-imago_st_1117_10310001_0171151492.jpg/mindestens-ein-sitz-im-ezb.webp"
-  },
-  {
-   "id": "b45e224f78264226",
-   "title": "Crypto traders vs. Wall Street: OKX’s Anthropic markets put IPO pricing to the test",
-   "url": "https://www.coindesk.com/markets/2026/11/19/crypto-traders-vs-wall-street-okx-s-anthropic-markets-put-ipo-pricing-to-the-test",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T13:11:31Z",
-   "fetchedAt": "2026-11-19T21:34:18Z",
-   "summary": "The crypto exchange plans to launch tokenized Anthropic shares as its pre-IPO futures trade about 24% above the company’s $83 offering price.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/43995e42989e47c7971eb757461c12e7772652a7-5472x3648.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "945b85d1490aff18",
-   "title": "Marktbericht: Deutsche Telekom steigt bei KI-Start-up Mistral ein",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/mistral-telekom-ki-anthropic-marktbericht-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-11-19T12:57:07Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Unternehmen und Behörden sollen durch eine Beteiligung der Telekom am französischen Start-up Mistral mit \"vertrauenswürdiger KI aus Europa\" versorgt werden. Der Rekord-Börsengang von Anthropic stabilisiert derweil den DAX.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/ebe22df9-417a-4157-91a6-3c6f17678345/AAABofOpHS4/AAABnSSvrFg/16x9-big/mistral-104.jpg?width=1920"
-  },
-  {
-   "id": "637c74a760590ab6",
-   "title": "Hong Kong adds Hyperliquid to list of ‘suspicious’ crypto platforms",
-   "url": "https://cointelegraph.com/news/hyperliquid-hong-kong-regulators-alert-list?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-19T12:44:06Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Hong Kong’s securities regulator said Hyperliquid has no local license and may have promoted its trading services to investors in the city.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg"
   }
  ]
 }
