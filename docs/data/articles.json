@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-11-29T22:05:07Z",
+ "generatedAt": "2026-11-29T23:05:08Z",
  "articles": [
+  {
+   "id": "5ec0ac0b5c47f4f4",
+   "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+   "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-11-29T22:37:00Z",
+   "fetchedAt": "2026-11-29T23:05:08Z",
+   "summary": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/80c232ab6ee71ec683b21c05c2e9a0c52cf8d6c4-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "430d66b282c2653e",
+   "title": "Prediction market court moves will take some time: State of Crypto",
+   "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-11-29T22:22:44Z",
+   "fetchedAt": "2026-11-29T23:05:08Z",
+   "summary": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/39aef47b93f60ebf7e668e371d51320693bb79e3-3364x1894.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "b49f9b2c243fa56a",
    "title": "Users note quirks and flaws in the FSD v15 Tesla Reality View",
@@ -11250,32 +11276,6 @@
     "S&P 500"
    ],
    "image": ""
-  },
-  {
-   "id": "275c89f86cd8d19b",
-   "title": "Elon Musk explains the Flight 15 Booster 22 catch abort and FTS triggers (final moment pics and video)",
-   "url": "https://www.teslaoracle.com/2026/11/19/elon-musk-explains-the-flight-15-booster-22-catch-abort-and-fts-triggers-final-moment-pics-and-video/",
-   "source": "teslaoracle.com",
-   "topic": "tesla",
-   "published": "2026-11-19T13:43:07Z",
-   "fetchedAt": "2026-11-19T21:34:18Z",
-   "summary": "The aura of the Starship upper-stage landing catch in Flight 15 overshadowed the other major events of this historic launch. For example, the deployment of V3 Starlink satellites and, more importantly, the landing of the Super Heavy Booster 22. One of the major and most anticipat",
-   "via": "https://www.teslaoracle.com/feed/",
-   "matched": [],
-   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/11/Flight-15-Super-Heavy-Explodes-on-Landing-1024x576.jpg"
-  },
-  {
-   "id": "de3ba24394c4b533",
-   "title": "Ethereum’s new DeFi security tool raises questions over censorship",
-   "url": "https://cointelegraph.com/magazine/ethereums-new-defi-security-tool-raises-questions-over-censorship?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-19T13:30:00Z",
-   "fetchedAt": "2026-11-19T21:34:18Z",
-   "summary": "Phylax’s system lets decentralized protocols block potentially harmful transactions, but raises questions about potential censorship and Ethereum’s concentrated builder market.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7Q178B6E75WCCC6M7HFQ7YG/magazine-ethereum-pectra-upgrade.png"
   }
  ]
 }
