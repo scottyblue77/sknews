@@ -1,6 +1,49 @@
 {
- "generatedAt": "2026-11-29T07:05:09Z",
+ "generatedAt": "2026-11-29T08:05:09Z",
  "articles": [
+  {
+   "id": "9ff211abcc2ebc30",
+   "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+   "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-11-29T07:55:00Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8K4S4JASSB2XJ1DC8S8CKYD/elon-striped-bg.jpg"
+  },
+  {
+   "id": "4adb3edba3a22514",
+   "title": "„Auch CEOs von Dax‑Unternehmen“ – Chrupalla berichtet von neuen AfD-Kontakten in die Wirtschaft",
+   "url": "https://www.msn.com/de-de/nachrichten/other/auch-ceos-von-dax-unternehmen-chrupalla-berichtet-von-neuen-afd-kontakten-in-die-wirtschaft/ar-AA2ish4x",
+   "source": "WELT via MSN",
+   "topic": "aktien",
+   "published": "2026-11-28T23:39:53Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "Handwerker, Mittelstand, aber auch immer mehr große Unternehmen suchten zunehmend den Kontakt zur AfD, sagt Parteichef Tino Chrupalla. Allerdings müssten die Gespräche unter größter Diskretion erfolge ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.pfkfJJBcxh9fW6o4PzgAOQ&pid=News"
+  },
+  {
+   "id": "aac76d6e523253f7",
+   "title": "Kontrollverlust für Tech-Milliardär: Iran soll Musks Starlink gegen US-Truppen genutzt haben",
+   "url": "https://www.msn.com/de-de/technik/weltraumforschung/kontrollverlust-f%C3%BCr-tech-milliard%C3%A4r-iran-soll-musks-starlink-gegen-us-truppen-genutzt-haben/ar-AA2isKUN",
+   "source": "Frankfurter Rundschau via MSN",
+   "topic": "spacex",
+   "published": "2026-11-28T23:06:29Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "Das iranische Militär hat offenbar Elon Musks Starlink genutzt, um Angriffe auf US-Truppen zu steuern. Der Bericht offenbart gravierende Sicherheitslücken.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.eEOyA8mXh8H14YaHGoFVRw&pid=News"
+  },
   {
    "id": "639aed6f4f3e686d",
    "title": "Iran nutze wohl Starlink für Angriffe auf US-Armee",
@@ -206,6 +249,52 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/57505ab6bc21398fc0d1975404dca1a60d74b221-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "572923397c956d1a",
+   "title": "Starlink im Iran: Elon Musks Satellitennetz gerät in den Fokus des Krieges",
+   "url": "https://ms-aktuell.de/welt/starlink-iran-pentagon-29-11-2026/",
+   "source": "ms-aktuell",
+   "topic": "spacex",
+   "published": "2026-11-28T16:00:00Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "Starlink hilft Iranern, staatliche Internetsperren zu umgehen. Nun steht eine mögliche militärische Nutzung von Elon Musks Satellitennetz im Fokus.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://ms-aktuell.de/wp-content/uploads/2024/01/grzegorz-walczak-yoIIPcrWhjI-unsplash-scaled-e1776707130981.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "2a8d6c0a2338013e",
+   "title": "S&P 500 verzeichnet stärksten Wochengewinn seit Bestehen des Index",
+   "url": "https://www.aktien.news/sp-500-verzeichnet-starksten-wochengewinn-seit-bestehen-des-index",
+   "source": "aktien.news",
+   "topic": "aktien",
+   "published": "2026-11-28T16:00:00Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "Die Thanksgiving-Woche überraschte mit spektakulären Marktbewegungen und kräftigen Gewinnen an den führenden US-Indizes.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.mi5fSSlpZ0yHv-YFuji3qA&pid=News"
+  },
+  {
+   "id": "7286efe47718cad1",
+   "title": "Tesla Aktie: Europas Weg zum Robotaxi",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzZvX194cndad0x4OTdVaEx2clNJY2pNZlVDSVNDejVnYm9pVGZ4eGpaVzFTU0t1ZDFZUkE1SnRfTC1qcWFuUnlrYnk0aHVYR0ZWb1M3eHBuVHkzYkZWWHhHemNtY3hrUXdiTkVDX0RTNDY5WGNSazl6QnFJckdHRTNJRFctOGZyLW9COXRDVU5ZZw?oc=5",
+   "source": "Börse Express",
+   "topic": "tesla",
+   "published": "2026-11-28T15:46:07Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
+  },
+  {
    "id": "ba876bd77bc20ec9",
    "title": "Elring Klinger: Die Wende nimmt Fahrt auf",
    "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/e-mobilitaet-die-wende-bei-elringklinger-nimmt-fahrt-auf-accg-201710936.html",
@@ -217,6 +306,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/30951d90b3ea/w3000h1687x0y155/201905/43600.0.15908267/hier-noch-mit.webp"
+  },
+  {
+   "id": "382abcdb7b4131a8",
+   "title": "Teslas neues Robotaxi wird vor den Toren Berlins gebaut Werkschef hofft auf schnelle Freigabe für das Modell Cybercab",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRDByR0Z5Szc5YzdSSlFfR05LeTR2emZyZW5YQkdreHV6S01jM2M0WDd4WXAzbUhKSEZLSUFNLU9TNE9ndlZPUEphTUJKa3U0bDZqYnoxWi1VM0ZyV29UTUhRVWdWVDRWekhibjViMmVLNzhFM19NX2ZYZi1ndUhldGRhVk1MMFltajJ2d1VlYk9CUGVzN0VGMFpsRWpaeGIwQUZ5QkRUajVUc21ic1plMUpuamFwN0VobXRWckpR?oc=5",
+   "source": "Tagesspiegel",
+   "topic": "tesla",
+   "published": "2026-11-28T15:00:00Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
   },
   {
    "id": "1eb164724d8933a6",
@@ -312,6 +416,21 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/14060945bd73c6a85d70f22a3dae78ed83576fe3-3534x2586.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "4ee6e63b940f3730",
+   "title": "S&P 500: Diese Trading-Strategie setzt auf den US-Börsenschluss!",
+   "url": "https://www.wallstreet-online.de/nachricht/21762880-s-p-500-trading-strategie-us-boersenschluss",
+   "source": "wallstreet-online",
+   "topic": "aktien",
+   "published": "2026-11-28T11:00:00Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "In der aktuellen Ausgabe der Webinarreihe „Trading-Strategien einfach umgesetzt“ stellt WH SelfInvest mit der S&P 500 Night Rider Strategie einen regelbasierten Ansatz für den Handel des ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.yt3UVnYeHr0aZs959-2qvg&pid=News"
+  },
+  {
    "id": "6630109d70832cb3",
    "title": "„Es gibt Einsätze, die wir nicht mehr durchführen können“: Starlink-Drosselung behindert die ukrainischen Truppen",
    "url": "https://www.msn.com/de-de/nachrichten/other/es-gibt-eins%C3%A4tze-die-wir-nicht-mehr-durchf%C3%BChren-k%C3%B6nnen-starlink-drosselung-behindert-die-ukrainischen-truppen/ar-AA2irpOF",
@@ -364,6 +483,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/66c63339dd48/w8256h4644x0y544/202611/efb4bcce-06a8-42e8-840e-11e256545074/haendler-an-der-new-yorker.webp"
+  },
+  {
+   "id": "117c7642a274f18e",
+   "title": "„Der Sicherheitsgewinn ist empirisch nachgewiesen, aber in Deutschland wird er geringer ausfallen“",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPLUp3bUtFLVBJMkIyMEhTSVkyQnExMDNSbjlESVpMUy1vTEtFWWVzTjdldjh6bEhkVTR3eE41X1hnd0RKbTd0dU5TR251VThsR0pyN2U5NUxfUDBWc2s3U3hNaVRyTDNrTVZweTBsZ3V1OFd4V240VWVISHdPUG12Nm1fSFBpNThCTG9ndEV1QkgxeTNhY2FmMm41RGk4X3d6Y1A0SUdOa0hVdnhOV2t0VXc5SmZrMzVOVVlBZWkxdi1yOVY3NjhtQ1Q3RkxJUWZxcFdfMmF6WnJ2ZmFXVUpxRnJvYW5KcmEtcE9LU2hxWlRSNnYtbjlBRQ?oc=5",
+   "source": "WELT",
+   "topic": "tesla",
+   "published": "2026-11-28T10:31:16Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
   },
   {
    "id": "b9244c3003dd58ea",
@@ -516,7 +650,8 @@
    "summary": "Tesla Aktie bei 365,06 EUR: Der Kursstand vom 27. November 2026 und die Pläne für den Werksausbau und das Cybercab in Grünheide.",
    "via": "Suche: Tesla Aktie",
    "matched": [
-    "Tesla Aktie"
+    "Tesla Aktie",
+    "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.LBLT6jUHkzW7CmVWUIBXEA&pid=News"
   },
@@ -1280,6 +1415,21 @@
    "imgTried": true
   },
   {
+   "id": "2255b6e107499c69",
+   "title": "Tesla Cybercab: Du kaufst das Auto, doch Tesla bestimmt, ob und wohin es fährt",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWHpPdGZYZkRaMEU3OW9WUDl6X29zVzYxSTJWUkF3bjlWYVJ2d0t0WXk1d2NqUnlMZzIwRHdXcWswcDZJc2o1WlJKSmxLb01BeHRQR1p1clROTk5QX0hXRFNxRHh1Smw2MTJjZ3Noby1Vak9VbUJVQ3Q0Tjk1eGl1dmhaSTFjSjJ0SDFhanQzdmFCX0pBTGYyR1BCWW9UTEFBb0xaZjhSZl9SM2tUZmtST3RtMlc0d2I2YU5VT0tUV3FJWFJpa3c1NDI5VjZXc3NQYnBB?oc=5",
+   "source": "Motorsport-Magazin.com",
+   "topic": "tesla",
+   "published": "2026-11-27T08:00:00Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
+  },
+  {
    "id": "40320f043d5e31e6",
    "title": "Börse: Dax mit Gewinnen, SAP-Aktie im Minus",
    "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-mit-gewinnen-sap-aktie-im-minus-a-e4108963-38bc-4cce-9d31-61799fb21e59#ref=rss",
@@ -2038,7 +2188,8 @@
    "summary": "Der Nettogewinn bricht ein, die Investitionen sinken, und am 3. Dezember trifft sich die Hauptversammlung. Gleichzeitig wachsen Shanghai und die Robotaxi-Pläne.",
    "via": "Suche: Tesla Aktie",
    "matched": [
-    "Tesla Aktie"
+    "Tesla Aktie",
+    "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT._Loh9amBrrco8JeWAB3UPA&pid=News"
   },
@@ -2106,6 +2257,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8AJF5HX1DMMV7AVXD5FM0BD/transformed-surreal-scene.png"
+  },
+  {
+   "id": "b5f9993deab22c3d",
+   "title": "Tesla Aktie Prognose: EU vertagt FSD-Votum, Cybertruck-Aus, SpaceX-Deal - Robotaxi als letzte Trumpfkarte?",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYzNIdFE5eWs4S2F4NTROOUQ3OGttcTdwRXFMczJENERJUWNfZTRJNDlxYngxVzM1bi1Sc3pSREJGakludUpycUQybnp2V2xnaG5hWkxWS0xHdEE3RTZOQ2hKajJZeVo3T0U2c3hpcXA4bGxNNEx4aTNMQm96bnJCRWdJQTlJWlFuU0dOekNCMVZuVy1pMDRkb3FCb0JqMzVBNEhtazU0cVdWV1FW?oc=5",
+   "source": "AktienCheck.de",
+   "topic": "tesla",
+   "published": "2026-11-26T13:04:27Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
   },
   {
    "id": "d20a259b9aca4dc6",
@@ -2555,6 +2721,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.YC35OlmsWKFLazYI94XjJw&pid=News"
+  },
+  {
+   "id": "622ff9114a8adbd6",
+   "title": "Cybercab in Dallas: Buchung und Starlink im Video",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQTNfdTlGZS0wYzVOMU9aTG9LUXptN3N5MEo0aUpWZThFVWlUZE9tZWN2NDZCZ3VmRENLdzVLWGtfRWFHWFoxSjdFUkl1eDN6ZDFHYXhqX2N3ZXVjdjNXekNTeDFOUzVSNWlHRVllVzRERXIyTWJvdmhMZk5YR1J0SC1fcw?oc=5",
+   "source": "NeoTeo",
+   "topic": "tesla",
+   "published": "2026-11-26T05:56:02Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
   },
   {
    "id": "412993cfcb95539f",
@@ -4140,6 +4321,21 @@
    "image": "https://images.tagesschau.de/image/60328dbe-55d8-4ee8-b40f-4767492cbee2/AAABocRyROQ/AAABnSSvrFg/16x9-big/boerse-548.jpg?width=1920"
   },
   {
+   "id": "b9320a6149d2520c",
+   "title": "Tesla Aktie: Ausgewählte Kunden dürfen Cybercab bestellen",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV05rOG1zQ0h6MW1SUUhPMXhhdXY2ZkUyc0JuRFlHZ2VpVFpoUnFOZXQ1Tm82OXpkRFBMM3FLQlluSlFnb0hneFdVam5fUXY2LXUyLUNfX2ZUTGo4ZHRMM2pmUVVickpJdmtvNGNROEUxaWdJSFhCNnowMEh5bUpEVko5MGdPTUVGOFd1VlBwNGxnWExtbjFwQ3p3?oc=5",
+   "source": "Börse Global",
+   "topic": "tesla",
+   "published": "2026-11-25T06:23:21Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
+  },
+  {
    "id": "4867808ef941251d",
    "title": "Just 10 accounts drove all of the XRP Ledger's trading growth last quarter",
    "url": "https://www.coindesk.com/markets/2026/11/25/ten-accounts-drove-all-of-the-xrp-ledger-s-trading-growth-last-quarter",
@@ -4164,6 +4360,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/9121bbdbc7f9/w5500h3094x0y287/202610/99f911e8-4544-4fad-9411-8d8cc84f65db/fuer-anleger-ist-entscheidend.webp"
+  },
+  {
+   "id": "2ad975527ca7391f",
+   "title": "Tesla Cybercab: Warum Europa auf Robotaxis noch nicht vorbereitet ist",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSDVYSGppMV9QOTNsUjRDcFJCUm0tRS10aElwM1NUZmFWSWd5TFppemFMS2xfOXdVNV9lb3RvTmVKQk8xUXJOdFo2Qm04ZTZmUzd0aENPUTJRSnZ5SWoya1ZORjdCU3pRcU5BOWZ2RnpkaEFUVE5OQ2piOXZ3WTM1aktiRW9rYlhQMTJYRGFoU2FQRlZDSHFFNzZ2Z0F6TjdoM0JaTTJvZ1pHMWZCa1lXRlZMdjZmazFsMVFaY1pEMFB2LWNqS2NPeGI3dVNmMXJKbWwyWVVIbF9Eak9oWWxOcWpaZmVmZw?oc=5",
+   "source": "FAZ",
+   "topic": "tesla",
+   "published": "2026-11-25T05:50:00Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
   },
   {
    "id": "4f38b90f37123548",
@@ -4931,6 +5142,21 @@
    "image": "https://media0.faz.net/image/a1a7a1e5bf08/w3976h2236x2y274/202607/43601.0.2380648575/inspiration-911-vor-dem.webp"
   },
   {
+   "id": "681ffefe2ba27399",
+   "title": "Musk Says Tesla Is Getting Ready to “Return to Growth Mode.” Here’s What Analysts Expect",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWtJTkVQaTUxUHBJUGY2cUlYQmtRVGluR280bUNTaktkNTJJdnVXOFl3SzAwbTVLNkx4d216M0dJTkxSMnFZcDNBNFF0N093VnRTdG4xU1NITzMwWnBVNE03OFJJQWljVFRtSV9qdXhRMHBIN05vQW9yZXk3Z09YVGNNa0JERER3ZlE?oc=5",
+   "source": "TIKR.com",
+   "topic": "tesla",
+   "published": "2026-11-24T14:12:51Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
+  },
+  {
    "id": "281b6f710144ce0a",
    "title": "USDT buyers face 22% VAT when Moscow Exchange opens crypto trading",
    "url": "https://cointelegraph.com/news/russia-usdt-buyer-face-22-tax-december-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5381,6 +5607,21 @@
    "image": "https://www.bing.com/th?id=ONUT.i-REszHKBpbU2lR1cd926g&pid=News"
   },
   {
+   "id": "3e2a82c92a327c50",
+   "title": "Nach nur dreieinhalb Jahren: Elon Musk opfert Tesla-Pick-up für Robotaxis",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaGFqdnZFdUVNcWRvWDNjamJaYnpXTlpsa1Q1bW9IN3FBejB0akdVNmV6M2VOc3pMbTZYN3dmUUZtQXF6SkVjOEszcVlFTEd3YW9XcWJQUjRzbUpZOTBheFFJeFREZktsVEplbHp2Y01EOEI3endnQWVXUF9fbXpvNWxKTTdwVHd2RVRraEM2TXp5YXYyYVZ4VUpfSk9LelNvWFB5TlhyRXA0OE9mZklYS3NpZHlYQnZCLXJsYXA2aktuVTVQTXFWMnhrQ2RCYnZjWmlJ?oc=5",
+   "source": "Motorsport-Magazin.com",
+   "topic": "tesla",
+   "published": "2026-11-24T08:00:00Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
+  },
+  {
    "id": "de1072af3c6b0096",
    "title": "S&P 500 im Chart-CheckMarktbreite: wichtige Signale für 2027",
    "url": "https://www.n-tv.de/wirtschaft/boerse/Marktbreite-wichtige-Signale-fuer-2027-id30347915.html",
@@ -5512,6 +5753,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.g3hq9bKje4mnhQOYYu7I-Q&pid=News"
+  },
+  {
+   "id": "8f8cca43e5d04390",
+   "title": "Tesla Cybercab Dallas: Fahrten am 19. November",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNW16bDJRbzFTRlQ3MVJvdzhEUzI2ZUpBeWp1emZBU2kwWlZwZEdZU1NBeTlpSDZnaE1CbTRObmxneDJNLTQ5d2FZWk51LWFqTU5lR1BkWUpSaHM0b2Y5dDdlbV9Lby0zeGxmNGxiZG45bm5pNnFiN2ZQQkM1UWJ3VEFZVy1tR1RMWVplaGg2QnpETU5aN3FfTA?oc=5",
+   "source": "NeoTeo",
+   "topic": "tesla",
+   "published": "2026-11-24T05:41:22Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
   },
   {
    "id": "272e52d5fd3eb9f7",
@@ -5873,6 +6129,21 @@
    "image": "https://media0.faz.net/image/cafe13460c54/w6000h3375x0y313/202611/e0dd29cb-f2f9-4e1d-aee9-e1527b08c457/sorgenkind-anthropic-schon.webp"
   },
   {
+   "id": "2b4bd817c5baa175",
+   "title": "Tesla startet den Verkauf des Cybercab für 29.990 Dollar, ohne Abo für 299 Dollar im Monat fährt er nicht",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNFhqZy1tN2htNkJ1QjI2YzdnZXFZcVY5R2x1bXVLTk50SUFibWlFTGtJYmp4NFIwZ2lBMk1iblgwaTRBdGVyMlNYM2VwSUNZX1U5dVpabGNfTDB1MTR6QU5ZRW1FN3pra3NYSlRobmljM3hHdU9SMkxjVmlNSzM0ZGRkbnNfYlE?oc=5",
+   "source": "Pasquale Pillitteri",
+   "topic": "tesla",
+   "published": "2026-11-23T21:56:04Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
+  },
+  {
    "id": "b38b4029482926d0",
    "title": "NASA seeks to begin ‘intergalactic freight network’ with $1.3 billion block purchase of rockets, orbital transfer vehicles",
    "url": "https://spaceflightnow.com/2026/11/23/nasa-seeks-to-begin-intergalactic-freight-network-with-1-3-billion-block-purchase-of-rockets-orbital-transfer-vehicles/",
@@ -5897,6 +6168,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/0e57bcabdda3/w4447h2501x0y230/202611/2bed8e56-f084-4f39-8868-c890b19edb4b/comeback-beim-chipriesen.webp"
+  },
+  {
+   "id": "12a816c118d42864",
+   "title": "Tesla-Aktie springt hoch: Cybercab-Halle in Grünheide stößt auf Widerstand vor Ort",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSUdMdTRNNjBYeVBadWFOSlpQWnhMOTZ6RmdsNTl1bkVEUG56WnBrQmtpRzdFUGxUZGVQRjFGR3pKV3ZJcWx1MVJuRkEtenRDdTRONEIzWFVlcVRyaXJDWkNFRkJEaUhFZkRCTnR0MVVybDZpamNjRzIzWmVuSExJZFo4Wm1XWTVQYmcxXzJiYzRjSFJLcFk4bVFiMVZwM3VkRnR3cjh0V2RNNnY3eVdTSmNhTzJQcDNjYTRzMDM0eVVtM2Rtc3ZCaHNRWUNBSmxYN3RWMg?oc=5",
+   "source": "finanzen.at",
+   "topic": "tesla",
+   "published": "2026-11-23T21:07:00Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
   },
   {
    "id": "ce2a13c673c28eaf",
@@ -5951,6 +6237,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M84YTSSZCSXXMQBKZMNS9T51/hi-when-prediction-markets-go-wrong-who-decides-what-counts-as-the-truth-2.jpg"
+  },
+  {
+   "id": "f70ab49e071ee7a2",
+   "title": "“No Synergies” in a SpaceX-Tesla Merger? Really? Starlink Just Showed Up in a Cybercab Roof",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWtDbmlmTFlFUUpyVElVeDhTRDQ2ZDZWZjE5UldvLWFrTkY4dDlJckJqVGdWN25RY0FralJtWFJIakYyNlh3RFFBZG1ZS0dQNDZwOVZjTEtaS3RUcFloT2lZWE1HeU5faFh6UmdvTmVGM1RuTDM1bVg2eTIyVnJ1TmxqUUhmUnY1YlV1ZEtScXVnMUdoOTZvZkJ2MGplemNEM3VCeEN0UHB1eWpxeUpaU3U1dERwUHFN?oc=5",
+   "source": "TIKR.com",
+   "topic": "tesla",
+   "published": "2026-11-23T20:38:07Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
   },
   {
    "id": "d105776d94d1b305",
@@ -6047,6 +6348,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/062ee13165eafedad289a1eaa0a5f5b87226a9f3-594x396.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "2ae1a9e0dfdf726a",
+   "title": "Tesla Aktie bei 316,13 Euro – 0,46 % gestiegen",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BY3NJb011S19Db1NWYUc0NTAzR0hHMDJ6c0tuMUhMTVJVSGFvcER6UG5XZkdNeEhpOW5JZlhIX3BPXzRnNmw1SXh6c0hkOHptRVNNWjZpclpLcnBldFozXzdGdGlhWUFXeWVBOHdDLVNzbEgySFEyQVl3QWlVdnc?oc=5",
+   "source": "tixio - Nachrichten",
+   "topic": "tesla",
+   "published": "2026-11-23T18:09:13Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
   },
   {
    "id": "e29faec133e3a269",
@@ -6434,6 +6750,21 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/693575c5c547ec149e1c707e4ac159476905398f-600x338.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "e74e302ef11460ec",
+   "title": "Musk Says Cybercab “Would Win Even at Price Parity.” That’s a Problem for Uber and Lyft",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHl3dHlPRmpXRnNOX2lOdzktRWZ4R19aX3Vrd0QwUW1uU0FuSy02Qkgza3FCVng0U25DQ1d1bFN6WmhfSE5SeDFVS2V1WEtiVFRydV9YbENFOC15cThweEZUQmlySXRNQjJxRXE0c2UwamZfOHY0STRtWnJLZkJUSUlkZzM1Tk0xc2twTlN5SmlMWjFtSFJYTjEzY0VUNUFrN2xKUUdxUm5Kb09LcmpIaFJB?oc=5",
+   "source": "TIKR.com",
+   "topic": "tesla",
+   "published": "2026-11-23T14:03:45Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
+  },
+  {
    "id": "ab11099790b1f98a",
    "title": "OKX, ICE launch 113 tokenized assets despite issuer objections",
    "url": "https://cointelegraph.com/news/okxice-launch-113-tokenized-assets-objections?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -6675,6 +7006,21 @@
    "imgTried": true
   },
   {
+   "id": "9c02e116c6133f40",
+   "title": "Droht Tesla der nächste Flop? Musks Milliardenwette auf Europa",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWjNwaGc5b2lwaTEzekZ4NnVvSHFEZ05ESkZhbEdYM3NGUnVrcV9oMlBKMzZZanlaMVd0czZUcGYtN0RZTGF2c3k0S0Z0NXRyNVhQUVNtSjR4aXY5WDNwRXRsdm5hOU81bUNHbXB0bkZsS2R2M295d24wTlRLZHNRdXNLVWcwTDZ6MTNRUko2RUVRcXJi?oc=5",
+   "source": "Industriemagazin",
+   "topic": "tesla",
+   "published": "2026-11-23T10:36:00Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
+  },
+  {
    "id": "af90348eb44c7bcb",
    "title": "Teure Doppelstrukturen im All: Europas Starlink-Alternativen werden zu teuer",
    "url": "https://www.heise.de/news/Teure-Doppelstrukturen-im-All-Europas-Starlink-Alternativen-werden-zu-teuer-11535252.html",
@@ -6742,6 +7088,7 @@
    "via": "Suche: Tesla FSD",
    "matched": [
     "Tesla Aktie",
+    "Tesla Cybercab",
     "Tesla FSD"
    ],
    "image": "https://www.finanznachrichten.de/content/g/fb.png",
@@ -6764,6 +7111,21 @@
    "imgTried": true
   },
   {
+   "id": "c4f15e2718e471ee",
+   "title": "Tesla Robotaxi: Elon Musk kündigt Model Y ohne Lenkrad an",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU5MVTdIU3lxTHpTUGpDT1psMGMxUC05RTBYMDV4ZWd0UmstNXAxd2l0Ml9kc1lFVlJTaGtzSURpcTdSNTdleU10ZnBFcVpHMW1yS3dSc0tQckhSeTJ5Zlg4NEE1U2JTcjRaRExUVmFvM0xEaFdzRjBUcU9pVU5xUDRPMHpaS01HR09ZZjR5WnBPRFFCTGxVOXBkUktJSVRZVVlPS0tPYjk5YXBoZm8yOUpMSTRnVTNj?oc=5",
+   "source": "Business Insider Deutschland",
+   "topic": "tesla",
+   "published": "2026-11-23T09:11:00Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
+  },
+  {
    "id": "772e8ef098cb13d3",
    "title": "‘MoldyRoost’ ads can steal crypto wallet recovery phrases from iPhones",
    "url": "https://cointelegraph.com/news/moldyroost-malware-drain-iphone-wallets-one-tap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -6775,6 +7137,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M83RJPB5W0JGE4R8CY2NR656/hi-how-to-identify-crypto-scams-ads-on-social-media.jpg"
+  },
+  {
+   "id": "7e7659e8cf1fecc9",
+   "title": "Tesla: Drei Herausforderungen, die Anleger jetzt im Blick behalten sollten",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVEpfbUwzM1BObU14MXRQWGN4UjZISDlNekdpYWFDUmZyZEhlU1h5UGZVVkJQaGdZUGtzVjdPUFhaUWJUeHdiOGVfb3ktZVQzSVQySnJuS05COG9LbUh2S09mcGV5UnJWM3pZeDBsMXZUM01QQXc2Tm5vMlo3cXgybUx3UElvMUhBSlpHMC16bEljaHVlNnFiRUtUMnE?oc=5",
+   "source": "aktien.news",
+   "topic": "tesla",
+   "published": "2026-11-23T08:50:12Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
   },
   {
    "id": "abb5957252d70581",
@@ -7218,6 +7595,21 @@
    "imgTried": true
   },
   {
+   "id": "1d0acf8be5b13a5b",
+   "title": "Tesla bald vor Volkswagen: Eine neue Nummer 1 in Deutschland?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaFhuZ0VIa3BXdzl1TVpOTmxvUWstVHBrZnc1cm9YUGxjaGI3dm1kTmVvU1hBZk9MSlRrNmw2Q1p5WGYzRlNSc2thNFVsRVVveHpXdXN6aWZfTHVIZ19wQWhlSHNLdlVnbFVDWWhSUXM4TDlTU2hCQ1BHckthYzJsUG9BLXNRVFlhU3VxX9IBkgFBVV95cUxNWlNiM3VzMS0zOVpzaVF3WC1Pc3J5MVN5QzlMb2Z5OVBNeGhIeGpXb2dGemlDSUgxSHJPMkUySm9aLV92RnVlRGI1TkF5c183OGpwaEp3dEhQT29WdWNENzJSdGVXcUEtTkFNYm1yTlNoZExGU2ZDYXQ3bzI5dHNMRTJtbUFUcUs1WjRSV1BNc1NPdw?oc=5",
+   "source": "mobiFlip",
+   "topic": "tesla",
+   "published": "2026-11-22T17:00:38Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
+  },
+  {
    "id": "13d61e8b65cfa255",
    "title": "DAX‑Prognose: Fest – Nvidia‑Rally, Siemens Energy, Infineon, Rheinnetall, Bayer, RWE, BASF im Fokus",
    "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-fest-nvidia-rally-siemens-energy-infineon-rheinnetall-bayer-rwe-basf-im-fokus-20449341.html",
@@ -7259,9 +7651,25 @@
    "summary": "Die zurückliegende Woche stand bei Tesla im Zeichen von autonomem Fahren und Vorstufen davon: Die deutsche Gigafactory soll in Zukunft Cybercabs bauen, in Italien wurde das System Tesla Assisted ...",
    "via": "Suche: Tesla FSD",
    "matched": [
+    "Tesla Cybercab",
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.87MfHqPwPUPG4saQb4iiVw&pid=News"
+  },
+  {
+   "id": "256b7cabe9b3f6a8",
+   "title": "Autobahn bei Tesla: Neue Fabrikhalle bekommt A10-Anschluss, reicht die Zeit?",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1RnR0RHYVpVYXpwYUJmam5XcXByc09pOUQwN1YtWXB0cG9IaGF2QlNfdG1GNXZTVzFlN0VoVjFOS0c2LUozNTVIT3dZQUE5ME1ieG9MWVoxQy1GLTBmSWs2dVlqaHo2aHRLeFVNRGdTQWZxS0hEN1h3MHY4dmpZeUlEQmxqMUNrVnNyc0dwRWhzM1BBb05odFZWTFlsUlBSZm1XcVNGWThGRE5CbUxzdDB2WkZvMF9ucWpGMWpB?oc=5",
+   "source": "MOZ.de",
+   "topic": "tesla",
+   "published": "2026-11-22T16:00:00Z",
+   "fetchedAt": "2026-11-29T08:05:09Z",
+   "summary": "",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": ""
   },
   {
    "id": "d5d627c4bf372062",
@@ -10825,386 +11233,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/49077f3ae23a34060a80b384790794ebb4c25687-2560x1707.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "888084d3fff67e4e",
-   "title": "Senators warn GENIUS Act rules could push stablecoin firms toward federal oversight",
-   "url": "https://cointelegraph.com/news/us-senators-genius-act-rules-favor-federal-stablecoin-issuers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-19T05:27:45Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "The lawmakers urged Treasury to extend safe harbor protections to stablecoin issuers in states expected to establish qualifying regulatory frameworks before January 2028.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7S3XTAVJ2EZZX3W47HHYMWA/federal-usa-state-issuer.png"
-  },
-  {
-   "id": "e0f7b74cab56232c",
-   "title": "Gaming-Aktien: Grand Theft Aktienmarkt",
-   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/gta-6-welche-aktien-profitieren-vom-megahit-accg-201693535.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-19T05:21:19Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Die alte Weisheit, dass während eines Goldrausches der Verkäufer der Schaufeln am meisten gewinnt, scheint sich auch im Falle von „GTA 6“ zu bewahrheiten. Profiteur ist unter anderem der Elektronikkonzern Sony.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/d9366425be3c/w6144h3456x0y54/202611/b2c863c1-9fb6-4464-a044-427a7d68a5b2/kein-entkommen-die-werbung.webp"
-  },
-  {
-   "id": "caeb7623aebf27b3",
-   "title": "Binance hackers stole 192 tokens across 11 networks, court docs show",
-   "url": "https://cointelegraph.com/news/binance-hackers-stole-192-tokens-across-11-networks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-19T05:09:45Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Stablecoins accounted for at least $3.46 billion of the $6.3 billion stolen, while the hackers also took memecoins, tokenized gold and gaming tokens.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7S2PS7A7DGE0V6HJFS82SEY/hi-what-are-crypto-exit-scams-and-how-to-protect-against-them.jpg"
-  },
-  {
-   "id": "00d628c5f67e8523",
-   "title": "Bitcoin miner that sold its last BTC warns it may run short of cash for $1.2 billion AI deal",
-   "url": "https://www.coindesk.com/markets/2026/11/19/bitcoin-miner-that-sold-its-last-btc-warns-it-may-run-short-of-cash-for-usd1-2-billion-ai-deal",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T04:46:10Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Hyperscale Data needs another $74.8 million to complete its Michigan data center project, even after selling its remaining bitcoin and raising fresh debt.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/0fc1192501a915d72c5180473c7488ac63038946-1900x1268.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "f9295cad20c69bab",
-   "title": "Ethereum-Preis",
-   "url": "https://www.okx.com/de/price/ethereum-eth",
-   "source": "okx",
-   "topic": "crypto",
-   "published": "2026-11-19T04:34:00Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Ethereum ist eine dezentralisierte Blockchain. Seine Kryptowährung ETH oder Ether hilft bei der Erstellung und Bereitstellung ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.okx.com/cdn/assets/imgs/778/CACC5AC2797F48E5A126C1DF834D970F.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "71d9f4d957821ddd",
-   "title": "Bitcoin verkaufen: So machen Sie BTC wieder zu Geld",
-   "url": "https://www.rtl.de/tools/geldanlage/bitcoin-verkaufen/",
-   "source": "RTL",
-   "topic": "crypto",
-   "published": "2026-11-19T04:30:00Z",
-   "fetchedAt": "2026-11-21T19:44:20Z",
-   "summary": "Bitcoin verkaufen Schritt für Schritt: So landet der Erlös auf Ihrem Konto, so wählen Sie den passenden Anbieter und behalten Kosten und Steuern im Blick.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.gyPqPMvu9MTg_62wRAQXCw&pid=News"
-  },
-  {
-   "id": "1366b35c1346e581",
-   "title": "CZ says tokenized Anthropic is coming to BNB Chain on IPO day",
-   "url": "https://www.coindesk.com/markets/2026/11/19/cz-says-tokenized-anthropic-is-coming-to-bnb-chain-on-ipo-day",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T03:40:48Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Changpeng Zhao says Anthropic-linked tokens from bStocks, Ondo and xStocks will hit BNB Chain on day one of the AI giant’s Nasdaq debut. This follows a $500 million pre-IPO rush that comes with notable fine print.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/d3b0012ee91ace25714d9cd726e345705bb5bdd1-3000x1688.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "2873f1e81354602a",
-   "title": "Krim-Brücke wurde dank Starlink und \"fliegenden Modems\" angegriffen",
-   "url": "https://winfuture.de/news,162777.html",
-   "source": "WinFuture.de",
-   "topic": "spacex",
-   "published": "2026-11-19T02:49:00Z",
-   "fetchedAt": "2026-11-25T02:28:55Z",
-   "summary": "Seit Wochen limitiert eine Geschwindigkeitsbegrenzung im Starshield-Netzwerk den Einsatz schneller ukrainischer Waffen. Doch nun zerstörte das ukrainische Militär einen Straßenbogen der Krim-Brücke - ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.FIix3LT1diNc-dbE4lYTDQ&pid=News"
-  },
-  {
-   "id": "2e0d264c0b0a91f3",
-   "title": "Dax fest im Plus – Anthropic-Börsengang hebt Tech-Laune",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/dax-fest-im-plus-anthropic-b%C3%B6rsengang-hebt-tech-laune/ar-AA2hLiAu",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-11-19T02:16:38Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Für gute Stimmung bei Techwerten sorgt der anstehende Rekordbörsengang von Anthropic. Anthropic-Titel notierten aktuell im Graumarkt 30 Prozent über dem Zuteilungspreis. Infineon-Aktien sind stark gef ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.pdGLm4dluxknEbfT86ftow&pid=News"
-  },
-  {
-   "id": "57a127f52c268e6c",
-   "title": "Trump administration unveils new center to choke off scam payments",
-   "url": "https://cointelegraph.com/news/trump-administration-unveils-new-center-choke-off-scam-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-19T01:45:33Z",
-   "fetchedAt": "2026-11-19T03:27:38Z",
-   "summary": "Americans reported more than $17.7 billion in online fraud losses in 2025.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7RQMHGXVYSK048FKFF66X40/scam-1.jpg"
-  },
-  {
-   "id": "480f348f702f96b6",
-   "title": "Mega-IPO Anthropic hilft DAX – Commerzbank im Fokus",
-   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/mega-ipo-anthropic-hilft-dax-commerzbank-im-fokus-20446308.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-11-19T01:29:00Z",
-   "fetchedAt": "2026-11-21T09:54:27Z",
-   "summary": "Der DAX zeigt sich heute stabil, unterstützt von positiven Impulsen aus dem Technologiesektor und der Übernahme der Commerzbank durch Unicredit.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.rybkv3jgMcAr7f7nzo02JA&pid=News"
-  },
-  {
-   "id": "299de2d3b2cba47b",
-   "title": "Die Ukraine griff die Krimbrücke laut einem Offizier ohne Starlink an. Drohnen sollen eigene Funksignale an Raketen übertragen haben",
-   "url": "https://www.msn.com/de-at/nachrichten/other/die-ukraine-griff-die-krimbr%C3%BCcke-laut-einem-offizier-ohne-starlink-an-drohnen-sollen-eigene-funksignale-an-raketen-%C3%BCbertragen-haben/ar-AA2hLEVu",
-   "source": "FOCUS Online via MSN",
-   "topic": "spacex",
-   "published": "2026-11-19T01:21:52Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Die Ukraine hat beim Angriff auf die Krimbrücke nach eigenen Angaben ein selbst entwickeltes Kommunikationssystem eingesetzt. Ein an der Operation beteiligter ukrainischer Offizier sagte der britische ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.OYDUHDWDK9NKdxmaCF5fdQ&pid=News"
-  },
-  {
-   "id": "de81370da24b590a",
-   "title": "Bitcoin kaufen bei Bitpanda: Kosten und Erfahrungen",
-   "url": "https://www.rtl.de/tools/geldanlage/bitpanda-depot/",
-   "source": "RTL",
-   "topic": "crypto",
-   "published": "2026-11-19T00:48:00Z",
-   "fetchedAt": "2026-11-21T09:54:27Z",
-   "summary": "Bitpanda Bitcoin kaufen: Wir erklären Schritt für Schritt, wie der Kauf abläuft, welche Gebühren anfallen und wie sicher Ihre Coins bei Bitpanda liegen.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ez9_9hiJwr1LPayuXwbcpQ&pid=News"
-  },
-  {
-   "id": "e38a2de2f28e2103",
-   "title": "War das die finale Kapitulation? S&P 500, Anthropic, Amazon, Nvidia, Brent-Öl im Check",
-   "url": "https://www.deraktionaer.de/videos/heavytraderz/war-das-die-finale-kapitulation-sp-500-anthropic-amazon-nvidia-brent-oel-im-check-20446377.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-11-19T00:43:00Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Anthropic plant einen Börsengang mit 980 Millionen Aktien zu 83 US-Dollar. UBS sieht den S&P 500 bis Ende 2027 bei 8.200 Punkten. Brent erreicht 90 US-Dollar.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ptZbrfiCqo_1kUwt3mCeQA&pid=News"
-  },
-  {
-   "id": "9f9840760982c8f9",
-   "title": "Fed officials saw October rate hold as a ‘close call,’ minutes show",
-   "url": "https://cointelegraph.com/markets/fed-officials-saw-october-rate-hold-as-close-call-minutes-show?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-19T00:35:49Z",
-   "fetchedAt": "2026-11-19T03:27:38Z",
-   "summary": "The latest FOMC minutes suggest greater appetite for higher rates than the Fed’s 10–2 vote indicated, with markets now pricing in a December hike.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7RKGRPQNEY9GRK7X6FRXKBK/bitcoin-crypto-desk-graph-chart-fed-1.jpg"
-  },
-  {
-   "id": "7c09b955a8313f6b",
-   "title": "Another U.S. appellate court goes against Kalshi, building the industry's legal headwinds",
-   "url": "https://www.coindesk.com/policy/2026/11/18/another-u-s-appellate-court-goes-against-kalshi-building-the-industry-s-legal-headwinds",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T00:33:46Z",
-   "fetchedAt": "2026-11-19T03:27:38Z",
-   "summary": "Despite a Commodity Futures Trading Commission demand that prediction markets return to operating in all 50 states, federal courts continue to get in the way.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/46965db61ee4916aada25defc894a9708c8072c8-4256x2832.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "595eda92ef572b5f",
-   "title": "Tesla baut Robotaxi-Fabrik in Deutschland",
-   "url": "https://www.msn.com/de-de/nachrichten/other/tesla-baut-robotaxi-fabrik-in-deutschland/ar-AA2hLpbj",
-   "source": "AUTO BILD via MSN",
-   "topic": "tesla",
-   "published": "2026-11-19T00:33:00Z",
-   "fetchedAt": "2026-11-19T13:07:08Z",
-   "summary": "Tesla investiert 3 Milliarden Euro in eine neue Fabrik in Grünheide. Ab 2029 sollen dort bis zu eine Million autonome Cybercab pro Jahr vom Band laufen. Noch offen: Die Robotaxis haben in Europa bisla ...",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.MlvYhDAkpP01Pt2G77peeA&pid=News"
-  },
-  {
-   "id": "9e70ad387892adc5",
-   "title": "All Mythic Difficulty Achievements Removed from Talebound on Patch 12.1.7 PTR",
-   "url": "https://www.wowhead.com/news=383920/all-mythic-difficulty-achievements-removed-from-talebound-on-patch-12-1-7-ptr",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-11-19T00:09:30Z",
-   "fetchedAt": "2026-11-19T03:27:38Z",
-   "summary": "In today's Patch 12.1.7 PTR, all Mythic difficulty achievements have been removed from Talebound and new titles have been added! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56176-all-mythic-difficulty-achievements-removed-from-talebound-on-patch-12-1-7-ptr.jpg"
-  },
-  {
-   "id": "6a770163085d80b3",
-   "title": "Patch 12.1.7 PTR - Build 70986",
-   "url": "https://www.mmo-champion.com/content/14706-Patch-12-1-7-PTR-Build-70986",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-11-18T23:59:00Z",
-   "fetchedAt": "2026-11-19T03:27:38Z",
-   "summary": "Patch 12.1.7 PTR - Build 70986 Build 70986 has been deployed to the Public Test Realms. Previous Builds Build 70424 Build 70493 Build 70668 Build 70892 Highlights Talebound Mythic difficulty achievements have been removed. Title rewards previously tied to Mythic achievements are ",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "https://icons.wowdb.com/ptr/large/inv_8298764_8448026.2563eb6d27bd15d540b85f63406f36c4.jpg?70986"
-  },
-  {
-   "id": "c7f34378db0e2254",
-   "title": "WisdomTree S&P 500 3x Daily Leveraged",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbFlPaHlmVHVMQWRnVGxZbFo2NFEwTGEyekhrb3Z4eENIVVAxLVFVLWJ4UjZpeE81bzgwRThIWFI5dVNPXzRGZllPVW1VZ3ViTHBfa2JzeGxMeUhldFdRTFA3bzRjZkF6VkJLTW5qSEVuMkhOWEFFSXBuSEtRaGZWVmc0ZFY?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-18T23:00:00Z",
-   "fetchedAt": "2026-11-22T11:33:58Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "76c4c6b2e51d9fac",
-   "title": "WisdomTree S&P 500 5x Daily Leveraged",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMy1pSkVjZ1RYQXN2S0pVc1Z6RG5lS19FbW41WkEwbVNCaU5zU2VIbFlWbmYxRzk3YmZlMnlJRnVWWXBMSDdKQmRjandJRUxtU2NyQzZmWi00UmFTWl9FZVF1Z1k1SmZCN0ItZWc4LTR1eWRnWnlkV25RalQyVEVmMm91OWk?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-18T23:00:00Z",
-   "fetchedAt": "2026-11-22T11:33:58Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "235bb9334da53a51",
-   "title": "INVESCO S&P 500 EQUAL WEIGHT INDEX ETF Kurs | A2QP63 | IE00BNGJJT35",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU25SZXlDd2JQWjJVMlNaWmJYbHk3OWZCMXBDV2FkVTN0Z2JzTWVkbkZucDlTQXNxc1ZLTzlqaVBzS1hUOVd4blJPQzJkX0V5RVFRN3NKX3IwVGxhVGZWZWlTY21yTnpvNE0xNlVqSXJkaURpYldvSVhTLWY2dXlRWXlEMjdmUQ?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-18T23:00:00Z",
-   "fetchedAt": "2026-11-22T11:33:58Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "2eb347f7f773e315",
-   "title": "Musk gelingt mit der Starship-Rakete eine Premiere in der Raumfahrt-Geschichte",
-   "url": "https://www.msn.com/de-de/technik/weltraumforschung/musk-gelingt-mit-der-starship-rakete-eine-premiere-in-der-raumfahrt-geschichte/ar-AA2hribT",
-   "source": "WELT via MSN",
-   "topic": "spacex",
-   "published": "2026-11-18T22:51:00Z",
-   "fetchedAt": "2026-11-27T10:05:21Z",
-   "summary": "Bei ihrem 15. Flug wird die Oberstufe der Starship-Rakete erstmals am Startturm in Texas aufgefangen. Den Ingenieuren rund um Elon Musk gelingt nicht nur eine technische Meisterleistung, sondern auch ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.2JspoV3ojeiMp9UcfWoRyA&pid=News"
-  },
-  {
-   "id": "7824b07e461d4be9",
-   "title": "Payward, the owner of crypto exchange Kraken, is buying its CEO’s venture capital business, Tribe",
-   "url": "https://www.coindesk.com/business/2026/11/18/payward-the-owner-of-crypto-exchange-kraken-is-buying-its-ceo-s-venture-capital-business-tribe",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-18T22:30:00Z",
-   "fetchedAt": "2026-11-19T03:27:38Z",
-   "summary": "Sethi, who was appointed co-CEO of Kraken in October 2024, is also the chairman of Tribe Capital.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/60eaa4392d735a85d254d5ac89ec08baf0b7a62e-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "a29558a345f32b2f",
-   "title": "Tether invokes The Big Short in swipe at S&P over USDT reserve risks",
-   "url": "https://cointelegraph.com/news/tether-usdt-sp-stability-assessment-reserve-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-18T21:57:35Z",
-   "fetchedAt": "2026-11-19T03:27:38Z",
-   "summary": "S&P Global made no downward adjustment in its latest Stablecoin Stability Assessment, as 5 is the lowest available score.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7R37068GHKH9WAH82DY4DT6/tether-with-watermark.png"
-  },
-  {
-   "id": "3bb27ed03da5f3e9",
-   "title": "Handel in New York: S&P 500 präsentiert sich schlussendlich leichter",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkZhYlE5ZFlFV2RXWXBPREpIYjhrR2Z5MzcyX1RZZy04YXpoR3I5X01qTkFudVdKVy1PVzlGRE9SaldXUU1QbmQ1RkJ2NjhIcTVMakdxdFByVnQzazIyeWxUNldyTGJMNnR1R3VYOEJ5Ym5GMmc1SDJ6a2ZYTWVvRmJTbXE4RHk4a1BLRkVaQUVNZ2Qzdm1neHZRSnhPSUtHUEJWZDhZSFliYkhCUkVQOEwzNE1QZHNfQ0pj?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-18T21:32:50Z",
-   "fetchedAt": "2026-11-22T11:33:58Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "deffd849d87e5f95",
-   "title": "Ledger warns Berlin customers as hardware wallet tampering investigation expands",
-   "url": "https://cointelegraph.com/news/ledger-warns-berlin-customers-hardware-wallet-investigation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-18T21:13:58Z",
-   "fetchedAt": "2026-11-18T21:56:50Z",
-   "summary": "Ledger advised customers who purchased devices in Berlin since January 2026 to contact support as it investigates suspected hardware implants in Germany and Dubai.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7R7EK1MNWSD45EFCA2JN3ZP/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.png"
   }
  ]
 }
