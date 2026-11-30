@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-11-30T06:05:08Z",
+ "generatedAt": "2026-11-30T07:05:18Z",
  "articles": [
+  {
+   "id": "88a4b44b0f8c116e",
+   "title": "Marktbericht: DAX dürfte Erholungskurs fortsetzen",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-11-30T06:53:28Z",
+   "fetchedAt": "2026-11-30T07:05:18Z",
+   "summary": "In der vergangenen Woche haben sich die Aktienmärkte nach dem KI-Crash wieder erholt. Trotzdem bleiben viele Marktbeobachter skeptisch. Vor den heutigen Inflationsdaten herrscht aber Optimismus.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/637010d4-8a67-4354-8847-b316454ab453/AAABocSOaSA/AAABnSSvrFg/16x9-big/boerse-572.jpg?width=1920"
+  },
   {
    "id": "03270703530b1c50",
    "title": "Rechte von Mietern: „Die Mietminderung wird von Mietern oft falsch verstanden“",
@@ -93,6 +106,36 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/80c232ab6ee71ec683b21c05c2e9a0c52cf8d6c4-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "6c4b647b33b5b2cb",
+   "title": "AfD: Experten fordern klares Bekenntnis von DAX-Vorständen",
+   "url": "https://www.msn.com/de-at/nachrichten/other/afd-experten-fordern-klares-bekenntnis-von-dax-vorst%C3%A4nden/ar-AA2iwGQ8",
+   "source": "DER SPIEGEL via MSN",
+   "topic": "aktien",
+   "published": "2026-11-29T22:37:00Z",
+   "fetchedAt": "2026-11-30T07:05:18Z",
+   "summary": "In Hinterzimmern will der AfD-Co-Vorsitzende Tino Chrupalla Übereinkünfte mit Chefs von Dax-Konzernen hergestellt haben. Experten fordern jetzt ein klares Bekenntnis der Umworbenen.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.CSSuH3CltBfPq1MFq-JnuA&pid=News"
+  },
+  {
+   "id": "84eb7be61b335a81",
+   "title": "Dax höher erwartet - Politik und Inflation im Blick",
+   "url": "https://www.msn.com/de-de/nachrichten/other/dax-h%C3%B6her-erwartet-politik-und-inflation-im-blick/ar-AA2iw4OH",
+   "source": "Reuters via MSN",
+   "topic": "aktien",
+   "published": "2026-11-29T22:34:13Z",
+   "fetchedAt": "2026-11-30T07:05:18Z",
+   "summary": "Frankfurt, 30. Nov (Reuters) - Der Dax wird am Montag der Kursentwicklung an den Terminmärkten zufolge mit Gewinnen in den Handel starten. Am Freitag hatte der deutsche Leitindex knapp ein Prozent höh ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Q6Uipo_10xsCTG0vo4UCBA&pid=News"
+  },
+  {
    "id": "430d66b282c2653e",
    "title": "Prediction market court moves will take some time: State of Crypto",
    "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
@@ -104,6 +147,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/39aef47b93f60ebf7e668e371d51320693bb79e3-3364x1894.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "63740692f3d0f4d4",
+   "title": "SpaceX unter Beschuss",
+   "url": "https://www.msn.com/de-de/nachrichten/other/spacex-unter-beschuss/vi-AA2iwc3J",
+   "source": "YouTube via MSN",
+   "topic": "spacex",
+   "published": "2026-11-29T22:00:00Z",
+   "fetchedAt": "2026-11-30T07:05:18Z",
+   "summary": "Die Explosion von Starship 36 in der Masseys-Testanlage war nur der jüngste Rückschlag für SpaceX. Vier Fehlschläge in Folge – harmonische Resonanz bei Flug 7, ein Raptor-Problem bei Flug 8, ein myste ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Zs214b_SaSvWZv1twwGivQ&pid=News"
   },
   {
    "id": "375c8b6c670656d2",
@@ -392,6 +450,22 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.nsqsrYVnnHRrojzKHmvtAg&pid=News"
+  },
+  {
+   "id": "4ae57891f001f73e",
+   "title": "Bitcoin: Folgt jetzt das nächste massive Verkaufssignal?",
+   "url": "https://www.boerse-online.de/nachrichten/rohstoffe/bitcoin-folgt-jetzt-das-naechste-massive-verkaufssignal--20455398.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "crypto",
+   "published": "2026-11-29T10:00:00Z",
+   "fetchedAt": "2026-11-30T07:05:18Z",
+   "summary": "Bitcoin steht unter Druck: Hohe Verluste, ETF-Abflüsse und ein drohendes Todeskreuz deuten auf mögliche Rückgänge in den Bereich von 50.000 bis 52.000 US-Dollar hin.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://images.boersenmedien.com/images/17de2fc9-8ff2-4bac-93fa-79ed768d22d0.jpg?w=1280",
+   "imgTried": true
   },
   {
    "id": "1da9b6d8e662da00",
@@ -2612,6 +2686,22 @@
    "image": "https://www.bing.com/th?id=ONUT.EndhMv9bIVS53YRbyBtcBg&pid=News"
   },
   {
+   "id": "c95a431c57dbd6d9",
+   "title": "Bitcoin und Ethereum nach dem Rekordhoch – lohnt der Einstieg?",
+   "url": "https://www.handelsblatt.com/vergleich/bitcoin-ethereum-kurs/",
+   "source": "Handelsblatt",
+   "topic": "crypto",
+   "published": "2026-11-27T02:05:00Z",
+   "fetchedAt": "2026-11-30T07:05:18Z",
+   "summary": "Nach einem rasanten Auf und Ab erreichte Bitcoin im Oktober 2025 ein Allzeithoch von 126.080 US-Dollar und notiert jetzt, rund ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
    "id": "389098d838461742",
    "title": "Bitcoin-Prognose aktuell: Ausblick für heute, morgen & diese Woche",
    "url": "https://www.n-tv.de/broker-vergleich/kursprognosen/krypto/bitcoin/",
@@ -3040,6 +3130,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.qVdi9CXpLq_GaChoDGypbg&pid=News"
+  },
+  {
+   "id": "ab2a5709a92689b3",
+   "title": "DAX‑Prognose: Freundlich – Inflationsdaten, Rheinmetall, MTU, Infineon, Commerzbank, Nvidia im Fokus",
+   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-freundlich-inflationsdaten-rheinmetall-mtu-infineon-commerzbank-nvidia-im-fokus-20455334.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-11-26T16:00:00Z",
+   "fetchedAt": "2026-11-30T07:05:18Z",
+   "summary": "Der DAX steigt weiter, während die OPEC+ keine Einigung zu Förderquoten erzielt. In Spanien gab es einen Machtwechsel, heute wird die Schätzung zur deutschen Inflationsrate erwartet.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.VzBFoG5WuF8RxHWhiS4YoA&pid=News"
   },
   {
    "id": "c473b46240747147",
@@ -11193,98 +11298,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/d8c133f672fc/w4000h2250x0y1875/202611/c71831aa-a412-49a4-bbb7-e9b575acf617/anthropic-hat-so-viel-geld.webp"
-  },
-  {
-   "id": "29a02dccfce5c893",
-   "title": "34 Prozent Kursplus: Fulminanter Börsenstart für Anthropic",
-   "url": "https://www.faz.net/aktuell/finanzen/boersenstart-anthropic-gelingt-kurssprung-um-34-prozent-201699078.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-19T19:04:23Z",
-   "fetchedAt": "2026-11-19T21:34:18Z",
-   "summary": "Der Aktienkurs des KI-Unternehmens macht zum Handelsstart einen gewaltigen Sprung. Die sieben Mitgründer um die Amodei-Geschwister sind jetzt auf dem Papier Multimilliardäre.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/98aaad016140/w6144h3456x0y5/202611/75b3e59d-92e9-4967-a730-bebe673ca3d0/daniela-und-dario-amodei-mit.webp"
-  },
-  {
-   "id": "6a53c42ea3ec505d",
-   "title": "Ethereum’s Glamsterdam upgrade could slip to May 2027 over compatibility concerns",
-   "url": "https://cointelegraph.com/news/ethereum-glamsterdam-could-slip-to-may-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-19T18:20:49Z",
-   "fetchedAt": "2026-11-19T21:34:18Z",
-   "summary": "Ethereum developers are weighing changes to gas pricing proposals that could disrupt existing smart contracts, after contacting at least 50 affected companies.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7T8797NST8JEDN3F6EH12SR/hi-can-crypto-exchanges-be-trusted-with-hard-forks.png"
-  },
-  {
-   "id": "b8e761f4d834287e",
-   "title": "Trump's Democratic SEC pick suggests tokenization policy deserves full rule process",
-   "url": "https://www.coindesk.com/policy/2026/11/19/trump-s-democratic-sec-pick-suggests-tokenization-policy-deserves-full-rule-process",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-19T18:15:56Z",
-   "fetchedAt": "2026-11-19T21:34:18Z",
-   "summary": "The U.S. Senate Banking Committee held a confirmation hearing for the two nominees — one from each party — as the administration rebuilds the markets regulators.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/62f74ec6452b6d450e9b40f533eae3445ab31f4e-1255x687.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "ce1d147e5b6f5af2",
-   "title": "Why higher rates could slow Bitcoin buying at treasury firms",
-   "url": "https://cointelegraph.com/news/why-higher-rates-could-slow-bitcoin-buying-at-treasury-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-19T18:09:32Z",
-   "fetchedAt": "2026-11-19T21:34:18Z",
-   "summary": "A treasury company can have years of dividends covered and still struggle to sell new shares on terms that make another Bitcoin purchase worthwhile.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1XP9EEWDQ84ZSGS1X5SFP19/hi-sbuidl-blackrocks-tokenized-treasury-fund.jpg"
-  },
-  {
-   "id": "0984440fab9f7def",
-   "title": "Bitcoin price ignores Anthropic debut as ANT share price dips below $100",
-   "url": "https://cointelegraph.com/markets/bitcoin-price-ignores-anthropic-debut-ant-share-price-dips-below-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-19T18:06:50Z",
-   "fetchedAt": "2026-11-19T21:34:18Z",
-   "summary": "Bitcoin dropped toward a third retest of $62,000 as Anthropic debuted on the Nasdaq, hitting highs of $115 per share before dropping below $100.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7TCJA0M8WRD0SM02A6P1Y5K/ai-machine-cyber-mind-960x644.webp"
-  },
-  {
-   "id": "cbafe67170eee9b5",
-   "title": "Tesla Cybercab without steering wheel and pedals expands public rides to Dallas",
-   "url": "https://www.teslarati.com/tesla-cybercab-without-steering-wheel-pedals-expands-public-rides-dallas/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-11-19T18:06:03Z",
-   "fetchedAt": "2026-11-19T21:34:18Z",
-   "summary": "Tesla has opened public rides in its purpose-built Cybercab robotaxi in Dallas, the second U.S. city after Austin to receive the two-seat, steering-wheel-free vehicle. On November 19, the company made it official with a post stating, “Howdy Dallas. Cybercab has arrived in your ci",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/07/tesla-cybercab-employee-rides-texas-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "1c7583e0090ae7b7",
-   "title": "Blizzard Previews Talebound Rewards in Patch 12.1.7",
-   "url": "https://www.wowhead.com/news=383930/blizzard-previews-talebound-rewards-in-patch-12-1-7",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-11-19T18:03:39Z",
-   "fetchedAt": "2026-11-19T21:34:18Z",
-   "summary": "Blizzard has released a new blog post previewing Talebound rewards in Patch 12.1.7. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56185-blizzard-previews-talebound-rewards-in-patch-12-1-7.jpg"
   }
  ]
 }
