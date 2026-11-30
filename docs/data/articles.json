@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-11-30T21:05:16Z",
+ "generatedAt": "2026-11-30T22:05:12Z",
  "articles": [
+  {
+   "id": "beba9736ceba7bc7",
+   "title": "A Note from Holly Longdale and Ion Hazzikostas",
+   "url": "https://www.mmo-champion.com/content/14733-A-Note-from-Holly-Longdale-and-Ion-Hazzikostas",
+   "source": "mmo-champion.com",
+   "topic": "wow",
+   "published": "2026-11-30T21:33:00Z",
+   "fetchedAt": "2026-11-30T22:05:12Z",
+   "summary": "A Note from Holly Longdale and Ion Hazzikostas Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Hi everyone, These last couple of months have been something special. Seeing so many of you in person at BlizzCon and hearing about how the games we make have been part",
+   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
+   "matched": [],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "f6e77badec099c81",
+   "title": "Ion Hazzikostas is Taking Over as Executive Producer of WoW",
+   "url": "https://www.wowhead.com/news=384026/ion-hazzikostas-is-taking-over-as-executive-producer-of-wow",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-11-30T21:18:18Z",
+   "fetchedAt": "2026-11-30T22:05:12Z",
+   "summary": "Holly Longdale has announced that she is taking on a new role at Blizzard and Ion Hazzikostas will be the new Executive Producer of WoW. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56266-ion-hazzikostas-is-taking-over-as-executive-producer-of-wow.jpg"
+  },
+  {
+   "id": "e61404b6ba5d83c1",
+   "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+   "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-11-30T21:08:37Z",
+   "fetchedAt": "2026-11-30T22:05:12Z",
+   "summary": "Anthropic is reportedly preparing to disclose findings on post-quantum cryptography as the company delays training its next AI model.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1.jpg"
+  },
   {
    "id": "2efbf7a202be9da8",
    "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
@@ -1027,6 +1067,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Qkuj5DJre8KQRUALvnbyLQ&pid=News"
+  },
+  {
+   "id": "14091336fcf0b7bb",
+   "title": "WoW Midnight: Ruf der Legenden startet am 2. Dezember mit eigenen Figuren",
+   "url": "https://www.gameforest.de/game-news/wow-midnight-ruf-der-legenden-talebound-dezember/",
+   "source": "Gameforest",
+   "topic": "wow",
+   "published": "2026-11-30T00:22:00Z",
+   "fetchedAt": "2026-11-30T22:05:12Z",
+   "summary": "Ruf der Legenden (Talebound) bringt einen PvE-Modus mit drei Klassen, vier Geschichten und eigenem Fortschritt. So funktioniert der Einstieg.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.jf5_RFJoznXUMrS0D1De5g&pid=News"
   },
   {
    "id": "8e6d22b01d9f5336",
@@ -4547,6 +4602,21 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.7vbSCuQAYYTde9rWLLHXOg&pid=News"
+  },
+  {
+   "id": "d843eadf20a45130",
+   "title": "Schlussglocke: Dow und Nasdaq legen zu, Anthropic, Tesla, SpaceX und Sandisk geben richtig Gas",
+   "url": "https://www.deraktionaer.de/artikel/aktien/schlussglocke-dow-und-nasdaq-legen-zu-anthropic-tesla-spacex-und-sandisk-geben-richtig-gas-20456526.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-11-26T16:00:00Z",
+   "fetchedAt": "2026-11-30T22:05:12Z",
+   "summary": "Der Nasdaq 100 erholte sich, während der Dow und S&P 500 im November fielen. KI-Unternehmen wie Anthropic und Tesla zeigten Stärke.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.hOTluIdDeziLz9CGOMahcw&pid=News"
   },
   {
    "id": "c473b46240747147",
@@ -11257,75 +11327,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M79N7DA5EN5QTEX2W50DFFNH/hi-so-what-is-happening-to-bitcoin-bear-market-1.jpg"
-  },
-  {
-   "id": "1e3856bf3aeda9e2",
-   "title": "Einkommen: Deutschlands Süden verarmt",
-   "url": "https://www.faz.net/aktuell/finanzen/verfuegbare-einkommen-in-diesen-kreisen-wird-deutschland-aermer-201699581.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-20T16:52:54Z",
-   "fetchedAt": "2026-11-22T19:40:14Z",
-   "summary": "In vielen Landkreisen sind die Menschen reicher geworden, aber nicht in allen. In einigen Regionen macht sich der Niedergang der Industrie bemerkbar.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/cc228ad2e3bb/w4688h2637x0y365/202611/53c58da4-7765-47c3-9d75-84cc7421bb11/msbwocly6xgy.webp"
-  },
-  {
-   "id": "cf4f08a69db593c7",
-   "title": "Verpuffter Börsengang: Anthropic-Aktie verliert elf Prozent",
-   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/anthropic-10-prozent-im-minus-nach-rekord-boersengang-accg-201700660.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-20T16:00:43Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "Das KI-Unternehmen erlebt am zweiten Börsentag einen Dämpfer: Der Aktienkurs fällt deutlich und nähert sich dem Ausgabepreis. Der Dax fällt unter die Marke von 25.000 Punkten.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/b5c05d077e16/w1920h1080x0y0/202611/4a87548e-588c-465b-a4f1-9cc99492db5f/f-a-z.webp"
-  },
-  {
-   "id": "38af5b4938d48cc5",
-   "title": "US-Richterin erklärt Ethereum zum trustlosen Markt: Freispruch im MEV-Fall",
-   "url": "https://kryptoszene.de/news/ethereum-mev-freispruch-richterin-trustlos/",
-   "source": "Kryptoszene.de",
-   "topic": "crypto",
-   "published": "2026-11-20T16:00:00Z",
-   "fetchedAt": "2026-11-21T17:32:26Z",
-   "summary": "US-Richterin erklärt Ethereum zum trustlosen Markt ohne Nutzungsbedingungen und sprach zwei Brüder im 25-Millionen-Dollar-MEV-Fall frei.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.1IgyqwFXuq7zEWz_GAsWnA&pid=News"
-  },
-  {
-   "id": "bce41a5d441aa808",
-   "title": "Kein Bär in Sicht: Wall-Street-Banken setzen S&P-500-Ziele für 2027",
-   "url": "https://www.aktien.news/kein-bar-in-sicht-wall-street-banken-setzen-sp-500-ziele-fur-2027",
-   "source": "aktien.news",
-   "topic": "aktien",
-   "published": "2026-11-20T16:00:00Z",
-   "fetchedAt": "2026-11-21T19:16:25Z",
-   "summary": "Acht Strategen erwarten im Schnitt 8.638 Punkte für Ende 2027 – rund 20 Prozent Plus und der fünfte Jahresgewinn in Folge.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.PZxU8_BGEpW3ZXppz_d2Hg&pid=News"
-  },
-  {
-   "id": "fdf3dafed1bd479f",
-   "title": "US Senate advances prediction market restrictions with DEATH BETS Act",
-   "url": "https://cointelegraph.com/news/us-senate-advances-prediction-market-restrictions-with-death-bets-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-20T15:55:22Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "The Senate-approved bill would ban prediction market contracts tied to war, assassination and death amid concerns over potential insider trading on military events.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7WS7SH44A7MXA0Q21TD4GY8/hi-when-will-the-prediction-market-take-place-and-what-effect-is-it-having-on-crypto-2.png"
   }
  ]
 }
