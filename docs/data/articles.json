@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-11-30T15:05:13Z",
+ "generatedAt": "2026-11-30T16:05:11Z",
  "articles": [
+  {
+   "id": "e49060bbc7f6339e",
+   "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
+   "url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-11-30T15:53:47Z",
+   "fetchedAt": "2026-11-30T16:05:11Z",
+   "summary": "Shareholders may increasingly expect companies to take a more proactive approach to preempting or averting direct challenges from shareholders, write lawyers Karen Ubell and Leonard Wood.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/1b15518ba7673179e317b4dc76d978e8d626b4c1-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "b8895ccee2ccd8d6",
+   "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+   "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-11-30T15:25:16Z",
+   "fetchedAt": "2026-11-30T16:05:11Z",
+   "summary": "The fund is Malaysia's first Shariah-endorsed bitcoin vehicle for retail customers. Existing funds were restricted to sophisticated investors.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/b1b82813038fc71a78c078671ff2a6ae68401143-1920x1277.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "e18887c43d0bb593",
+   "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
+   "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-11-30T15:08:11Z",
+   "fetchedAt": "2026-11-30T16:05:11Z",
+   "summary": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming part of everyday finance across Latin America.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/e598d535f763201551f35475180bf01dbf5422a5-5472x3648.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "ac6b98a0ddb87e09",
    "title": "Black Friday Sale Goodies: Review of Gear Store Merch for the Holidays",
@@ -277,6 +316,21 @@
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   },
   {
+   "id": "0dd3ebec04a2ac6d",
+   "title": "SpaceX-Aktienkursprognose: Aktie vor Erholung auf $141, da Google Anmietung weiterer Rechenleistung erwägt, Kraftwerk in Texas genehmigt",
+   "url": "https://www.tradingkey.com/de/analysis/stocks/us-stocks/262328010-spacex-stock-forecast-google-compute-texas-permit-tesla-merger-dilution-risk-tradingkey",
+   "source": "tradingkey",
+   "topic": "aktien",
+   "published": "2026-11-30T07:42:00Z",
+   "fetchedAt": "2026-11-30T16:05:11Z",
+   "summary": "Das Rechenleistungsgeschäft von SpaceX (SPCX) hat kürzlich zwei positive Impulse erhalten. Musk erklärte am Samstag, dass Google beabsichtigt, über den bestehenden Mietvertrag hinaus zusätzliche Reche ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.jFtVpoyk_p618xEnrWcXQw&pid=News"
+  },
+  {
    "id": "5731a17f9b3c24e7",
    "title": "Anlegen wie Markowitz: Mit dem Pantoffel-Portfolio den MSCI World zähmen",
    "url": "https://www.faz.net/aktuell/finanzen/wie-etf-anleger-mit-markowitz-den-msci-world-zaehmen-koennen-accg-201719078.html",
@@ -359,6 +413,22 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.4xET7TaBA6sJmsSYAd_-Ww&pid=News"
+  },
+  {
+   "id": "79eb9a51466624c6",
+   "title": "Anschlag auf Starlink-Station in Polen: Gericht erlaubt Auslieferung Verdächtiger",
+   "url": "https://www.msn.com/de-de/nachrichten/other/anschlag-auf-starlink-station-in-polen-gericht-erlaubt-auslieferung-verd%C3%A4chtiger/ar-AA2ix6BT?ocid=BingNewsVerp",
+   "source": "AFP via MSN",
+   "topic": "spacex",
+   "published": "2026-11-30T05:36:02Z",
+   "fetchedAt": "2026-11-30T16:05:11Z",
+   "summary": "Nach dem mutmaßlichen Brandanschlag auf eine Bodenstation des Satelliten-Kommunikationssystems Starlink in Polen dürfen zwei in Deutschland festgenommene Tatverdächtige in das Nachbarland ausgeliefert",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "03270703530b1c50",
@@ -872,6 +942,21 @@
    "via": "https://www.teslaoracle.com/feed/",
    "matched": [],
    "image": "https://www.teslaoracle.com/wp-content/uploads/2026/11/Tesla-FSD-v15-Summon-Issue-Blank-Screen-1024x576.jpg"
+  },
+  {
+   "id": "b9cab9827a1b0556",
+   "title": "Der Börsen-TagBitcoin kämpft um die Marke",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Bitcoin-kaempft-um-die-Marke-id31592467.html",
+   "source": "n-tv Nachrichten",
+   "topic": "crypto",
+   "published": "2026-11-29T18:49:00Z",
+   "fetchedAt": "2026-11-30T16:05:11Z",
+   "summary": "Der Bitcoin verliert 1,9 Prozent nach und notiert aktuell bei 58.820 US-Dollar. Damit bleibt die Kryptowährung unter der Marke ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.p-QloF_PJHRE4zKDQkjebQ&pid=News"
   },
   {
    "id": "8c23eb3a27ce89f9",
@@ -11230,92 +11315,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp"
-  },
-  {
-   "id": "bbed6b4c3c53f1cc",
-   "title": "Ethereum Kurs bei 1.488,08 Euro – 6,08 % gefallen",
-   "url": "https://www.tixio.de/1369574-ethereum-kurs-bei-1-48808-euro-608-gefallen.html",
-   "source": "tixio",
-   "topic": "crypto",
-   "published": "2026-11-20T10:25:00Z",
-   "fetchedAt": "2026-11-21T17:32:26Z",
-   "summary": "Ethereum steht bei 1.488,08 EUR. Was beim Upgrade Glamsterdam geplant ist und welche Kapitalflüsse Ethereum-Produkte verzeichnen.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.tixio.de/wp-content/uploads/2026/08/ethereumpreis-11.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "226e12b8f367296b",
-   "title": "Marktbericht: DAX-Talfahrt setzt sich fort",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-anthropic-102.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-11-20T10:04:11Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "Der DAX fällt im frühen Handel weit zurück, es droht der sechste Verlusttag in Folge. Das erfolgreiche Börsendebüt von Anthropic hat die Stimmung nicht aufgehellt, und die Inflationssorgen erhalten neue Nahrung.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/08ae1278-d545-43b3-b614-0a7c91771de8/AAABnIlTn5c/AAABnSSvrFg/16x9-big/boerse-482.jpg?width=1920"
-  },
-  {
-   "id": "95f03682bb95bb3f",
-   "title": "No special rules for Hyperliquid or other onchain trading platforms, CFTC says",
-   "url": "https://www.coindesk.com/markets/2026/11/20/cftc-tells-hyperliquid-and-crypto-rivals-no-special-rules-for-onchain-trading",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-20T10:02:03Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "Hyperliquid and other onchain exchanges can offer derivatives to U.S. traders if they obtain the required licenses or work with a registered exchange, the CFTC chairman said.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/2ea663e27b7a8aedacb15a99a17ec144f1ef72ac-4928x2772.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "b4e34c3125cf1501",
-   "title": "Kurssturz im Dax, Tech-Aktien und Goldpreis mit Kursrutsch an der Börse",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/kurssturz-im-dax-nach-rekord-ipo-von-anthropic-sap-aktie-im-minus-a-c4f7386a-f548-4017-a425-363fe43c989a#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-20T10:00:00Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "Nach dem Rekordbörsengang der KI-Firma Anthropic gehen die Indizes weltweit auf Talfahrt. Der Dax beschleunigt seinen Kursrutsch und droht seine Gewinne seit Jahresbeginn einzubüßen. Der Nasdaq 100 fällt auf ein Sechsmonatstief. Auch der Goldpreis fällt weiter.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "224d83aae0afb45d",
-   "title": "Cathie Wood's Ark Invest piled into Anthropic IPO, buying $90 million worth of shares",
-   "url": "https://www.coindesk.com/markets/2026/11/20/cathie-wood-s-ark-invest-piled-into-anthropic-ipo-buying-usd90-million-worth-of-shares",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-20T09:48:52Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "ARK Invest snapped up $90 million in Anthropic stock across six funds during the AI maker’s historic Nasdaq debut while offloading Nvidia shares amid leadership turmoil.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/6ccf18504f2934569339f68665f855f679f37378-4312x2426.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "0e3e79041625606c",
-   "title": "Aktien Frankfurt Schluss: Dax fällt unter 25.000 Punkte - Schwache Tech-Werte",
-   "url": "https://www.t-online.de/finanzen/boerse/ticker/aktien-frankfurt-schluss-dax-faellt-unter-25-000-punkte-schwache-tech-werte/0DBAE800C58B7CBB/",
-   "source": "t-online.de",
-   "topic": "aktien",
-   "published": "2026-11-20T09:48:00Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "FRANKFURT (dpa-AFX) - Der Dax hat seine Verlustserie am Freitag beschleunigt fortgesetzt und auf sechs Handelstage ausgeweitet. Der deutsche Leitindex fiel unter die Marke von 25.000 Punkten, nachdem ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
