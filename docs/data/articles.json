@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-11-30T09:05:08Z",
+ "generatedAt": "2026-11-30T10:05:09Z",
  "articles": [
+  {
+   "id": "2b9acb7676d0f40d",
+   "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+   "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-11-30T09:59:46Z",
+   "fetchedAt": "2026-11-30T10:05:09Z",
+   "summary": "Your look at what’s coming in the week starting Nov. 30.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/f95e45d28e2f7ded7e4f7fbc999f9089c8603d88-1700x701.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "c01d2bcaeef90b8b",
+   "title": "French Senate advances 2027 budget with higher proposed crypto fines",
+   "url": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-11-30T09:56:39Z",
+   "fetchedAt": "2026-11-30T10:05:09Z",
+   "summary": "The proposed penalties remain subject to the legislative process, with the Senate scheduled to vote on the full 2027 budget on Dec. 9.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M59SSVV6QT83TT37RVGQG9M0/hi-what-can-other-algorithmic-stablecoins-learn-for-tougher-limits-france.jpg"
+  },
+  {
+   "id": "f85f5d0cf480ec71",
+   "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
+   "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-11-30T09:09:56Z",
+   "fetchedAt": "2026-11-30T10:05:09Z",
+   "summary": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NPC6CGC2BF2YTTC8FCG3Q3/hi-while-the-crypto-market-dropped-bitcoin.jpg"
+  },
   {
    "id": "64688e137e99e6d9",
    "title": "FCC chief makes bold SpaceX prediction after historic approval",
@@ -118,6 +157,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8N4V10NEAQ99FHQ7ZHC4TNJ/elon-portrait.jpg"
+  },
+  {
+   "id": "0bfb2b91e3b0e98a",
+   "title": "SpaceX und Tesla: Kommt die Fusion noch 2026?",
+   "url": "https://www.wallstreet-online.de/nachricht/21766349-verhandlungen-laufen-spacex-tesla-fusion-2026",
+   "source": "wallstreet-online",
+   "topic": "aktien",
+   "published": "2026-11-30T02:03:00Z",
+   "fetchedAt": "2026-11-30T10:05:09Z",
+   "summary": "SpaceX und Tesla: Beide Unternehmen wollen fusionieren. Aber: wann kann dies gelingen? Jetzt drückt CEO Elon Musk aufs Gaspedal. SpaceX und Tesla: ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.lEqQTFNXp0J8-ZIzh6SV-w&pid=News"
   },
   {
    "id": "c2d7e4cc9030385f",
@@ -555,6 +609,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.M1D-CMbr9NB4MMx-XwkbFQ&pid=News"
+  },
+  {
+   "id": "28a2cf1fe96651c3",
+   "title": "Tesla-Aktie im Plus: Grünheide hofft auf EU-weite Freigabe für autonomes Fahren",
+   "url": "https://www.finanzen.net/nachricht/aktien/vollautonome-zukunft-tesla-aktie-im-plus-gruenheide-hofft-auf-eu-weite-freigabe-fuer-autonomes-fahren-16091561",
+   "source": "finanzen.net",
+   "topic": "aktien",
+   "published": "2026-11-29T12:29:00Z",
+   "fetchedAt": "2026-11-30T10:05:09Z",
+   "summary": "Der Werksleiter des US-Elektroautobauers Tesla in Grünheide, André Thierig, hat sich zuversichtlich gezeigt, dass die Freigabe für automatisiert und autonom fahrende Autos in Europa vorankommt.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.hM0Vu9eODWQwCu0FE_WQ0A&pid=News"
   },
   {
    "id": "e56fc58effcf19e0",
@@ -3366,6 +3435,22 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.VzBFoG5WuF8RxHWhiS4YoA&pid=News"
+  },
+  {
+   "id": "0bc4b4bcbdf436e2",
+   "title": "Crash statt Korrektur in 2027? S&P 500, Nasdaq 100, AMD, Intel, Nvidia, Dell, Bitcoin, Gold in der Analyse",
+   "url": "https://www.deraktionaer.de/videos/heavytraderz/crash-statt-korrektur-in-2027-sp-500-nasdaq-100-amd-intel-nvidia-dell-bitcoin-gold-in-der-analyse-20455661.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-11-26T16:00:00Z",
+   "fetchedAt": "2026-11-30T10:05:09Z",
+   "summary": "Die heftigen Kursbewegungen an den Weltbörsen werfen Fragen zur Stabilität der Märkte auf. Während einzelne Handelstage kräftige Gegenbewegungen bringen, bleiben viele Technologie- und Halbleiteraktie ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "Bitcoin",
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7vbSCuQAYYTde9rWLLHXOg&pid=News"
   },
   {
    "id": "c473b46240747147",
@@ -11222,94 +11307,6 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.VdAxhHNkGG0oWkdoCVwVWA&pid=News"
-  },
-  {
-   "id": "77b3f656bcdd8a5c",
-   "title": "DAX-Abverkauf nimmt Fahrt auf – Siemens Energy & Co im Fokus",
-   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/dax-abverkauf-nimmt-fahrt-auf-siemens-energy-co-im-fokus-20447306.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-11-20T01:01:00Z",
-   "fetchedAt": "2026-11-22T19:40:14Z",
-   "summary": "Der DAX steht am Freitag unter Druck und könnte den sechsten Verlusttag in Folge erleben, belastet von Zinssorgen und schwacher Nasdaq-Performance.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.LCC9CYJ4R-oKIL7m7Ti4PA&pid=News"
-  },
-  {
-   "id": "635c130036335935",
-   "title": "So wenig hilft selbst ein Traumdebüt! Nasdaq 100, AMD, Anthropic im Check",
-   "url": "https://www.deraktionaer.de/videos/heavytraderz/so-wenig-hilft-selbst-ein-traumdebuet-nasdaq-100-amd-anthropic-im-check-20447389.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-11-20T00:52:00Z",
-   "fetchedAt": "2026-11-20T22:19:00Z",
-   "summary": "US-Börsen stehen unter Druck, trotz Anthropic-Börsengang. Nvidia und AMD verlieren, während Broadcom moderat nachgibt. Zinsperspektiven und KI-Risiken belasten.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.04ivoG2jpaL9vYoHsSb6aQ&pid=News"
-  },
-  {
-   "id": "66c5110daf40cc8a",
-   "title": "Dax verbucht größtes Tagesminus seit Monaten",
-   "url": "https://www.onvista.de/news/2026/11-20-dax-verbucht-groesstes-tagesminus-seit-monaten-41121301-19-26578930",
-   "source": "onvista",
-   "topic": "aktien",
-   "published": "2026-11-20T00:50:00Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "Der Abverkauf US-amerikanischer Tech-Werte hat sich zum Wochenabschluss ungebremst fortgesetzt - und riss alle anderen Risikoanlagen mit sich. Der <a ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.HzkYaGeop_qrudaPeySDJQ&pid=News"
-  },
-  {
-   "id": "d3290244b602e563",
-   "title": "Dax setzt Talfahrt fort - Tech-Werte stürzen erneut ab",
-   "url": "https://www.reuters.com/de/unternehmen/dax-setzt-talfahrt-fort-tech-werte-strzen-erneut-ab-2026-11-20/",
-   "source": "Reuters",
-   "topic": "aktien",
-   "published": "2026-11-20T00:26:00Z",
-   "fetchedAt": "2026-11-20T22:19:00Z",
-   "summary": "Der Dax hat zum Wochenschluss seine Talfahrt fortgesetzt. Weder starke Zahlen des US-Chipriesen Nvidia noch ​der Rekordbörsengang des KI-Entwicklers Anthropic in dieser Woche haben ‌die Anleger nachha ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.SoRKFdLyc-ZEjgAEFFpYEw&pid=News"
-  },
-  {
-   "id": "392eddc478e352ef",
-   "title": "Tesla Cybercab: Giga Berlin wächst für 3 Milliarden",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-cybercab-giga-berlin-ausbau-3-milliarden",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-11-20T00:18:00Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "Tesla investiert 3 Milliarden Euro in den Ausbau der Gigafactory Berlin und plant dort ab 2029 die Produktion des Cybercab.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.iZFoWR5doA0B9N8mZte7tw&pid=News"
-  },
-  {
-   "id": "e7f39c0509be7aeb",
-   "title": "Live coverage: SpaceX to launch classified payload for the U.S. Space Force",
-   "url": "https://spaceflightnow.com/2026/11/19/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-2/",
-   "source": "spaceflightnow.com",
-   "topic": "spacex",
-   "published": "2026-11-19T23:51:47Z",
-   "fetchedAt": "2026-11-20T03:15:38Z",
-   "summary": "The mission is the latest in the series of ‘R’ missions tasked by the U.S. Space Force. Liftoff from pad 4 East is scheduled for 8:32 p.m. PST (11:32 p.m. EST / 432 UTC).",
-   "via": "https://spaceflightnow.com/feed/",
-   "matched": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261119_USSF_317_Vertical.jpg"
   }
  ]
 }
