@@ -1,6 +1,72 @@
 {
- "generatedAt": "2026-11-30T16:05:11Z",
+ "generatedAt": "2026-11-30T17:05:12Z",
  "articles": [
+  {
+   "id": "d130737e61639dfb",
+   "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+   "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-11-30T17:02:15Z",
+   "fetchedAt": "2026-11-30T17:05:12Z",
+   "summary": "Localhost Research’s NAEST proposal would let users monitor funds with their spending keys offline and receive payments through reusable stealth addresses.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/9a84fbe2cba145481ac893c3d6eae7fd48a0165c-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "28acd5efac19850f",
+   "title": "Tesla Full Self-Driving v15.0.1: the good and the bad",
+   "url": "https://www.teslarati.com/tesla-full-self-driving-v15-good-bad-review/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-11-30T16:55:52Z",
+   "fetchedAt": "2026-11-30T17:05:12Z",
+   "summary": "Tesla Full Self-Driving version 15 has been out for a couple weeks now, and there is enough information out there from others, along with my own personal experiences, that shows the suite has some good and some bad tendencies. However, it is important to note that early versions ",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/11/tesla-fsd-v15-review-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "c2c3ae30ce105fc9",
+   "title": "Trump-backed World Liberty owed $100 million to a pool where it held 54% of deposits",
+   "url": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-11-30T16:50:00Z",
+   "fetchedAt": "2026-11-30T17:05:12Z",
+   "summary": "CoinDesk's analysis of onchain records shows how World Liberty remained a major depositor and net borrower over several months, and how holding both positions allowed it to repay debt without moving cash when the pool ran dry.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/0b437d3834df2f3b3dde5ced6f1bd53689384626-3265x1837.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "f640560d76f69faf",
+   "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+   "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-11-30T16:47:12Z",
+   "fetchedAt": "2026-11-30T17:05:12Z",
+   "summary": "About $69 million will repay founder Rune Christensen’s stUSDS debt, which helped freeze withdrawals, while $34 million clears a separate Sky Foundation loan.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/75ec71b975d23c7a44a70066a9200a0c7f22017c-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "322f03fa5ce95787",
+   "title": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-11-30T16:18:03Z",
+   "fetchedAt": "2026-11-30T17:05:12Z",
+   "summary": "Nvidia und andere Tech-Konzerne haben ein gigantisches Geflecht finanzieller Abhängigkeiten geschaffen. Ökonomen warnen vor Parallelen zur Dotcom-Blase - und vor einem gefährlichen Dominoeffekt. Von Angela Göpfert.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/323e8cf3-a96c-4c53-9c6f-581dc968ec0d/AAABoh61cBA/AAABnSSvrFg/16x9-big/messebesucher-leuchtdisplay-102.jpg?width=1920"
+  },
   {
    "id": "e49060bbc7f6339e",
    "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
@@ -413,6 +479,22 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.4xET7TaBA6sJmsSYAd_-Ww&pid=News"
+  },
+  {
+   "id": "e19766ffc9ec407d",
+   "title": "Starlink: Iran räumt ein, Starlink-Geräte beschlagnahmt zu haben",
+   "url": "https://www.msn.com/de-de/nachrichten/other/starlink-iran-r%C3%A4umt-ein-starlink-ger%C3%A4te-beschlagnahmt-zu-haben/ar-AA2ixXWn",
+   "source": "ZEIT ONLINE via MSN",
+   "topic": "spacex",
+   "published": "2026-11-30T05:57:56Z",
+   "fetchedAt": "2026-11-30T17:05:12Z",
+   "summary": "Der Iran hat eigenen Angaben zufolge Starlink-Terminals beschlagnahmt. Laut einem Medienbericht soll die Technik bei Angriffen auf US-Militär eingesetzt worden sein.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "79eb9a51466624c6",
@@ -931,6 +1013,21 @@
    "image": "https://www.bing.com/th?id=ONUT.ZTgyPgMr-VlsOq12HFU16Q&pid=News"
   },
   {
+   "id": "b750f261c3f92b30",
+   "title": "Billionen-Gehalt und Mega-Fusion mit SpaceX: Was auf Tesla-Aktionäre jetzt zukommen könnte",
+   "url": "https://www.boerse-online.de/nachrichten/aktien/billionen-gehalt-und-mega-fusion-mit-spacex-was-auf-tesla-aktionaere-jetzt-zukommen-koennte-20456166.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "aktien",
+   "published": "2026-11-29T19:30:00Z",
+   "fetchedAt": "2026-11-30T17:05:12Z",
+   "summary": "Billionen-Vergütung für Elon Musk und mögliche Fusion mit SpaceX: Was eine besondere Vertragsklausel für Tesla-Aktionäre bedeuten könnte.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.BraBg7ih2dsHPMnInh2jUg&pid=News"
+  },
+  {
    "id": "b49f9b2c243fa56a",
    "title": "Users note quirks and flaws in the FSD v15 Tesla Reality View",
    "url": "https://www.teslaoracle.com/2026/11/29/users-note-quirks-and-flaws-in-the-fsd-v15-tesla-reality-view/",
@@ -942,6 +1039,22 @@
    "via": "https://www.teslaoracle.com/feed/",
    "matched": [],
    "image": "https://www.teslaoracle.com/wp-content/uploads/2026/11/Tesla-FSD-v15-Summon-Issue-Blank-Screen-1024x576.jpg"
+  },
+  {
+   "id": "f17ddbc5881072cf",
+   "title": "In Nürtingen festgenommenDeutschland wird Verdächtige von Starlink-Angriff an Polen ausliefern",
+   "url": "https://www.n-tv.de/politik/Deutschland-wird-Verdaechtige-von-Starlink-Angriff-an-Polen-ausliefern-id31595003.html",
+   "source": "n-tv Nachrichten",
+   "topic": "spacex",
+   "published": "2026-11-29T18:53:00Z",
+   "fetchedAt": "2026-11-30T17:05:12Z",
+   "summary": "Das System Starlink ist für die Ukraine bei der Abwehr der russischen Invasion essenziell. In Polen kommt es im September zu ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.n-tv.de/img/31594994/1796054021/Img_16_9/1200/624964747.jpg",
+   "imgTried": true
   },
   {
    "id": "b9cab9827a1b0556",
@@ -10551,6 +10664,19 @@
    "image": "https://media0.faz.net/image/b5db948cdd52/w6144h3456x0y320/202610/10321bf4-08e3-4513-836c-82c43f5aa966/passanten-mit-einkaufsbeuteln.webp"
   },
   {
+   "id": "b4e34c3125cf1501",
+   "title": "Dax schließt tiefrot, Nasdaq stürzt weiter ab, Goldpreis unter Druck, Nvidia Aktie mit Kurssturz",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/kurssturz-im-dax-nach-rekord-ipo-von-anthropic-sap-aktie-im-minus-a-c4f7386a-f548-4017-a425-363fe43c989a#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-11-20T22:14:00Z",
+   "fetchedAt": "2026-11-30T17:05:12Z",
+   "summary": "Anleger fliehen: Dax und US-Indizes beschleunigen ihre Kursrutsche, der Nasdaq verzeichnet den größten Wochenverlust seit März 2020. Dem Dax droht ein Jahresverlust 2026. Auch der Goldpreis fällt deutlich.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
    "id": "d07f50915c415ddd",
    "title": "Fairmint plans tokenized stock venue on Canton, Ethereum under SEC experiment",
    "url": "https://www.coindesk.com/business/2026/11/20/fairmint-plans-tokenized-stock-venue-on-canton-ethereum-under-sec-experiment",
@@ -11189,132 +11315,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "5f7246542a61c1e7",
-   "title": "iShares Core S&P 500 ETF wird ausgebremst",
-   "url": "https://www.finanzen.net/nachricht/etf/ishares-core-s-p-500-etf-kursbewegung-30-10-2026-10689686",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-11-20T12:11:00Z",
-   "fetchedAt": "2026-11-21T09:54:27Z",
-   "summary": "Der iShares Core S&P 500 ETF stieg im STU-Handel. Zuletzt verteuerte sich ein Fondsanteil um 0,68 Prozent auf 4,82 EUR.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "3971fb2bd24078d0",
-   "title": "Bitcoin & Co auf Talfahrt – jetzt rückt das Jahrestief in Reichweite",
-   "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-co-auf-talfahrt-jetzt-rueckt-das-jahrestief-in-reichweite-20447870.html",
-   "source": "DER AKTIONÄR",
-   "topic": "crypto",
-   "published": "2026-11-20T12:09:00Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "Der Ausverkauf am Kryptomarkt hat sich am Freitagabend deutlich verschärft. Der Bitcoin fiel erstmals seit Juli unter die Marke von 60.000 Dollar und sackte zeitweise bis auf 58.018 Dollar ab. Damit ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.e8b_yhnz5zCw1ZOTJi3Okg&pid=News"
-  },
-  {
-   "id": "4e20b2473447e8b5",
-   "title": "Bitcoin drops for third straight day as Asian tech shares slide",
-   "url": "https://www.coindesk.com/markets/2026/11/20/bitcoin-drops-for-third-straight-day-as-asian-tech-shares-slide",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-20T11:42:02Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "BlackRock’s spot bitcoin ETF recorded the largest single-day outflow since its introduction more than two years ago as investors continued to flee the sector.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/700cd9d3046653dc5416b989eea0257568914257-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "f9f9067614d49909",
-   "title": "Binance hacker moves nearly $600M in ETH, routes funds through THORChain, Chainflip",
-   "url": "https://cointelegraph.com/news/binance-hacker-600m-eth-routes-thorchain-chainflip?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-20T11:31:41Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "OnChain Lens tracked nearly $600 million in ETH transfers over two days as the Binance hackers moved the stolen funds through fresh wallets and cross-chain protocols to obscure their trail.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5KZARS72JZC0FSMD8WX2PAG/aml-money-laundering-crypto-1.jpg"
-  },
-  {
-   "id": "ecd2a32fb79ab88f",
-   "title": "Amundi S&P 500 Climate Paris Aligned UCITS ETF Acc",
-   "url": "https://www.finanzen.at/etf/amundi-sp-500-climate-paris-aligned-etf-ie000o5fbc47",
-   "source": "finanzen.at",
-   "topic": "aktien",
-   "published": "2026-11-20T10:59:00Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "AMUNDI S&P 500 CLIMATE PARIS ALIGNED UCITS ETF ACC: alle wichtigen Informationen zum AMUNDI S&P 500 CLIMATE PARIS ALIGNED UCITS ETF ACC Fonds: Kurs, Chart, Zusammensetzung ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.S2gQeiPmK7VUrH3K3qmQQg&pid=News"
-  },
-  {
-   "id": "7ff7c5e830bdda34",
-   "title": "VanEck to end Gemini ETF custody deals, keeps Coinbase",
-   "url": "https://cointelegraph.com/news/vaneck-gemini-etf-custody-end-keep-coinbase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-20T10:54:38Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "VanEck plans to end Gemini’s custody agreements for three crypto ETFs in February 2027, while Coinbase will continue serving as a custodian for the funds.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W70S79VWG5A9Q3C9MCT7R8/vvv.png"
-  },
-  {
-   "id": "8d217a145b7bbbe7",
-   "title": "Ethereum verschiebt Glamsterdam: 15.000 Programme könnten brechen",
-   "url": "https://www.btc-echo.de/news/ethereum-verschiebt-glamsterdam-15-000-programme-koennten-brechen-241350/",
-   "source": "BTC-ECHO",
-   "topic": "crypto",
-   "published": "2026-11-20T10:54:00Z",
-   "fetchedAt": "2026-11-20T22:19:00Z",
-   "summary": "Das Glamsterdam-Upgrade sollte im Dezember kommen, nun wird es Ende Januar. Entwickler brauchen Zeit für ihre Reparaturen.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.zG7NMxVpYPL_7jfeCWszvQ&pid=News"
-  },
-  {
-   "id": "55daca437892634a",
-   "title": "Coinbase targets first-half 2027 for its own prediction market contracts",
-   "url": "https://www.coindesk.com/business/2026/11/20/coinbase-targets-first-half-2027-for-its-own-prediction-market-contracts",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-20T10:48:04Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "The move would reduce Coinbase's reliance on a partnership Kalshi, which brought in $200 million in annualized revenue in the third quarter.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/95065965bd9d8b2fdbe8c67714967407854d20e5-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "fb1f79943503a6d6",
-   "title": "Bitcoin nears repeat of chart pattern that preceded 2023’s $25K retest",
-   "url": "https://cointelegraph.com/markets/bitcoin-first-death-cross-repeat-2023-bottom-25k?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-20T10:29:10Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "Bitcoin’s 21-day moving average fell below its 200-day average, and analyst Keith Alan expects a second bearish crossover by Sunday.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp"
   }
  ]
 }
