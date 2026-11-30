@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-11-30T17:05:12Z",
+ "generatedAt": "2026-11-30T18:05:13Z",
  "articles": [
+  {
+   "id": "85666e7ee605e0ff",
+   "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+   "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-11-30T17:12:32Z",
+   "fetchedAt": "2026-11-30T18:05:13Z",
+   "summary": "Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PKP8SQPG7Q6NT6635FGQQ6/big-wave-bitcoin-ethereum-market-fall-1-960x640.webp"
+  },
   {
    "id": "d130737e61639dfb",
    "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
@@ -342,6 +355,19 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M59SSVV6QT83TT37RVGQG9M0/hi-what-can-other-algorithmic-stablecoins-learn-for-tougher-limits-france.jpg"
   },
   {
+   "id": "a4178b945e04b5a9",
+   "title": "Deutschland im Umbruch: Hier sterben die Industriejobs",
+   "url": "https://www.faz.net/aktuell/wirtschaft/deindustrialisierung-in-deutschland-wo-die-meisten-jobs-wegfallen-accg-201712245.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-11-30T09:11:05Z",
+   "fetchedAt": "2026-11-30T18:05:13Z",
+   "summary": "Deutsche Industrieunternehmen streichen in großem Maße Arbeitsplätze. Eine Übersicht zeigt, welche Branche dabei besonders heraussticht.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/81223f3d7133/w6144h3456x0y377/202610/9dedae46-fee2-4fa7-b443-18dd67d88d8b/audi-fabrik-in-neckarsulm.webp"
+  },
+  {
    "id": "f85f5d0cf480ec71",
    "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
    "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -623,6 +649,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8N4V10NEAQ99FHQ7ZHC4TNJ/elon-portrait.jpg"
+  },
+  {
+   "id": "fa29e33788111254",
+   "title": "Dax: Dividenden 2027 auf Rekordkurs – diese Aktien bringen besonders viel",
+   "url": "https://www.bild.de/politik/dax-dividenden-2027-auf-rekordkurs-diese-aktien-bringen-besonders-viel-6b0d2b85741a4ef94784d5fd",
+   "source": "BILD.de",
+   "topic": "aktien",
+   "published": "2026-11-30T02:40:00Z",
+   "fetchedAt": "2026-11-30T18:05:13Z",
+   "summary": "Dax-Konzerne könnten 2027 Rekorddividenden von 57,4 Milliarden Euro ausschütten. Welche Aktien mehr bringen und wo Anleger weniger bekommen.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT._DsQnQHwgNNlSl1Mom8w0w&pid=News"
   },
   {
    "id": "e173d06af7d352e3",
@@ -981,6 +1022,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.mUIJMmnoTj2yXLSjz6DQzg&pid=News"
+  },
+  {
+   "id": "5b85d1a016c47195",
+   "title": "DAX schwächelt, Siemens Energy und Infineon stark, Rheinmetall und Adidas unter Druck",
+   "url": "https://www.deraktionaer.de/artikel/aktien/dax-schwaechelt-siemens-energy-und-infineon-stark-rheinmetall-und-adidas-unter-druck-20456420.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-11-29T20:24:00Z",
+   "fetchedAt": "2026-11-30T18:05:13Z",
+   "summary": "Der DAX fiel um 0,27 % auf 25.373,68 Punkte. Importpreise und Einzelhandelsumsätze drücken die Stimmung, während Halbleiterwerte zulegen.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.4KZyNDaeXw7HoxgUyes02Q&pid=News"
   },
   {
    "id": "75eb5b3036e25f30",
@@ -11257,64 +11313,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7WGQEQ57ZB4C6X8Y2M5KYTQ/christine-lagarde-imf.jpg"
-  },
-  {
-   "id": "7584ce6b4e3b6135",
-   "title": "ECB’s Lagarde warns Europe could lose control of growing tokenized asset market",
-   "url": "https://www.coindesk.com/policy/2026/11/20/ecb-s-largarde-warns-europe-could-lose-control-of-growing-tokenized-asset-market",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-20T13:11:49Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "The ECB president called for common rules as the EU's new blockchain settlement system handled a 1 billion-euro ($1.1 billion) digital bond transaction.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/26cccb22ec392aed75fa716d72a469596e1faf75-6048x4032.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "d8f6acfaf1dc9a69",
-   "title": "Bitcoin, stocks and gold traders getting nervous, and volatility gauges are surging",
-   "url": "https://www.coindesk.com/daybook-us/2026/11/20/bitcoin-stocks-and-gold-traders-getting-nervous-and-volatility-gauges-are-surging",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-20T12:15:08Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "Your day-ahead look for Nov. 20, 2026",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/82891e39741f8ee1cf03244dc64580d21202c017-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "9e40ddc75623d773",
-   "title": "Tesla Aktie News: Tesla tendiert am Nachmittag schwächer",
-   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-30-04-2026-11202033",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-11-20T12:11:00Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "Die Aktie von Tesla gehört am Freitagnachmittag zu den erfolgreicheren des Tages. Zuletzt sprang die Tesla-Aktie im NASDAQ ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "52dd687ff46798d2",
-   "title": "Tesla Aktie News: Tesla am Freitagabend im Ausverkauf",
-   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-16-09-2026-14752043",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-11-20T12:11:00Z",
-   "fetchedAt": "2026-11-21T02:15:00Z",
-   "summary": "Die Aktie von Tesla gehört am Donnerstagabend zu den Verlierern des Tages. Zuletzt fiel die Tesla-Aktie. Im NASDAQ-Handel ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
