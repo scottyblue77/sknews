@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-11-30T22:05:12Z",
+ "generatedAt": "2026-11-30T22:35:39Z",
  "articles": [
+  {
+   "id": "68c6f8181a9f874d",
+   "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+   "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-11-30T22:16:24Z",
+   "fetchedAt": "2026-11-30T22:35:39Z",
+   "summary": "The sale of 3.2 billion SKY tokens helped repay nearly 93% of the debt owed by Sky co-founder Rune Christensen’s company to the stUSDS lending pool.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q58CZW90BJH28CWC6AKTDG/hi-how-to-use-galaxy-for-broad-market-exposure-1.jpg"
+  },
   {
    "id": "beba9736ceba7bc7",
    "title": "A Note from Holly Longdale and Ion Hazzikostas",
@@ -477,6 +490,21 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/29a7ff879d2c2875342b39a328da3c2cab5122b8-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "435166cd0c05fa22",
+   "title": "Iran: Nutzt das Regime heimlich Starlink-Terminals aus den USA?",
+   "url": "https://www.spiegel.de/ausland/iran-nutzt-das-regime-heimlich-starlink-terminals-aus-den-usa-a-e833d455-4cf2-4795-bb82-3a751543cdf9",
+   "source": "DER SPIEGEL",
+   "topic": "spacex",
+   "published": "2026-11-30T11:23:00Z",
+   "fetchedAt": "2026-11-30T22:35:39Z",
+   "summary": "Irans Militär soll im Krieg gegen die USA und Israel Elon Musks Starlink verwendet haben – mit Terminals, die Washington für die Opposition ins Land schmuggeln ließ. Was hinter dem Vorwurf steckt und ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dqVMRp5fbDxH5wDObl0zpw&pid=News"
+  },
+  {
    "id": "e7dfcb780c513509",
    "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
    "url": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -602,6 +630,21 @@
    ],
    "image": "https://www.finanznachrichten.de/content/g/fb.png",
    "imgTried": true
+  },
+  {
+   "id": "a5def0758d75521c",
+   "title": "Iran soll Starlink für Angriffe auf US-Soldaten genutzt haben – Musks Unternehmen dementiert",
+   "url": "https://www.sueddeutsche.de/politik/iran-starlink-musk-space-x-ukraine-li.3588312",
+   "source": "Süddeutsche Zeitung",
+   "topic": "spacex",
+   "published": "2026-11-30T09:16:00Z",
+   "fetchedAt": "2026-11-30T22:35:39Z",
+   "summary": "Die „Washington Post“ berichtet, Iran habe Musks Satellitensystem für Attacken auf US-Truppen eingesetzt. Space-X widerspricht scharf.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.zTdjHEqAQwJ8hLOklaTM_g&pid=News"
   },
   {
    "id": "a4178b945e04b5a9",
@@ -11286,47 +11329,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News"
-  },
-  {
-   "id": "15a44dc5b6c1e3a1",
-   "title": "Anthropic-Aktie bricht auch Freitag weiter ein",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/anthropic-aktie-bricht-auch-freitag-weiter-ein-a-66c2a563-421c-4927-afac-9e69c361a09a#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-20T17:09:00Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "Nach dem Rekordbörsengang kommt die Ernüchterung: Nachdem die Aktie von Anthropic schon am Donnerstag anfängliche Gewinne wieder abgegeben hatte, geht es auch Freitag weiter steil abwärts.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/f12cd255-5dc7-409c-8136-7538f05fd349_w520_r2.08_fpx36_fpy50.jpg"
-  },
-  {
-   "id": "ac7503d0ba9796b6",
-   "title": "NYSE-Handel S&P 500 sackt am Freitagmittag ab",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRUdzbzNxRk42UnB3S1NPaWJGX2dQc2xXb2s3MlVUTUNKX0Z0SFVnbzFWYmI2YkpscERYSDFUM0V3WFZEbzE1dlhpUlg3YTVtWXVnZllQV1ZvODNsU2NrY3d1VXFzWHV5UnpnV3pkdjJsQ2l4c0ZfOUhNNTNKR0I2Q0o4c1p4OVJtQkVMRTM5N0xCaWQxc3BsVWVsMmI?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-20T16:59:45Z",
-   "fetchedAt": "2026-11-22T11:33:58Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "68a271432dc9f7c8",
-   "title": "Bitcoin falls below $60K for first time since July amid broader market selloff",
-   "url": "https://cointelegraph.com/markets/bitcoin-falls-below-60k-for-first-time-since-july-amid-broader-market-selloff?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-20T16:55:51Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "Bitcoin fell nearly 6% as US stocks declined, with the Nasdaq dropping more than 2% and Anthropic shares losing almost 10%.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M79N7DA5EN5QTEX2W50DFFNH/hi-so-what-is-happening-to-bitcoin-bear-market-1.jpg"
   }
  ]
 }
