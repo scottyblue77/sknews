@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-11-30T22:35:39Z",
+ "generatedAt": "2026-11-30T23:05:13Z",
  "articles": [
+  {
+   "id": "6c080e3f05cab17c",
+   "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+   "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-11-30T22:42:35Z",
+   "fetchedAt": "2026-11-30T23:05:13Z",
+   "summary": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg"
+  },
+  {
+   "id": "9e50e626509bd1af",
+   "title": "Mercado Bitcoin restores more trading services after $49M hack",
+   "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-11-30T22:37:43Z",
+   "fetchedAt": "2026-11-30T23:05:13Z",
+   "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q60YT8VC80NW9F7R2QT7HN/crypto-trading-crypto-exchange-conveyor.jpg"
+  },
   {
    "id": "68c6f8181a9f874d",
    "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
@@ -11301,34 +11327,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/13d74c4c3feaf7c1066344227101358a75134c19-1520x856.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "ecc0708dd45fc33a",
-   "title": "WoW: Forever Class Design, Patch 12.1.7, WoW Anniversary - WoW Weekly",
-   "url": "https://www.wowhead.com/news=383944/wow-forever-class-design-patch-12-1-7-wow-anniversary-wow-weekly",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-11-20T18:02:14Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "Blizzard has recapped some of the biggest events in WoW this week, which includes a podcast on WoW: Forever class design, details on Patch 12.1.7, the WoW Anniversary event, and more! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56197-wow-forever-class-design-patch-12-1-7-wow-anniversary-wow-weekly.jpg"
-  },
-  {
-   "id": "097efe4426f7eca3",
-   "title": "Bitcoin fällt auf 55.326 Dollar – Tiefststand seit September 2024 vor Erholung über 60.000 Dollar",
-   "url": "https://de.finance.yahoo.com/nachrichten/bitcoin-f%C3%A4llt-55-326-dollar-061626024.html",
-   "source": "Yahoo Finanzen",
-   "topic": "crypto",
-   "published": "2026-11-20T17:16:00Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "Investing.com - Bitcoin stürzte am frühen Samstag auf 55.326 USD ab, den tiefsten Stand seit September 2024, bevor er sich wieder über die Marke von 60.000 USD erholen konnte.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News"
   }
  ]
 }
