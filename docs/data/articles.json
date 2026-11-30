@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-11-30T12:05:11Z",
+ "generatedAt": "2026-11-30T13:05:11Z",
  "articles": [
+  {
+   "id": "4650144343f36713",
+   "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+   "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-11-30T12:37:47Z",
+   "fetchedAt": "2026-11-30T13:05:11Z",
+   "summary": "Your day-ahead look for Nov. 30, 2026",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/a188c78c65397976904078eac59897272644525e-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "3fa2e21fbea3f46b",
+   "title": "Live updates: Bitcoin holding near $59,000, eyeing almost a 25% loss for November",
+   "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-11-30T12:10:44Z",
+   "fetchedAt": "2026-11-30T13:05:11Z",
+   "summary": "CoreWeave, Cipher Digital and IREN each rose about 2% ahead of the U.S. open, while Nvidia fell 2%.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "6e07fb20fc312c82",
+   "title": "WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny",
+   "url": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-11-30T12:02:54Z",
+   "fetchedAt": "2026-11-30T13:05:11Z",
+   "summary": "World Liberty owed $31.2 million to a Dolomite USD1 pool with almost no funds available for withdrawals on Sunday, according to Bitquery.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg"
+  },
   {
    "id": "d398a98d64caf759",
    "title": "Bitcoin set for November drop as stocks rebound, options traders turn to puts",
@@ -211,6 +251,22 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/78571c25d77a3d47cd7ae81da5db0b5367935120-1498x830.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "3f3123d1a47ff62c",
+   "title": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Mittag",
+   "url": "https://www.msn.com/de-de/nachrichten/other/so-bewegen-sich-die-kurse-von-bitcoin-ripple-bitcoin-cash-und-ethereum-am-mittag/ar-AA2ixzRx",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-11-30T03:43:07Z",
+   "fetchedAt": "2026-11-30T13:05:11Z",
+   "summary": "Bitcoinkurs & Co. aktuell: So steht es am Montagmittag um die Kurse der Digitalwährungen.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
    "id": "ca225256851b777a",
    "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
    "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -222,6 +278,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8N4V10NEAQ99FHQ7ZHC4TNJ/elon-portrait.jpg"
+  },
+  {
+   "id": "e173d06af7d352e3",
+   "title": "Börse: Dax gibt Gewinne ab, Techaktien im Aufwind",
+   "url": "https://www.msn.com/de-de/nachrichten/other/b%C3%B6rse-dax-gibt-gewinne-ab-techaktien-im-aufwind/ar-AA2ivTal",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-11-30T02:11:44Z",
+   "fetchedAt": "2026-11-30T13:05:11Z",
+   "summary": "Der Dax knüpft an die klare Erholung in der Vorwoche an. Von seinem jüngsten Rekordhoch bei knapp über 27.000 Punkten ist der deutsche Leitindex aber noch weit entfernt. In Asien legen vor allem Techw ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "7faa1ff073095787",
@@ -3115,6 +3187,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "4bc94d03669bf543",
+   "title": "Bitcoin Prognose – wie viel wird Bitcoin 2030 wert sein?",
+   "url": "https://www.wiwo.de/vergleich/bitcoin-prognose/",
+   "source": "WirtschaftsWoche",
+   "topic": "crypto",
+   "published": "2026-11-27T02:23:00Z",
+   "fetchedAt": "2026-11-30T13:05:11Z",
+   "summary": "Zum anderen hängt der Bitcoin-Wert stark von Angebot und Nachfrage ab, wobei auch die Begrenzung auf 21 Millionen Coins eine zentrale Rolle spielt. Prognosen variieren stark und reichen von 90.000 bis ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.2ejcbZirU16UyWw1x5tNvA&pid=News"
   },
   {
    "id": "d967ab4f62809820",
@@ -11218,92 +11305,6 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.bqF8A0efMQ94CagVqElALA&pid=News"
-  },
-  {
-   "id": "2bb608e0b7c5bb03",
-   "title": "Tesla Aktie",
-   "url": "https://www.kapitalmarktexperten.de/aktie/tesla/",
-   "source": "Kapitalmarktexperten.de",
-   "topic": "aktien",
-   "published": "2026-11-20T05:54:00Z",
-   "fetchedAt": "2026-11-23T00:53:25Z",
-   "summary": "Werbelinks: Eröffnen Sie über diese Links ein Depot oder Konto, erhalten wir eine Provision. Für Sie ändert sich am Preis nichts. Die Auswahl ist keine Empfehlung für eine Aktie oder einen Anbieter. ¹ ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "6922d35f52da13d1",
-   "title": "Elon Musk reveals Tesla’s next vehicle without a steering wheel",
-   "url": "https://www.teslarati.com/elon-musk-tesla-model-yl-no-steering-wheel-robotaxi/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-11-20T05:38:02Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "Elon Musk says Tesla plans a driverless Model Y for families too big for Cybercab. The post Elon Musk reveals Tesla’s next vehicle without a steering wheel appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/07/tesla-cybercab-employee-rides-removed-2-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "752a7a3f4c0dcbf1",
-   "title": "Der Börsen-TagWarum es beim Dax besser läuft als viele denken",
-   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Warum-es-beim-Dax-besser-laeuft-als-viele-denken-id31558671.html",
-   "source": "n-tv",
-   "topic": "aktien",
-   "published": "2026-11-20T05:38:00Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "Der Dax hat sich in diesem Jahr trotz allem ziemlich gut geschlagen. Was sind die Gründe für diese Aufholjagd? Friedhelm Tilgen spricht darüber mit Danny Stadermann von GBE Brokers.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.D7flsC1c2gDh3QjD2WFn6A&pid=News"
-  },
-  {
-   "id": "4721df2493f77169",
-   "title": "Opening Bell: Gold, S&P 500, VIX, Anthropic, SpaceX, Nvidia, AMD, Walmart, Target",
-   "url": "https://www.deraktionaer.de/videos/boersen-maerkte/opening-bell-gold-sp-500-vix-anthropic-spacex-nvidia-amd-walmart-target--20447646.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-11-20T05:36:00Z",
-   "fetchedAt": "2026-11-22T03:15:15Z",
-   "summary": "Die Märkte sind angespannt: Der DAX verliert 2,2%, während Nvidia und AMD unter Druck stehen. Walmart und Target zeigen defensive Stärke.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.72X5LcEGdc_wfMQJhpPhuw&pid=News"
-  },
-  {
-   "id": "38c35e46896b5137",
-   "title": "This Bitcoin miner sold 267 BTC to clear $22 million debt. It still may not survive",
-   "url": "https://www.coindesk.com/markets/2026/11/20/this-bitcoin-miner-sold-267-btc-to-clear-usd22-million-debt-it-still-may-not-survive",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-20T05:32:25Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "PowerCompute had its lender sell 267 pledged bitcoin in September, wiping out most of its debt, and ended the month with about $650,000 in cash and a going-concern warning.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/54bd04de039305784bf732dce245207bcc75ba21-7008x3942.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "7005357f59f51d6b",
-   "title": "Big money bought a net $4 billion of bitcoin funds in Q3, ending 9 months of selling",
-   "url": "https://www.coindesk.com/markets/2026/11/20/big-money-bought-a-net-usd4-billion-of-bitcoin-funds-in-q3-ending-9-months-of-selling",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-20T05:20:51Z",
-   "fetchedAt": "2026-11-20T11:49:20Z",
-   "summary": "Wall Street piled into Bitcoin funds in the third quarter, ending a three-quarter selling streak, according to Galaxy Research. But the buying has given way to renewed selling this quarter.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/e8d7b672b5e76d65b87b9cfd2ed2de8728a530fb-7740x6192.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
