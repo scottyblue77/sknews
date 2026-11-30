@@ -1,6 +1,60 @@
 {
- "generatedAt": "2026-11-30T18:05:13Z",
+ "generatedAt": "2026-11-30T19:05:12Z",
  "articles": [
+  {
+   "id": "49bc21c91fee98ae",
+   "title": "Tesla Semi charging receipt highlights major energy cost edge over diesel",
+   "url": "https://www.teslarati.com/tesla-semi-charging-major-energy-cost-edge-over-diesel/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-11-30T18:51:56Z",
+   "fetchedAt": "2026-11-30T19:05:12Z",
+   "summary": "A recent charging session at Tesla’s new Megacharger for Semi in Hodgkins, Illinois, delivered 734.48 kWh to a Tesla Semi for just $161.58, a flat rate of $0.22 per kWh. The receipt, shared publicly, offers one of the first clear looks at public Megacharger pricing for the produc",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/07/tesla-semi-production-nevada-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "d80a1904cf272b38",
+   "title": "New Talebound Teaser Trailer for Patch 12.1.7",
+   "url": "https://www.wowhead.com/news=384020/new-talebound-teaser-trailer-for-patch-12-1-7",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-11-30T18:34:27Z",
+   "fetchedAt": "2026-11-30T19:05:12Z",
+   "summary": "Check out the teaser trailer for Talebound, a new Roguelite experience coming tomorrow to World of Warcraft with Patch 12.1.7! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56261-new-talebound-teaser-trailer-for-patch-12-1-7.jpg"
+  },
+  {
+   "id": "cef74d3149fa7ad1",
+   "title": "Talebound Trailer",
+   "url": "https://www.mmo-champion.com/content/14731-Talebound-Trailer",
+   "source": "mmo-champion.com",
+   "topic": "wow",
+   "published": "2026-11-30T18:31:00Z",
+   "fetchedAt": "2026-11-30T19:05:12Z",
+   "summary": "Talebound Trailer Blizzard has released a trailer for Talebound, the new game mode coming in Patch 12.1.7 this week!",
+   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
+   "matched": [],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "91a1df985f1edea3",
+   "title": "Chinas JD.com nimmt Ceconomy von der Börse",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/chinas-jd-com-nimmt-ceconomy-von-der-boerse-a-fdb83785-d8e9-4356-ab91-a82ccf9a01e0#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-11-30T18:04:00Z",
+   "fetchedAt": "2026-11-30T19:05:12Z",
+   "summary": "Chinas E-Commerce-Riese JD.com will die deutsche Handelskette Ceconomy so rasch wie möglich von der Börse nehmen. Bei einem Delisting bietet JD 4,60 Euro je Aktie.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/9f746d7e-1467-4952-b8be-b034a334dd5c_w520_r2.08_fpx40.46_fpy49.98.jpg"
+  },
   {
    "id": "85666e7ee605e0ff",
    "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
@@ -329,6 +383,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NVGW5AHHBY82RRAGGK1WFC/sad-graphics-960x640.webp"
   },
   {
+   "id": "ebf2016fb4a04414",
+   "title": "World of Warcraft: Midnight - Official Talebound Release Date Trailer",
+   "url": "https://www.ign.com/videos/world-of-warcraft-midnight-official-talebound-release-date-trailer",
+   "source": "IGN",
+   "topic": "wow",
+   "published": "2026-11-30T10:10:00Z",
+   "fetchedAt": "2026-11-30T19:05:12Z",
+   "summary": "Don't miss the Talebound Release Date Trailer for World of Warcraft: Midnight, a standalone PvE roguelike mode developed by Blizzard Entertainment. Players will dive into the action with all-new ...",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.KdzzEA-UewxDJzbXMDIktw&pid=News"
+  },
+  {
    "id": "2b9acb7676d0f40d",
    "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
    "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
@@ -379,6 +448,38 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NPC6CGC2BF2YTTC8FCG3Q3/hi-while-the-crypto-market-dropped-bitcoin.jpg"
+  },
+  {
+   "id": "e80ef1b1ff41b4eb",
+   "title": "In Nürtingen festgenommenDeutschland wird Verdächtige des Starlink-Angriffs an Polen ausliefern",
+   "url": "https://www.n-tv.de/politik/Deutschland-wird-Verdaechtige-des-Starlink-Angriffs-an-Polen-ausliefern-id31595003.html",
+   "source": "n-tv",
+   "topic": "spacex",
+   "published": "2026-11-30T08:52:00Z",
+   "fetchedAt": "2026-11-30T19:05:12Z",
+   "summary": "Das System Starlink ist für die Ukraine bei der Abwehr der russischen Invasion essenziell. In Polen kommt es im September zu einem Anschlag auf eine Station des Satellitensystems. Zwei Verdächtige wer",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.n-tv.de/img/31594994/1796054021/Img_16_9/1200/624964747.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "3dcd5064f7baaa48",
+   "title": "Bitcoin, Dogecoin, Ethereum & Co. am Montagnachmittag",
+   "url": "https://www.msn.com/de-de/nachrichten/other/bitcoin-dogecoin-ethereum-co-am-montagnachmittag/ar-AA2iyyeP",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-11-30T08:23:15Z",
+   "fetchedAt": "2026-11-30T19:05:12Z",
+   "summary": "So entwickeln sich Bitcoin & Co. am Montagnachmittag.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "64688e137e99e6d9",
@@ -11222,97 +11323,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "9ac00c77f531b67a",
-   "title": "U.S. Senate passes bill to ban prediction market bets on war and death",
-   "url": "https://www.coindesk.com/policy/2026/11/20/u-s-senated-passes-bill-to-ban-prediction-market-best-on-war-and-death",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-20T14:25:57Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "The bill would ban bets on war, assassinations and military operations amid concerns that traders could profit from inside information, as has already occurred.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/cb2a91ec8eda764f9a0f74f30550a6a716563fda-2517x1416.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "31688660311fcd7e",
-   "title": "New Winter Veil Music on Patch 12.1.7 PTR References \"Winter Veil Mini-Game\"",
-   "url": "https://www.wowhead.com/news=383922/new-winter-veil-music-on-patch-12-1-7-ptr-references-winter-veil-mini-game",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-11-20T14:00:00Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "New Winter Veil music has been added on the Patch 12.1.7 PTR. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56179-new-winter-veil-music-on-patch-12-1-7-ptr-references-winter-veil-mini-game.jpg"
-  },
-  {
-   "id": "73b0f4e3b1a5b9bc",
-   "title": "Live news: Bitcoin slips to fresh lows below $60,000 as Anthropic slides after Nasdaq debut",
-   "url": "https://www.coindesk.com/tech/2026/11/20/live-news-bitcoin-hovers-just-above-usd61-000-as-anthropic-slides-13-after-nasdaq-debut",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-20T13:35:33Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "BlackRock’s bitcoin ETF saw a record $541.1 million outflow as the U.S. tech selloff spread to Asia, sending South Korea’s Kospi down more than 5%.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/821262fb4f697ff07420d4aa3b5969e9eb886658-5424x3616.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "6fe48f25e875ae8d",
-   "title": "Bitcoin bots pounced within seconds when researchers exposed their wallet keys",
-   "url": "https://www.coindesk.com/tech/2026/11/20/bitcoin-bots-pounced-within-seconds-when-researchers-exposed-their-keys",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-20T13:30:22Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "University of Liège researchers put a few dollars into deliberately vulnerable bitcoin addresses and watched rival bots race for the money within seconds.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/dd1a65646bd21c2b4d0d2821fdd923999c402438-1000x667.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "b431ea497743c593",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-20T13:29:58Z",
-   "fetchedAt": "2026-11-20T22:19:00Z",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
-  },
-  {
-   "id": "e74077031674c9b3",
-   "title": "Ausbleibender Umsatz: Aktienkurs von Ubisoft bricht ein",
-   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/aktien-von-ubisoft-brechen-ein-201702189.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-20T13:28:07Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "Der Hersteller von Computerspielen, Ubisoft, veröffentlichte zuletzt nur wenige große Spiele. Anleger sind über die Aussichten des französischen Unternehmens nicht erfreut.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/b1b23f220156/w6000h3375x0y230/202610/f566878a-58f8-4b74-972a-e8f46f617ff5/rayman-legends-retold-ist-das.webp"
-  },
-  {
-   "id": "35fe3274a9ca8b6b",
-   "title": "Lagarde warns Europe could miss chance to unify tokenized markets",
-   "url": "https://cointelegraph.com/news/lagarde-europe-limited-window-tokenization-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-20T13:21:39Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "The ECB president said Europe’s market for tokenized securities could split into platforms that cannot settle trades with one another.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7WGQEQ57ZB4C6X8Y2M5KYTQ/christine-lagarde-imf.jpg"
   }
  ]
 }
