@@ -1,6 +1,72 @@
 {
- "generatedAt": "2026-12-01T06:05:15Z",
+ "generatedAt": "2026-12-01T07:05:18Z",
  "articles": [
+  {
+   "id": "b7afbb6ca477ff20",
+   "title": "Hedgefonds: Wer kauft all die Staatsanleihen?",
+   "url": "https://www.faz.net/premium/meine-finanzen/zinsen/wer-kauft-euro-staatsanleihen-hedgefonds-dominieren-den-markt-accg-201702126.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-01T06:38:19Z",
+   "fetchedAt": "2026-12-01T07:05:18Z",
+   "summary": "Jahr für Jahr wachsen die Staatsschulden der Euroländer um etwa eine halbe Billion Euro. Die Zentralbanken reduzieren zudem ihre Bestände. In die Bresche springen in erster Linie Spekulanten – mit entsprechenden Folgen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/2293019226a9/w4500h2531x0y147/202407/43601.0.429113765/wenn-spekulanten-falschliegen.webp"
+  },
+  {
+   "id": "2ef7b8d334e10006",
+   "title": "TrendfolgePortfolio: Werden die Märkte nervös, entscheidet die Datenlage",
+   "url": "https://www.faz.net/premium/meine-finanzen/musterstrategien/f-a-z-trendfolgeportfolio-wie-algorithmen-in-nervoesen-maerkten-entscheiden-accg-201731903.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-01T06:37:42Z",
+   "fetchedAt": "2026-12-01T07:05:18Z",
+   "summary": "Ein algorithmisch gesteuertes Portfolio arbeitet auch in stürmischen Zeiten nach klaren Regeln. Zuletzt konnte das F.A.Z.-Trendfolgeportfolio so seine Stärken zeigen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/e84d7bea8fc2/w3000h1687x0y33/201306/431.0.43011619/die-aktienmaerkte-schwankten.webp"
+  },
+  {
+   "id": "a9f38fc74853ca46",
+   "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+   "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-01T06:35:42Z",
+   "fetchedAt": "2026-12-01T07:05:18Z",
+   "summary": "Bitcoin bounced from an overnight low near $57,800 after researchers said Claude's cryptography finding would need a quantum computer that doesn't exist. ZEC jumped 10% to lead gains among majors.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/0c7f354b349fc40ffa645c7a28151ceda9c60628-1498x840.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "4bf6e4c8cae90a8a",
+   "title": "Marktbericht: DAX dürfte sich langsam vorwärts mühen",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-01T06:33:19Z",
+   "fetchedAt": "2026-12-01T07:05:18Z",
+   "summary": "Nach der eher schwachen Novemberbilanz hoffen die Anleger jetzt auf eine Jahresendrally im Dezember. An der Wall Street geht die Tech-Erholung weiter, auch der DAX dürfte zum Start leicht zulegen.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/12a1b5ae-bb98-41bb-99a8-8613dbc1fdfa/AAABn8algs0/AAABnSSvrFg/16x9-big/boerse-532.jpg?width=1920"
+  },
+  {
+   "id": "9439256047a0439c",
+   "title": "Kimbal Musk drops hint on Tesla and SpaceX’s future together",
+   "url": "https://www.teslarati.com/kimbal-musk-drops-hint-on-tesla-and-spacexs-future-together/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-01T06:31:58Z",
+   "fetchedAt": "2026-12-01T07:05:18Z",
+   "summary": "Kimbal Musk says Tesla and SpaceX have a better shot at AI as one company. The post Kimbal Musk drops hint on Tesla and SpaceX’s future together appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2018/06/tesla-semi-kimbal-musk-1-e1528792643368-1000x600.jpg",
+   "imgTried": true
+  },
   {
    "id": "b82e2bb0a3e914d4",
    "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
@@ -117,6 +183,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q60YT8VC80NW9F7R2QT7HN/crypto-trading-crypto-exchange-conveyor.jpg"
+  },
+  {
+   "id": "938d626e099119ec",
+   "title": "Dax höher erwartet - Inflation in Euro-Zone im Blick",
+   "url": "https://www.msn.com/de-de/nachrichten/other/dax-h%C3%B6her-erwartet-inflation-in-euro-zone-im-blick/ar-AA2iBoit",
+   "source": "Reuters via MSN",
+   "topic": "aktien",
+   "published": "2026-11-30T22:29:47Z",
+   "fetchedAt": "2026-12-01T07:05:18Z",
+   "summary": "Frankfurt, 01. Dez (Reuters) - Der Dax wird am Dienstag der Kursentwicklung an den Terminmärkten zufolge mit Gewinnen in den Handel starten. Am Montag hatte der deutsche Leitindex ins Minus gedreht un ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.HZ2lDUvoIPsDFNArZoGtyw&pid=News"
   },
   {
    "id": "68c6f8181a9f874d",
@@ -11259,91 +11340,6 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.9qW1ntyryDM55RkNtq8ygQ&pid=News"
-  },
-  {
-   "id": "ed203bca8b8a5b45",
-   "title": "Tesla Full Self-Driving v15 gets release date from Elon Musk",
-   "url": "https://www.teslarati.com/tesla-full-self-driving-v15-gets-release-date-elon-musk/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-11-21T13:47:01Z",
-   "fetchedAt": "2026-11-21T17:32:26Z",
-   "summary": "Tesla Full Self-Driving v15 has received an official release date from CEO Elon Musk, who says the newest and most capable version of the suite will go wide in December with the 2026 Holiday Update. That means the first iterations of the suite could actually come sooner, as the E",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/03/tesla-interior-navigation-fsd-1000x600-1.jpeg",
-   "imgTried": true
-  },
-  {
-   "id": "338a0be1b08cffe4",
-   "title": "New Streamer Mode and Name Masking Options Datamined",
-   "url": "https://www.mmo-champion.com/content/14712-New-Streamer-Mode-and-Name-Masking-Options-Datamined",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-11-21T13:43:00Z",
-   "fetchedAt": "2026-11-21T17:32:26Z",
-   "summary": "New Streamer Mode and Name Masking Options Datamined We have datamined new streamer mode and name masking CVars in Build 71087 of the 12.1.7 PTR. These options are also mentioned in the Forever interface files, so they will likely arrive in both Retail and Forever. Originally Pos",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "https://media.mmo-champion.com/images/news/2026/november/thumb/maskedfriendlist.webp"
-  },
-  {
-   "id": "95dedfd5043f5383",
-   "title": "Ether treasury firm BTCS warns SEC its $54 million Aave loan could be liquidated",
-   "url": "https://www.coindesk.com/markets/2026/11/21/ether-treasury-firm-btcs-warns-sec-its-usd54-million-aave-loan-could-be-liquidated",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-21T12:30:00Z",
-   "fetchedAt": "2026-11-21T17:32:26Z",
-   "summary": "BTCS cut its reported Aave debt by about $10 million in ten days, but falling ether prices are keeping its collateral under pressure.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/a0b9c77ef2096d8c4905fefac8edbe280eb49ff3-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "d4e9577c4940c4d3",
-   "title": "Unerwartete Probleme verzögern wichtiges Ethereum-Upgrade",
-   "url": "https://newsbit.de/unerwartete-probleme-verzoegern-wichtiges-ethereum-upgrade/",
-   "source": "newsbit",
-   "topic": "crypto",
-   "published": "2026-11-21T11:04:00Z",
-   "fetchedAt": "2026-11-21T19:17:40Z",
-   "summary": "Ethereum verschiebt das Glamsterdam-Upgrade auf 2027, weil es bei Tausenden Smart Contracts zu Problemen kommen könnte. Die Entwickler arbeiten an Lösungen und zusätzlichen Tests.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.CedrEhnnWxwaazOwVXlVjw&pid=News"
-  },
-  {
-   "id": "4775346fed19fa07",
-   "title": "Ethereum Kurs bei 1.534,83 Euro – 1,68 % gestiegen",
-   "url": "https://www.tixio.de/1370223-ethereum-kurs-bei-1-53483-euro-168-gestiegen.html",
-   "source": "tixio",
-   "topic": "crypto",
-   "published": "2026-11-21T10:05:00Z",
-   "fetchedAt": "2026-11-21T19:16:25Z",
-   "summary": "Ethereum steht bei 1.534,83 EUR. Das verschobene Upgrade Glamsterdam und geplante Regeln für Smart Contracts im Überblick.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.2_EpKk7xj3yIKlsQ9pYoQw&pid=News"
-  },
-  {
-   "id": "ec77d17e680c90cc",
-   "title": "WoW Midnight: Blizzard gibt Raid-Problem zu und will weniger One-Shot-Strafen",
-   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Midnight-Season-3-Raid-weniger-Fehler-1560751/",
-   "source": "PC Games",
-   "topic": "wow",
-   "published": "2026-11-21T10:01:00Z",
-   "fetchedAt": "2026-12-01T01:05:25Z",
-   "summary": "Blizzard überdenkt das Raid-Design von WoW Midnight. Für Season 3 sollen Fehler und ihre Folgen besser zusammenpassen.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.EtvErC_oPy8QeshXw3b6EQ&pid=News"
   }
  ]
 }
