@@ -1,6 +1,137 @@
 {
- "generatedAt": "2026-12-01T12:05:10Z",
+ "generatedAt": "2026-12-01T13:05:18Z",
  "articles": [
+  {
+   "id": "3803f203db70cdfb",
+   "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
+   "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-01T13:00:00Z",
+   "fetchedAt": "2026-12-01T13:05:18Z",
+   "summary": "The acquisition expands Uphold’s European business serving banks, brokers and fintechs that want to offer tokenized securities and other digital assets.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/408ed3165110133c7bac2891f74e905457686895-7352x5453.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "624f354b6c17e3ed",
+   "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+   "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-01T12:55:42Z",
+   "fetchedAt": "2026-12-01T13:05:18Z",
+   "summary": "Researcher Justin Drake says Bitcoin and Ethereum picked the right shield against future quantum computers and wants other blockchains to copy it, while Ethereum cofounder Vitalik Buterin says the tools crypto uses to keep data private are now on shakier ground.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/7f2c2f65f6697797154dcc85bbeca255e8b1f00b-998x641.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "3cc944da833fc7b3",
+   "title": "Sorge vor Flächenbrand: Peking greift in Aktienmärkte ein",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-01T12:52:04Z",
+   "fetchedAt": "2026-12-01T13:05:18Z",
+   "summary": "In China fallen die Aktienkurse schon seit fünf Monaten. Die Führung in Peking hat nun mit einer ungewöhnlichen Anordnung in den Markt eingegriffen. Weitere Eingriffe könnten folgen.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/551729e1-b9cb-4325-b4fc-e2e0ddbd5c90/AAABojEIfvA/AAABnSSvrFg/16x9-big/china-boerse-150.jpg?width=1920"
+  },
+  {
+   "id": "178d31007ecbc4b5",
+   "title": "Live updates: Bitcoin bounces after disastrous November",
+   "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-01T12:51:11Z",
+   "fetchedAt": "2026-12-01T13:05:18Z",
+   "summary": "The fud around AI-related cryptographic breakthroughs and forced selling of Strategy has passed for the moment, but focus now turns to the increasingly hawkish U.S. Federal Reserve.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "448d066f4564b916",
+   "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+   "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-01T12:47:02Z",
+   "fetchedAt": "2026-12-01T13:05:18Z",
+   "summary": "Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RPS2HQVFFQGMKQ7DDKGY7C/russia-bitcoin-1.jpg"
+  },
+  {
+   "id": "c3507cdd3cb35e5b",
+   "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
+   "url": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-01T12:29:12Z",
+   "fetchedAt": "2026-12-01T13:05:18Z",
+   "summary": "A draft bill would give Olivier Janssens’ Destiny development its own courts, broad tax exemptions and looser environmental rules.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/1cd201cb447a8e769e1a831c90988998c1602035-3966x2230.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "59c3813defb6f347",
+   "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
+   "url": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-01T12:22:36Z",
+   "fetchedAt": "2026-12-01T13:05:18Z",
+   "summary": "Your day-ahead look for Dec. 1, 2026",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/dd98498dbda09f933fbeac48aac3591d14c0deee-3018x1697.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "0e14fb1097b50416",
+   "title": "Tesla opens Semi Megachargers in Texas, Illinois, and North Carolina, delivers 50 trucks to HMD Trucking",
+   "url": "https://www.teslaoracle.com/2026/12/01/tesla-opens-semi-megachargers-in-texas-illinois-and-north-carolina-delivers-50-trucks-to-hmd-trucking/",
+   "source": "teslaoracle.com",
+   "topic": "tesla",
+   "published": "2026-12-01T12:13:52Z",
+   "fetchedAt": "2026-12-01T13:05:18Z",
+   "summary": "Tesla (NASDAQ: TSLA) is rapidly increasing its Tesla Semi-truck charging facilities across the United States. In November alone, the automaker opened three new Megacharger stations in three states: Texas, Illinois, and North Carolina. Megacharging stations enable Tesla Semi users",
+   "via": "https://www.teslaoracle.com/feed/",
+   "matched": [],
+   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/11/Tesla-Semi-Megacharger-Charlotte-NC_hd-1024x788.jpg"
+  },
+  {
+   "id": "612ad71de1ba51be",
+   "title": "OpenAI struggles to close $20 billion round after cutting valuation",
+   "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-01T12:11:49Z",
+   "fetchedAt": "2026-12-01T13:05:18Z",
+   "summary": "The ChatGPT maker is seeking up to $20 billion at a $1.25 trillion valuation and has pushed its planned IPO to the first half of 2027.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/5a122415610cceab78062fc6c02a35b1a575c94e-2639x1485.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "fc8f2f6ffaad8b29",
+   "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
+   "url": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-01T11:51:15Z",
+   "fetchedAt": "2026-12-01T13:05:18Z",
+   "summary": "AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RH1MJFYQHTHE7JE2GT9V5T/hi-opvault-explained-how-it-could-enhance-bitcoin-security.jpg"
+  },
   {
    "id": "57d4bd685192526f",
    "title": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
@@ -11218,146 +11349,6 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/372e5590-5cc9-45c9-bc73-827d84fc5669/AAABm5K-XzA/AAABnSSvrFg/16x9-big/boerse-474.jpg?width=1920"
-  },
-  {
-   "id": "fcd381cb2496d01f",
-   "title": "Tesla’s Unsupervised FSD future likely to bring Starlink to every model",
-   "url": "https://www.teslarati.com/tesla-starlink-built-in-ai5/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-11-23T06:20:59Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "Elon Musk says every Tesla could get built-in Starlink next year, and AI4.5 is changing. The post Tesla’s Unsupervised FSD future likely to bring Starlink to every model appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/11/tesla-fsd-v15-touchscreen-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "19044cdacd83ed67",
-   "title": "Easyjet führt flottenweit Starlink ein",
-   "url": "https://www.fvw.de/touristik/verkehr/ab-2027-easyjet-fuehrt-flottenweit-starlink-ein-266302",
-   "source": "fvw|TravelTalk",
-   "topic": "spacex",
-   "published": "2026-11-23T06:16:00Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Easyjet führt ab der ersten Jahreshälfte 2027 auf ihrer Airbus 320-, Airbus 320 Neo- und Airbus 321 Neo-Flotte Starlink ein. Der Ausbau soll bis Anfang 2028 abgeschlossen sein.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.y7_0c8tm96xir94wg3YChg&pid=News"
-  },
-  {
-   "id": "4c969d071dc3082c",
-   "title": "Cardano holders are turning down a $4 million request for running its flagship event",
-   "url": "https://www.coindesk.com/markets/2026/11/23/cardano-holders-are-turning-down-a-usd4-million-request-for-running-its-flagship-event",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-23T06:15:45Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "Roughly five times as much voting stake has opposed the Foundation's 2027 conference budget as has backed it, while a developer tools request filed on Nov. 16 faces almost no opposition.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/46eab9d9d394e11bb0a87ec45889b24f8aeff3d4-4076x3057.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "b2dcf0082e39ad36",
-   "title": "Tesla Roadster: Skizzen zeigen den Weg zum Supersportler",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-roadster-designskizzen-la-auto-show",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-11-23T06:07:00Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Tesla gewährt mit neun Designskizzen einen neuen Blick auf die Entwicklung des kommenden Roadster. Die Entwürfe zeigen einen extrem flachen Zweisitzer, der vom 20. bis 29. November auf der LA Auto Sho ...",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.QbUe6MXniQyNTA6y8Al7pw&pid=News"
-  },
-  {
-   "id": "6d95e70ea4545aad",
-   "title": "Sicherer und schneller? Teslas neues Fahrassistenzsystem FSD v15 bringt das Gaming ins Auto",
-   "url": "https://www.msn.com/de-at/autos/selbstfahrende-autos/sicherer-und-schneller-teslas-neues-fahrassistenzsystem-fsd-v15-bringt-das-gaming-ins-auto/ar-AA2i3mom",
-   "source": "derStandard.at via MSN",
-   "topic": "tesla",
-   "published": "2026-11-23T06:00:00Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Nach Angaben des Autobauers soll die neue Softwareversion Gefahrensituationen 25-mal besser erkennen. Rasern könnte es dafür leichter fallen, Tempolimits zu übertreten ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Nnztd0BRLLTu03_NcRkCeg&pid=News"
-  },
-  {
-   "id": "bcc739720cc69cf8",
-   "title": "Vermögensplanung: „Man ist dem MSCI World nicht auf Gedeih und Verderb ausgeliefert“",
-   "url": "https://www.faz.net/aktuell/finanzen/msci-world-etf-oder-anleihen-was-experten-raten-accg-201688448.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-23T05:51:52Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "Angst vor einem Crash? Fachleute raten, bei fallenden Kursen nachzukaufen, statt den Totalverlust zu fürchten. Künftig braucht es mehr als den MSCI World. Eine lange vernachlässigte Anlageregion rückt wieder in den Fokus.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/e1404c9d0b67/w6000h3375x0y166/202609/43601.0.2511946768/gut-vorbereitet-fuer-2027-an.webp"
-  },
-  {
-   "id": "6d0c640767e5355f",
-   "title": "Bitcoin sold for $17,000 on Kraken's Canadian dollar market, and the trades stand",
-   "url": "https://www.coindesk.com/markets/2026/11/23/bitcoin-sold-for-usd17-000-on-kraken-s-canadian-dollar-market-and-the-trades-stand",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-23T05:42:22Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "An apparent breakdown in Kraken's CAD order book cut every coin on it by over 70%, overnight.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/b40a09ecac1334e17574f556c1f2cb1e9c68b091-2576x1449.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "75d956805df57c45",
-   "title": "Market rout kills 50 basis points December Fed rate hike bets",
-   "url": "https://www.coindesk.com/markets/2026/11/23/market-rout-kills-50-basis-points-december-fed-rate-hike-bets",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-23T04:45:47Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "Traders have removed the possibility of a 50-basis-point December Fed rate hike after last week’s market rout.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/86094ea78f944f140cc21b29434392b1d1380382-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "a7e27fb936f59c06",
-   "title": "Tesla zeigt die Straße plötzlich wie ein Computerspiel",
-   "url": "https://www.msn.com/de-de/nachrichten/other/tesla-zeigt-die-stra%C3%9Fe-pl%C3%B6tzlich-wie-ein-computerspiel/ar-AA2i2xyG",
-   "source": "AUTO BILD via MSN",
-   "topic": "tesla",
-   "published": "2026-11-23T04:10:00Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Wie bei GTA: Mit dem neuen Feature \"Reality View\" zeigt Tesla die Umgebung seiner Autos in einer verblüffend realistischen 3D-Ansicht. Doch das Software-Update kann noch mehr!",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD",
-    "Tesla Roadster"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.DksTKk2GwDq-0XtJ8yKNaw&pid=News"
-  },
-  {
-   "id": "c5c49f64212cea19",
-   "title": "Trump renews call for Nvidia to rehire Jensen Huang as CEO",
-   "url": "https://cointelegraph.com/news/trump-renews-call-for-nvidia-to-rehire-jensen-huang-as-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-23T03:37:20Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "In a Truth Social post on Monday, Trump said rehiring Jensen Huang would benefit both Nvidia and the US.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M837EB2PSB0DCZVVC436715D/trump-1.jpg"
   }
  ]
 }
