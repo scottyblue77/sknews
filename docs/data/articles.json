@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T21:05:31Z",
+ "generatedAt": "2026-12-01T22:05:12Z",
  "articles": [
   {
    "id": "bd312cec1c97acf7",
@@ -356,6 +356,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6QG003R8ZCE5QP9PXM52EXH/cryptography.jpg"
   },
   {
+   "id": "bb41665365f768a4",
+   "title": "SpaceX Aktie: Genehmigung für Millionen-Konstellation",
+   "url": "https://www.finanztrends.de/news/spacex-aktie-genehmigung-fuer-millionen-konstellation/",
+   "source": "Finanztrends",
+   "topic": "spacex",
+   "published": "2026-12-01T13:14:00Z",
+   "fetchedAt": "2026-12-01T22:05:12Z",
+   "summary": "Starlink erwirtschaftet operativen Gewinn, während hohe KI-Ausgaben und die Bewertung die Finanzperspektive prägen.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.XLamPqv54YLNTNRVtwMMWQ&pid=News"
+  },
+  {
    "id": "d0579e524ad3b084",
    "title": "Judge backs six-week deadline to return crypto from Binance hack",
    "url": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -589,6 +604,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/07252cd283f4/w3000h1687x0y156/202608/43601.0.2442859940/sollte-eigentlich-hoch-fliegen.webp"
+  },
+  {
+   "id": "f87c16e30fbab002",
+   "title": "Börse: Dax nimmt Fahrt auf, US-Techaktien legen zu, Siemens Energy gefragt",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/b%C3%B6rse-dax-nimmt-fahrt-auf-us-techaktien-legen-zu-siemens-energy-gefragt/ar-AA2iBk2Y",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-01T09:20:14Z",
+   "fetchedAt": "2026-12-01T22:05:12Z",
+   "summary": "Gestützt durch positive Konjunktur- und Inflationsdaten aus der Eurozone und erholte Techwerte in den USA legt der Dax einen guten Start in den Dezember hin. Gefragt sind Aktien von Siemens Energy, Ba ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.pdGLm4dluxknEbfT86ftow&pid=News"
   },
   {
    "id": "df183809c2fa0291",
@@ -11317,32 +11347,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/cff4cf020817889c01c829d5462b41e5c7576115-3998x2250.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "0d474e4564a27075",
-   "title": "Huang wieder Nvidia-CEO: Jedem Ende folgt ein Neubeginn",
-   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/ki-boom-an-der-boerse-ist-nach-dem-crash-ein-comeback-moeglich-201709768.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-23T15:01:15Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Der KI-Boom an den Börsen hat voraussichtlich ein Ende gefunden – Nvidia sei Dank. Aber ein Comeback ist nicht ausgeschlossen – auch wegen Jensen Huang.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/25ad749b901d/w4000h2250x0y330/202611/77245656-c600-4ea1-911f-5762ed5b67d6/nvidia-hat-den-ki-boom-an-den.webp"
-  },
-  {
-   "id": "1331f5e0fa6f3bcc",
-   "title": "Nvidia reinstates Jensen Huang as CEO amid ongoing intelligence probe",
-   "url": "https://cointelegraph.com/news/nvidia-reinstates-jensen-huang-ceo-intelligence-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-23T14:47:00Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Nvidia shares surged nearly 29% after the company’s board reinstated Jensen Huang as CEO following consultations with the US government.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M84EH3YK0JXNPTCK9M1RS4SD/analys-analytics-bisiness-man-woman-down-city-crash-nvidia-2.png"
   }
  ]
 }
