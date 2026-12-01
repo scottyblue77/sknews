@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-01T08:05:11Z",
+ "generatedAt": "2026-12-01T09:05:10Z",
  "articles": [
+  {
+   "id": "df183809c2fa0291",
+   "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+   "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-01T08:49:40Z",
+   "fetchedAt": "2026-12-01T09:05:10Z",
+   "summary": "Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8R7Y5ZD9RP8333SM9FACCPR/11111111-1.png"
+  },
+  {
+   "id": "78306571f57d89b1",
+   "title": "Steigende Gesamtverzinsung: Mehr als vier Prozent Zinsen für die Lebensversicherung",
+   "url": "https://www.faz.net/aktuell/finanzen/allianz-lebensversicherung-hebt-gesamtverzinsung-auf-4-1-prozent-an-accg-201729742.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-01T08:26:10Z",
+   "fetchedAt": "2026-12-01T09:05:10Z",
+   "summary": "Mit der staatlich geförderten privaten Altersvorsorge treten Neo-Broker und klassische Lebensversicherer in einen harten Wettbewerb. Marktführer Allianz prescht nun vor – wie reagiert die Konkurrenz?",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/d78fd5e28c65/w5046h2838x0y263/202604/43601.0.1973226279/entspannt-das-alter-geniessen.webp"
+  },
+  {
+   "id": "5b553ed9316e36d6",
+   "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+   "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-01T08:25:07Z",
+   "fetchedAt": "2026-12-01T09:05:10Z",
+   "summary": "Trump Media repurchased $883.5 million in convertible notes and signaled more potential Bitcoin sales to fund operations.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8R8K4XP1F4FFW955Z91MH4F/trump-in-washington.jpg"
+  },
   {
    "id": "f42c4543ca030448",
    "title": "Börse: Dax folgt Tech-Erholungsrallye in den USA, Gerresheimer, Nvidia und Anthropic im Fokus",
@@ -11,7 +50,9 @@
    "fetchedAt": "2026-12-01T08:05:11Z",
    "summary": "In den USA haben Techwerte ihre Erholungsrallye fortgesetzt. Das sorgt auch hierzulande für gute Laune bei den Anlegern. Im Fokus stehen die Aktien von Gerresheimer, Nvidia und Anthropic. Die Ölpreise steigen wieder.",
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
+   "matched": [
+    "DAX"
+   ],
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   },
   {
@@ -853,6 +894,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg"
+  },
+  {
+   "id": "e233eca249c0222e",
+   "title": "News - World of WarCraft: Midnight: Roguelike-Modus Taleboung startet heute",
+   "url": "https://www.gameswelt.de/world-of-warcraft/news/roguelike-modus-taleboung-startet-heute-335627",
+   "source": "Gameswelt",
+   "topic": "wow",
+   "published": "2026-11-30T11:38:00Z",
+   "fetchedAt": "2026-12-01T09:05:10Z",
+   "summary": "Blizzard ergänzt World of Warcraft um den eigenständigen Roguelike-Action-RPG-Modus Talebound mit düsterem Themenfokus, eigenen Klassen und wiederholbaren Durchläufen.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://img.gameswelt.de/public/images/202612/fbb868980e3e8460bbf65ed7828d504d.jpg",
+   "imgTried": true
   },
   {
    "id": "d398a98d64caf759",
@@ -11305,61 +11362,6 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.q-RgEImfnNe-zIRXYIgQDg&pid=News"
-  },
-  {
-   "id": "e617de6ab3272644",
-   "title": "The future of onchain FX could start with users, not institutional liquidity",
-   "url": "https://cointelegraph.com/opinion/future-onchain-fx-could-start-with-users-not-institutional-liquidity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-22T14:30:00Z",
-   "fetchedAt": "2026-11-22T19:40:14Z",
-   "summary": "Onchain FX does not need to recreate the trillion-dollar institutional market to become useful. Real demand can make smaller markets work first.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7HXR8PX0V9ND83QRBCRCYJB/hi-international-association-of-trusted-blockchain-applications-dollar.jpg"
-  },
-  {
-   "id": "c5f0b9026aae347d",
-   "title": "Bitcoin's quantum security challenge extends to bridges, custodians and millions of coins",
-   "url": "https://www.coindesk.com/tech/2026/11/22/bitcoin-s-quantum-security-challenge-extends-to-bridges-custodians-and-millions-of-coins",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-22T14:00:00Z",
-   "fetchedAt": "2026-11-22T19:40:14Z",
-   "summary": "Quantum computers can’t break Bitcoin network’s security yet, but Leo Fan warns that upgrading it and moving funds could take longer than expected.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/aeeabe28669425a95b4918b55a4680c3e968c1c7-6002x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "2903a6f4d8dfb4cf",
-   "title": "Bitcoin zurück an 60.000-US-Dollar-Marke: Kann der Rebound KI-Aktien und Co. stabilisieren?",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/bitcoin-zur%C3%BCck-an-60-000-us-dollar-marke-kann-der-rebound-ki-aktien-und-co-stabilisieren/ar-AA2hXY16",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-11-22T13:16:00Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "Am Wochenende handelt nur ein großer Markt, und der sendet nach dem Freitagsbeben an der Wall Street ein auffälliges Signal.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "6178ed8873d5a6e3",
-   "title": "Black Friday: Lasst sie doch kaufen!",
-   "url": "https://www.faz.net/aktuell/finanzen/black-friday-warum-konsumkritik-oft-ein-luxusproblem-ist-accg-201699559.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-22T12:46:58Z",
-   "fetchedAt": "2026-11-22T19:40:14Z",
-   "summary": "Konsumkritik ist leicht, wenn man sich Verzicht leisten kann. Die finanzielle Lage vieler Deutscher hat sich zuletzt verschlechtert.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/9bfcadf6ffc2/w4505h2534x0y0/399f93c4-9b5a-4a24-90e2-806f464107fd-03_20261109_600.0.572484419_BlackFriday_LUBA.jpg/an-einem-schmuckgeschaeft-in.webp"
   }
  ]
 }
