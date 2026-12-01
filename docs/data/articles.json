@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-01T14:05:12Z",
+ "generatedAt": "2026-12-01T15:05:21Z",
  "articles": [
+  {
+   "id": "b19c916a112add8a",
+   "title": "Vor dem Aktionärstreffen: So könnte die UniCredit den Commerzbank-Vorstand ablösen",
+   "url": "https://www.faz.net/aktuell/finanzen/unicredit-und-commerzbank-wie-der-vorstand-abgeloest-werden-koennte-201733266.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-01T14:44:00Z",
+   "fetchedAt": "2026-12-01T15:05:21Z",
+   "summary": "Schon bald wird die UniCredit 49 Prozent an der Commerzbank halten und dann wohl auch direkten Einfluss auf das Management nehmen. Vorerst steht ein Alternativszenario im Raum.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/82d3f31f037c/w5900h3319x0y307/202501/43601.0.811285703/wichtiges-geschaeft-der.webp"
+  },
+  {
+   "id": "f8d3a6b8f3b57998",
+   "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+   "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-01T14:05:47Z",
+   "fetchedAt": "2026-12-01T15:05:21Z",
+   "summary": "Brent Kovar promised investors returns of up to 30% a year from a supposed AI-powered crypto mining business. More than 400 people lost money.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/140ea4eedef22aa3b252e5407e6a61d4334a9493-1030x579.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "251792d2f7d787a5",
    "title": "ECB digital euro initiative draws interest from 130 institutions",
@@ -383,6 +409,21 @@
    "imgTried": true
   },
   {
+   "id": "7f397944829ceda0",
+   "title": "Tesla und SpaceX vor der Mega-Fusion – was der Deal für Aktionäre bedeuten würde",
+   "url": "https://www.msn.com/de-de/nachrichten/other/tesla-und-spacex-vor-der-mega-fusion-was-der-deal-f%C3%BCr-aktion%C3%A4re-bedeuten-w%C3%BCrde/ar-AA2iCAra",
+   "source": "Business Insider Deutschland via MSN",
+   "topic": "aktien",
+   "published": "2026-12-01T05:59:00Z",
+   "fetchedAt": "2026-12-01T15:05:21Z",
+   "summary": "Als SpaceX Anfang des Jahres seinen Mega-Börsengang hinlegte, standen eingefleischte Musk-Fans vor einer schwierigen Entscheidung: Sollten sie beim etablierten Geschäft mit Elektroautos und Robotaxis ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Wn4dOWt8zM6Sj_L-hn9yJw&pid=News"
+  },
+  {
    "id": "b82e2bb0a3e914d4",
    "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
    "url": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
@@ -394,6 +435,22 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/6359a9ff83ee7ba7465c0ff2289cb8ae23e7ac43-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "9181e6f4b210a853",
+   "title": "Opening Bell: Nasdaq 100, Bitcoin, Robinhood, Nvidia, Marvell, Bloom Energy, Tesla, Disney",
+   "url": "https://www.deraktionaer.de/videos/boersen-maerkte/opening-bell-nasdaq-100-bitcoin-robinhood-nvidia-marvell-bloom-energy-tesla-disney-20457446.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-01T05:39:00Z",
+   "fetchedAt": "2026-12-01T15:05:21Z",
+   "summary": "DAX startet mit 0,5 % Plus, während Windkraftwerte steigen. Bayer profitiert von Analystenkommentar, Zalando verzeichnet Gewinnmitnahmen. Bitcoin stabilisiert sich.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Bitcoin",
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.MHOtwgqbVNQUJHJyK2etDw&pid=News"
   },
   {
    "id": "a66acc93c425a9bb",
@@ -409,6 +466,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.rx7osRnoOM0Nliws6RA9Ig&pid=News"
+  },
+  {
+   "id": "ef6d17d8143f83c3",
+   "title": "Bitcoin beendet schwächsten Monat seit 2022: ETF-Rekordabflüsse belasten weiter",
+   "url": "https://www.msn.com/de-de/finanzen/allgemein/bitcoin-beendet-schw%C3%A4chsten-monat-seit-2022-etf-rekordabfl%C3%BCsse-belasten-weiter/ar-AA2iCI0Y",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-01T05:00:00Z",
+   "fetchedAt": "2026-12-01T15:05:21Z",
+   "summary": "Während die Wall Street ihre beste Thanksgiving-Woche seit 2008 feierte, beendete Bitcoin den November mit einem Minus von rund 23 Prozent. Die US-Spot-Bitcoin-ETFs verzeichneten mit Nettoabflüssen vo ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.GMXScCVr7Hg8Nt4k_Tswdw&pid=News"
   },
   {
    "id": "0fdf8bdbb042a3a8",
@@ -1626,6 +1698,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News"
+  },
+  {
+   "id": "cd5111191dc89d1e",
+   "title": "Tesla und SpaceX: Kommt jetzt die größte Fusion aller Zeiten?",
+   "url": "https://www.merkur.de/wirtschaft/tesla-und-spacex-kommt-jetzt-die-groesste-fusion-aller-zeiten-zr-94615546.html",
+   "source": "Merkur.de",
+   "topic": "aktien",
+   "published": "2026-11-30T08:11:00Z",
+   "fetchedAt": "2026-12-01T15:05:21Z",
+   "summary": "Laut Wall Street Journal kommen die Fusionsgespräche zwischen Tesla und SpaceX voran. Was die Hochzeit im Musk-Imperium für Stimmrechte, Synergien und die Tesla-Aktionäre bedeuten würde.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.oaeCcglTNRQ-85Ff7wRfCg&pid=News"
   },
   {
    "id": "3fb869865d8b4d27",
@@ -11263,92 +11350,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "c4f15e2718e471ee",
-   "title": "Tesla Robotaxi: Elon Musk kündigt Model Y ohne Lenkrad an",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU5MVTdIU3lxTHpTUGpDT1psMGMxUC05RTBYMDV4ZWd0UmstNXAxd2l0Ml9kc1lFVlJTaGtzSURpcTdSNTdleU10ZnBFcVpHMW1yS3dSc0tQckhSeTJ5Zlg4NEE1U2JTcjRaRExUVmFvM0xEaFdzRjBUcU9pVU5xUDRPMHpaS01HR09ZZjR5WnBPRFFCTGxVOXBkUktJSVRZVVlPS0tPYjk5YXBoZm8yOUpMSTRnVTNj?oc=5",
-   "source": "Business Insider Deutschland",
-   "topic": "tesla",
-   "published": "2026-11-23T09:11:00Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "772e8ef098cb13d3",
-   "title": "‘MoldyRoost’ ads can steal crypto wallet recovery phrases from iPhones",
-   "url": "https://cointelegraph.com/news/moldyroost-malware-drain-iphone-wallets-one-tap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-23T09:05:44Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "The campaign used at least 480 ad domains to target users in more than 47 countries and could infect a vulnerable iPhone with a single tap.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M83RJPB5W0JGE4R8CY2NR656/hi-how-to-identify-crypto-scams-ads-on-social-media.jpg"
-  },
-  {
-   "id": "7e7659e8cf1fecc9",
-   "title": "Tesla: Drei Herausforderungen, die Anleger jetzt im Blick behalten sollten",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVEpfbUwzM1BObU14MXRQWGN4UjZISDlNekdpYWFDUmZyZEhlU1h5UGZVVkJQaGdZUGtzVjdPUFhaUWJUeHdiOGVfb3ktZVQzSVQySnJuS05COG9LbUh2S09mcGV5UnJWM3pZeDBsMXZUM01QQXc2Tm5vMlo3cXgybUx3UElvMUhBSlpHMC16bEljaHVlNnFiRUtUMnE?oc=5",
-   "source": "aktien.news",
-   "topic": "tesla",
-   "published": "2026-11-23T08:50:12Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "abb5957252d70581",
-   "title": "Bitcoin ETFs shed $1.8B in third-largest weekly outflow",
-   "url": "https://cointelegraph.com/markets/bitcoin-etfs-third-largest-weekly-outflows-1-8-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-23T08:08:52Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "Bitcoin ETF outflows reached $4.14 billion in November through Friday, nearing June’s $4.51 billion total.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M83K98XBWCQA16XQH3TE1CEA/hi-bitcoin-arbitrage-in-2020-can-still-be-profitable1.jpg"
-  },
-  {
-   "id": "df2255f370b1f22d",
-   "title": "Tesla Aktie: Erholung und Autonomie-Euphorie treiben Kurs",
-   "url": "https://trading-treff.de/trading/tesla-aktie-erholung-und-autonomie-euphorie-treiben-kurs",
-   "source": "trading-treff",
-   "topic": "aktien",
-   "published": "2026-11-23T08:05:00Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Technologiewerte erholen sich, während Tesla drei Milliarden Euro für Grünheide ankündigt und Robotaxis ab 2029 plant.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.jZQkInAhhIcUbWSLajlICQ&pid=News"
-  },
-  {
-   "id": "29040b27bb9d6efc",
-   "title": "Für steigende Kurse braucht es eine weitere Auslese",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/f%C3%BCr-steigende-kurse-braucht-es-eine-weitere-auslese/ar-AA2i5RN6",
-   "source": "Handelsblatt via MSN",
-   "topic": "aktien",
-   "published": "2026-11-23T08:03:00Z",
-   "fetchedAt": "2026-11-25T19:05:15Z",
-   "summary": "Panik als Kaufchance? Für steigende Kurse braucht es eine weitere Auslese im Dax ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Gj--cliZ3_4lPR11MsDCjg&pid=News"
   }
  ]
 }
