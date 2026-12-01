@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-01T10:05:12Z",
+ "generatedAt": "2026-12-01T11:05:11Z",
  "articles": [
+  {
+   "id": "25799b2b4ab924cd",
+   "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+   "url": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-01T10:46:47Z",
+   "fetchedAt": "2026-12-01T11:05:11Z",
+   "summary": "The restrictions take effect Dec. 1, just as Moscow allows regulated cryptocurrency trading, with exceptions for foreigners working in Russia.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/e2072f833c91293db125983d0d9c16c4abd4ad20-1458x820.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "d9c7d7579e31ae1f",
+   "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+   "url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-01T10:40:06Z",
+   "fetchedAt": "2026-12-01T11:05:11Z",
+   "summary": "Bitcoin price rose 2.5% on Tuesday as traders awaited Nvidia CEO Jensen Huang’s congressional testimony following a rebound in tech stocks.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RGH00KX7X9BMZ6WNKKP3QQ/article-covers-152014-bitcoin-price-2-month-highs-soft-landing-precede-sub-60k-dip-960x640.webp"
+  },
+  {
+   "id": "5917dfa7f6a59652",
+   "title": "Niedrigerer Ölpreis: Inflation im Euroraum sinkt auf 3,7 Prozent",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/inflation-im-euroraum-sinkt-auf-3-7-prozent-schaltet-die-ezb-jetzt-zurueck-accg-201732940.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-01T10:01:45Z",
+   "fetchedAt": "2026-12-01T11:05:11Z",
+   "summary": "Der schwächere Ölpreis bremst die Inflation im Euroraum. Es gibt aber manche Preise, die einem trotzdem Sorgen machen können. Schaltet die EZB schon einen Gang zurück?",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/6e54af262a7e/w3464h1948x0y126/bd319231-e2a3-41d6-8f45-5cef87810808-denislabrude-1710178.jpg/zentrale-in-frankfurt-die-ezb.webp"
+  },
   {
    "id": "0d42f3267422f83d",
    "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
@@ -573,6 +612,21 @@
    "imgTried": true
   },
   {
+   "id": "6726b8c7f762bf2b",
+   "title": "DAX-Prognose: 25.800 Punkte als Schlüssel zur Jahresendrally",
+   "url": "https://www.ig.com/ch/nachrichten-und-trading-ideen/dax-prognose-dezember-2026-jahresendrally-261201",
+   "source": "IG",
+   "topic": "aktien",
+   "published": "2026-11-30T18:22:00Z",
+   "fetchedAt": "2026-12-01T11:05:11Z",
+   "summary": "DAX-Prognose für Dezember: Die Unterstützung hält. Über 25.800 Punkten rückt das Jahreshoch bei 27.000 ins Visier. Unter 24.500 droht Verkaufsdruck.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.o0nXKALKCR1pxvEKV9qx_w&pid=News"
+  },
+  {
    "id": "91a1df985f1edea3",
    "title": "Chinas JD.com nimmt Ceconomy von der Börse",
    "url": "https://www.manager-magazin.de/finanzen/boerse/chinas-jd-com-nimmt-ceconomy-von-der-boerse-a-fdb83785-d8e9-4356-ab91-a82ccf9a01e0#ref=rss",
@@ -763,6 +817,22 @@
    "image": ""
   },
   {
+   "id": "4935482e0b3d50db",
+   "title": "Starlink im Iran-Krieg: Washington Post reagiert auf Falschbericht-Vorwürfe",
+   "url": "https://www.msn.com/de-de/nachrichten/other/starlink-im-iran-krieg-washington-post-reagiert-auf-falschbericht-vorw%C3%BCrfe/ar-AA2izXO9?ocid=BingNewsVerp",
+   "source": "Frankfurter Rundschau via MSN",
+   "topic": "spacex",
+   "published": "2026-11-30T14:31:46Z",
+   "fetchedAt": "2026-12-01T11:05:11Z",
+   "summary": "Der Iran soll Starlink bei Angriffen auf US-Truppen genutzt haben. Während SpaceX das abstreitet, hält sich US-Präsident Donald Trump vage.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
    "id": "7881bd903e03f042",
    "title": "Tesla-Aktie: Lohnt sich der Einstieg jetzt?",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX0FEYUJRUGJ3MWZhQlAxTkFCR0VSTGc4THRyZmZXV2hkanVJbkNXM2ZjaEhfMU41QXltemlZaDNvdENyNXU1VzlsTGdfVUhWTkViSzd5TW9FenMwakU4TFRab2ZKZ0dMN21fRTdZZWMxQjJoU0xNWHpjSVN4aTNnZF9hZDktSDNkdzhxWtIBkgFBVV95cUxPVE5qZzVHbkw4Q1MxMGhVZkIyYXQzbjJ3Q1NKUzh3NVk0YmN4Z1UxUXo1VS1RdTl5MTQ4bDlLd1ZNUFU5WW1ya2dlZjVicFpuZkZBT0VfOUZNUGZ3WWRydmJJNTdhM05TWUNUeEIzYkRBWHBOZWlWYlk5TUplWTAwdGNVaFA3SW42ZWlPQW5GSDZsUQ?oc=5",
@@ -817,6 +887,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PA13K80D33H5HK6YVS85ZC/hi-what-nyse-exploring-on-chain-systems-means-for-financial-markets.jpg"
+  },
+  {
+   "id": "4f0ae956b39e5b76",
+   "title": "350 Milliarden Dollar vernichtet: Bitcoin verzeichnet stärksten Monatsverlust seit vier Jahren",
+   "url": "https://www.cash.ch/news/top-news/350-milliarden-dollar-vernichtet-bitcoin-verzeichnet-starksten-monatsverlust-seit-vier-jahren-989456",
+   "source": "cash",
+   "topic": "crypto",
+   "published": "2026-11-30T13:51:00Z",
+   "fetchedAt": "2026-12-01T11:05:11Z",
+   "summary": "Bitcoin hat im November den stärksten Monatsverlust seit dem Krypto-Crash vor vier Jahren verzeichnet.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.vbMFvc2IR-5fAABnIvMgSw&pid=News"
   },
   {
    "id": "a2beceedcc1b1e47",
@@ -2300,6 +2385,22 @@
    "image": "https://www.bing.com/th?id=ONUT.VzBFoG5WuF8RxHWhiS4YoA&pid=News"
   },
   {
+   "id": "a8f268085d8a7ea5",
+   "title": "Märkte am Morgen: Nvidia, Anthropic, Tesla, SpaceX, Infineon, Hochtief, MTU",
+   "url": "https://www.deraktionaer.de/videos/aktien/maerkte-am-morgen-nvidia-anthropic-tesla-spacex-infineon-hochtief-mtu-20456830.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-11-29T16:00:00Z",
+   "fetchedAt": "2026-12-01T11:05:11Z",
+   "summary": "Bei den Einzelwerten geht es heute um Nvidia, Anthropic, Tesla, SpaceX, Infineon, Hochtief und MTU. Martin Weiß, stellvertretender Chefredakteur vom Anlegermagazin DER AKTIONÄR, informiert über die Lage an den Märkten.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://images.boersenmedien.com/images/e1a72192-ef43-46cb-b8b2-b433d98825e3.jpg?w=1280",
+   "imgTried": true
+  },
+  {
    "id": "469554ac2d35aa01",
    "title": "Tesla Inc – Kurssprung über den GD200",
    "url": "https://www.finanzen.net/nachricht/zertifikate/tesla-inc-kurssprung-ueber-den-gd200-16093132",
@@ -3243,6 +3344,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.A3to0lqZdl3iWNelomns-Q&pid=News"
+  },
+  {
+   "id": "752b0d185cb68012",
+   "title": "Aktuell: Tesla schickt Kunden Robotaxi-Version von FSD – kein Wort über autonomes Fahren",
+   "url": "https://teslamag.de/category/news",
+   "source": "Teslamag.de",
+   "topic": "tesla",
+   "published": "2026-11-28T16:00:00Z",
+   "fetchedAt": "2026-12-01T11:05:11Z",
+   "summary": "Bei der Hardware liegt Tesla im Plan: Vor 2027 sollte das Cybercab in Produktion gehen, kündigte CEO Elon Musk bei der Vorstellung des zweisitzigen Elektroautos im Oktober 2024 an, und in diesem April ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.TbgQ9O6vhYWU8Kp393zNjA&pid=News"
   },
   {
    "id": "7286efe47718cad1",
@@ -11241,120 +11357,6 @@
     "Ethereum"
    ],
    "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "b0bf6395d760a41f",
-   "title": "Half of wallets on Trump’s dinner list got tokens from non-US exchanges",
-   "url": "https://cointelegraph.com/news/half-wallets-trumps-dinner-list-got-tokens-from-non-us-exchanges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-23T00:53:49Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "Public Citizen traced 66 of 130 qualifying wallets to exchanges that restrict US users, raising questions over who is attending Trump’s memecoin dinner on Sunday.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M82Y4PMA2YN6DTA00JY4GVH4/hi-crypto-charts-101-how-to-read-cryptocurrency-charts-trump.jpg"
-  },
-  {
-   "id": "22ddc3be074136cd",
-   "title": "DAX entzieht sich Tech-Ausverkauf - Bayer, Infineon, Rheinmetall, Siemens Energy im Fokus",
-   "url": "https://www.boerse-online.de/nachrichten/aktien/dax-entzieht-sich-tech-ausverkauf-bayer-infineon-rheinmetall-siemens-energy-im-fokus-20448470.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "aktien",
-   "published": "2026-11-23T00:17:00Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "Am Montag scheint sich der DAX auf dem tiefsten Niveau seit Anfang Oktober zu stabilisieren. Nach dem Nasdaq-Tauchgang sind Tech-Werte im Fokus.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.b-vsVSPr5IxdeYrda1LUYw&pid=News"
-  },
-  {
-   "id": "20e9f43693e20bbd",
-   "title": "DAX-Prognose: Höher, Gold fest – Nvidia, Bayer, BASF, Siemens Energy, Infineon, Rheinmetall im Fokus",
-   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-hoeher-gold-fest-nvidia-bayer-basf-siemens-energy-infineon-rheinmetall-im-fokus-20448370.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-11-22T23:01:00Z",
-   "fetchedAt": "2026-11-24T22:32:34Z",
-   "summary": "Der DAX startet nach starken Vorwochenverlusten höher in die neue Woche, während Anleger auf Einkaufsmanagerindizes und Unternehmenstermine warten. Ölpreise bleiben stabil, Gold notiert höher.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.VzBFoG5WuF8RxHWhiS4YoA&pid=News"
-  },
-  {
-   "id": "a4537224b7d249e2",
-   "title": "Will Bitcoin’s big rebound hold? More tampered Ledgers found: Hodler’s Digest",
-   "url": "https://cointelegraph.com/magazine/will-bitcoins-big-rebound-hold-more-tampered-ledgers-found-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-22T22:47:09Z",
-   "fetchedAt": "2026-11-23T00:53:25Z",
-   "summary": "Bitcoin rebounds sharply from its new cycle low, but is $55,111 really the bottom? Ledger investigates new reports of tampered devices in Berlin and the UAE.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M82HY5BRFTHNBV47HXBFNCPV/nov-23.jpg"
-  },
-  {
-   "id": "09bec048d3d90efa",
-   "title": "Bitcoin auf neuem Tief: Drohen jetzt 50.000 Dollar?",
-   "url": "https://www.onvista.de/news/2026/11-23-bitcoin-auf-neuem-tief-drohen-jetzt-50-000-dollar-124-19-26579434",
-   "source": "onvista",
-   "topic": "crypto",
-   "published": "2026-11-22T21:00:00Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Bitcoin fällt auf ein neues Zyklus-Tief von 55.100 Dollar. Anhaltende ETF-Abflüsse und Zinsängste belasten den Kurs – Ohne echte Nachfrage drohen 50.000 Dollar.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.sDSKbSG9NoGOV9YKzpdcUQ&pid=News"
-  },
-  {
-   "id": "d720d648686abb6e",
-   "title": "Tesla Full Self-Driving v15: Reality View review, new features explained",
-   "url": "https://www.teslarati.com/tesla-full-self-driving-v15-first-hand-look-at-reality-view-new-features/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-11-22T19:43:58Z",
-   "fetchedAt": "2026-11-23T00:53:25Z",
-   "summary": "Tesla has officially started rolling out the Full Self-Driving version 15 update, and we were lucky enough to get it in the first wave on Saturday night. It comes with a lot of new features, but the biggest is Tesla Reality View, a real-time AI video generation of the outside wor",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/11/v15_thumbnail-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "65638ece1cab299b",
-   "title": "More on the pending oversight hearings: State of Crypto",
-   "url": "https://www.coindesk.com/",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-22T19:30:00Z",
-   "fetchedAt": "2026-11-22T19:40:14Z",
-   "summary": "New letters show the widening range of Congressional committees that will be probing the presidential administration — and the crypto collateral that may be swept up.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/39aef47b93f60ebf7e668e371d51320693bb79e3-3364x1894.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "3a2e6748b7459d12",
-   "title": "Tesla Aktie: HSBC hebt Kursziel wegen möglicher SpaceX-Fusion auf 359 Dollar",
-   "url": "https://goldesel.de/aktien/news/tesla-aktie-hsbc-hebt-kursziel-wegen-moglicher-spacex-fusion-auf-359-dollar",
-   "source": "goldesel",
-   "topic": "aktien",
-   "published": "2026-11-22T19:08:00Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "KurzüberblickHSBC stuft Tesla von „Reduce“ auf „Hold“ hoch und erhöht das Kursziel von 157 auf 359 US-Dollar.Die Neubewertung berücksichtigt laut ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://goldesel.azureedge.net/stock-imgs/schimmerndes-tesla-emblem-auf-weiem-lack-aktie.png",
    "imgTried": true
   }
  ]
