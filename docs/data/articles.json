@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-01T22:05:12Z",
+ "generatedAt": "2026-12-01T23:05:26Z",
  "articles": [
+  {
+   "id": "eca0f22d79ebc4b0",
+   "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+   "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-01T22:25:41Z",
+   "fetchedAt": "2026-12-01T23:05:26Z",
+   "summary": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SSJN3M09RG3S8SJ9YWDDNX/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-1.jpg"
+  },
+  {
+   "id": "60e30c92c4a6caf0",
+   "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+   "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-01T22:21:42Z",
+   "fetchedAt": "2026-12-01T23:05:26Z",
+   "summary": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/e6a479e8a6bf55e1ed95d1bcac3dfdd338fcd666-1159x805.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "a0756dbd06b2c304",
+   "title": "Binance admits delay in firing executive over suspicious transfers",
+   "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-01T22:13:01Z",
+   "fetchedAt": "2026-12-01T23:05:26Z",
+   "summary": "The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SQNJ93B8JX1N1EKHDJHYD2/hi-how-binance-plans-to-bring-tokenized-us-stocks-1.jpg"
+  },
   {
    "id": "bd312cec1c97acf7",
    "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
@@ -539,6 +578,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/e2072f833c91293db125983d0d9c16c4abd4ad20-1458x820.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "948a96185abdb49b",
+   "title": "DAX klar im Plus: Siemens Energy und Bayer ziehen an, PNE und Gerresheimer legen zweistellig zu",
+   "url": "https://www.deraktionaer.de/artikel/aktien/dax-klar-im-plus-siemens-energy-und-bayer-ziehen-an-pne-und-gerresheimer-legen-zweistellig-zu-20457751.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-01T10:44:00Z",
+   "fetchedAt": "2026-12-01T23:05:26Z",
+   "summary": "Der DAX legte am 1. Dezember 2026 um 0,73 % zu. Siemens Energy und Bayer profitierten von positiven Analystenmeinungen, während Lufthansa fiel.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.c-e0NLYDn_rHOjGgzyvOPQ&pid=News"
   },
   {
    "id": "d9c7d7579e31ae1f",
@@ -11289,64 +11343,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/4cd3194c7f0e/w5472h3078x0y331/202611/e321096d-c361-469c-8525-e8c85c502ec1/jensen-huang-steht-wieder-an.webp"
-  },
-  {
-   "id": "e0dade0ace443f75",
-   "title": "Binance hackers push $247 million through transactions designed to cloud the source",
-   "url": "https://www.coindesk.com/business/2026/11/23/binance-hackers-push-usd247-million-through-transactions-designed-to-cloud-the-source",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-23T15:29:01Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Elliptic found that nearly all the mixing transactions, known as coinjoins, were coordinated by an entity called Kruw during fixed daily hours, suggesting potential handoffs to China-based money launderers.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/03e2d9be0c65442154bdff629a58c6496d145707-1280x717.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "83ac8243d08052a5",
-   "title": "Tesla Aktie News: Tesla am Abend mit Kursfeuerwerk",
-   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-02-10-2026-14752043",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-11-23T15:11:00Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "Zu den Hoffnungsträgern des Tages zählt am Freitagabend die Aktie von Tesla. Zuletzt sprang die Tesla-Aktie im NASDAQ-Handel an ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "754a6a1dab584685",
-   "title": "Xtrackers S&P 500 2x Leveraged Daily Swap ETF 1C",
-   "url": "https://www.finanzen.net/etf/xtrackers-sp-500-2x-leveraged-daily-swap-etf-1c-lu0411078552",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-11-23T15:11:00Z",
-   "fetchedAt": "2026-11-26T00:05:14Z",
-   "summary": "So investiert der Xtrackers S&P 500 2x Leveraged Daily Swap UCITS ETF 1C: Das Anlageziel besteht darin, die Wertentwicklung des ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "3d579ab7d1666847",
-   "title": "Eric Trump-backed American Bitcoin secures $150 million loan against its bitcoin",
-   "url": "https://www.coindesk.com/business/2026/11/23/eric-trump-backed-american-bitcoin-secures-usd150-million-loan-against-its-bitcoin",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-23T15:02:32Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "The Nasdaq-listed crypto miner can borrow without selling its reserves or issuing new shares, but falling BTC prices could force it to pledge more collateral.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/cff4cf020817889c01c829d5462b41e5c7576115-3998x2250.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
