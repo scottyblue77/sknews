@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-01T13:05:18Z",
+ "generatedAt": "2026-12-01T14:05:12Z",
  "articles": [
+  {
+   "id": "251792d2f7d787a5",
+   "title": "ECB digital euro initiative draws interest from 130 institutions",
+   "url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-01T13:53:35Z",
+   "fetchedAt": "2026-12-01T14:05:12Z",
+   "summary": "ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RX59XNMEVDFTDNN86610AJ/regulations-eu-europe-stablecoin.jpg"
+  },
+  {
+   "id": "9dacb8f0e3124cfc",
+   "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
+   "url": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-01T13:30:00Z",
+   "fetchedAt": "2026-12-01T14:05:12Z",
+   "summary": "In 2010, Bitcoin’s creator outlined two ways to recover from a broken hash function. Are those plans realistic and practical today?",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6QG003R8ZCE5QP9PXM52EXH/cryptography.jpg"
+  },
+  {
+   "id": "d0579e524ad3b084",
+   "title": "Judge backs six-week deadline to return crypto from Binance hack",
+   "url": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-01T13:05:43Z",
+   "fetchedAt": "2026-12-01T14:05:12Z",
+   "summary": "Binance’s lawyers reported progress on asset-return agreements and said tens of thousands of wallet addresses have been served onchain.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RQZN0JFPSDZZKYSQQMDZ5Y/hi-what-is-a-binance-standard-an-overview-1.jpg"
+  },
   {
    "id": "3803f203db70cdfb",
    "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
@@ -357,6 +396,21 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/6359a9ff83ee7ba7465c0ff2289cb8ae23e7ac43-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "a66acc93c425a9bb",
+   "title": "„Auch CEOs von Dax‑Unternehmen“ – Chrupalla berichtet von diskreten AfD-Kontakten",
+   "url": "https://www.welt.de/politik/deutschland/article6b0bd2207df78695bac977ad/auch-ceos-von-daxunternehmen-chrupalla-berichtet-von-diskreten-afd-kontakten.html",
+   "source": "WELT",
+   "topic": "aktien",
+   "published": "2026-12-01T05:17:00Z",
+   "fetchedAt": "2026-12-01T14:05:12Z",
+   "summary": "Handwerker, Mittelstand, aber auch immer mehr große Unternehmen suchten zunehmend den Kontakt zur AfD, sagt Parteichef Tino Chrupalla. Allerdings müssten die Gespräche unter größter Diskretion erfolge ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.rx7osRnoOM0Nliws6RA9Ig&pid=News"
+  },
+  {
    "id": "0fdf8bdbb042a3a8",
    "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
    "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -473,6 +527,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pakXWi5ERqKUNxze3hb0yw&pid=News"
+  },
+  {
+   "id": "75f1fcf0bbf303f0",
+   "title": "BITCOIN und ALTCOINS: Was genau jetzt die Preise nach oben treiben wird",
+   "url": "https://www.deraktionaer.de/videos/krypto-talk/bitcoin-und-altcoins-was-genau-jetzt-die-preise-nach-oben-treiben-wird-20457008.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-01T00:49:00Z",
+   "fetchedAt": "2026-12-01T14:05:12Z",
+   "summary": "Bitcoin hält 55.000–60.000 Dollar: Was lösen Fed und US-Daten aus? Krypto-Experte Oliver Michel und Chefkorrespondentin Johanna Krämer ordnen ein.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.l4ynG-EZzAgRqOyvoU3wlg&pid=News"
   },
   {
    "id": "e37de063958006d6",
@@ -11280,75 +11349,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Gj--cliZ3_4lPR11MsDCjg&pid=News"
-  },
-  {
-   "id": "abd3c6b26587f92b",
-   "title": "Crypto thieves are using online ads to infect iPhones with a single tap, research finds",
-   "url": "https://www.coindesk.com/tech/2026/11/23/moldyroost-malvertizing-campaign-uses-one-tap-iphone-hacks-to-hunt-crypto-wallet-keys-research-shows",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-23T07:45:30Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "A malicious ad campaign known as MoldyRoost can compromise vulnerable iPhones with a single tap, putting cryptocurrency wallet seed phrases at risk, according to cybersecurity firm Confiant.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/47ccc66f5c6894c604f9dba63a76866c92f528a2-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "580ae5fd28254105",
-   "title": "Steiler Börsenrutsch: S&P 500 erholt sich in 91 Prozent der Fälle",
-   "url": "https://www.aktien.news/steiler-borsenrutsch-sp-500-erholt-sich-in-91-prozent-der-falle",
-   "source": "aktien.news",
-   "topic": "aktien",
-   "published": "2026-11-23T07:34:00Z",
-   "fetchedAt": "2026-11-24T06:03:24Z",
-   "summary": "Kursrückschläge von 10 Prozent in 50 Handelstagen mündeten seit 2015 in 91 Prozent der Fälle in positive Renditen des S&P 500.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.9rb_uW08WuR_ClehzcZ2IQ&pid=News"
-  },
-  {
-   "id": "947a4ac35baf80c6",
-   "title": "This Swedish bitcoin treasury firm lost 30 BTC trading part of its own stack",
-   "url": "https://www.coindesk.com/markets/2026/11/23/this-swedish-bitcoin-treasury-firm-lost-30-btc-trading-part-of-its-own-stack",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-23T07:18:45Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "Stockholm-listed H100 moved a slice of its bitcoin into a derivatives book after an August acquisition and has shed nearly $2 million worth of BTC by the end of September.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/4b16caa4ab1ebec0072b074bf7f21eb8d17a3b12-1300x968.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "f1b494363f74cba2",
-   "title": "Börse: Dax stabilisiert sich im globalen Tech-Ausverkauf, Bayer-Aktie mit Kurssprung",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-im-globalen-tech-ausverkauf-vor-robustem-start-a-252e5921-96a1-4ebb-9e00-c626ff21ec1a#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-23T06:59:00Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "Der Ausverkauf von Techaktien geht weiter. In Asien bricht der Kospi ein. Der Dax wird dennoch mit leichten Gewinnen erwartet. Der Goldpreis erholt sich und die Ölpreise fallen.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "a0e30a95286b16b3",
-   "title": "Marktbericht: DAX-Ausverkauf wohl gestoppt",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-172.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-11-23T06:36:17Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "Nach einer extrem schwachen Vorwoche dürfte der DAX heute einen Erholungskurs fahren. Die Fragen rund um das Thema KI sind zwar nicht gelöst, aber die niedrigeren Kurse locken Schnäppchenjäger in den Markt.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/372e5590-5cc9-45c9-bc73-827d84fc5669/AAABm5K-XzA/AAABnSSvrFg/16x9-big/boerse-474.jpg?width=1920"
   }
  ]
 }
