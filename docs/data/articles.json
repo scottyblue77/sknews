@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T11:51:06Z",
+ "generatedAt": "2026-12-01T12:05:10Z",
  "articles": [
   {
    "id": "57d4bd685192526f",
@@ -310,6 +310,21 @@
    "matched": [
     "Tesla Cybercab",
     "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.vfg4nlD119NDEdCqwj9Ing&pid=News"
+  },
+  {
+   "id": "c19032be989c6ee7",
+   "title": "Seite 2: Tesla v15: mehr als assistiert",
+   "url": "https://www.heise.de/hintergrund/Tesla-v15-und-Cybercab-Vorsprung-durch-Software-11543778.html?seite=2",
+   "source": "heise online",
+   "topic": "tesla",
+   "published": "2026-12-01T01:22:00Z",
+   "fetchedAt": "2026-12-01T12:05:10Z",
+   "summary": "Tesla v15 ist die neue Softwarearchitektur, die auf die bestehende Hardware aufgespielt wird. Das automatisierte Fahren kommt schnell näher.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.vfg4nlD119NDEdCqwj9Ing&pid=News"
   },
@@ -11343,21 +11358,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M837EB2PSB0DCZVVC436715D/trump-1.jpg"
-  },
-  {
-   "id": "91afbcde66886640",
-   "title": "Satelliten der Bundeswehr kosten bis zu 80-mal so viel wie Starlink",
-   "url": "https://www.forschung-und-wissen.de/nachrichten/oekonomie/satelliten-der-bundeswehr-kosten-bis-zu-80-mal-so-viel-wie-starlink-133716166",
-   "source": "Forschung und Wissen",
-   "topic": "spacex",
-   "published": "2026-11-23T03:20:00Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Die Satelliten der Bundeswehr könnten rechnerisch bis zu 80-mal teurer sein als Starlink; das Kiel Institut erklärt die doppelte Rechnung.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.E0kc-PbczDzBmSXknAEv9Q&pid=News"
   }
  ]
 }
