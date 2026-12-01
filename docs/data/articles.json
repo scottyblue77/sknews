@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-11-30T23:05:13Z",
+ "generatedAt": "2026-12-01T00:05:16Z",
  "articles": [
+  {
+   "id": "c207b5aa4bfe34fe",
+   "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+   "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-11-30T23:54:05Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "The precautionary halt comes less than three months after it suspended block production in response to a exploit on the Neutron blockchain.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8QDMYZ5JBJQ0XTDKV1VN0G6/stop-regulation-cryptocurrency-ban-stablecoin.jpg"
+  },
+  {
+   "id": "b6717f4b78f03bd2",
+   "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-11-30T23:29:27Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "The Claude maker says its discovery could have implications for future encryption, but the attack cannot practically break systems used today.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/401bfec40039dbd71d0f355d9682b235969fc70b-6808x4539.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "5fa49bd8d821c602",
+   "title": "U.S. Senate committee advances CFTC nominees to final vote",
+   "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-11-30T23:14:31Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "The Commodity Futures Trading Commission is closer to shedding the unusual status as a single-member commission, with a confirmation vote pending on two additions.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/9ed9d32e6d13c4d1774fc700a5049226f61c3eab-1927x1084.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "6c080e3f05cab17c",
    "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
@@ -55,6 +94,21 @@
    "imgTried": true
   },
   {
+   "id": "ba3361f706ec793f",
+   "title": "November 2026: Die Expertenmeinungen zur Tesla-Aktie",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORG9OdjhyLWVMTXZfVlpxVWI4NG1LWWJqYlA3MTZVcUd3NjQ4TEJoSWtFMGR3RzJMdU84RUJ2ZXZjUzJxOUhPMWtLS2xFTk1JaWkzN2dfeTlmV1VBOFBmRGpXWXhRZkcxVDJOal95VjJnSDBOR2FYaHpqeEZKU0VmR0tiSmRQR2Nqd0ttdTJqbEZnUlBwb1pPaFFxMEJGSXFQNG10Nw?oc=5",
+   "source": "Finanzen.net",
+   "topic": "aktien",
+   "published": "2026-11-30T21:30:38Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
+  },
+  {
    "id": "f6e77badec099c81",
    "title": "Ion Hazzikostas is Taking Over as Executive Producer of WoW",
    "url": "https://www.wowhead.com/news=384026/ion-hazzikostas-is-taking-over-as-executive-producer-of-wow",
@@ -92,6 +146,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/097600320ce0236bbc342c014527badc709c73cc-651x488.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "86d1d5108ce9430d",
+   "title": "Aktientausch statt Milliardenüberweisung an der NASDAQ: Musk stellt die Tesla-Aktie vor eine neue Situation",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQmtLSHdjU0I3THI4S00zQjBPSWNvVnd1QUhqaU03WVliNVMySTR4VkQ4YU56eVotWHNZWGJEMll1dEZObk9sTVprNmZhTzgyNF85S2JQT0VfeFdJQVJHQzdYS2Eya2dST0I2bF9YSGEtcW5yREVWZU1hakdqaTRUaWhfTEQ2bGJmWm9YRXlLMV9LSFMtenZxNHJnd1VPVndqcGhfY1BBTHU1b3VUcEZUNGViUTloNmx2X1RyTmZZTDlXUjRzQi1NM3h3N3pESFBwSW5ybThEUzQxNTdFVjdpelZWQUl2djg3bWZoVWF6TXJxQWlQa3pkSW16djduU1FtY3pIeG1aVlY?oc=5",
+   "source": "Finanzen.net",
+   "topic": "aktien",
+   "published": "2026-11-30T20:07:00Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
   },
   {
    "id": "eef1d7395e326069",
@@ -331,6 +400,36 @@
    "image": "https://wow.zamimg.com/uploads/blog/images/56256-black-friday-sale-goodies-review-of-gear-store-merch-for-the-holidays.jpg"
   },
   {
+   "id": "11f772e156cfb6db",
+   "title": "Tesla-Aktie an der NASDAQ im Plus: Milliardenprojekt in Grünheide soll Robotaxi-Produktion ermöglichen",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSVI3bXNTVGFEa09hWldRRDFBd0c0YVJra1BhM3V2YmRRb2pRUGxXYV93V0FUeDRla3dJOU1vazhXMG1pTnBURUo1bHpib3p2akZPQWRsTzdfakVheUpFOTNINnN0ZVpCYkZtMi05S2E3c1dGV0NXeXJhaDJxbnVVWG9MeUJzYTQzYS1TTm1mR2h6MElUZFZJYnppNFVTQlpSY2NaZUNBSTh2cFJEbEpUU0pwVzF3ekgyd3RQaGNYa1NDZXdwZDlaTDVYTmZqV2laVWxRbHBSN0RDLWpOaWotQXlQQjdhZ3M?oc=5",
+   "source": "Finanzen.net",
+   "topic": "aktien",
+   "published": "2026-11-30T14:33:00Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
+  },
+  {
+   "id": "7881bd903e03f042",
+   "title": "Tesla-Aktie: Lohnt sich der Einstieg jetzt?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX0FEYUJRUGJ3MWZhQlAxTkFCR0VSTGc4THRyZmZXV2hkanVJbkNXM2ZjaEhfMU41QXltemlZaDNvdENyNXU1VzlsTGdfVUhWTkViSzd5TW9FenMwakU4TFRab2ZKZ0dMN21fRTdZZWMxQjJoU0xNWHpjSVN4aTNnZF9hZDktSDNkdzhxWtIBkgFBVV95cUxPVE5qZzVHbkw4Q1MxMGhVZkIyYXQzbjJ3Q1NKUzh3NVk0YmN4Z1UxUXo1VS1RdTl5MTQ4bDlLd1ZNUFU5WW1ya2dlZjVicFpuZkZBT0VfOUZNUGZ3WWRydmJJNTdhM05TWUNUeEIzYkRBWHBOZWlWYlk5TUplWTAwdGNVaFA3SW42ZWlPQW5GSDZsUQ?oc=5",
+   "source": "boerse.de",
+   "topic": "aktien",
+   "published": "2026-11-30T14:16:00Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
+  },
+  {
    "id": "b431ea497743c593",
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -342,6 +441,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+  },
+  {
+   "id": "81c1c21f9f7381a1",
+   "title": "Tesla-Aktie profitiert von Fusionsfantasie: Was gegen den Einstieg spricht",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaUxkZURpdWVCamtJODgyNnNJdk9wSEFGeEVUYkZ0bGJXYnZSSHVVQUgwTU1BTnB2SF9NRUpsNXhEUVJLM1VPaGtldXJNbl9sMkpaR0RuZ1A4OGxZbWpJdnp0Q3k0OGhjTzVERnFGdmRkclctT0pQTEdvMTJWMUlHMW1YOHVHLVlKZDlUM0tWa09LeTQyNTAzQ3hGY0FyWFBqQ3VRMkhGcTYxY3NLU3RjbXkwNVduTzJHLWltbG5nZVJMaHRPNjFJ?oc=5",
+   "source": "Investing.com Deutsch",
+   "topic": "aktien",
+   "published": "2026-11-30T14:00:00Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
   },
   {
    "id": "c2da50dfa147a253",
@@ -555,6 +669,21 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/74a00efd-0001-0004-0000-000000349521_w520_r2.08_fpx55.84_fpy50.jpg"
+  },
+  {
+   "id": "d069d98ac7245299",
+   "title": "Tesla-Aktie: Spielen Roboter schon eine größere Rolle als Autos?",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMkNJcm05MDc1UnlZM3JyMEVzbmotUEJrSWhDakVMeXlWdEx0a1JlZnhJX2pKdzZJQ1hGVGpOTVUzQVpmYzNoeUpndzAxVlZleERnNFhJZ2RTNUp4eHRrR1pWWVBVSFNzOUNydDlzUWhUanl1ZXgtTnA1RkxaazVJVFZERlZYSG9GQ09NcHlQLXduOUFRQmc?oc=5",
+   "source": "sharedeals.de",
+   "topic": "aktien",
+   "published": "2026-11-30T11:07:07Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
   },
   {
    "id": "0222afb3ab4e11dc",
@@ -799,6 +928,21 @@
    "image": "https://media0.faz.net/image/d8b47b085dca/w5000h2813x0y426/202306/43600.0.1897899493/der-oekonom-und.webp"
   },
   {
+   "id": "b38ba4237d4f6f12",
+   "title": "Tesla Aktie: Kurssprung über den GD200 - UBS",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uOUhiaUJfbnlqWXJmSjJBUjFsanJpZUl4cWhWU2h6Ym5MNlN2ZzlBYS1teHNVRFl0bDJ4aTUxa2JBaUVrQzRGMGczWlZ2MUVQbXE4Ukk2aElWMmxtU000eDlWNUN5d1N4eWJWeEhGd1ZqU0FBUWU4R2hjYTY?oc=5",
+   "source": "4investors.de",
+   "topic": "aktien",
+   "published": "2026-11-30T07:23:47Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
+  },
+  {
    "id": "88a4b44b0f8c116e",
    "title": "Marktbericht: DAX dürfte Erholungskurs fortsetzen",
    "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
@@ -855,6 +999,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Q2Fjo7fs1Xs_OI8X8aQzkg&pid=News"
+  },
+  {
+   "id": "b366597a6e2c4220",
+   "title": "Tesla: Das wird jetzt spannend",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSU00eFJreEJwOFk3RmhqbjBCNUxjT3ByQ3BPZmd0ODMybTVfeG1MNUkyaWNEWjdOZ05HNE1OcFRkTm1yMGhJSU9JTHdzTVNrSXVmM1R1LVdsUFBrS3FnakpWMmhvTjV1YUU1SFdoeHpRTnBiTkVFeTFtV0VjTWxXUjVwUjZHQmx3WDFEOHRvRQ?oc=5",
+   "source": "Der Aktionär",
+   "topic": "aktien",
+   "published": "2026-11-30T06:10:44Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
   },
   {
    "id": "f61d80b8af78589d",
@@ -3008,6 +3167,21 @@
    "image": "https://www.bing.com/th?id=ONUT.jkP5ZfOY-xLVaOYnvsOGbw&pid=News"
   },
   {
+   "id": "222968196e64bcf5",
+   "title": "Tesla-Aktie: Fünf Jahre, gleicher Kurs – was passiert als Nächstes?",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcFJtOUtxei1fMl9DTWpjajdJbzBPQ1FwbEJReEE1QjNUbDRVVHlzUmVueXRwdDVjbWtoaDl1ekVKQkJiZ0s2YmFuSDIxcHNWUjh5QkFlWEo2MmFhN3Y2b2JWcm1sVE14OF9peFZ2MWV4bHRSX29vd3c3M2VCUC1odWZJVk5CS09OdHY1TGZBY1JCZkRQWlBJOG9lejhmMEl6QkNkX1c3bXJSY0RnV2F0VHFtckRqS0Q0clE5N0FyN0lxa3NJSm9FWVV6MVBNOXNUVk9MclRPeWZlRkxrci1BajJB?oc=5",
+   "source": "Finanzen.net",
+   "topic": "aktien",
+   "published": "2026-11-28T08:00:41Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
+  },
+  {
    "id": "8ba88ae059a8db20",
    "title": "Binance receives in-principle approval, plans Asia hub in Bhutan",
    "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3188,6 +3362,21 @@
    "image": "https://www.bing.com/th?id=ONUT.jamvBYe8f2KV7nthlu84xQ&pid=News"
   },
   {
+   "id": "3676328523c36f92",
+   "title": "TESLA AKTIE Chartsignale | Trading-Chancen | A1CX3T",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sYWdWU0dHME5fazJPY1JkTTRpQjZoa0NqWkpORUw0alN5TmxNNWZuamVGdmhleU93S1ZJeEdweEpjcEdxd3dvMVd1Vk1kOVRTSW5MT3lHT3VyVUFPd1ZleGxwaGM0RUN1VnhQMnNNQlM?oc=5",
+   "source": "Finanzen.net",
+   "topic": "aktien",
+   "published": "2026-11-27T21:51:13Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
+  },
+  {
    "id": "1e5683fe07925969",
    "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
    "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3251,6 +3440,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/d787ae4d44e4/w6033h3394x0y0/201910/43600.0.16475768/axel-weber-der-fruehere.webp"
+  },
+  {
+   "id": "b172abe7dc0f1fda",
+   "title": "Tesla-Aktie legt dank Käuferunterstützung und Aufwärtsdynamik zu",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSWVZT2JkLUtCY0J3RnQ3amJxdHU0ZmdJLTg1em44eFl3NFNqWXdfYWFaQUtFWGl3Q2R6ZGR3ZHNRaDR2cHRKR1lINVdwU0dac1d3Y1htOXhlN2x5RVE1QTZvMG4xR3o0T1k3aVZMX3BCNnVtZi1Vb0lhVzBVUWJHZ0RRMDBVLUs3RTZKRkIxeVFpQ3hi?oc=5",
+   "source": "Traders Union",
+   "topic": "aktien",
+   "published": "2026-11-27T17:37:40Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
   },
   {
    "id": "205cd0ac379a05a4",
@@ -3872,6 +4076,21 @@
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   },
   {
+   "id": "02a2ec009a1bbe80",
+   "title": "Tesla-Aktie über 50-Tage-Linie",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBteE9RX05kWWQxNmdNdlVBcVZPa1BRWnZhQ1FrSEpmTmtkaUYwYXFIeVhNaTdPcWpnNUJQQnphTjJrSzJCS216Q3ZoNGZkUWNSdFhtQ0kydUNMUjlOek5TQjN6bUdCT1o0QS1kdnAwSmRvYnNsR2Z2ekJFQURHNFE?oc=5",
+   "source": "boerse.de",
+   "topic": "aktien",
+   "published": "2026-11-27T07:45:00Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
+  },
+  {
    "id": "f289955e9b05211a",
    "title": "Monero suffers biggest single-day slide in over 5 months. Here’s why",
    "url": "https://www.coindesk.com/markets/2026/11/27/monero-suffers-biggest-single-day-slide-in-over-5-months-here-s-why",
@@ -4466,6 +4685,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CCD2RN9Y8M1ZHAA60WA1ZA/frozen-token-with-spanish-flag.png"
+  },
+  {
+   "id": "f79556d6a58f1b3a",
+   "title": "Tesla-Aktie: 220 Beschäftigte, ein Handelsregistereintrag in Salach – baut Tesla den Optimus-Zulieferer gleich selbst?",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS20telhWVjlMaWI4ZlJpd0lvd2VjdDhIeFV1ODBsVEdDeXBUTl9zZ2RLZllBMFo2UkEyOUVpU0theTQxbzZkT244dnphb1paOEF2Y1ZyODFGYkF0cS1raGhORmktYXJWLTRJRWZsRE5Vb1VrTkFJUWl2RDZXOFlTM1R2OThUSVpieWttWEZ6Q0RkcU9CMHpMcjlWX0FCeV9taEczc24zUllMNS1y?oc=5",
+   "source": "AktienCheck.de",
+   "topic": "aktien",
+   "published": "2026-11-26T18:18:25Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
   },
   {
    "id": "1f7fcc8ae9b8fd46",
@@ -5218,6 +5452,21 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/4194d43220448d79587beee0fb55642b52881a6b-2352x1200.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "2ffc23ba8c372958",
+   "title": "Tesla-Aktie unter 50-Tage-Linie",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5bFhvbGJFMmNNSkdMaS1xNG5Oci01RlJ6SmMyTTc2SFJMMFhoQjhMZENvNzI0RklTQkxjLUphLUliY3YtLVAtaEt1V2poXzVvSExuckZVUEQ0bUtIel9KLXhCeHZfZzlUS05IUmlsTVpscjV3VUEtTU53MWhWWms?oc=5",
+   "source": "boerse.de",
+   "topic": "aktien",
+   "published": "2026-11-26T07:06:00Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
+  },
+  {
    "id": "3cb7937457aa879c",
    "title": "Volkswagen: „Wenn ich nicht die Moral hätte, würde ich verkaufen“",
    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/vw-krise-ernst-piech-wuerde-anteile-verkaufen-haelt-aber-aus-moral-durch-accg-201716307.html",
@@ -5255,6 +5504,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/ff5cb9a14368e0ec679deae2d9127d7d94dd804e-5700x3800.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "4c53893e2ec01990",
+   "title": "Tesla Aktie: EU-Kommission lässt weiter warten",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYXRPQlhDVHp5RDRLQzQteWlhcFdzWlRoa25DSlZNbjdoNGcyVzV5S01aZDJDTUF0YXRoM1hmUGZrUXNkQjdtYWkzZm1ZNEw3QkpKcU5qa2loVHFBckM5a0FVQVdQb0ZDXzZqQ3QxcnUtUW1YajdnNVpraEhWUHlVME5tQkxaeEk?oc=5",
+   "source": "Finanztrends",
+   "topic": "aktien",
+   "published": "2026-11-26T06:18:28Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
   },
   {
    "id": "08c715c7f2433601",
@@ -6775,6 +7039,21 @@
    "imgTried": true
   },
   {
+   "id": "8135a9a988b1d1ce",
+   "title": "Tesla-Aktie unter 20-Tage-Linie",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGeU00eWNFbFNQZXdhdVg4WHdvU2NWVHA5QkZRSWxsZ3VCQk5XMWJwcTUwclVQZ3JlWWZ5WlI5WjlCXzYxS0U1SUY3cENBZmtHSDFEUmF4Y0hzaEJKc0VUWEtTSTV3TThFTkJWU2RMOThlc2NSYUZTS3dSRHBuVXc?oc=5",
+   "source": "boerse.de",
+   "topic": "aktien",
+   "published": "2026-11-25T07:48:00Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
+  },
+  {
    "id": "facb6a9aa79d29b9",
    "title": "New Housing Decor from Timewalking in Patch 12.1.7",
    "url": "https://www.mmo-champion.com/content/14719-New-Housing-Decor-from-Timewalking-in-Patch-12-1-7",
@@ -7669,6 +7948,21 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/51258c76d4b544bf939b8e71747497d2f14fe12e-1600x1068.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "ca56e3c8e7804fb1",
+   "title": "S&P 500-Titel Tesla-Aktie: So viel Gewinn hätte eine Investition in Tesla von vor 5 Jahren abgeworfen",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcEd5SmNzcnFIaE9wNFM5SGF0T1k5cVk5Ri1valhEOE9pdFFWekV5cjlXYU5Wa1piZlNrZU8zMDJYZHZnVmkybjRhVXBlblRxVlZ1bFJ5WHBaWXVtc1BHcUdmc1pnSHplM0xrV1RtR3J5bnBJeGlWSXBCdlhBRmVKdW5xZklRakYteHJXdUkybjU0MU9UMUV3TDlUWWJOek84SmRrZHZtMC1WRzgxaEJkTXA4MzdVWWNRZ0NnZENZMDBqMUd4WXdQTXVlOEliNGlMdXloYUZXOXdIX3k2ZTE1NkdleGIwMlk?oc=5",
+   "source": "Finanzen.net",
+   "topic": "aktien",
+   "published": "2026-11-24T15:00:47Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
+  },
+  {
    "id": "790ac0c9b33c0b00",
    "title": "Starlink der Bundeswehr soll 15 Milliarden Euro kosten",
    "url": "https://www.msn.com/de-de/finanzen/wirtschaft/starlink-der-bundeswehr-soll-15-milliarden-euro-kosten/ar-AA2i9KA7",
@@ -7897,6 +8191,21 @@
    "matched": [],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "8dd535e1588cecbd",
+   "title": "Tesla-Aktie Prognose: Sollten Sie jetzt kaufen?",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UYjhfUl8zM1RCQ3AzRnFlaHZUZHdkeG9sVlN2T1F1Tm5GM2lwcVZSWXg1SHhaVF91c1lUQWJmQTcwV241dFgzOHBsTzQ0OHJvSHRQMW95MWNlbDV0R0tsU2I5bzhJMTI3VXc?oc=5",
+   "source": "Finanztrends",
+   "topic": "aktien",
+   "published": "2026-11-24T12:45:00Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
   },
   {
    "id": "658bbad068186270",
@@ -8217,6 +8526,21 @@
    "image": ""
   },
   {
+   "id": "2a737f311145c611",
+   "title": "TESLA AKTIE Anlage-Alternativen | Peer Group | A1CX3T",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qMDNaQ2RtVFhBN1cyTldxdl9DbVR0NnlxQV9qMEtObDNpZXRzSjlPZWVSelhOMk45ajZZRXMzNW03eVVranVDenBaSmlFMHhCVml6RURn?oc=5",
+   "source": "Finanzen.net",
+   "topic": "aktien",
+   "published": "2026-11-24T08:00:00Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
+  },
+  {
    "id": "de1072af3c6b0096",
    "title": "S&P 500 im Chart-CheckMarktbreite: wichtige Signale für 2027",
    "url": "https://www.n-tv.de/wirtschaft/boerse/Marktbreite-wichtige-Signale-fuer-2027-id30347915.html",
@@ -8259,6 +8583,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "423a23c5b1c12aeb",
+   "title": "Tesla-Aktie über 200-Tage-Linie",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWmdvbkJzQUtnQ2JNblNIVjNkQ3Q0azJtczVhMmhsVUI3a0laa3hXY0gwWjhCeks3cVpTZFFHY3lRaEg3Ujl5WUpDeTJJY0NxcExkcC14dmRUUlBLRDVCanNKX2FwTHhCXzVEUUJBSk5rZGZsaWVUc1dVVHVmV2NkaA?oc=5",
+   "source": "boerse.de",
+   "topic": "aktien",
+   "published": "2026-11-24T07:19:00Z",
+   "fetchedAt": "2026-12-01T00:05:16Z",
+   "summary": "",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": ""
   },
   {
    "id": "0f972d3c232e3f87",
@@ -10997,336 +11336,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.4tSbyQGe6avUJEwXovb9bw&pid=News"
-  },
-  {
-   "id": "33609135fc02ffe8",
-   "title": "Bitcoin tanks below $57,000 for the first time in two years, and its not alone",
-   "url": "https://www.coindesk.com/markets/2026/11/21/bitcoin-tanks-below-usd57-000-for-the-first-time-in-two-years-and-its-not-alone",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-21T04:10:07Z",
-   "fetchedAt": "2026-11-21T09:54:27Z",
-   "summary": "BTC's sell-off deepened on Saturday, with prices hitting two-year lows under $57,000.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/c4a0fdccd8d94e89522ad3903cb55ceb60c5e3d6-2158x1102.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "dc392928b50800cf",
-   "title": "Tesla FSD in Europa: Fahrerüberwachung wird strenger",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-europa-fahrerueberwachung-strenger",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-11-21T03:13:00Z",
-   "fetchedAt": "2026-11-21T17:32:26Z",
-   "summary": "Tesla verschärft die Fahrerüberwachung seines Assistenzsystems in Europa und verlangt oberhalb von 130 km/h wieder Hände am Lenkrad.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.EIR3uIBIDoByDy_xU6ds2g&pid=News"
-  },
-  {
-   "id": "b12ef61c0897c44b",
-   "title": "WoW Hotfix Fixes Ret Paladin Holy Damage and Cuts Skyborne Riding Cost to 900 Gold",
-   "url": "https://happygamer.com/wow-hotfix-ret-paladin-two-handed-weapon-specialization-178024/",
-   "source": "HappyGamer",
-   "topic": "wow",
-   "published": "2026-11-21T02:40:00Z",
-   "fetchedAt": "2026-11-21T19:17:11Z",
-   "summary": "WoW hotfixes fix Retribution Paladin Two-Handed Weapon Specialization, cut Skyborne Journeyman Riding to 900 gold, and re-enable the Seed Hybridizer.",
-   "via": "Suche: WoW Hotfix",
-   "matched": [
-    "WoW Hotfix"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.SoMpmVxj_cE3GquKtFlilA&pid=News"
-  },
-  {
-   "id": "d816770930ff37d1",
-   "title": "Ausverkauf bei Technologie- und KI-Werten an US-Börsen - Dax fällt unter 25.000 Punkte",
-   "url": "https://www.deutschlandfunk.de/ausverkauf-bei-technologie-und-ki-werten-an-us-boersen-dax-faellt-unter-25-000-punkte-100.html",
-   "source": "Deutschlandfunk",
-   "topic": "aktien",
-   "published": "2026-11-21T01:13:00Z",
-   "fetchedAt": "2026-11-21T09:54:27Z",
-   "summary": "Zum Handelsschluss stand der deutsche Leitindex bei rund 24.800 Punkten. In der vergangenen Woche hatte der Dax noch erstmals 27.000 Punkte erreicht. Als Hauptgrund für den Rückgang gilt der ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.pSXu31sfTExFDvGNpzjKYw&pid=News"
-  },
-  {
-   "id": "e5d9cb95f4ec6b84",
-   "title": "Über Whatsapp teilen Über Facebook teilen Über Twitter teilen",
-   "url": "https://www.n-tv.de/broker-vergleich/kursprognosen/indizes/sp-500/",
-   "source": "n-tv Nachrichten",
-   "topic": "aktien",
-   "published": "2026-11-21T01:00:00Z",
-   "fetchedAt": "2026-11-22T19:40:14Z",
-   "summary": "Kann sich der S&P 500 nach dem Kursrückgang stabilisieren, oder droht die nächste Verkaufswelle? Für eine tragfähige Erholung ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.n-tv.de/broker-vergleich/wp-content/uploads/sites/3/2025/03/sP-500.jpg.webp",
-   "imgTried": true
-  },
-  {
-   "id": "467ff055b9da828b",
-   "title": "Bitcoin-Hashrate und Difficulty aktuell",
-   "url": "https://cryptoticker.io/de/charts/bitcoin-network/",
-   "source": "cryptoticker.io",
-   "topic": "crypto",
-   "published": "2026-11-21T00:59:00Z",
-   "fetchedAt": "2026-11-21T09:54:27Z",
-   "summary": "Die Hashrate ist die gesamte Rechenleistung, mit der Miner das Bitcoin-Netzwerk absichern. Je höher sie ist, desto teurer wäre ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://cryptoticker.io/api/og/charts/de/bitcoin-network/",
-   "imgTried": true
-  },
-  {
-   "id": "93a65d859e31d03b",
-   "title": "Kalshi races to get ahead of New York order that could shut down exchange",
-   "url": "https://www.coindesk.com/policy/2026/11/20/kalshi-races-to-get-ahead-of-new-york-order-that-could-shut-down-exchange",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-20T22:51:14Z",
-   "fetchedAt": "2026-11-21T02:15:00Z",
-   "summary": "The U.S. prediction market firm asked a New York court to give the company a chance to argue against a pending restraining order stemming from a new court loss.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/6d7901aa6391850923b865dba6e93d85d7542d76-6000x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "db1c760b296fc227",
-   "title": "Sorge um Wohlstand: Die allermeisten Deutschen sind reicher geworden",
-   "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/einkommen-gestiegen-ungleichheit-auch-was-zeigen-diw-daten-201698063.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-20T22:35:53Z",
-   "fetchedAt": "2026-11-21T17:32:26Z",
-   "summary": "Die Angst vor dem Verlust von Wohlstand ist auch in Deutschland groß. Zwei neue Studien nehmen die Entwicklungen von Löhnen und Einkommen in den Blick – und zeigen klare Trends.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/b5db948cdd52/w6144h3456x0y320/202610/10321bf4-08e3-4513-836c-82c43f5aa966/passanten-mit-einkaufsbeuteln.webp"
-  },
-  {
-   "id": "b4e34c3125cf1501",
-   "title": "Dax schließt tiefrot, Nasdaq stürzt weiter ab, Goldpreis unter Druck, Nvidia Aktie mit Kurssturz",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/kurssturz-im-dax-nach-rekord-ipo-von-anthropic-sap-aktie-im-minus-a-c4f7386a-f548-4017-a425-363fe43c989a#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-20T22:14:00Z",
-   "fetchedAt": "2026-11-30T17:05:12Z",
-   "summary": "Anleger fliehen: Dax und US-Indizes beschleunigen ihre Kursrutsche, der Nasdaq verzeichnet den größten Wochenverlust seit März 2020. Dem Dax droht ein Jahresverlust 2026. Auch der Goldpreis fällt deutlich.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "d07f50915c415ddd",
-   "title": "Fairmint plans tokenized stock venue on Canton, Ethereum under SEC experiment",
-   "url": "https://www.coindesk.com/business/2026/11/20/fairmint-plans-tokenized-stock-venue-on-canton-ethereum-under-sec-experiment",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-20T22:05:31Z",
-   "fetchedAt": "2026-11-20T22:19:00Z",
-   "summary": "The firm is the latest to join in building blockchain-based stock markets under the agency’s five-year \"innovation exemption\" for tokenized trading.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/6ff9d25e2511cf90cd7a62c4980664ef0585d6c3-4096x2754.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "b614742d54800a5e",
-   "title": "Nasdaq und Dow Jones: US-Börsen rutschen weiter ab",
-   "url": "https://www.faz.net/aktuell/finanzen/boersen-maerkte/aktien-indizes/nasdaq-im-sinkflug-experte-zieht-parallele-zu-2018-201703883.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-20T22:02:53Z",
-   "fetchedAt": "2026-11-21T02:15:00Z",
-   "summary": "Zunächst waren es Technologiewerte, inzwischen sind auch Aktien aus anderen Branchen im Sinkflug. Ein Experte zieht eine „unangenehme Parallele“.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/6cff755ba7db/w6144h3456x0y320/202611/b9957592-fbdf-4a75-9fdf-0679e38bafb0/haben-eine-woche-mit-hohen.webp"
-  },
-  {
-   "id": "bda14265c22b193c",
-   "title": "NYSE-Handel S&P 500 beendet den Freitagshandel weit im Minus",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUDR6b2lBQkdxS0hQVHRMUmpPTzg4RXhfbllUY2RPQWFuUTJkbHVRWWFwOXhheW9zU3JRQk1kZ3dTd0NiZF9CTldnYXBJZlE2LXJTV3ZiNEYza2EwSTFnMk5qUDZOVmtTOXpxTUlucU94VFFKUTEtRmJlc2NBVnk4eUc3dUVROWFxYzJoRV9FekUwTGV6SWllODRua1h4Y3JCaGRLVnRveU93aXE2ZWJaVA?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-20T21:32:53Z",
-   "fetchedAt": "2026-11-22T11:33:58Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "671719e88a598a72",
-   "title": "Bitcoin fällt unter 56'000 Dollar, Nasdaq 100 rutscht in den Bärenmarkt",
-   "url": "https://insideparadeplatz.ch/ticker/boersen/2026-11-21/",
-   "source": "Inside Paradeplatz",
-   "topic": "crypto",
-   "published": "2026-11-20T21:13:00Z",
-   "fetchedAt": "2026-11-22T03:15:15Z",
-   "summary": "Der Börsen-Ticker gibt einen Überblick über SMI, Franken, SNB und die Banken des Finanzplatzes Zürich. Er wird laufend aus Schweizer und internationalen Quellen aktualisiert.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "0895f3fbd1ace3d2",
-   "title": "S&P 500 Future",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpUzhORXpjMGxnM3NjRGlqTFNDbnJHWVU4REs5TUxzTDFOMG5VUUhTV1Z1NUJzU1JVbXQ0MzRrZV9fVlhad3VhV1dFWU14U0JHak92Z1Z3V3F3eDA?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-20T21:00:28Z",
-   "fetchedAt": "2026-11-22T11:33:58Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "5e42c5b928048c46",
-   "title": "S&P 500 Entwicklung seit 1928",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlVkVIekdCZlFsTnR3WjJrNm5mRjd0alZJeGhIa2lNZGlpTHpEWFR2ZDZJdjl6c1Vhc2l5OURQY0hkVDZ4VHhwMTh6MXJqeURnaWNsakR0a3pfSDQ?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-20T20:59:53Z",
-   "fetchedAt": "2026-11-22T11:33:58Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "205ecde765977f7f",
-   "title": "S&P 500 Liste | S&P 500 Werte | S&P 500 Aktien",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZRTZaQmo5TF9yMG9xWG9BRG5FT0Q0WFhRQ1hVMWc1em1oN1RndU93c0pwQlNhUHZOTXcyMVhmaWNLRUpVSUp4cElIdXl6bTRJbWxsMFEtQQ?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-20T20:59:53Z",
-   "fetchedAt": "2026-11-22T11:33:58Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "dbac182a851eb7f2",
-   "title": "XTRACKERS S&P 500 EQUAL WEIGHT ETF 1C Kurs | A1106A | IE00BLNMYC90",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdkRsSF9WWWZ0S2RkYlQ0dVVnaW1kQ2U1Vjc5MFRoajJtc1pzTTNIeWo4QlJhMlZaN1MxRy1QRWgteUpqazBrb3FJd2RXMVdEWU5EcUxTM0VBREVSaHlOU3JBb09sRURUbjBtT3J2UDhBeHFzWTRBbno3WV9seElBem0yQkg?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-20T20:55:11Z",
-   "fetchedAt": "2026-11-22T11:33:58Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "ec77d17e680c90cc",
-   "title": "WoW Midnight: Blizzard gibt Raid-Problem zu und will weniger One-Shot-Strafen",
-   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Midnight-Season-3-Raid-weniger-Fehler-1560751/",
-   "source": "PC Games",
-   "topic": "wow",
-   "published": "2026-11-20T19:59:00Z",
-   "fetchedAt": "2026-11-21T17:32:26Z",
-   "summary": "Blizzard überdenkt das Raid-Design von WoW Midnight. Für Season 3 sollen Fehler und ihre Folgen besser zusammenpassen.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.EtvErC_oPy8QeshXw3b6EQ&pid=News"
-  },
-  {
-   "id": "af123b5d9b4774bb",
-   "title": "Wie tief wird der Bitcoin-Kurs fallen? Analysten geben Prognosen ab",
-   "url": "https://de.finance.yahoo.com/nachrichten/tief-bitcoin-kurs-fallen-analysten-034802341.html",
-   "source": "Yahoo Finanzen",
-   "topic": "crypto",
-   "published": "2026-11-20T19:48:00Z",
-   "fetchedAt": "2026-11-29T09:05:17Z",
-   "summary": "Bitcoin hat die 60.000-USD-Marke unterschritten. Erfahren Sie, wie tief Analysten von Wintermute, Cowen und Rekt Capital den BTC-Kurs sehen.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.yyKA8gVTy-aCJhUOJvKcYA&pid=News"
-  },
-  {
-   "id": "cf581ff78a34e44e",
-   "title": "Wrapped Monero token crashes 99.8% amid suspected $13.5M exploit",
-   "url": "https://cointelegraph.com/news/wrapped-monero-token-crashes-998-amid-suspected-135m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-20T19:37:27Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "Bitquery traced $13.5 million in suspicious sales of the wrapped Monero token, as its operator blamed a security breach and promised to reimburse affected traders.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7X4D1A62D3GQT3E2RD261Q4/hi-company-hits-vulnerability-2.png"
-  },
-  {
-   "id": "24d31b3922050c2d",
-   "title": "Minuszeichen in New York: S&P 500 liegt nachmittags im Minus",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSVJRWXpTZmdTY3k5MWVaVjU4QXV0dVhiZXEzWXVxaGFlbG5nZVFFbUdYLXhLWHZOZTFESHplRzR1X3ZQMEYyLURHeF80ZXZIWGN2aTA2R1Y4VVRaMWtTZEZNcF9pTHhDU2RaR2E3RmJqNC16SmgwWWJPM3lXUk5hczl0emVXaVQtQWhkWkxNdHZpWV83MTJpTnRQVE9WTFMzcTJHQlk5cGdtS1pUSXhF?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-20T19:02:30Z",
-   "fetchedAt": "2026-11-22T11:33:58Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "04b987ace09ab679",
-   "title": "Sky Protocol sees $2 billion in stablecoin withdrawals, disputes illicit fund claims",
-   "url": "https://cointelegraph.com/news/sky-protocol-sees-2b-in-stablecoin-withdrawals-disputes-illicit-fund-claims?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-20T18:37:10Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "Sky says its USDS stablecoin held its $1 value despite more than $2 billion in withdrawals, as it disputes a report linking the protocol to illicit activity.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7X2CXDXB4B5SGSAMFZAXXE0/hi-kraken-ipo-1.png"
-  },
-  {
-   "id": "e4b5d0dc91437f9b",
-   "title": "Bitcoin plunges below $59,000 as rush to cash puts new bear market lows back in play",
-   "url": "https://www.coindesk.com/markets/2026/11/20/bitcoin-plunges-below-usd59-000-as-rush-to-cash-puts-new-bear-market-lows-back-in-play",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-20T18:13:52Z",
-   "fetchedAt": "2026-11-20T20:19:43Z",
-   "summary": "Bitcoin is closing in on its $57,700 summer low as Delphi Digital strategist warns the Fed could make matters worse and STS Digital sees cash as the place to hide.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/13d74c4c3feaf7c1066344227101358a75134c19-1520x856.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
