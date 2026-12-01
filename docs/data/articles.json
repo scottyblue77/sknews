@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-01T00:05:16Z",
+ "generatedAt": "2026-12-01T01:05:25Z",
  "articles": [
+  {
+   "id": "e37de063958006d6",
+   "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+   "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-01T00:37:27Z",
+   "fetchedAt": "2026-12-01T01:05:25Z",
+   "summary": "Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8QGFHRFEW7C7Q44PEZJ0TNY/hi-training-vs-testing-data-in-machine-learning.jpg"
+  },
   {
    "id": "c207b5aa4bfe34fe",
    "title": "Cosmos Hub validators halt blockchain to patch security flaw",
@@ -333,6 +346,22 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/75ec71b975d23c7a44a70066a9200a0c7f22017c-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "467ff055b9da828b",
+   "title": "Bitcoin-Hashrate und Difficulty aktuell",
+   "url": "https://cryptoticker.io/de/charts/bitcoin-network/",
+   "source": "cryptoticker.io",
+   "topic": "crypto",
+   "published": "2026-11-30T16:33:00Z",
+   "fetchedAt": "2026-12-01T01:05:25Z",
+   "summary": "Die Hashrate ist die gesamte Rechenleistung, mit der Miner das Bitcoin-Netzwerk absichern. Je höher sie ist, desto teurer wäre ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://cryptoticker.io/api/og/charts/de/bitcoin-network/",
+   "imgTried": true
   },
   {
    "id": "322f03fa5ce95787",
@@ -11187,6 +11216,21 @@
    "image": "https://www.bing.com/th?id=ONUT.2_EpKk7xj3yIKlsQ9pYoQw&pid=News"
   },
   {
+   "id": "ec77d17e680c90cc",
+   "title": "WoW Midnight: Blizzard gibt Raid-Problem zu und will weniger One-Shot-Strafen",
+   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Midnight-Season-3-Raid-weniger-Fehler-1560751/",
+   "source": "PC Games",
+   "topic": "wow",
+   "published": "2026-11-21T10:01:00Z",
+   "fetchedAt": "2026-12-01T01:05:25Z",
+   "summary": "Blizzard überdenkt das Raid-Design von WoW Midnight. Für Season 3 sollen Fehler und ihre Folgen besser zusammenpassen.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.EtvErC_oPy8QeshXw3b6EQ&pid=News"
+  },
+  {
    "id": "d537767d76e1be3d",
    "title": "ECB seeks industry partners for tokenized deposits, securities experiments",
    "url": "https://cointelegraph.com/news/ecb-tokenized-deposits-securities-experiments-appia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11295,47 +11339,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/0fd512cd2b3b63152562fab784b9d94b8b8b56ea-1500x994.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "8c140c61933ca1f1",
-   "title": "XRP falls 10% as long bets unwind and ETF assets slip below $1 billion",
-   "url": "https://www.coindesk.com/markets/2026/11/21/xrp-falls-10-as-long-bets-unwind-and-etf-assets-slip-below-usd1-billion",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-21T05:59:19Z",
-   "fetchedAt": "2026-11-21T09:54:27Z",
-   "summary": "The token broke its previous November lows during Saturday's crypto selloff, with long positions accounting for most XRP liquidations and technical indicators showing further weakness.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/e801fab0ba43b1fac7d53b2dde06f85232d5e766-1506x830.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "cd04db10d3118990",
-   "title": "Hong Kong pushes to bring crypto custodians, advisers under licensing rules",
-   "url": "https://cointelegraph.com/news/hong-kong-crypto-custody-advisory-licensing-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-21T05:40:35Z",
-   "fetchedAt": "2026-11-21T09:54:27Z",
-   "summary": "Hong Kong’s securities regulator says the proposal would strengthen investor protections, with the bill set for its first reading in the Legislative Council on Dec. 2.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7Y9VC5TT6XQ46DCK68VGC0X/regulation-hong-kong.jpg"
-  },
-  {
-   "id": "f38110aecf0e4305",
-   "title": "Tesla Aktie bei 314,67 Euro – 7,63 % gefallen",
-   "url": "https://www.tixio.de/1370128-tesla-aktie-bei-31467-euro-763-gefallen.html",
-   "source": "tixio",
-   "topic": "aktien",
-   "published": "2026-11-21T05:21:00Z",
-   "fetchedAt": "2026-11-21T19:17:11Z",
-   "summary": "Tesla plant den Ausbau in Grünheide für das Cybercab. Der Kursstand am 20. November 2026 liegt bei 314,67 EUR.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.4tSbyQGe6avUJEwXovb9bw&pid=News"
   }
  ]
 }
