@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-01T09:05:10Z",
+ "generatedAt": "2026-12-01T10:05:12Z",
  "articles": [
+  {
+   "id": "0d42f3267422f83d",
+   "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+   "url": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-01T09:56:03Z",
+   "fetchedAt": "2026-12-01T10:05:12Z",
+   "summary": "There are now over 70 companies on the registry, including Robinhood, Revolut, Coinbase, Gemini and traditional financial giants like BlackRock and Fidelity.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/0039c52c8e2a7d43da9a54bf827e40105326930e-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "2f71edb342d884b3",
+   "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+   "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-01T09:49:59Z",
+   "fetchedAt": "2026-12-01T10:05:12Z",
+   "summary": "Attackers converted $133 million stolen from Crédit Mutuel Arkéa into crypto, making the bank hack November’s largest crypto-linked theft.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RDHY9PBFVHEQX53A0F3SBP/robber-thief-hacker-dollar-2021.jpg"
+  },
+  {
+   "id": "8d48300a7ad61a29",
+   "title": "World Liberty Financial: Kurs von Trumps Kryptowährung stürzt ab",
+   "url": "https://www.faz.net/aktuell/finanzen/world-liberty-kryptowaehrung-von-donald-trump-stuerzt-ab-accg-201732955.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-01T09:25:08Z",
+   "fetchedAt": "2026-12-01T10:05:12Z",
+   "summary": "Die Kursrückgänge im Kryptomarkt treffen das Projekt besonders heftig. Die Verluste für Anleger erreichen eine Milliardenhöhe. Für die Familie von US-Präsident Trump könnte es trotzdem ein gutes Geschäft gewesen sein.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/07252cd283f4/w3000h1687x0y156/202608/43601.0.2442859940/sollte-eigentlich-hoch-fliegen.webp"
+  },
   {
    "id": "df183809c2fa0291",
    "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
@@ -161,6 +200,52 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/84a461bc77fdc8be2e55a8cfa0a0aa196e958396-4928x2772.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "4d71e25699213e9b",
+   "title": "Börse: Dax legt zu, Siemens Energy an Spitze, Aktien von Nordex und Gerresheimer gefragt",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/b%C3%B6rse-dax-legt-zu-siemens-energy-an-spitze-aktien-von-nordex-und-gerresheimer-gefragt/ar-AA2iBk2Y",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-01T01:35:39Z",
+   "fetchedAt": "2026-12-01T10:05:12Z",
+   "summary": "In den USA haben Techwerte ihre Erholungsrallye fortgesetzt. Das sorgt auch hierzulande für gute Laune unter den Anlegern. Gefragt sind Aktien von Siemens Energy, Nordex und Gerresheimer. Unter Druck ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.pdGLm4dluxknEbfT86ftow&pid=News"
+  },
+  {
+   "id": "305053eba0150497",
+   "title": "Tesla v15 und Cybercab: Vorsprung durch Software",
+   "url": "https://www.heise.de/hintergrund/Tesla-v15-und-Cybercab-Vorsprung-durch-Software-11543778.html",
+   "source": "heise online",
+   "topic": "tesla",
+   "published": "2026-12-01T01:22:00Z",
+   "fetchedAt": "2026-12-01T10:05:12Z",
+   "summary": "Tesla v15 ist die neue Softwarearchitektur, die auf die bestehende Hardware aufgespielt wird. Das automatisierte Fahren kommt schnell näher.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla Cybercab",
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.vfg4nlD119NDEdCqwj9Ing&pid=News"
+  },
+  {
+   "id": "7df32b3474719f03",
+   "title": "Leapmotor und XPeng geben bei Auslieferungszahlen weiter Gas – droht der Tesla-Aktie weiterer Gegenwind?",
+   "url": "https://www.msn.com/de-de/nachrichten/other/leapmotor-und-xpeng-geben-bei-auslieferungszahlen-weiter-gas-droht-der-tesla-aktie-weiterer-gegenwind/ar-AA2iBWOE",
+   "source": "finanzen.net via MSN",
+   "topic": "aktien",
+   "published": "2026-12-01T01:12:00Z",
+   "fetchedAt": "2026-12-01T10:05:12Z",
+   "summary": "Chinas Elektroautobauer liefern im November höchst unterschiedliche Ergebnisse. Was die Zahlen über den Wettbewerb mit Tesla verraten und worauf Anleger jetzt achten sollten.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.pakXWi5ERqKUNxze3hb0yw&pid=News"
+  },
+  {
    "id": "e37de063958006d6",
    "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
    "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -226,6 +311,21 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.QiGuUC2NYV6gUTfN9Nb8lw&pid=News"
+  },
+  {
+   "id": "971471ff90d437a0",
+   "title": "Dax dürfte höher starten – US-Chipwerte stützen",
+   "url": "https://www.onvista.de/news/2026/12-01-dax-duerfte-hoeher-starten-us-chipwerte-stuetzen-41121301-19-26583794",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-11-30T23:03:00Z",
+   "fetchedAt": "2026-12-01T10:05:12Z",
+   "summary": "Der Broker IG taxierte den deutschen Leitindex gut eine Stunde vor dem Xetra-Start 0,4 Prozent höher auf 25.484 Punkte.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Lm61AGbzTFQIlfIEaf34OA&pid=News"
   },
   {
    "id": "6c080e3f05cab17c",
@@ -8294,6 +8394,21 @@
    "image": "https://www.bing.com/th?id=ONUT.aQSC-HGdxINP4nZlk7agKg&pid=News"
   },
   {
+   "id": "cf202edda4e4292a",
+   "title": "Bitcoin steht vor seinem zweitgrößten Kursrückgang in einem vierten Quartal, ein Indikator deutet auf 2027",
+   "url": "https://de.finance.yahoo.com/nachrichten/bitcoin-steht-seinem-zweitgr%C3%B6%C3%9Ften-kursr%C3%BCckgang-130000477.html",
+   "source": "Yahoo Finanzen",
+   "topic": "crypto",
+   "published": "2026-11-24T21:00:00Z",
+   "fetchedAt": "2026-12-01T10:05:12Z",
+   "summary": "Bitcoin (BTC) steuert auf sein zweit-schlechtestes viertes Quartal zu. Analysten erwarten für den Markt 2027 neue Dynamik.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.kFzPPeqoJdXFjD6vNFWesA&pid=News"
+  },
+  {
    "id": "7ae7fa8774589470",
    "title": "Utah moves to dismiss criminal charges against Kalshi after trading halt",
    "url": "https://cointelegraph.com/news/utah-moves-to-dismiss-criminal-charges-against-kalshi-after-trading-halt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11241,127 +11356,6 @@
    ],
    "image": "https://goldesel.azureedge.net/stock-imgs/schimmerndes-tesla-emblem-auf-weiem-lack-aktie.png",
    "imgTried": true
-  },
-  {
-   "id": "238040496f4cdeac",
-   "title": "Dax erholt sich nach den Verlusten und testet wichtige Marke",
-   "url": "https://www.onvista.de/news/2026/11-23-dax-erholt-sich-nach-den-verlusten-und-testet-wichtige-marke-41123281-19-26579385",
-   "source": "onvista",
-   "topic": "aktien",
-   "published": "2026-11-22T17:52:00Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Der Dax erholt sich nach dem starken Ausverkauf und erobert 25.000 Punkte zurück. Jetzt entscheidet die Widerstandszone zwischen 25.050 und 25.100 Punkten.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://images.onvista.com/onvista-media/image/upload/w_1200,f_webp/v1/article/ycrt70jvgt3schye4js1",
-   "imgTried": true
-  },
-  {
-   "id": "1d0acf8be5b13a5b",
-   "title": "Tesla bald vor Volkswagen: Eine neue Nummer 1 in Deutschland?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaFhuZ0VIa3BXdzl1TVpOTmxvUWstVHBrZnc1cm9YUGxjaGI3dm1kTmVvU1hBZk9MSlRrNmw2Q1p5WGYzRlNSc2thNFVsRVVveHpXdXN6aWZfTHVIZ19wQWhlSHNLdlVnbFVDWWhSUXM4TDlTU2hCQ1BHckthYzJsUG9BLXNRVFlhU3VxX9IBkgFBVV95cUxNWlNiM3VzMS0zOVpzaVF3WC1Pc3J5MVN5QzlMb2Z5OVBNeGhIeGpXb2dGemlDSUgxSHJPMkUySm9aLV92RnVlRGI1TkF5c183OGpwaEp3dEhQT29WdWNENzJSdGVXcUEtTkFNYm1yTlNoZExGU2ZDYXQ3bzI5dHNMRTJtbUFUcUs1WjRSV1BNc1NPdw?oc=5",
-   "source": "mobiFlip",
-   "topic": "tesla",
-   "published": "2026-11-22T17:00:38Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "13d61e8b65cfa255",
-   "title": "DAX‑Prognose: Fest – Nvidia‑Rally, Siemens Energy, Infineon, Rheinnetall, Bayer, RWE, BASF im Fokus",
-   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-fest-nvidia-rally-siemens-energy-infineon-rheinnetall-bayer-rwe-basf-im-fokus-20449341.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-11-22T16:00:00Z",
-   "fetchedAt": "2026-11-24T06:03:24Z",
-   "summary": "Der DAX stiegt am Montag angetrieben von Nvidias Rückkehr des CEO deutlich. Auch am Dienstag wird er im Plus erwartet. Anleger fokussieren sich auf Ifo-Geschäftsklima und Unternehmenszahlen.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
-  },
-  {
-   "id": "a38b085a158b4d4f",
-   "title": "Bitcoin Kurs Ethereum (BTC/ETH) - Kurs & Rechner",
-   "url": "https://coinmarketcap.com/de/currencies/bitcoin/btc/eth/",
-   "source": "coinmarketcap",
-   "topic": "crypto",
-   "published": "2026-11-22T16:00:00Z",
-   "fetchedAt": "2026-11-25T08:05:22Z",
-   "summary": "Diese Tabelle zeigt den Verlauf der Umrechnungskurse von BTC in ETH für jeden Tag der Vorwoche an. Diese Kursverläufe werden ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://s2.coinmarketcap.com/static/cloud/img/splash_600x315_1.png?_=3550513",
-   "imgTried": true
-  },
-  {
-   "id": "752b0d185cb68012",
-   "title": "Aktuell: Tesla schickt Kunden Robotaxi-Version von FSD – kein Wort über autonomes Fahren",
-   "url": "https://teslamag.de/category/news",
-   "source": "Teslamag.de",
-   "topic": "tesla",
-   "published": "2026-11-22T16:00:00Z",
-   "fetchedAt": "2026-11-25T11:05:14Z",
-   "summary": "Die zurückliegende Woche stand bei Tesla im Zeichen von autonomem Fahren und Vorstufen davon: Die deutsche Gigafactory soll in Zukunft Cybercabs bauen, in Italien wurde das System Tesla Assisted ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla Cybercab",
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.87MfHqPwPUPG4saQb4iiVw&pid=News"
-  },
-  {
-   "id": "256b7cabe9b3f6a8",
-   "title": "Autobahn bei Tesla: Neue Fabrikhalle bekommt A10-Anschluss, reicht die Zeit?",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1RnR0RHYVpVYXpwYUJmam5XcXByc09pOUQwN1YtWXB0cG9IaGF2QlNfdG1GNXZTVzFlN0VoVjFOS0c2LUozNTVIT3dZQUE5ME1ieG9MWVoxQy1GLTBmSWs2dVlqaHo2aHRLeFVNRGdTQWZxS0hEN1h3MHY4dmpZeUlEQmxqMUNrVnNyc0dwRWhzM1BBb05odFZWTFlsUlBSZm1XcVNGWThGRE5CbUxzdDB2WkZvMF9ucWpGMWpB?oc=5",
-   "source": "MOZ.de",
-   "topic": "tesla",
-   "published": "2026-11-22T16:00:00Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "d5d627c4bf372062",
-   "title": "Tesla FSD v15 (2026.38.6.11): Rollout Begins, Official Release Notes and New Features",
-   "url": "https://www.teslaoracle.com/2026/11/22/tesla-fsd-v15-2026-38-6-11-rollout-begins-official-release-notes-and-new-features/",
-   "source": "teslaoracle.com",
-   "topic": "tesla",
-   "published": "2026-11-22T15:37:58Z",
-   "fetchedAt": "2026-11-22T19:40:14Z",
-   "summary": "Tesla (TSLA) began rolling out Full Self-Driving (FSD) v15 to early-access customer cars soon after Elon Musk announced a wide release next month. A select group of experienced Tesla owners with a strong Safety Score and a solid social media following has been chosen to receive t",
-   "via": "https://www.teslaoracle.com/feed/",
-   "matched": [],
-   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/11/Tesla-FSD-v15-Release-Notes-Collage-1024x576.jpg"
-  },
-  {
-   "id": "657b5c87c9dac944",
-   "title": "Ethereum Prognose: 545 Millionen Dollar in 24 Stunden liquidiert, wie weit ist der Weg zurück zu 2.000 Dollar?",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70197986-ethereum-prognose-545-millionen-dollar-in-24-stunden-liquidiert-wie-weit-ist-der-weg-zurueck-zu-2-000-dollar-712.htm",
-   "source": "FinanzNachrichten.de",
-   "topic": "crypto",
-   "published": "2026-11-22T15:26:00Z",
-   "fetchedAt": "2026-11-26T02:05:14Z",
-   "summary": "Anzeige / WerbungEther rutschte am Samstag zeitweise auf rund 1.545 Dollar, nachdem Bitcoin in der Nacht bis auf etwa 55.300 Dollar abgesackt war. Am Sonntagabend handelt ETH wieder bei 1.685,07 Dolla ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.q-RgEImfnNe-zIRXYIgQDg&pid=News"
   }
  ]
 }
