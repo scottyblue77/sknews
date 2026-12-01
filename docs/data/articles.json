@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-01T11:05:11Z",
+ "generatedAt": "2026-12-01T11:51:06Z",
  "articles": [
+  {
+   "id": "57d4bd685192526f",
+   "title": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
+   "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-01T11:43:15Z",
+   "fetchedAt": "2026-12-01T11:51:06Z",
+   "summary": "Bitcoin (BTC) advanced 2.6% since midnight UTC, rebounding from an overnight low near $57,800 as leverage returns and stocks barely move.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/c3595fcb1e49e53ef9a80aadeb7f32d1b60f0bdb-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "25799b2b4ab924cd",
    "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
@@ -237,6 +250,37 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/84a461bc77fdc8be2e55a8cfa0a0aa196e958396-4928x2772.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "67331502684ed7f7",
+   "title": "Börse: Dax steigt, Siemens Energy an Spitze, Aktien von Nordex, Bayer und Gerresheimer gefragt",
+   "url": "https://www.msn.com/de-at/finanzen/wirtschaft/b%C3%B6rse-dax-steigt-siemens-energy-an-spitze-aktien-von-nordex-bayer-und-gerresheimer-gefragt/ar-AA2iBE9e",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-01T03:34:31Z",
+   "fetchedAt": "2026-12-01T11:51:06Z",
+   "summary": "In den USA haben Techwerte ihre Erholungsrallye fortgesetzt. Das sorgt auch hierzulande für gute Laune unter den Anlegern. Gefragt sind Aktien von Siemens Energy, Nordex und Gerresheimer. Unter Druck ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.YC35OlmsWKFLazYI94XjJw&pid=News"
+  },
+  {
+   "id": "65700bc6bb50187c",
+   "title": "Gerd Kommer: Warum der frühere Krypto-Skeptiker heute selbst Bitcoin besitzt",
+   "url": "https://www.msn.com/de-de/finanzen/allgemein/gerd-kommer-warum-der-fr%C3%BChere-krypto-skeptiker-heute-selbst-bitcoin-besitzt/ar-AA2iBta2",
+   "source": "BTC-ECHO via MSN",
+   "topic": "crypto",
+   "published": "2026-12-01T02:00:00Z",
+   "fetchedAt": "2026-12-01T11:51:06Z",
+   "summary": "Solana und XRP kommen für Gerd Kommer nicht infrage. Warum dem Vermögensexperten zwei Kryptowährungen völlig reichen, erklärt er im Interview.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "4d71e25699213e9b",
@@ -11314,50 +11358,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.E0kc-PbczDzBmSXknAEv9Q&pid=News"
-  },
-  {
-   "id": "8e7f947c44259871",
-   "title": "Billionaire Bill Ackman warns Fed will make a rate ‘mistake’ in December",
-   "url": "https://cointelegraph.com/markets/billionaire-bill-ackman-warns-fed-rate-hikes-could-trigger-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-23T02:47:39Z",
-   "fetchedAt": "2026-11-23T09:05:41Z",
-   "summary": "Markets and economists widely expect the US Federal Reserve to raise interest rates by 25 basis points in its December meeting.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8341FZ3Y20X594GP00EB6TG/hi-what-the-feds-rate-cut-means-for-crypto-markets-2.jpg"
-  },
-  {
-   "id": "392fb31e7f54d654",
-   "title": "Dax: Börsen starten mit leichter Entspannung in die Woche",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/b%C3%B6rse-dax-erholt-sich-leicht-nach-sechs-verlusttagen-in-folge/ar-AA2i1kMa",
-   "source": "DER SPIEGEL via MSN",
-   "topic": "aktien",
-   "published": "2026-11-23T02:38:46Z",
-   "fetchedAt": "2026-11-24T06:03:24Z",
-   "summary": "Sechs Tage in Folge ist es für den Dax abwärtsgegangen, der Leitindex fiel auf den tiefsten Stand seit Anfang Oktober. Jetzt gibt es zu Handelsbeginn immerhin ein kleines Plus.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.GbnqdBC0Z2jW0DI6gXuSkg&pid=News"
-  },
-  {
-   "id": "b64fc997738cc0bb",
-   "title": "Ethereum: Wie viel Verlust ein Investment von vor 1 Jahr eingebracht hätte",
-   "url": "https://www.msn.com/de-de/nachrichten/other/ethereum-wie-viel-verlust-ein-investment-von-vor-1-jahr-eingebracht-h%C3%A4tte/ar-AA2i1UgM",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-11-23T02:03:04Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Bei einer frühen Ethereum-Investition müssten Anleger so viel Verlust verbuchen.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
