@@ -1,6 +1,72 @@
 {
- "generatedAt": "2026-12-02T06:05:20Z",
+ "generatedAt": "2026-12-02T07:05:21Z",
  "articles": [
+  {
+   "id": "5cc2bdd6440d9cf1",
+   "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+   "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-02T07:03:17Z",
+   "fetchedAt": "2026-12-02T07:05:21Z",
+   "summary": "CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/6afa7aee3dd3e7c1e37e3929a4ac24b7cebaccdd-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "1527b0cb3389e8da",
+   "title": "Börse: Dax im Plus dank Chipaktien Erholung",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-im-plus-dank-chipaktien-erholung-a-c3c2310c-a6fb-44ea-9d2d-ef5baf345006#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-02T06:58:00Z",
+   "fetchedAt": "2026-12-02T07:05:21Z",
+   "summary": "Gestützt durch Gewinne bei US-Techwerten dürfte der Dax mit Gewinnen in den Handel starten. Asiens Börsen notieren freundlich.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
+   "id": "6ceb59d63d305e4b",
+   "title": "Börsenausblick: Rückenwind für den DAX",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-02T06:41:12Z",
+   "fetchedAt": "2026-12-02T07:05:21Z",
+   "summary": "Dem deutschen Aktienmarkt winkt eine weitere Kurserholung. Sowohl in den USA als auch in Asien sind die Kurse wieder gestiegen. Für Schlagzeilen sorgt weiter KI-Vorreiter Nvidia.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/11478f9f-f5e4-4ebf-b73b-b442495b2c01/AAABnWu-JDE/AAABnSSvrFg/16x9-big/boerse-502.jpg?width=1920"
+  },
+  {
+   "id": "a83be430d3bae093",
+   "title": "Welcome to Vice City: Tesla Cybercab gets a Miami launch date",
+   "url": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-02T06:29:40Z",
+   "fetchedAt": "2026-12-02T07:05:21Z",
+   "summary": "Tesla teases a December 10 date for Cybercab in Miami, its first city outside Texas. The post Welcome to Vice City: Tesla Cybercab gets a Miami launch date appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/05/tesla-cybertruck-towing-cybercab-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "242c74242407a7cf",
+   "title": "Warren Buffett ist tot: Reaktionen von Tim Cook, Barack Obama und Bill Gates",
+   "url": "https://www.manager-magazin.de/finanzen/geldanlage/warren-buffett-ist-tot-reaktionen-von-tim-cook-barack-obama-und-bill-gates-a-e89303af-5693-4546-a280-5c5e0459ddfc#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-02T06:26:00Z",
+   "fetchedAt": "2026-12-02T07:05:21Z",
+   "summary": "Banker, Firmenchefs, Ex-Präsidenten: Der Tod von Warren Buffett sorgt für große Anteilnahme. Die Reaktionen im Überblick.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/f6310b43-0001-0004-0000-000001032404_w520_r2.08_fpx51_fpy29.jpg"
+  },
   {
    "id": "974544ff96fb2d0b",
    "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
@@ -208,6 +274,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SQNJ93B8JX1N1EKHDJHYD2/hi-how-binance-plans-to-bring-tokenized-us-stocks-1.jpg"
+  },
+  {
+   "id": "7021c80ba44fe4d7",
+   "title": "Will die NASA die Starship-Mondfähre streichen?",
+   "url": "https://www.msn.com/de-de/nachrichten/other/will-die-nasa-die-starship-mondf%C3%A4hre-streichen/vi-AA2iG43R",
+   "source": "YouTube via MSN",
+   "topic": "spacex",
+   "published": "2026-12-01T22:00:00Z",
+   "fetchedAt": "2026-12-02T07:05:21Z",
+   "summary": "Manchmal schmeißt die Raumfahrt-Welt mit Gerüchten um sich, die uns alle auf Trab halten – und das Neueste? Die NASA könnte SpaceX’ Starship als Mondfähre für Artemis streichen! Shawn Duffy, interimis ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.RWMyDKHJmHg8tKQJ7mZaGA&pid=News"
   },
   {
    "id": "bd312cec1c97acf7",
@@ -890,6 +971,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RDHY9PBFVHEQX53A0F3SBP/robber-thief-hacker-dollar-2021.jpg"
+  },
+  {
+   "id": "d6fde600c1885513",
+   "title": "Verteidigung: Russlands Antwort auf Starlink lässt auf sich warten",
+   "url": "https://www.handelsblatt.com/politik/international/verteidigung-russlands-antwort-auf-starlink-laesst-auf-sich-warten/100270897.html",
+   "source": "Handelsblatt",
+   "topic": "spacex",
+   "published": "2026-12-01T09:39:00Z",
+   "fetchedAt": "2026-12-02T07:05:21Z",
+   "summary": "Beim eigenen Satelliteninternet Rassvet kämpft Russland mit massiven Verzögerungen. Das System erhöht die Gefahr für die Ukraine – und auch für Europa. Ein Überblick.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.X_R530i4QhwyEwOKhLFNdQ&pid=News"
   },
   {
    "id": "8d48300a7ad61a29",
@@ -3548,6 +3644,22 @@
     "Tesla Aktie"
    ],
    "image": "https://images.boersenmedien.com/images/e1a72192-ef43-46cb-b8b2-b433d98825e3.jpg?w=1280",
+   "imgTried": true
+  },
+  {
+   "id": "a38b085a158b4d4f",
+   "title": "Bitcoin Kurs Ethereum (BTC/ETH) - Kurs & Rechner",
+   "url": "https://coinmarketcap.com/de/currencies/bitcoin/btc/eth/",
+   "source": "coinmarketcap",
+   "topic": "crypto",
+   "published": "2026-11-29T16:00:00Z",
+   "fetchedAt": "2026-12-02T07:05:21Z",
+   "summary": "Diese Tabelle zeigt den Verlauf der Umrechnungskurse von BTC in ETH für jeden Tag der Vorwoche an. Diese Kursverläufe werden ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://s2.coinmarketcap.com/static/cloud/img/splash_600x315_1.png?_=9097562",
    "imgTried": true
   },
   {
@@ -11229,120 +11341,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/0e57bcabdda3/w4447h2501x0y230/202611/2bed8e56-f084-4f39-8868-c890b19edb4b/comeback-beim-chipriesen.webp"
-  },
-  {
-   "id": "12a816c118d42864",
-   "title": "Tesla-Aktie springt hoch: Cybercab-Halle in Grünheide stößt auf Widerstand vor Ort",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSUdMdTRNNjBYeVBadWFOSlpQWnhMOTZ6RmdsNTl1bkVEUG56WnBrQmtpRzdFUGxUZGVQRjFGR3pKV3ZJcWx1MVJuRkEtenRDdTRONEIzWFVlcVRyaXJDWkNFRkJEaUhFZkRCTnR0MVVybDZpamNjRzIzWmVuSExJZFo4Wm1XWTVQYmcxXzJiYzRjSFJLcFk4bVFiMVZwM3VkRnR3cjh0V2RNNnY3eVdTSmNhTzJQcDNjYTRzMDM0eVVtM2Rtc3ZCaHNRWUNBSmxYN3RWMg?oc=5",
-   "source": "finanzen.at",
-   "topic": "tesla",
-   "published": "2026-11-23T21:07:00Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "ce2a13c673c28eaf",
-   "title": "Nvidia-Affäre: Huangs Comeback stinkt zum Himmel",
-   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-und-nvidia-das-comeback-stinkt-zum-himmel-201710277.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-23T21:06:00Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Unter Druck von Donald Trump holt Nvidia seinen Mitgründer zurück. Das ist ein ungeheuerlicher Vorgang. Und ob es wirklich gut für das Unternehmen ist, ist fraglich.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/f0c5bc170c19/w8256h4644x0y0/202611/d94c6bd6-3f0a-43c3-968d-a410f28dd494/sieg-mit-beigeschmack-die.webp"
-  },
-  {
-   "id": "3eb5772243d74881",
-   "title": "US seeks to recover $1.1B in crypto stolen in North Korea-linked Binance hack",
-   "url": "https://cointelegraph.com/news/us-seeks-11b-crypto-stolen-north-korea-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-23T21:04:03Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "US prosecutors are seeking control of stolen USDC, while Elliptic says hackers have moved $247 million through Bitcoin mixers.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M852ASST1D3G389ZE09VJZTA/hi-how-binance-plans-to-bring-tokenized-us-stocks-1.png"
-  },
-  {
-   "id": "164239fd8a04d4b1",
-   "title": "Bleibt die Volatilität im S&P 500 nach jeweils 27 starken Auf- und Abwärtsbewegungen bestehen?",
-   "url": "https://de.beincrypto.com/sp-500-volatilitaet-grosse-schwankungen-2026/",
-   "source": "BeInCrypto",
-   "topic": "aktien",
-   "published": "2026-11-23T20:48:00Z",
-   "fetchedAt": "2026-11-24T06:03:24Z",
-   "summary": "Die Volatilität des S&P 500 hat im Jahr 2026 jeweils 27 starke Auf- und Abwärtstage erzeugt, was deutet der Gleichstand für den weiteren Verlauf an?",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.pJkCk6Y5WOSbMkiddJTlkQ&pid=News"
-  },
-  {
-   "id": "458a407cd90957b8",
-   "title": "Kalshi secures temporary win in New York gambling law dispute",
-   "url": "https://cointelegraph.com/news/kalshi-temporary-win-new-york-gambling-law-dispute?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-23T20:38:43Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "The ruling allows Kalshi to continue operating as its legal battle with New York over sports-related event contracts moves toward a January hearing.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M84YTSSZCSXXMQBKZMNS9T51/hi-when-prediction-markets-go-wrong-who-decides-what-counts-as-the-truth-2.jpg"
-  },
-  {
-   "id": "f70ab49e071ee7a2",
-   "title": "“No Synergies” in a SpaceX-Tesla Merger? Really? Starlink Just Showed Up in a Cybercab Roof",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWtDbmlmTFlFUUpyVElVeDhTRDQ2ZDZWZjE5UldvLWFrTkY4dDlJckJqVGdWN25RY0FralJtWFJIakYyNlh3RFFBZG1ZS0dQNDZwOVZjTEtaS3RUcFloT2lZWE1HeU5faFh6UmdvTmVGM1RuTDM1bVg2eTIyVnJ1TmxqUUhmUnY1YlV1ZEtScXVnMUdoOTZvZkJ2MGplemNEM3VCeEN0UHB1eWpxeUpaU3U1dERwUHFN?oc=5",
-   "source": "TIKR.com",
-   "topic": "tesla",
-   "published": "2026-11-23T20:38:07Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "d105776d94d1b305",
-   "title": "Neue Hiobsbotschaft aus Washington – DAX knickt ein",
-   "url": "https://www.deraktionaer.de/artikel/indizes/neue-hiobsbotschaft-aus-washington-dax-knickt-ein-20449969.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-11-23T20:30:00Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "DAX im Rückwärtsgang: Die Androhung neuer US-Zölle, straffe EZB-Töne und heftige Verluste bei Infineon, Aixtron und Aurubis verhageln den Dienstag. Alle Details.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.X3FqTo9QY4xl4gIAI-qyBQ&pid=News"
-  },
-  {
-   "id": "97fa2693bebfac6a",
-   "title": "Schwacher Handel: So bewegt sich der S&P 500 aktuell",
-   "url": "https://www.finanzen.at/nachrichten/aktien/schwacher-handel-so-bewegt-sich-der-s&p-500-aktuell-1036796585",
-   "source": "finanzen.at",
-   "topic": "aktien",
-   "published": "2026-11-23T20:01:00Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "Der S&P 500 erleidet aktuell Verluste. Der S&P 500 fällt im NYSE-Handel um 17:59 Uhr um 1,09 Prozent auf 7 158,58 Punkte. Der Wert der enthaltenen Werte beträgt damit 58,608 Bio. Euro. In den Dienstag ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Nzt95mOzOwLkRPjApZFvPA&pid=News"
   }
  ]
 }
