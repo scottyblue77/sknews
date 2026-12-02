@@ -1,6 +1,58 @@
 {
- "generatedAt": "2026-12-02T04:05:21Z",
+ "generatedAt": "2026-12-02T05:05:25Z",
  "articles": [
+  {
+   "id": "d96ef5f43ad19423",
+   "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+   "url": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-02T04:57:34Z",
+   "fetchedAt": "2026-12-02T05:05:25Z",
+   "summary": "The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RCTBM6ATW5K6885082AJQ4/kalshi.jpg"
+  },
+  {
+   "id": "2ea0ced30f18cb3f",
+   "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+   "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-02T04:49:30Z",
+   "fetchedAt": "2026-12-02T05:05:25Z",
+   "summary": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/d0bcf869b837ccf2ce4f7e52ad56475b891e395d-1508x848.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "7b587b3de91c98b9",
+   "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+   "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-02T04:39:13Z",
+   "fetchedAt": "2026-12-02T05:05:25Z",
+   "summary": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/b870a99b3666942b2ac0a5c20219248585e42b45-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "9ee45a89b4d27b1c",
+   "title": "Tackle Talebound Tetris With Community Puzzle Solver Website",
+   "url": "https://www.wowhead.com/news=384046/tackle-talebound-tetris-with-community-puzzle-solver-website",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-02T04:33:04Z",
+   "fetchedAt": "2026-12-02T05:05:25Z",
+   "summary": "Talebound is here, and players have immediately pinpointed Tetris as one of the frustrating points - there's a website to help you solve them fast! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56292-tackle-talebound-tetris-with-community-puzzle-solver-website.jpg"
+  },
   {
    "id": "1e42e276a3e50714",
    "title": "Warren Buffett gestorben: Zitate von A bis Z erklären Erfolg der Investmentlegende",
@@ -424,6 +476,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/13bb2e98aa4550691b1f57fcf2e438257d58cfe6-6000x3375.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "e597272072823609",
+   "title": "WoW: Macht heute einen Tag Pause von Forever, denn Retail hat den „Hades-Patch“",
+   "url": "https://mein-mmo.de/wow-midnight-patch-1217-talebound-modus/",
+   "source": "Mein-MMO.de",
+   "topic": "wow",
+   "published": "2026-12-01T16:00:00Z",
+   "fetchedAt": "2026-12-02T05:05:25Z",
+   "summary": "Ein neuer Patch für das moderne World of Warcraft steht an. Das spannendste dürfte aber nicht die Story sein, sondern ein ganz neuer Spielmodus.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.2NdXfAtlZgWlCAtg2QvNGw&pid=News"
   },
   {
    "id": "fa329ef049bc0981",
@@ -1092,6 +1159,7 @@
    "summary": "Während die Wall Street ihre beste Thanksgiving-Woche seit 2008 feierte, beendete Bitcoin den November mit einem Minus von rund 23 Prozent. Die US-Spot-Bitcoin-ETFs verzeichneten mit Nettoabflüssen vo ...",
    "via": "Suche: Ethereum",
    "matched": [
+    "Bitcoin",
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.GMXScCVr7Hg8Nt4k_Tswdw&pid=News"
@@ -1213,6 +1281,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pakXWi5ERqKUNxze3hb0yw&pid=News"
+  },
+  {
+   "id": "71817661ed18ee02",
+   "title": "DAX im Plus, aber das ist jetzt wichtig - Lufthansa, Bitcoin, Cintas, Gerresheimer, Anthropic, Meta",
+   "url": "https://www.boerse-online.de/nachrichten/aktien/dax-im-plus-aber-das-ist-jetzt-wichtig-lufthansa-bitcoin-cintas-gerresheimer-anthropic-meta-20456893.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "crypto",
+   "published": "2026-12-01T01:02:00Z",
+   "fetchedAt": "2026-12-02T05:05:25Z",
+   "summary": "Der DAX startet im Plus, während Gerresheimer nach dem Verkauf seines Kunststoffgeschäfts steigt. Lufthansa leidet unter JPMorgan-Abstufung, Bitcoin bleibt schwach.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.b-vsVSPr5IxdeYrda1LUYw&pid=News"
   },
   {
    "id": "a441a427c519376e",
@@ -9535,6 +9618,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M87NDASB12J5RE5T6ERAE76K/detective-coin-2.png"
   },
   {
+   "id": "fc3a55179cff3a29",
+   "title": "Bitcoin-Prognose: Hält die Unterstützung bei 58.000 Dollar?",
+   "url": "https://www.ig.com/ch/nachrichten-und-trading-ideen/bitcoin-prognose-zyklus-charttechnik-etf-fluesse-261125",
+   "source": "IG",
+   "topic": "crypto",
+   "published": "2026-11-24T21:29:00Z",
+   "fetchedAt": "2026-12-02T05:05:25Z",
+   "summary": "Bitcoin-Prognose für die kommenden Monate: Was die Unterstützung um 58.000 Dollar, frühere Bärenmärkte und ETF-Abflüsse für den Kurs bedeuten.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.3VpiqN--eeRTjaFFhzEi1Q&pid=News"
+  },
+  {
    "id": "e407846caf8d178a",
    "title": "\"Kleinstaaterei\" bei Satelliten wird Starlink nicht ablösen, mahnen Experten",
    "url": "https://www.derstandard.at/story/3000000350821/kleinstaaterei-bei-satelliten-wird-starlink-nicht-abloesen-mahnen-experten",
@@ -11241,102 +11339,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/9c6baa6823c28467fc75fe889e204ecc283367d0-8192x5464.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "8b2fdf053b9b35e0",
-   "title": "Tesla FSD v15’s ‘Reality View’ has one complaint and Musk has the solution",
-   "url": "https://www.teslarati.com/tesla-fsd-v15s-reality-drive-one-complaint-musk-solution/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-11-23T18:17:44Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Tesla Full Self-Driving version 15’s biggest feature, “Reality View,” has one complaint, but in typical fashion, CEO Elon Musk already announced a solution. Upon the release of the v15 Full Self-Driving suite on Saturday, one of the first impressions of the new Reality View featu",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "fa34006d99dee665",
-   "title": "Nvidia's Jensen Huang faces Senate scrutiny despite Trump-backed return as CEO",
-   "url": "https://www.coindesk.com/business/2026/11/23/nvidia-s-jensen-huang-faces-senate-scrutiny-despite-trump-backed-return-as-ceo",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-23T18:12:05Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Congressional scrutiny will continue even as CEO returns to lead the company after his affair scandal and its national-security implications.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/062ee13165eafedad289a1eaa0a5f5b87226a9f3-594x396.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "2ae1a9e0dfdf726a",
-   "title": "Tesla Aktie bei 316,13 Euro – 0,46 % gestiegen",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BY3NJb011S19Db1NWYUc0NTAzR0hHMDJ6c0tuMUhMTVJVSGFvcER6UG5XZkdNeEhpOW5JZlhIX3BPXzRnNmw1SXh6c0hkOHptRVNNWjZpclpLcnBldFozXzdGdGlhWUFXeWVBOHdDLVNzbEgySFEyQVl3QWlVdnc?oc=5",
-   "source": "tixio - Nachrichten",
-   "topic": "tesla",
-   "published": "2026-11-23T18:09:13Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "e29faec133e3a269",
-   "title": "As it happened: NG-25 preview news teleconference",
-   "url": "https://spaceflightnow.com/2026/11/23/as-it-happened-ng-25-preview-news-teleconference/",
-   "source": "spaceflightnow.com",
-   "topic": "spacex",
-   "published": "2026-11-23T18:00:35Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral.",
-   "via": "https://spaceflightnow.com/feed/",
-   "matched": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261123_NG-24_Cygnus.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "6846508d0d79af90",
-   "title": "Cuomo says rivals urged companies to opt out of OKXICE tokenized stocks",
-   "url": "https://cointelegraph.com/news/cuomo-rivals-urged-companies-reject-okx-ice-tokenized-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-23T17:42:18Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Former New York Gov. Andrew Cuomo said competitors encouraged companies to opt out of OKXICE’s rollout, while some issuers simply wanted more time.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M84M84M1DETDNEDTPRT3V1N7/hi-okx-fake-ban.png"
-  },
-  {
-   "id": "74e0ed36671c952b",
-   "title": "Bitcoin rebound already losing steam as AI trade returns with a bang",
-   "url": "https://www.coindesk.com/markets/2026/11/23/bitcoin-rebound-already-losing-steam-as-ai-trade-returns-with-a-bank",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-23T17:31:27Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Nvidia jumped more than 30% and has recovered most of its losses since CEO Jensen Huang stepped down, but bitcoin is lagging as U.S. selling persists, traders said.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "e8b9c0cd8a0d0c0d",
-   "title": "Vermögensaufstellung: Bequemlichkeit wird zum Risiko",
-   "url": "https://www.faz.net/aktuell/finanzen/kapitalmarkt-warum-bequemlichkeit-jetzt-zum-risiko-wird-201701641.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-23T17:22:38Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Lange konnten es sich Anleger am Kapitalmarkt leicht machen. Das ist jetzt vorbei.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/39cbc932e952/w3500h1969x0y86/201804/431.0.20490925/wer-kuenftig-an-den.webp"
   }
  ]
 }
