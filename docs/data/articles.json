@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-02T18:05:33Z",
+ "generatedAt": "2026-12-02T19:05:24Z",
  "articles": [
+  {
+   "id": "ca88f844f4709749",
+   "title": "Blizzard Acknowledges UI Issues with Patch 12.1.7 - Working on a Fix",
+   "url": "https://www.wowhead.com/news=384052/blizzard-acknowledges-ui-issues-with-patch-12-1-7-working-on-a-fix",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-02T18:58:40Z",
+   "fetchedAt": "2026-12-02T19:05:24Z",
+   "summary": "Blizzard has acknowledged the UI issues with Patch 12.1.7 and has announced they are working on a fix. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56297-blizzard-acknowledges-ui-issues-with-patch-12-1-7-working-on-a-fix.jpg"
+  },
+  {
+   "id": "0c5cf12a27956f70",
+   "title": "\"The Walker on the Ice\" - New Blizzard Video Highlighting December Trading Post",
+   "url": "https://www.wowhead.com/news=384050/the-walker-on-the-ice-new-blizzard-video-highlighting-december-trading-post",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-02T18:06:41Z",
+   "fetchedAt": "2026-12-02T19:05:24Z",
+   "summary": "Blizzard has released a new short video highlighting the Walker on the Ice and the December Trading Post! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56295-the-walker-on-the-ice-new-blizzard-video-highlighting-december-trading-post.jpg"
+  },
   {
    "id": "a0cb2b21ee5e8ca4",
    "title": "Elon Musk says SpaceX will make another Starship process autonomous",
@@ -741,6 +767,21 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/f6310b43-0001-0004-0000-000001032404_w520_r2.08_fpx51_fpy29.jpg"
+  },
+  {
+   "id": "83368d7a72ac17e5",
+   "title": "5 Prozent Plus – Citis DAX‑Favorit für 2027 steigt schon heute kräftig",
+   "url": "https://www.deraktionaer.de/artikel/aktien/5-prozent-plus-citis-dax-favorit-fuer-2027-steigt-schon-heute-kraeftig-20458790.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-02T06:22:00Z",
+   "fetchedAt": "2026-12-02T19:05:24Z",
+   "summary": "Daimler Truck profitiert von positiver Analystenbewertung und steigt um 5%. Kursziel bei 51 Euro, optimistisch für 2027 mit starkem Wachstum in Nordamerika.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.c-e0NLYDn_rHOjGgzyvOPQ&pid=News"
   },
   {
    "id": "f23720069c63adb7",
@@ -11300,54 +11341,6 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.NUWjsxtQMn3Y1zcM4hqp1Q&pid=News"
-  },
-  {
-   "id": "6b23d933257b922d",
-   "title": "iShares Core S&P 500 UCITS ETF (Acc)",
-   "url": "https://extraetf.com/de/etf-profile/IE00B5BMR087",
-   "source": "extraetf",
-   "topic": "aktien",
-   "published": "2026-11-24T15:59:00Z",
-   "fetchedAt": "2026-11-27T21:05:27Z",
-   "summary": "Ich bin einverstanden, dass mich die Isarvest GmbH (Verlag), Ickstattstraße 7, 80469 München, per E-Mail auf interessante ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://extraetf.com/assets/images/pages/etf-profile-extraetf.png",
-   "imgTried": true
-  },
-  {
-   "id": "8dad401fbf8dc656",
-   "title": "iShares S&P 500 Information Technology Sector ETF",
-   "url": "https://www.finanzen.net/etf/ishares-sp-500-information-technology-sector-etf-ie00b3wjkg14",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-11-24T15:59:00Z",
-   "fetchedAt": "2026-11-27T23:05:23Z",
-   "summary": "iShares S&P 500 Information Technology Sector ETF im Aufwind Bei 41,26 EUR erreichte der iShares S&P 500 Information Technology ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "5b5731ca1787252d",
-   "title": "Tesla Aktie News: Tesla verbilligt sich am Dienstagabend",
-   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-13-10-2026-14752043",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-11-24T15:11:00Z",
-   "fetchedAt": "2026-11-25T05:05:13Z",
-   "summary": "Zu den Verlierern des Tages zählt am Freitagabend die Aktie von Tesla. Die Tesla-Aktie wies zuletzt Verluste aus. Im NASDAQ ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
