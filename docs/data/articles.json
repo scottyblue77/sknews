@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-02T08:05:20Z",
+ "generatedAt": "2026-12-02T09:05:23Z",
  "articles": [
+  {
+   "id": "9be2c23f7d5c150e",
+   "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+   "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-02T08:32:09Z",
+   "fetchedAt": "2026-12-02T09:05:23Z",
+   "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TV78BJCEGM6Y5ZQRGFAVDT/hi-bitcoin-etfs-a-beginners-guide-to-exchange-traded-funds.jpg"
+  },
+  {
+   "id": "d9177f3a373bcc63",
+   "title": "Muster seit ETF-Boom: „Buy the dip“ als Erfolgsstrategie an der Börse",
+   "url": "https://www.faz.net/aktuell/finanzen/buy-the-dip-wie-anleger-mit-dax-ruecksetzern-und-etf-sparplaenen-vermoegen-aufbauen-accg-201733273.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-02T08:30:27Z",
+   "fetchedAt": "2026-12-02T09:05:23Z",
+   "summary": "Die Kursrückschläge am Aktienmarkt dauern selten mehr als wenige Tage. Wer sie konsequent zum Einstieg nutzt, fährt damit seit einigen Jahren sehr gut. Aber es geht noch besser.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/43e93356c805/w3194h1797x0y0/202611/41b8934d-29b5-4546-87b8-b8f61658d7ea/tief-im-minus-wenn-die-dax.webp"
+  },
+  {
+   "id": "ab01e9c9169703a2",
+   "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
+   "url": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-02T08:14:35Z",
+   "fetchedAt": "2026-12-02T09:05:23Z",
+   "summary": "Variational has opened registration for its upcoming VAR token airdrop amid growing interest in decentralized exchanges.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/c20ea4a368070b9a48613563086472d01b10b34f-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "781b7ba5a9d5c0f3",
    "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
@@ -237,6 +276,36 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56286-omnium-folio-points-reset-midnight-patch-12-1-7-known-issues-and-information.jpg"
+  },
+  {
+   "id": "129b3512aea89c45",
+   "title": "DAX-Check LIVE: Aixtron, Aurubis, DHL Group, Munich Re, OHB, Omterra im Fokus",
+   "url": "https://www.deraktionaer.de/videos/dax-checklive/dax-check-live-aixtron-aurubis-dhl-group-munich-re-ohb-omterra-im-fokus-20458302.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-02T00:03:00Z",
+   "fetchedAt": "2026-12-02T09:05:23Z",
+   "summary": "DAX startet fester bei 25.610 Punkten. Aixtron kündigt Rückkaufprogramm an, Aurubis plant Rekorddividende. Blicke auf US-Beschäftigungsreport gerichtet.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.eX24qwEaHIMN8OBA3AFi0Q&pid=News"
+  },
+  {
+   "id": "a74294d6bd57a64a",
+   "title": "Russlands Antwort auf Starlink lässt auf sich warten",
+   "url": "https://www.msn.com/de-de/nachrichten/other/russlands-antwort-auf-starlink-l%C3%A4sst-auf-sich-warten/ar-AA2iGtSE",
+   "source": "Handelsblatt via MSN",
+   "topic": "spacex",
+   "published": "2026-12-01T23:39:00Z",
+   "fetchedAt": "2026-12-02T09:05:23Z",
+   "summary": "Russlands Antwort auf Starlink lässt auf sich warten",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ylchsjHnjKhiVc8EH4YEhA&pid=News"
   },
   {
    "id": "e5663874d7a54329",
@@ -11276,73 +11345,6 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.0d2IXhtxIHsN6yY1J0Kykw&pid=News"
-  },
-  {
-   "id": "619462aaebd2a1c5",
-   "title": "CFTC staff say exchanges can count Bitcoin toward operating reserves",
-   "url": "https://cointelegraph.com/news/cftc-staff-say-exchanges-can-count-bitcoin-toward-operating-reserves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-23T23:43:34Z",
-   "fetchedAt": "2026-11-24T06:03:24Z",
-   "summary": "The staff guidance allows Bitcoin, Ether and payment stablecoins to count towards operating reserves.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M85B9CDHGAHS6MHGSVMX0BWZ/hi-report-suggests-women-underrepresented-on-memecoin-market-structure-cftc.jpg"
-  },
-  {
-   "id": "9fe6492cfff01145",
-   "title": "DAX-FLASH: Knapp im Plus im aufgehelltem Börsenumfeld",
-   "url": "https://www.boerse.de/nachrichten/DAX-FLASH-Knapp-im-Plus-im-aufgehelltem-Boersenumfeld/38735854",
-   "source": "boerse.de",
-   "topic": "aktien",
-   "published": "2026-11-23T23:09:00Z",
-   "fetchedAt": "2026-11-25T00:05:12Z",
-   "summary": "FRANKFURT (dpa-AFX) - Nach der KI-Erholungsrally zu Wochenbeginn steuert der Dax am Dienstag zunächst auf einen wenig bewegten Start zu. Zwei ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.yLd_qqO4NnUy7MPBUaqslQ&pid=News"
-  },
-  {
-   "id": "251a6f757d92701c",
-   "title": "SpaceX launches classified payload for the U.S. Space Force",
-   "url": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
-   "source": "spaceflightnow.com",
-   "topic": "spacex",
-   "published": "2026-11-23T22:21:32Z",
-   "fetchedAt": "2026-11-24T22:32:34Z",
-   "summary": "The mission is the third in a series of flights for the U.S. Space Force with a ‘TH’ designation in public filings. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 7:55 a.m. PST (10:55 a.m. EST / 1555 UTC).",
-   "via": "https://spaceflightnow.com/feed/",
-   "matched": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261124_USSF_266_South_Hill_Horiz.jpg"
-  },
-  {
-   "id": "249892d81cf2ce7f",
-   "title": "Live coverage: Arianespace to launch Amazon Leo sats amid rocket crunch",
-   "url": "https://spaceflightnow.com/2026/11/23/live-coverage-arianespaces-launches-amazon-leo-sats-amid-rocket-crunch/",
-   "source": "spaceflightnow.com",
-   "topic": "spacex",
-   "published": "2026-11-23T22:14:49Z",
-   "fetchedAt": "2026-11-24T06:03:24Z",
-   "summary": "The Leo Europe 4 mission will the fourth flight of Amazon Leo satellites on an Ariane 6 rocket and the 16th launch for the constellation. Liftoff from Europe’s Spaceport in French Guiana is scheduled during a window that opens at 8:09 a.m. Kourou Time (6:09 a.m. EST / 1109 UTC).",
-   "via": "https://spaceflightnow.com/feed/",
-   "matched": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261122_LE-04_fairing.jpeg"
-  },
-  {
-   "id": "eb11ed2e7d8e2101",
-   "title": "wall street: Anthropic kann vom Huang-Hype nicht profitieren",
-   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/boerse-anthropic-kann-vom-hype-um-huangs-nvidia-rueckkehr-nicht-profitieren-201710953.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-23T22:00:47Z",
-   "fetchedAt": "2026-11-24T06:03:24Z",
-   "summary": "Jensen Huangs Comeback als Nvidia-CEO hat an den US-Börsen eine Tech-Rallye ausgelöst. Während viele Nasdaq-Werte zweistellige Gewinne verbuchten, geht es für Börsenneuling Anthropic weiter bergab.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/cafe13460c54/w6000h3375x0y313/202611/e0dd29cb-f2f9-4e1d-aee9-e1527b08c457/sorgenkind-anthropic-schon.webp"
   }
  ]
 }
