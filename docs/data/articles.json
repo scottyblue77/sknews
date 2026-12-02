@@ -1,6 +1,60 @@
 {
- "generatedAt": "2026-12-02T17:05:23Z",
+ "generatedAt": "2026-12-02T18:05:33Z",
  "articles": [
+  {
+   "id": "a0cb2b21ee5e8ca4",
+   "title": "Elon Musk says SpaceX will make another Starship process autonomous",
+   "url": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-02T18:03:57Z",
+   "fetchedAt": "2026-12-02T18:05:33Z",
+   "summary": "Elon Musk has stated that the stacking of Starship vehicles at Starbase will become fully automated and completed in under five minutes. Musk revealed the plans after responding to a time-lapse of Ship 42 being placed atop Booster 22. In current operations the main lift takes rou",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/04/space-starship-v3-static-fire-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "b8cfc0e601bab717",
+   "title": "Frozen USD1 from Binance hack returned to exchange",
+   "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-02T17:41:57Z",
+   "fetchedAt": "2026-12-02T18:05:33Z",
+   "summary": "Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ90NM5VMVPP2RS3Z5411X/paper-airplane-generic-tokens.png"
+  },
+  {
+   "id": "74518ea01dc189c6",
+   "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+   "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-02T17:10:07Z",
+   "fetchedAt": "2026-12-02T18:05:33Z",
+   "summary": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ902DY3315HS8CC83CSN9/article-covers-153214-bitcoin-classic-uptober-bulls-defend-60k-btc-price-1280x853.webp"
+  },
+  {
+   "id": "b2524e1d023aa6b6",
+   "title": "Tesla Cybertruck gets a big upgrade ahead of its unfortunate ending",
+   "url": "https://www.teslarati.com/tesla-cybertruck-big-upgrade-ahead-unfortunate-ending/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-02T17:07:55Z",
+   "fetchedAt": "2026-12-02T18:05:33Z",
+   "summary": "Tesla Cybertruck is receiving one final significant upgrade even as production approaches its end. Tesla announced recently that even tighter turns are now rolling out to new vehicles, requiring software version 2026.44 or newer and applying only to model year 2027 trucks. This a",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/08/tesla-cybertruck-awd-1-1-1000x600.jpg",
+   "imgTried": true
+  },
   {
    "id": "b8626af231a7a90d",
    "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
@@ -13,6 +67,19 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/ba7711718abff560f6bffba93947c12093554e65-4498x3000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "157cb67d50e35c12",
+   "title": "Warren Buffett: Nachruf von Hendrik Leber – Abschied vom erfolgreichsten Investor in der Geschichte",
+   "url": "https://www.manager-magazin.de/finanzen/geldanlage/warren-buffett-nachruf-von-hendrik-leber-abschied-vom-erfolgreichsten-investor-in-der-geschichte-a-12df8f25-8478-4459-b683-60a786bc875a#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-02T16:48:00Z",
+   "fetchedAt": "2026-12-02T18:05:33Z",
+   "summary": "Für den bekannten Value-Investor und Acatis-Chef Hendrik Leber war Warren Buffett ein Jahrhundertinvestor, der immer der einfache Mann blieb und Ratschläge gab wie ein gutmütiger Schwiegervater. Eine persönliche Würdigung.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/30710d47-0001-0004-0000-000001159287_w520_r2.08_fpx51_fpy34.jpg"
   },
   {
    "id": "b13a0c4c5bdf692e",
@@ -397,6 +464,22 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TYXMZEPKM8C6KMMG8YBNJV/trump-and-stablecoin-coming-through.jpg"
   },
   {
+   "id": "6a5f92e7140a3cde",
+   "title": "Tesla Assisted Driving: EU fordert Änderungen vor Votum",
+   "url": "https://www.notebookcheck.com/Tesla-Assisted-Driving-EU-fordert-AEnderungen-vor-Votum.1465691.0.html",
+   "source": "Notebookcheck",
+   "topic": "tesla",
+   "published": "2026-12-02T09:58:00Z",
+   "fetchedAt": "2026-12-02T18:05:33Z",
+   "summary": "Vor der entscheidenden Sitzung des Technischen Ausschusses Kraftfahrzeuge (TCMV) am 15. Dezember 2026 bestätigt die EU-Kommission weitere Auflagen für Tesla Assisted Driving (TAD). Das ehemals als FSD ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.notebookcheck.com/fileadmin/Notebooks/News/_nc5/ModelYPremium-3.jpg",
+   "imgTried": true
+  },
+  {
    "id": "43ebf1aea7aa9fa6",
    "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
    "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -408,6 +491,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg"
+  },
+  {
+   "id": "abe0da320de6d15d",
+   "title": "DAX: Erholung geht weiter – Kaufsignal und jede Menge Hoffnung",
+   "url": "https://www.deraktionaer.de/artikel/aktien/dax-erholung-geht-weiter-kaufsignal-und-jede-menge-hoffnung-20459095.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-02T09:44:00Z",
+   "fetchedAt": "2026-12-02T18:05:33Z",
+   "summary": "Der DAX hat am Mittwoch seine Erholung vom starken Rückschlag im November fortgesetzt. Für den Leitindex stand nach Xetra-Schluss ein Plus von 0,95 Prozent auf 25.801 Punkte zu Buche. Die Chance auf ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.mDuaa_-m5jceJpA8DBNxuQ&pid=News"
   },
   {
    "id": "fde02ab80c35934a",
@@ -1094,6 +1192,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2TJB7047S01XKJY4FWVJGEK/judge-hammer-regulation-cftc-2.jpg"
+  },
+  {
+   "id": "17bc3d3c339f545d",
+   "title": "DAX-Dividendenaktie zieht an: Einstiegssignal und Top-Aussichten für 2027?",
+   "url": "https://www.boerse-online.de/nachrichten/aktien/dax-dividendenaktie-zieht-an-einstiegssignal-und-top-aussichten-fuer-2027-20459115.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "aktien",
+   "published": "2026-12-01T20:08:00Z",
+   "fetchedAt": "2026-12-02T18:05:33Z",
+   "summary": "Daimler Truck Aktien steigen nach positiver Studie der Citibank. Analysten sehen 14% Kurspotenzial und eine Dividendenrendite von 4,5% für 2026.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.eY_ihPckY5_8gxkDkzfgJw&pid=News"
   },
   {
    "id": "ae94361b7a3be082",
@@ -11235,117 +11348,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "84f9d479f8920193",
-   "title": "Anchorage Digital to unveil new asset-management subsidiary",
-   "url": "https://www.coindesk.com/business/2026/11/24/anchorage-digital-to-unveil-new-asset-management-subsidiary",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-24T15:06:32Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "The crypto custody technology firm said it will unveil a separate subsidiary called 61st Parallel Asset Management.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/51258c76d4b544bf939b8e71747497d2f14fe12e-1600x1068.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "ca56e3c8e7804fb1",
-   "title": "S&P 500-Titel Tesla-Aktie: So viel Gewinn hätte eine Investition in Tesla von vor 5 Jahren abgeworfen",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcEd5SmNzcnFIaE9wNFM5SGF0T1k5cVk5Ri1valhEOE9pdFFWekV5cjlXYU5Wa1piZlNrZU8zMDJYZHZnVmkybjRhVXBlblRxVlZ1bFJ5WHBaWXVtc1BHcUdmc1pnSHplM0xrV1RtR3J5bnBJeGlWSXBCdlhBRmVKdW5xZklRakYteHJXdUkybjU0MU9UMUV3TDlUWWJOek84SmRrZHZtMC1WRzgxaEJkTXA4MzdVWWNRZ0NnZENZMDBqMUd4WXdQTXVlOEliNGlMdXloYUZXOXdIX3k2ZTE1NkdleGIwMlk?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-24T15:00:47Z",
-   "fetchedAt": "2026-12-01T00:05:16Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "790ac0c9b33c0b00",
-   "title": "Starlink der Bundeswehr soll 15 Milliarden Euro kosten",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/starlink-der-bundeswehr-soll-15-milliarden-euro-kosten/ar-AA2i9KA7",
-   "source": "Telepolis via MSN",
-   "topic": "spacex",
-   "published": "2026-11-24T15:00:00Z",
-   "fetchedAt": "2026-11-25T00:05:12Z",
-   "summary": "Der Vertrag soll in wenigen Wochen stehen. Bei der Zahl der Satelliten gehen die Angaben aber weit auseinander.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "de76371a658cb528",
-   "title": "Wie Trump an Huangs Rückkehr zu Nvidia verdiente",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/trump-nvidia-aktien-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-11-24T14:51:13Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "Die Rückkehr des Nvidia-Chefs ließ den Aktienkurs des Chipunternehmens in die Höhe schnellen. Profitiert hat davon offenbar auch US-Präsident Trump - der sich zuvor für Huang eingesetzt hatte.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/5ad3c1ca-7297-460a-adf0-5be140c8ea83/AAABogx_eUY/AAABnSSvrFg/16x9-big/nvidia-238.jpg?width=1920"
-  },
-  {
-   "id": "011b840a086811b9",
-   "title": "South Korea proposes ending 2017 ICO ban to boost jobs and onshore crypto investment",
-   "url": "https://www.coindesk.com/policy/2026/11/24/south-korea-proposes-ending-2017-ico-ban-to-boost-jobs-and-onshore-crypto-investment",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-24T14:40:53Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "Token issuers would have to disclose how they plan to spend investors' money and could face criminal charges for misleading buyers.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/376b384856e7fed73b3062e3a29025b2c8262362-4942x2941.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "54bcf1ce2d108f37",
-   "title": "Börsengeschehen: Hund und Herr",
-   "url": "https://www.faz.net/aktuell/finanzen/boerse-mit-solider-auktienauswahl-gegen-schwankungen-201713114.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-24T14:39:46Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "Die Grundlage in der Aktienauswahl muss stimmen. Dann kostet die tägliche Kursfolklore weniger Nerven.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/aa66cab3d2ca/w3310h1862x0y48/202609/43601.0.2534781396/der-bunteste-hund-an-der.webp"
-  },
-  {
-   "id": "d711f5c61ebe58f2",
-   "title": "Sinnvolle Geldanlage?: Die 100 billigsten Aktien",
-   "url": "https://www.faz.net/premium/meine-finanzen/aktien/die-100-billigsten-deutschen-aktien-lohnt-sich-der-kauf-accg-201622177.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-24T14:29:31Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "Das Geheimnis des Aktienmarktes: Kaufe billig, verkaufe teuer. Wir präsentieren die 100 aktuell billigsten deutschen Aktien – und hoffen, sie schlagen sich so gut wie der Vorgängerkorb von 2024.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/a1a7a1e5bf08/w3976h2236x2y274/202607/43601.0.2380648575/inspiration-911-vor-dem.webp"
-  },
-  {
-   "id": "681ffefe2ba27399",
-   "title": "Musk Says Tesla Is Getting Ready to “Return to Growth Mode.” Here’s What Analysts Expect",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWtJTkVQaTUxUHBJUGY2cUlYQmtRVGluR280bUNTaktkNTJJdnVXOFl3SzAwbTVLNkx4d216M0dJTkxSMnFZcDNBNFF0N093VnRTdG4xU1NITzMwWnBVNE03OFJJQWljVFRtSV9qdXhRMHBIN05vQW9yZXk3Z09YVGNNa0JERER3ZlE?oc=5",
-   "source": "TIKR.com",
-   "topic": "tesla",
-   "published": "2026-11-24T14:12:51Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
   }
  ]
 }
