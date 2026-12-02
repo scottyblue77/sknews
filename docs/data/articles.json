@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-02T05:05:25Z",
+ "generatedAt": "2026-12-02T06:05:20Z",
  "articles": [
+  {
+   "id": "974544ff96fb2d0b",
+   "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+   "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-02T05:16:57Z",
+   "fetchedAt": "2026-12-02T06:05:20Z",
+   "summary": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/254961a3adc7c5698b4ba47d0de96c8605400978-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "d96ef5f43ad19423",
    "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
@@ -979,6 +992,21 @@
    "imgTried": true
   },
   {
+   "id": "a2bbd2faaa4f8796",
+   "title": "Tesla Aktie: Dezember-Rally könnte 500 Dollar bringen – Fusion bleibt Wette",
+   "url": "https://goldesel.de/aktien/news/tesla-aktie-dezember-rally-konnte-500-dollar-bringen-fusion-bleibt-wette",
+   "source": "goldesel",
+   "topic": "aktien",
+   "published": "2026-12-01T08:15:00Z",
+   "fetchedAt": "2026-12-02T06:05:20Z",
+   "summary": "KurzüberblickTesla schloss am Dienstag bei 424,63 US-Dollar, ein Tagesplus von 2,6 Prozent.Ein Kurs über 500 Dollar im Dezember wäre ein neues",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ahLdtrDQ0-jb3b-lN7aXag&pid=News"
+  },
+  {
    "id": "f42c4543ca030448",
    "title": "Börse: Dax folgt Tech-Erholungsrallye in den USA, Gerresheimer, Nvidia und Anthropic im Fokus",
    "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-folgt-tech-erholungsrallye-in-den-usa-gerresheimer-nvidia-und-anthropic-im-fokus-a-bdedbf50-f84c-40af-bd6b-2c4eaaf930f4#ref=rss",
@@ -1824,6 +1852,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "5abf5ef2b879eddf",
+   "title": "DAX‑Prognose: Stabil, Buffett ist tot – Siemens Energy, Bayer, SAP, MTU, Salesforce, Nvidia im Fokus",
+   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-stabil-buffett-ist-tot-siemens-energy-bayer-sap-mtu-salesforce-nvidia-im-fokus-20458087.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-11-30T16:00:00Z",
+   "fetchedAt": "2026-12-02T06:05:20Z",
+   "summary": "DAX wird nach dem Anstieg am Dienstag erneut ein paar Punkte höher erwartet. Warren Buffett ist verstorben. Fokus auf US-Arbeitsmarktdaten und Unternehmenszahlen, u.a. von Salesforce.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.VzBFoG5WuF8RxHWhiS4YoA&pid=News"
   },
   {
    "id": "e49060bbc7f6339e",
@@ -11300,45 +11343,6 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Nzt95mOzOwLkRPjApZFvPA&pid=News"
-  },
-  {
-   "id": "b1f7c9625c969728",
-   "title": "BTCS offloads $44M in ETH to reduce DeFi debt amid market downturn",
-   "url": "https://cointelegraph.com/news/btcs-offloads-44m-eth-reduce-defi-debt-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-23T19:35:06Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "BTCS sold more than half its Ether holdings to reduce leverage following the market sell-off, while BitMine added another 7,819 ETH to its treasury.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M84VFSZP83BETXS7WKZ3GZEZ/hi-risk-vs-reward-investing-in-ethereum.png"
-  },
-  {
-   "id": "bf85c169d07b4074",
-   "title": "Base makes quantum security a 2027 priority as regulators warn of risks",
-   "url": "https://cointelegraph.com/interview/base-quantum-security-2027-priority-regulators-warn-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-23T19:16:46Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Base creator Jesse Pollak says the upcoming Everest upgrade will help prepare wallets for future quantum threats, although further changes will be needed.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M84X25GWYAAE3AGR265PESJB/hi-how-to-buy-usdc-on-the-base-network.png"
-  },
-  {
-   "id": "ec23efc4cf7b67e4",
-   "title": "New York judge declines to block Kalshi from operating in the state for now",
-   "url": "https://www.coindesk.com/policy/2026/11/23/new-york-judge-declines-to-block-kalshi-from-operating-in-the-state-for-now",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-23T18:22:03Z",
-   "fetchedAt": "2026-11-23T21:25:20Z",
-   "summary": "Judge Melissa Crane did not shut down Kalshi's operations in a hearing Monday, but did say she wanted both parties to present their full arguments in an expedited fashion.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/9c6baa6823c28467fc75fe889e204ecc283367d0-8192x5464.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
