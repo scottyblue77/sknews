@@ -1,6 +1,85 @@
 {
- "generatedAt": "2026-12-02T15:05:25Z",
+ "generatedAt": "2026-12-02T16:05:23Z",
  "articles": [
+  {
+   "id": "82ff764a58603011",
+   "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+   "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-02T16:00:00Z",
+   "fetchedAt": "2026-12-02T16:05:23Z",
+   "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three questions allocators should ask before backing stablecoin pay",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/0e543beef5d76c7d0708e846fd62b72d9c795954-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "49c7081f7760f7e7",
+   "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
+   "url": "https://www.teslarati.com/tesla-fsd-pick-your-parking-spot-this-weekend/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-02T15:59:14Z",
+   "fetchedAt": "2026-12-02T16:05:23Z",
+   "summary": "Tesla Full Self-Driving’s one shortcoming is that, while it will learn where you like to park generally, you still cannot choose a parking spot when the suite is operational. However, FSD may soon give drivers more precise control over where their cars park. On December 1, Tesla ",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-fsd-parking-spot-selection-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "03b431ad8328ae49",
+   "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+   "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-02T15:52:58Z",
+   "fetchedAt": "2026-12-02T16:05:23Z",
+   "summary": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/59bc07b4bc22ec60bab2b41026c4883efdb12f2e-1920x1132.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "dbae8e4fb05ddf9b",
+   "title": "NA WoW Token Price Skyrockets to New Highs",
+   "url": "https://www.wowhead.com/news=384048/na-wow-token-price-skyrockets-to-new-highs",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-02T15:38:00Z",
+   "fetchedAt": "2026-12-02T16:05:23Z",
+   "summary": "If you're looking for Gold on NA servers, the WoW Token has reached a new high this morning! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56293-na-wow-token-price-skyrockets-to-new-highs.jpg"
+  },
+  {
+   "id": "7a2e303ae7615fa8",
+   "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+   "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-02T15:36:49Z",
+   "fetchedAt": "2026-12-02T16:05:23Z",
+   "summary": "The crypto trading firm secured New York approval seven months after receiving a MiCA license from Luxembourg to operate across the European Union.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/981f113099a5d95dd101524386439043bf2a255f-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "aa3e121f87d565d1",
+   "title": "Elementarschäden: Wer zahlt für die nächste Flut-Katastrophe?",
+   "url": "https://www.faz.net/aktuell/finanzen/elementarschadenversicherung-gdv-kritisiert-plaene-der-bundesregierung-201737223.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-02T15:04:50Z",
+   "fetchedAt": "2026-12-02T16:05:23Z",
+   "summary": "Seit vielen Jahren wird über eine verpflichtende Elementarschadenversicherung gestritten. Jetzt liegen Vorschläge der Bundesregierung auf dem Tisch. Den Versicherern gefällt nicht alles.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/42cc74f5a224/w6072h3415x0y467/202609/43601.0.2531108922/starke-zerstoerungen-sind-an.webp"
+  },
   {
    "id": "4f63dbe3a3bb62d2",
    "title": "Every Reward You Can Earn from Talebound",
@@ -240,6 +319,19 @@
    "image": "https://cdn.prod.www.manager-magazin.de/images/7844da79-57fc-4f14-8863-60f57b9d6caf_w520_r2.08_fpx52.65_fpy54.98.jpg"
   },
   {
+   "id": "6bbb4e7837541142",
+   "title": "Immobilien-Fonds Quadoro Sustainable Europe macht dicht – Krise spitzt sich zu",
+   "url": "https://www.manager-magazin.de/finanzen/geldanlage/quadoro-sustainable-europe-der-naechste-immobilienfonds-macht-dicht-a-a0ed5c12-b26d-4569-9ea2-e8baef201812#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-02T11:23:00Z",
+   "fetchedAt": "2026-12-02T16:05:23Z",
+   "summary": "Immer mehr Anleger verlieren das Vertrauen in offene Immobilienfonds, die einst beliebte Assetklasse rutscht immer weiter in die Krise. Mit dem Quadoro Sustainable Europe gehen erneut einem Fonds die liquiden Mittel aus.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/7844da79-57fc-4f14-8863-60f57b9d6caf_w520_r2.08_fpx52.65_fpy54.98.jpg"
+  },
+  {
    "id": "1aca830959f98805",
    "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
    "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
@@ -357,6 +449,21 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/c20ea4a368070b9a48613563086472d01b10b34f-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "a67cda9b32677d4b",
+   "title": "Satelliten : Sonne, Mond und Starlink",
+   "url": "https://www.zeit.de/2026/52/satelliten-spacex-weltraum-nachthimmel-astronomie",
+   "source": "ZEIT ONLINE",
+   "topic": "spacex",
+   "published": "2026-12-02T07:50:00Z",
+   "fetchedAt": "2026-12-02T16:05:23Z",
+   "summary": "Millionen Satelliten im Erdorbit: Was Weltraumfirmen wie SpaceX planen, bedeutet das Ende des Nachthimmels, wie wir ihn kennen. Droht am Ende gar der Tod der Astronomie?",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.NsdpXh07ofgHl38OlfojkQ&pid=News"
+  },
+  {
    "id": "781b7ba5a9d5c0f3",
    "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
    "url": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
@@ -381,6 +488,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/6afa7aee3dd3e7c1e37e3929a4ac24b7cebaccdd-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "18b14561f85a4e76",
+   "title": "WoW: Der neue Spielmodus ist super, viele werden ihn dennoch hassen",
+   "url": "https://mein-mmo.de/wow-neuer-spielmodus-top-mit-etwas-hass/",
+   "source": "Mein-MMO.de",
+   "topic": "wow",
+   "published": "2026-12-02T07:00:00Z",
+   "fetchedAt": "2026-12-02T16:05:23Z",
+   "summary": "WoW-Dämon Cortyn hat sich in den neuen „Talebound“-Spielmodus von World of Warcraft geworfen. Der erste Eindruck: Blizzard hat ordentlich gekocht.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.bExVQxhagYEYbJrVLGvC0g&pid=News"
   },
   {
    "id": "1527b0cb3389e8da",
@@ -2561,6 +2683,22 @@
    "published": "2026-11-30T17:12:00Z",
    "fetchedAt": "2026-12-01T16:05:24Z",
    "summary": "Wer vor Jahren in Tesla-Aktien investiert hat, kann sich nun über so viel Gewinn freuen.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "1514d742df64a3b0",
+   "title": "Tesla Aktie News: Tesla tendiert am Dienstagabend fester",
+   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-19-10-2026-14752043",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-11-30T17:12:00Z",
+   "fetchedAt": "2026-12-02T16:05:23Z",
+   "summary": "Zu den Hoffnungsträgern des Tages zählt am Dienstagabend die Aktie von Tesla. Zuletzt stieg die Tesla-Aktie. In der NASDAQ ...",
    "via": "Suche: Tesla Aktie",
    "matched": [
     "Tesla Aktie"
@@ -11204,143 +11342,6 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/b7b1cffa-34ce-42a2-8a22-6e45161c1601/AAABog0w99Y/AAABnSSvrFg/16x9-big/huang-140.jpg?width=1920"
-  },
-  {
-   "id": "76aa2dca17358d29",
-   "title": "Swiss central bank, UBS and SIX study ledger for tokenized settlement",
-   "url": "https://cointelegraph.com/news/swiss-central-bank-ubs-six-explore-ledger-tokenized-settlement?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-24T13:57:56Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "The study will assess whether a shared ledger can bring central bank money, commercial bank money and securities onto the same platform.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86VV86WEBASNMG35FPTXVR5/hi-switzerland-crypto-valley-crypto-regulation2.jpg"
-  },
-  {
-   "id": "2a3f796408574bb6",
-   "title": "Direktbank: ING bietet Kunden jetzt auch eine Kreditkarte",
-   "url": "https://www.faz.net/aktuell/finanzen/ing-fuehrt-kreditkarte-ein-was-die-neue-visa-karte-kostet-und-bringt-accg-201712729.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-24T13:49:55Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "Die ING bietet ihren Kunden jetzt auch eine Kreditkarte, neben Debitkarte und Girocard. Herausgekommen ist ein Gebührendschungel.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/47e6d370f81d/w5098h2868x0y0/202608/43601.0.2403197542/lars-stoy-der.webp"
-  },
-  {
-   "id": "3fb8022cc7861306",
-   "title": "Sky lender proposes buyback of up to $50M to fund stUSDS withdrawals",
-   "url": "https://cointelegraph.com/news/sky-community-proposes-50m-buybacks-stusds-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-24T13:43:46Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "Borrowers would sell SKY to the protocol and use the proceeds to pay down their loans, freeing up funds for depositors in the stUSDS pool.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86T456D4TB4XDA273PK6Z1E/hi-dao-governance-models-crypto.jpg"
-  },
-  {
-   "id": "93ad54c67cb6d4b5",
-   "title": "Grayscale calls Bitcoin ‘oversold’ at $62K but warns of AI risks",
-   "url": "https://cointelegraph.com/markets/bitcoin-oversold-ai-risks-grayscale?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-24T13:11:44Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "Grayscale said Bitcoin’s bear market was its longest on record at 411 days and counting, though the 56% drop was the smallest percentage decline.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86R3XR84EC6JZ8PPBN2SC3P/bitcoin1111.png"
-  },
-  {
-   "id": "99cb4b3e755132e5",
-   "title": "Russisches Starlink - wie kann Rasswet den Ukraine-Krieg verändern?",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/russisches-starlink-wie-kann-rasswet-den-ukraine-krieg-ver%C3%A4ndern/ar-AA2i9OTH",
-   "source": "DW via MSN",
-   "topic": "spacex",
-   "published": "2026-11-24T12:59:00Z",
-   "fetchedAt": "2026-11-24T22:32:34Z",
-   "summary": "Das US-Starlink-System von SpaceX spielt in der Ukraine eine wichtige Rolle bei der Abwehr der militärischen Aggression Russlands. Der Kreml hat nun beschlossen, ein Pendant dazu aufzubauen. Welche Ge ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.rVitYlXveGNAkccj_KRF-A&pid=News"
-  },
-  {
-   "id": "677bc1a9c3be1859",
-   "title": "Crypto trader Ansem says his wallet was hacked as $2 million in memecoins were sold",
-   "url": "https://www.coindesk.com/markets/2026/11/24/a-wallet-linked-to-popular-crypto-trader-ansem-sold-usd2-million-in-memecoins-as-his-namesake-token-cratered",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-24T12:47:49Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "Ansem suspects someone broke into his account on Bullpen, the trading terminal he co-founded, where the wallet's private key had been imported.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/2c411a3a75ca44ac9541d5906f055f52d55f7258-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "21db9abed56747d6",
-   "title": "Live updates: Bitcoin pulls back below $60,000, stock rally fades, as tariffs re-enter the picture",
-   "url": "https://www.coindesk.com/tech/2026/11/24/live-updates-bitcoin-pulls-back-to-usd60-000-as-stock-rally-fails-to-budge-crypto",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-24T12:47:40Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "The Trump Administration could unveil tariff hikes against China, Japan, South Korea and other countries as soon as this week, according to a WSJ report.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "8dd535e1588cecbd",
-   "title": "Tesla-Aktie Prognose: Sollten Sie jetzt kaufen?",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UYjhfUl8zM1RCQ3AzRnFlaHZUZHdkeG9sVlN2T1F1Tm5GM2lwcVZSWXg1SHhaVF91c1lUQWJmQTcwV241dFgzOHBsTzQ0OHJvSHRQMW95MWNlbDV0R0tsU2I5bzhJMTI3VXc?oc=5",
-   "source": "Finanztrends",
-   "topic": "aktien",
-   "published": "2026-11-24T12:45:00Z",
-   "fetchedAt": "2026-12-01T00:05:16Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "658bbad068186270",
-   "title": "Bitcoin drops as November spot ETF outflows increase to record $4.71 billion",
-   "url": "https://www.coindesk.com/daybook-us/2026/11/24/bitcoin-drops-as-november-spot-etf-outflows-increase-to-record-usd4-71-billion",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-24T12:36:28Z",
-   "fetchedAt": "2026-11-24T17:44:43Z",
-   "summary": "Your day-ahead look for Nov. 24, 2026",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/ade19978cc441c7713e77ac5772f01d8d72b30e0-1200x675.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "26177f5ad6b538c2",
-   "title": "Angeschlagener S&P 500 dürfte bis Ende 2027 um mehr als 12 % zulegen",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/angeschlagener-s-p-500-duerfte-bis-ende-2027-um-mehr-als-12-steigen-ce7851dbdd8df726",
-   "source": "MarketScreener",
-   "topic": "aktien",
-   "published": "2026-11-24T12:34:00Z",
-   "fetchedAt": "2026-11-24T22:32:34Z",
-   "summary": "Die Wall Street hat wegen der Sorgen um den KI-Trade turbulente Wochen hinter sich. Strategen erwarten in einer Reuters-Umfrage jedoch, dass US-Aktien bis Ende 2027 weiterhin zweistellige Kursgewinne.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.G0DX023JEOy2_AsFTivYAQ&pid=News"
   }
  ]
 }
