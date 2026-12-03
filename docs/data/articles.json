@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-03T06:05:18Z",
+ "generatedAt": "2026-12-03T07:05:27Z",
  "articles": [
+  {
+   "id": "b4b8110e0d9e0211",
+   "title": "Leaked release notes suggest that Tesla FSD/TAD v14.3.13 is coming to Europe soon",
+   "url": "https://www.teslaoracle.com/2026/12/02/leaked-release-notes-suggest-that-fsd-tad-v14-3-13-is-coming-to-europe-soon/",
+   "source": "teslaoracle.com",
+   "topic": "tesla",
+   "published": "2026-12-03T06:59:06Z",
+   "fetchedAt": "2026-12-03T07:05:27Z",
+   "summary": "Tesla (TSLA) is anticipating an Europe-wide approval for its FSD/Tesla Assisted Driving (TAD) in December. The European regulatory framework still presents hurdles to deploying Tesla’s AI-based self-driving system. Reportedly, the Netherlands’ RDW (transport department) has revie",
+   "via": "https://www.teslaoracle.com/feed/",
+   "matched": [],
+   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Tesla-Europe-FSD-Visuals-v14.3.13-1024x633.jpg"
+  },
+  {
+   "id": "92b7e376058c2191",
+   "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+   "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-03T06:46:21Z",
+   "fetchedAt": "2026-12-03T07:05:27Z",
+   "summary": "The Nasdaq-listed company sold at nearly double what it paid, took the money in tether's USDT and says more sales may follow.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/1b635498f6e49c55c2a6cd6ec8c6308015419084-799x533.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "60799c725a7887bf",
+   "title": "Marktbericht: Anleger warten auf Impulse vom US-Arbeitsmarkt",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-03T06:34:05Z",
+   "fetchedAt": "2026-12-03T07:05:27Z",
+   "summary": "Der DAX dürfte seinen Erholungskurs am Donnerstag fortsetzen und leicht zulegen. Die Anleger werden aber auf den Ölpreis schielen. Im Nahen Osten könnte die Lage wieder eskalieren.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/42152e4c-2b1d-4f6e-a48d-9c1adf615e01/AAABnYVt-C0/AAABnSSvrFg/16x9-big/boerse-504.jpg?width=1920"
+  },
   {
    "id": "2a5439bbd916dd42",
    "title": "Tesla firebomber pleads guilty as US Justice Dept. publishes full details",
@@ -504,6 +543,21 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.DfFRWd73kPjZPRSz2NCuVA&pid=News"
+  },
+  {
+   "id": "6ba28f9f9556922b",
+   "title": "Am Donnerstag, 3. Dezember: Annual Meeting der Tesla, Inc. / Webcast ab 22 Uhr MEZ",
+   "url": "https://www.ftd.de/unternehmen/technologie/tesla-hauptversammlung-2026-robotaxis-gewinn/",
+   "source": "FTD.de",
+   "topic": "aktien",
+   "published": "2026-12-02T16:00:00Z",
+   "fetchedAt": "2026-12-03T07:05:27Z",
+   "summary": "Austin - Tesla setzt auf Robotaxis und Roboter, während der Betriebsgewinn sinkt. Bei der Hauptversammlung am 3. Dezember stehen Musk und Denholm zur Wiederwahl.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.syHPGSGqncuKIeHIjzPLaA&pid=News"
   },
   {
    "id": "49c7081f7760f7e7",
@@ -2059,6 +2113,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.VzBFoG5WuF8RxHWhiS4YoA&pid=News"
+  },
+  {
+   "id": "f1613ef156d24732",
+   "title": "DAX‑Indexüberprüfung: Kommt jetzt ein Neuer in den DAX 40?",
+   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/dax-indexueberpruefung-kommt-jetzt-ein-neuer-in-den-dax-40-20459439.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-01T16:00:00Z",
+   "fetchedAt": "2026-12-03T07:05:27Z",
+   "summary": "Heute Abend nach 22 Uhr legt die Indextochter der Deutschen Börse fest, wie DAX, MDAX, SDAX und TecDAX ab dem 21. Dezember zusammengesetzt sind. Für den Leitindex liegt die Latte im Dezember besonders ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.4KZyNDaeXw7HoxgUyes02Q&pid=News"
   },
   {
    "id": "fa329ef049bc0981",
@@ -11260,77 +11329,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/3343bd5e049a9fa2bb623680733a41f6c44169f7-2048x1330.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "93ecba9c452368c2",
-   "title": "DAX Prognose 2027: Kursziele, Szenarien und 5 Aktien im Check",
-   "url": "https://www.gevestor.de/aktienmarkt-boerse/deutschland/dax/dax-prognose-2027-kursziele-szenarien-und-5-aktien-im-check.html",
-   "source": "GeVestor Financial Publishing Group",
-   "topic": "aktien",
-   "published": "2026-11-25T04:50:00Z",
-   "fetchedAt": "2026-11-26T15:05:20Z",
-   "summary": "Hier erfährst du mehr zum Thema - DAX Prognose 2027: Kursziele, Szenarien und 5 Aktien im Check ✅ Scharfsicht zahlt sich aus ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.R3cKUi8hmoRtRjI9hGMfNQ&pid=News"
-  },
-  {
-   "id": "8dc8315f00c808a8",
-   "title": "SpaceX verzichtet auf etwa 738 Millionen US-Dollar an US-Breitbandzuschüssen, um kostenlose Starlink-Hardware anzubieten.",
-   "url": "https://de.qz.com/spacex-738-million-broadband-grants-free-starlink-hardware-112526",
-   "source": "de.qz",
-   "topic": "spacex",
-   "published": "2026-11-25T04:49:00Z",
-   "fetchedAt": "2026-11-25T13:05:14Z",
-   "summary": "Das neue Modellabkommen der NTIA erlaubt es Satellitenanbietern, BEAD-Subventionen abzulehnen, während sie die Anforderungen an Geschwindigkeits- und Leistungstests erfüllen.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.P2egk33fQliXUUStrEqu7w&pid=News"
-  },
-  {
-   "id": "fab28d77b7662e48",
-   "title": "Trump willing to pardon Jensen Huang, says it won’t be necessary",
-   "url": "https://cointelegraph.com/news/trump-willing-to-pardon-jensen-huang-but-says-it-wont-be-necessary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-25T04:14:42Z",
-   "fetchedAt": "2026-11-25T05:05:13Z",
-   "summary": "The president’s remarks come days before Jensen Huang is due to face congressional questioning over national security concerns and US chip export controls.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M88E9VB55FV73DKVAAMJZFV1/hi-trump-speak-loud.jpg"
-  },
-  {
-   "id": "aef7274f0ff0ad0f",
-   "title": "Trump says he's willing to give Nvidia's Huang a pardon, doesn't think he needs one",
-   "url": "https://www.coindesk.com/policy/2026/11/24/trump-says-he-s-willing-to-give-nvidia-s-huang-a-pardon-doesn-t-think-he-needs-one",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-25T03:35:20Z",
-   "fetchedAt": "2026-11-25T04:05:20Z",
-   "summary": "President Donald Trump said in an interview with the New York Post that he's fine clearing Nvidia's CEO from legal trouble in his affair scandal.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/1d2e34daee89ee05f5d2eb9b96b2bba1f8c8b370-3799x2633.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "4a1d69368d37e5d8",
-   "title": "Börse: Dax fällt, Aktien von VW, BMW und Mercedes gefragt",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/b%C3%B6rse-dax-f%C3%A4llt-aktien-von-vw-bmw-und-mercedes-gefragt/ar-AA2ic0rm",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-11-25T03:18:32Z",
-   "fetchedAt": "2026-11-25T15:05:15Z",
-   "summary": "Der deutsche Leitindex zeigt sich am Mittwoch richtungslos. VW, BMW und Mercedes führen den Leitindex nach einer Branchenstudie an, Infineon-Titel stehen dagegen unter Verkaufsdruck. Die Ölpreise gebe ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.pdGLm4dluxknEbfT86ftow&pid=News"
   }
  ]
 }
