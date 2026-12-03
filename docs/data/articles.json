@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T00:05:19Z",
+ "generatedAt": "2026-12-03T01:05:19Z",
  "articles": [
   {
    "id": "78ed98f785864a48",
@@ -485,6 +485,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PA5NQAN1A2KPNYDA486AAH/brian-jung-trade-secrets.png"
+  },
+  {
+   "id": "ff274c19bf2dae4a",
+   "title": "S&P 500 Chart",
+   "url": "https://www.onvista.de/index/chart/S-P-500-Index-4359526",
+   "source": "OnVista",
+   "topic": "aktien",
+   "published": "2026-12-02T13:29:00Z",
+   "fetchedAt": "2026-12-03T01:05:19Z",
+   "summary": "Hinweis: Im Durchschnitt erleiden 7 von 10 Kleinanlegern Verluste beim Handel mit Turbo-Zertifikaten. Turbo-Zertifikate sind hoch ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.onvista.de/api/og/US78378X1072.png",
+   "imgTried": true
   },
   {
    "id": "f30962cd3fa5da34",
@@ -11326,21 +11342,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M87NDASB12J5RE5T6ERAE76K/detective-coin-2.png"
-  },
-  {
-   "id": "fc3a55179cff3a29",
-   "title": "Bitcoin-Prognose: Hält die Unterstützung bei 58.000 Dollar?",
-   "url": "https://www.ig.com/ch/nachrichten-und-trading-ideen/bitcoin-prognose-zyklus-charttechnik-etf-fluesse-261125",
-   "source": "IG",
-   "topic": "crypto",
-   "published": "2026-11-24T21:29:00Z",
-   "fetchedAt": "2026-12-02T05:05:25Z",
-   "summary": "Bitcoin-Prognose für die kommenden Monate: Was die Unterstützung um 58.000 Dollar, frühere Bärenmärkte und ETF-Abflüsse für den Kurs bedeuten.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.3VpiqN--eeRTjaFFhzEi1Q&pid=News"
   }
  ]
 }
