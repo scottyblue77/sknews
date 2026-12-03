@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-03T20:05:23Z",
+ "generatedAt": "2026-12-03T21:05:22Z",
  "articles": [
+  {
+   "id": "cf3193f8645bcc00",
+   "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
+   "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-03T20:19:09Z",
+   "fetchedAt": "2026-12-03T21:05:22Z",
+   "summary": "Jensen Huang defended Nvidia’s export compliance and acknowledged chip smuggling as a senator sought subpoenas for its board members.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png"
+  },
+  {
+   "id": "b1af25d85a8cae79",
+   "title": "Soulfire Pegasus - Mount Reward from Mythic Xal'atath",
+   "url": "https://www.mmo-champion.com/content/14751-Soulfire-Pegasus-Mount-Reward-from-Mythic-Xal-atath",
+   "source": "mmo-champion.com",
+   "topic": "wow",
+   "published": "2026-12-03T20:17:00Z",
+   "fetchedAt": "2026-12-03T21:05:22Z",
+   "summary": "Soulfire Pegasus - Mount Reward from Mythic Xal'atath Soulfire Pegasus has been revealed as the mount reward for defeating Mythic Xal'atath!",
+   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
+   "matched": [],
+   "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/SoulfirePegasus.jpg"
+  },
+  {
+   "id": "9a3092ef901f7ba8",
+   "title": "Season 3 Keystone Master and Keystone Legend Mounts Datamined",
+   "url": "https://www.wowhead.com/news=384081/season-3-keystone-master-and-keystone-legend-mounts-datamined",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-03T20:00:30Z",
+   "fetchedAt": "2026-12-03T21:05:22Z",
+   "summary": "We've datamined the Keystone Master and Keystone Legend mounts for Midnight Season 3! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56326-season-3-keystone-master-and-keystone-legend-mounts-datamined.png"
+  },
   {
    "id": "5d122dd94774a245",
    "title": "Top 1% Mount for Midnight Season 2 Revealed as Primeval Venomwing",
@@ -594,6 +633,21 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/96c55d55f29036ebef0fc42b03f9a33123a0e40b-2181x1100.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "66ba738ff3e07acc",
+   "title": "SpaceX-Aktie: Fusionsgespräche mit Tesla zielen auf Weihnachten",
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/spacex-aktie-fusionsgespraeche-mit-tesla-zielen-auf-weihnachten/70611315",
+   "source": "AD HOC NEWS",
+   "topic": "aktien",
+   "published": "2026-12-03T10:11:00Z",
+   "fetchedAt": "2026-12-03T21:05:22Z",
+   "summary": "Die SpaceX-Aktie bleibt wegen intensiver Fusionsgespräche mit Tesla im Fokus. Laut CNBC streben beide Seiten eine Einigung bis Weihnachten an. SpaceX und Tesla wollen die Bedingungen für einen ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.LpDK4_a2NHLbW6jpOzcLGA&pid=News"
+  },
+  {
    "id": "9457a574b7dda307",
    "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
    "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
@@ -645,6 +699,22 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1300f1efb8ca22390aec28514ec7b5e445a3d9e8-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "1c79db6188d2ded9",
+   "title": "Bitcoin, Dogecoin, Ethereum & Co. am Nachmittag",
+   "url": "https://www.msn.com/de-de/nachrichten/other/bitcoin-dogecoin-ethereum-co-am-nachmittag/ar-AA2iNH8x",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-03T08:23:14Z",
+   "fetchedAt": "2026-12-03T21:05:22Z",
+   "summary": "So bewegen sich Bitcoin & Co. heute.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "9eb4d399fea295e2",
@@ -11254,83 +11324,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Gq-WJymapufZmEd8I1sZSg&pid=News"
-  },
-  {
-   "id": "8c584cbda3bb5585",
-   "title": "Ist der Bitcoin-Boden erreicht? Die 13-Punkte-Checkliste von Galaxy gibt eine Antwort",
-   "url": "https://de.finance.yahoo.com/nachrichten/bitcoin-boden-erreicht-13-punkte-130910802.html",
-   "source": "Yahoo Finanzen",
-   "topic": "crypto",
-   "published": "2026-11-26T00:09:00Z",
-   "fetchedAt": "2026-11-30T00:15:22Z",
-   "summary": "Der Bitcoin-Kurs hielt sein Juni-Tief nach einem Rückgang in Richtung 58.000 USD, doch Galaxy- und Santiment-Daten zeigen, dass wichtige Bodensignale fehlen.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://s.yimg.com/lo/mysterio/api/1196e0d297ac43a3639d20999d0c3c43a6ad4abefc660673360ea8ce28ead636/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fde%2Fbeincrypto_de_565%2F7dcfcecfb0af9b4ef0efb919e1cbb569.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "b3a713b552e530db",
-   "title": "Bis zu einer Million Satelliten: US-Behörde ebnet SpaceX den Weg für KI-Rechenzentren im All",
-   "url": "https://www.msn.com/de-de/technik/technologieunternehmen/bis-zu-einer-million-satelliten-us-beh%C3%B6rde-ebnet-spacex-den-weg-f%C3%BCr-ki-rechenzentren-im-all/ar-AA2igFpj",
-   "source": "Hallo München via MSN",
-   "topic": "spacex",
-   "published": "2026-11-25T23:19:33Z",
-   "fetchedAt": "2026-11-26T08:05:15Z",
-   "summary": "Die US-Aufsicht FCC hat Elon Musks Raumfahrtkonzern SpaceX den Aufbau von bis zu einer Million Satelliten für KI-Rechenzentren im Orbit genehmigt. Doch die Hürden sind enorm.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.sl5fn2l_Lmn4gygp-kUaRA&pid=News"
-  },
-  {
-   "id": "5211f7ee3d3a908b",
-   "title": "S&P 500-ETFs",
-   "url": "https://www.finanzen100.de/etf/benchmark/sp-500-etf/",
-   "source": "Finanzen100",
-   "topic": "aktien",
-   "published": "2026-11-25T23:05:00Z",
-   "fetchedAt": "2026-11-26T07:05:14Z",
-   "summary": "Der Aktienindex S&P 500 umfasst die Aktien der 500 größten börsennotierten US-Unternehmen. Er wird von der Ratingagentur ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "630ceff544466f97",
-   "title": "Märkte am Morgen: Nvidia, SanDisk, Apple, Bitcoin, Rheinmetall, Infineon, Bayer",
-   "url": "https://www.deraktionaer.de/videos/aktien/maerkte-am-morgen-nvidia-sandisk-apple-bitcoin-rheinmetall-infineon-bayer-20452610.html",
-   "source": "DER AKTIONÄR",
-   "topic": "crypto",
-   "published": "2026-11-25T23:01:00Z",
-   "fetchedAt": "2026-11-26T09:05:14Z",
-   "summary": "In Asien geben heute die Bullen den Ton an. Besonders kräftig legen der Nikkei und der Hang Seng zu. Diese freundlichen Vorgaben könnten dem DAX helfen, sich nach dem gestrigen Rückschlag zu ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.hhf74Pu9Q9cN1xnLoflb8g&pid=News"
-  },
-  {
-   "id": "26316c6bb4c33597",
-   "title": "XTRACKERS S&P 500 2X LEVERAGED DAILY SWAP ETF 1C Kurs | DBX0B5 | LU0411078552",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTENURTdqWG1EYXZpcXlvMlpRQVV6SWM4Y3daNTNCZW9PM2RCZnFlU0p5ck56ZFdRVEx3VlBhdUExR1VoTURIVlFodU9XUkdpRGV6dC1NdmRERkJkLTlTLVRiWk5kUGFhUzNhOFJhaEtsUkVFdHJzT2dXS0NRaGlPcWhQQlNNUDNsU2wxaEsxQnRaS1U?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-25T23:00:00Z",
-   "fetchedAt": "2026-12-01T08:05:11Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
   }
  ]
 }
