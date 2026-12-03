@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-03T08:05:19Z",
+ "generatedAt": "2026-12-03T09:05:18Z",
  "articles": [
+  {
+   "id": "122d4eef4582faf8",
+   "title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
+   "url": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-03T08:56:27Z",
+   "fetchedAt": "2026-12-03T09:05:18Z",
+   "summary": "Four Satoshi-era wallets moved 200 BTC into modern SegWit addresses on Thursday, shifting the coins out of early formats vulnerable to quantum computing right after an NSA warning on quantum-resistant tech.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/1300f1efb8ca22390aec28514ec7b5e445a3d9e8-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "9eb4d399fea295e2",
+   "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+   "url": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-03T08:21:03Z",
+   "fetchedAt": "2026-12-03T09:05:18Z",
+   "summary": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XD0YY6KW7S94THPP0FV176/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022-1280x853.webp"
+  },
   {
    "id": "d9a2a37f669c822f",
    "title": "The U.S. just issued an AI security warning that could put bitcoin’s math to the test",
@@ -225,6 +251,36 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56303-omnium-folio-reportedly-pulling-mobs-out-of-combat-with-patch-12-1-7.jpg"
+  },
+  {
+   "id": "ac987f9f31b0ace9",
+   "title": "Börse: Dax startet im Plus, Anleger richten Blick auf Nvidia",
+   "url": "https://www.msn.com/de-ch/finanzen/top-aktien/b%C3%B6rse-dax-startet-im-plus-anleger-richten-blick-auf-nvidia/ar-AA2iL6N7",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-03T00:28:36Z",
+   "fetchedAt": "2026-12-03T09:05:18Z",
+   "summary": "Der Dax ist am Donnerstag positiv in den Handel gestartet. Die ⁠Anleger blicken vor allem ⁠auf die Entwicklungen beim KI-Chipriesen Nvidia. Am deutschen Aktienmarkt stehen die Papiere von Jenoptik, SA ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.pdGLm4dluxknEbfT86ftow&pid=News"
+  },
+  {
+   "id": "c57e8691701bd6c5",
+   "title": "Bitcoin fällt auf 56.500 US-Dollar – Altcoins brechen ein",
+   "url": "https://www.btc-echo.de/news/bitcoin-faellt-auf-56-500-us-dollar-altcoins-brechen-ein-241953/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-03T00:04:00Z",
+   "fetchedAt": "2026-12-03T09:05:18Z",
+   "summary": "Der Bitcoin-Kurs hat einen ordentlichen Rücksetzer gemacht. Auch bei den Altcoins kam es zu Einbrüchen. Was sind die Gründe für die schlechte Marktstimmung?",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.j98_INBdEHQ_wBz2cq9OrA&pid=News"
   },
   {
    "id": "78ed98f785864a48",
@@ -11278,62 +11334,6 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/60328dbe-55d8-4ee8-b40f-4767492cbee2/AAABocRyROQ/AAABnSSvrFg/16x9-big/boerse-548.jpg?width=1920"
-  },
-  {
-   "id": "b9320a6149d2520c",
-   "title": "Tesla Aktie: Ausgewählte Kunden dürfen Cybercab bestellen",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV05rOG1zQ0h6MW1SUUhPMXhhdXY2ZkUyc0JuRFlHZ2VpVFpoUnFOZXQ1Tm82OXpkRFBMM3FLQlluSlFnb0hneFdVam5fUXY2LXUyLUNfX2ZUTGo4ZHRMM2pmUVVickpJdmtvNGNROEUxaWdJSFhCNnowMEh5bUpEVko5MGdPTUVGOFd1VlBwNGxnWExtbjFwQ3p3?oc=5",
-   "source": "Börse Global",
-   "topic": "tesla",
-   "published": "2026-11-25T06:23:21Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "4867808ef941251d",
-   "title": "Just 10 accounts drove all of the XRP Ledger's trading growth last quarter",
-   "url": "https://www.coindesk.com/markets/2026/11/25/ten-accounts-drove-all-of-the-xrp-ledger-s-trading-growth-last-quarter",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-25T06:15:08Z",
-   "fetchedAt": "2026-11-25T07:05:15Z",
-   "summary": "Data shows that the ten busiest accounts accounted for more than all of the exchange's quarterly growth, while trading by everyone else declined.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/2422f4cb8addf51ff9749bd06180d8af713edf6b-3000x2001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "dacac53f66ada15b",
-   "title": "Fondsmanagement: Wie viel KI steckt in Ihrem Fonds?",
-   "url": "https://www.faz.net/premium/meine-finanzen/vermoegensaufbau/ki-im-fonds-was-anleger-wirklich-wissen-sollten-accg-201708320.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-25T06:13:52Z",
-   "fetchedAt": "2026-11-25T07:05:15Z",
-   "summary": "KI wird im Portfoliomanagement zum Standard. Anleger sollten wissen, welche Rolle sie tatsächlich spielt.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/9121bbdbc7f9/w5500h3094x0y287/202610/99f911e8-4544-4fad-9411-8d8cc84f65db/fuer-anleger-ist-entscheidend.webp"
-  },
-  {
-   "id": "2ad975527ca7391f",
-   "title": "Tesla Cybercab: Warum Europa auf Robotaxis noch nicht vorbereitet ist",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSDVYSGppMV9QOTNsUjRDcFJCUm0tRS10aElwM1NUZmFWSWd5TFppemFMS2xfOXdVNV9lb3RvTmVKQk8xUXJOdFo2Qm04ZTZmUzd0aENPUTJRSnZ5SWoya1ZORjdCU3pRcU5BOWZ2RnpkaEFUVE5OQ2piOXZ3WTM1aktiRW9rYlhQMTJYRGFoU2FQRlZDSHFFNzZ2Z0F6TjdoM0JaTTJvZ1pHMWZCa1lXRlZMdjZmazFsMVFaY1pEMFB2LWNqS2NPeGI3dVNmMXJKbWwyWVVIbF9Eak9oWWxOcWpaZmVmZw?oc=5",
-   "source": "FAZ",
-   "topic": "tesla",
-   "published": "2026-11-25T05:50:00Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
   }
  ]
 }
