@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-03T03:05:17Z",
+ "generatedAt": "2026-12-03T04:05:17Z",
  "articles": [
+  {
+   "id": "459310c759d50bd1",
+   "title": "Cash is getting tight again and the Dollar Index is rallying",
+   "url": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-03T03:30:30Z",
+   "fetchedAt": "2026-12-03T04:05:17Z",
+   "summary": "Cash is getting harder to borrow in U.S. money markets, pushing short-term funding costs higher and lifting the dollar.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/0469313dfda8d51565fcec0eeb87746d4b45ae47-2400x1350.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "040bfdefdfa926c8",
    "title": "Bug Fixes for Disconnects, Tank Stats & Runeforge - Patch 12.1.7 Hotfixes for December 2nd",
@@ -367,6 +380,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/0e543beef5d76c7d0708e846fd62b72d9c795954-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "9f4eecf5df562d3d",
+   "title": "Trading-Chance Ethereum: DAS sind unsere Handelsmarken",
+   "url": "https://www.onvista.de/news/2026/12-03-trading-chance-ethereum-das-sind-unsere-handelsmarken-41121103-44-26585232",
+   "source": "onvista",
+   "topic": "crypto",
+   "published": "2026-12-02T16:00:00Z",
+   "fetchedAt": "2026-12-03T04:05:17Z",
+   "summary": "In einigen Märkten sind unsere selbstentwickelten intermarket-basierten Forecasts unglaublich präzise und zeichnen den tatsächlichen Verlauf mit einer beängstigenden Genauigkeit vor. Dies trifft beson ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.DfFRWd73kPjZPRSz2NCuVA&pid=News"
   },
   {
    "id": "49c7081f7760f7e7",
@@ -11307,36 +11335,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M87XQMEWNSBKEFPD9X7V49QK/hacker-stealing-spying.jpg"
-  },
-  {
-   "id": "c7f34378db0e2254",
-   "title": "WisdomTree S&P 500 3x Daily Leveraged",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbFlPaHlmVHVMQWRnVGxZbFo2NFEwTGEyekhrb3Z4eENIVVAxLVFVLWJ4UjZpeE81bzgwRThIWFI5dVNPXzRGZllPVW1VZ3ViTHBfa2JzeGxMeUhldFdRTFA3bzRjZkF6VkJLTW5qSEVuMkhOWEFFSXBuSEtRaGZWVmc0ZFY?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-24T23:00:00Z",
-   "fetchedAt": "2026-12-01T08:05:11Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "76c4c6b2e51d9fac",
-   "title": "WisdomTree S&P 500 5x Daily Leveraged",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMy1pSkVjZ1RYQXN2S0pVc1Z6RG5lS19FbW41WkEwbVNCaU5zU2VIbFlWbmYxRzk3YmZlMnlJRnVWWXBMSDdKQmRjandJRUxtU2NyQzZmWi00UmFTWl9FZVF1Z1k1SmZCN0ItZWc4LTR1eWRnWnlkV25RalQyVEVmMm91OWk?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-24T23:00:00Z",
-   "fetchedAt": "2026-12-01T08:05:11Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
   }
  ]
 }
