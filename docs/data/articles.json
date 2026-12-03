@@ -1,6 +1,71 @@
 {
- "generatedAt": "2026-12-03T16:05:10Z",
+ "generatedAt": "2026-12-03T17:05:19Z",
  "articles": [
+  {
+   "id": "97bd66ed7ad1fa4c",
+   "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+   "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-03T17:03:38Z",
+   "fetchedAt": "2026-12-03T17:05:19Z",
+   "summary": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/422bf0c58d3c5d984b8ee7f8a379b85250db7bc2-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "dfffdcd307ad5268",
+   "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+   "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-03T16:54:43Z",
+   "fetchedAt": "2026-12-03T17:05:19Z",
+   "summary": "Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB32VY25A3FTE6ASJYQGZF/hi-is-bitcoin-a-hedge-against-inflation-960x640.webp"
+  },
+  {
+   "id": "83e6fc8486571807",
+   "title": "DWS schränkt Rücknahme bei weiterem Immobilienfonds ein",
+   "url": "https://www.manager-magazin.de/finanzen/geldanlage/dws-schraenkt-ruecknahme-bei-weiterem-immobilienfonds-ein-a-eebb3353-f792-40ae-a7b5-37d923721f5f#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-03T16:29:00Z",
+   "fetchedAt": "2026-12-03T17:05:19Z",
+   "summary": "Die Deutsche-Bank-Fondstochter DWS schränkt bei einem weiteren Immobilienfonds die ​Rücknahme von Anteilen ein. Bei dem „DWS Fokus Deutschland“ ist ab Freitag die Rücknahme nur eingeschränkt möglich.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/7844da79-57fc-4f14-8863-60f57b9d6caf_w520_r2.08_fpx52.65_fpy54.98.jpg"
+  },
+  {
+   "id": "f9916681f5ab2643",
+   "title": "Umstrittene PrÜfung für die EU: Bafin genehmigt erstmals Anleihen von Israel EU-weit",
+   "url": "https://www.faz.net/aktuell/finanzen/bafin-genehmigt-erstmals-israel-bonds-fuer-den-eu-vertrieb-201741192.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-03T16:14:45Z",
+   "fetchedAt": "2026-12-03T17:05:19Z",
+   "summary": "Irland lehnte es ab, den Prospekt für iraelische Anleihen zu prüfen. Die Bafin zögerte, doch Israel kam zurück mit einem verfahrenstechnischen Kniff.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/473ae24569df/w6000h3375x0y313/202612/5a017510-ca72-450f-8208-8c1d536f2611/starke-regenfaelle.webp"
+  },
+  {
+   "id": "22fe2d383c140116",
+   "title": "De Cos & Co: Die neue EZB-Spitze tritt an die Öffentlichkeit",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/die-neue-ezb-spitze-tritt-an-die-oeffentlichkeit-201742285.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-03T16:13:19Z",
+   "fetchedAt": "2026-12-03T17:05:19Z",
+   "summary": "Die künftigen Spitzenmanager der EZB haben sich bislang mit Äußerungen über ihren Kurs sehr zurückgehalten. Jetzt beantworten sie aber ein paar Fragen von EU-Abgeordneten – mit einem Plädoyer für das Maßhalten.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/bc1283b3d23e/w4896h2754x0y255/202611/13aa833c-b3c9-4428-858f-9c3501090ebd/pablo-hern-ndez-de-cos-soll.webp"
+  },
   {
    "id": "87a2c8c771a4e54f",
    "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
@@ -353,6 +418,7 @@
    "summary": "Der Bitcoin-Kurs ist am Donnerstag spürbar eingebrochen, nachdem Sorgen über einen möglichen Durchbruch Künstlicher Intelligenz beim Knacken moderner Verschlüsselungsverfahren laut wurden. Die US-amer ...",
    "via": "Suche: Ethereum",
    "matched": [
+    "Bitcoin",
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT._JyS9dGgXzzhBX25KxpT-Q&pid=News"
@@ -384,6 +450,21 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.TFTxQ4iadEAdk2Y0re52xQ&pid=News"
+  },
+  {
+   "id": "b0ff1bd7c34b277b",
+   "title": "S&P 500 auf 9000 Punkte? Diese Bank ist jetzt am optimistischsten",
+   "url": "https://www.businessinsider.de/wirtschaft/sandp-500-auf-9000-punkte-diese-bank-ist-jetzt-am-optimistischsten/tjvbp3r/",
+   "source": "Business Insider Deutschland",
+   "topic": "aktien",
+   "published": "2026-12-03T07:09:00Z",
+   "fetchedAt": "2026-12-03T17:05:19Z",
+   "summary": "Wall-Street-Banken erwarten für 2027 steigende Aktienkurse. Trotz KI-Risiken und hoher Zinsen könnte der S&P 500 um 16 Prozent zulegen.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.nCfhDqRMhdlVxxWOAziB8w&pid=News"
   },
   {
    "id": "0f44fb94f26b7d13",
@@ -685,6 +766,21 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/ade19978cc441c7713e77ac5772f01d8d72b30e0-1200x675.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "395eea6d45a955f6",
+   "title": "Krypto‑Alarm! Bitcoin stürzt auf 2‑Jahres‑Tief",
+   "url": "https://www.deraktionaer.de/artikel/krypto/krypto-alarm-bitcoin-stuerzt-auf-2-jahres-tief-20459924.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-03T04:10:00Z",
+   "fetchedAt": "2026-12-03T17:05:19Z",
+   "summary": "Bitcoin stürzt um mehr als zehn Prozent auf den tiefsten Stand seit zwei Jahren. Das ist der Grund für den neuerlichen Verkaufsdruck.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ggF9uyIg-eVAZ82X5QILNg&pid=News"
+  },
+  {
    "id": "f8a30626ae4756a9",
    "title": "Cathie Wood: Auf diese Aktien setzt die Tech-Investorin in unruhigen Zeiten",
    "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/cathie-wood-auf-diese-aktien-setzt-die-tech-investorin-in-unruhigen-zeiten/100274082.html",
@@ -713,6 +809,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.4yDN_VxIroLvIbLFTx47dQ&pid=News"
+  },
+  {
+   "id": "6e5934150661f0cb",
+   "title": "Projekt „Morgendämmerung“: Russland baut eigenes Satellitennetzwerk nach Starlink-Vorbild aus",
+   "url": "https://www.msn.com/de-de/nachrichten/other/projekt-morgend%C3%A4mmerung-russland-baut-eigenes-satellitennetzwerk-nach-starlink-vorbild-aus/ar-AA2iNc3M",
+   "source": "Der Tagesspiegel via MSN",
+   "topic": "spacex",
+   "published": "2026-12-03T03:54:59Z",
+   "fetchedAt": "2026-12-03T17:05:19Z",
+   "summary": "Russland hat nach eigenen Angaben eine dritte Gruppe Satelliten ins All geschickt. Das System kann unter anderem vom russischen Militär in der Ukraine eingesetzt werden.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ZQo32Jf5KbP6uypeId-QuQ&pid=News"
   },
   {
    "id": "3fcb7005d5546735",
@@ -889,6 +1000,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.NWvNNgUkcdmQpMtyY695tw&pid=News"
+  },
+  {
+   "id": "290e180b4e45a275",
+   "title": "Starlink-Deal kostet Wizz Air nichts",
+   "url": "https://www.airliners.de/starlink-deal-kostet-wizz-air-nichts/91879",
+   "source": "airliners.de",
+   "topic": "spacex",
+   "published": "2026-12-03T02:30:00Z",
+   "fetchedAt": "2026-12-03T17:05:19Z",
+   "summary": "Wizz Air rüstet 2027 rund 100 Flugzeuge mit Starlink aus, ohne selbst zu zahlen. Passagiere sollen für das Bordinternet einen niedrigen Preis zahlen.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.JoRi9A6i8wJ7FCt7myaRBw&pid=News"
   },
   {
    "id": "c7c20f902ab7c744",
@@ -11220,125 +11346,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56236-new-cuddly-seafoam-grrgle-twitch-drop-coming-on-december-1st.jpg"
-  },
-  {
-   "id": "88fb75dcb5fee954",
-   "title": "US inflation rises to 3.8% ahead of December Fed meeting, clouding crypto outlook",
-   "url": "https://cointelegraph.com/news/us-inflation-rises-december-fed-meeting-clouding-crypto-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-25T17:53:10Z",
-   "fetchedAt": "2026-11-25T18:05:14Z",
-   "summary": "US core inflation rose more than expected in October as markets anticipate a December interest rate hike, which could slow a crypto market recovery.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M89S8XMNYBMPKRXCHB0PC12Q/make-bitcoin-great-again2-3.png"
-  },
-  {
-   "id": "62cac63b488856aa",
-   "title": "'This time actually seems different': Crypto veterans brace for more pain as bitcoin tumbles",
-   "url": "https://www.coindesk.com/markets/2026/11/25/this-time-actually-seems-different-crypto-veterans-brace-for-more-pain-as-bitcoin-tumbles",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-25T17:38:33Z",
-   "fetchedAt": "2026-11-25T18:05:14Z",
-   "summary": "Crypto sentiment is near rock bottom, but Galaxy sees room for a deeper slide and even longtime crypto bulls are wary of buying amid fears of AI and quantum computing.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/b5759e58dbca079ac7f62cea4739a25c5f08d150-2280x1284.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "c0f4c246fda53664",
-   "title": "Bitcoin falls toward $57K amid US tariff fears, hot PCE data as Nasdaq drops 4%",
-   "url": "https://cointelegraph.com/markets/bitcoin-falls-57k-us-tariff-pce-data-nasdaq-drops?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-25T17:33:22Z",
-   "fetchedAt": "2026-11-25T18:05:14Z",
-   "summary": "The prospect of higher US tariffs and hotter-than-expected PCE inflation weighed on Bitcoin, crypto and stocks on Wednesday.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M89RQDCSS11KJ2G00H0WCG5F/article-covers-243058-bitcoin-spot-traders-lose-ground-as-btc-bears-defend-dollar98k-1280x853.webp"
-  },
-  {
-   "id": "39cd40764fa96b70",
-   "title": "Ethereum-Kurs aktuell",
-   "url": "https://www.btc-echo.de/kurs/ethereum/",
-   "source": "BTC-ECHO",
-   "topic": "crypto",
-   "published": "2026-11-25T17:28:00Z",
-   "fetchedAt": "2026-11-26T05:05:15Z",
-   "summary": "Der aktuelle Ethereum-Kurs liegt bei 1.502,95 € (1.645,76 $). ETH-Kursverlauf, Live-Chart und aktuelle News jetzt live verfolgen!",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ny0znwHCRDq_2_AAQvNQKg&pid=News"
-  },
-  {
-   "id": "a5d0a6786937d94b",
-   "title": "Nvidia agrees to $290M settlement over crypto mining revenue disclosures",
-   "url": "https://cointelegraph.com/news/nvidia-agrees-290m-settlement-crypto-mining-revenue-disclosures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-25T17:19:33Z",
-   "fetchedAt": "2026-11-25T18:05:14Z",
-   "summary": "The proposed settlement would resolve a shareholder lawsuit dating back to 2018 that alleged Nvidia misled investors about its exposure to the cryptocurrency industry.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M89RFTEF8CMJP9QP016YWPAR/hi-the-action-against-nvidia-is-bad-news.png"
-  },
-  {
-   "id": "8c158a2db0e9f4b5",
-   "title": "FCC authorizes SpaceX to deploy 1M satellites for orbital AI data centers",
-   "url": "https://cointelegraph.com/news/fcc-authorizes-spacex-1m-satellites-orbital-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-25T17:10:53Z",
-   "fetchedAt": "2026-11-25T18:05:14Z",
-   "summary": "The planned Starmind constellation will process data in orbit for use on Earth, as demand for artificial intelligence computing power continues to grow.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M89THTPYBFG3C2HD4QRYNZJM/spaceblack-holemoney-cardano.png"
-  },
-  {
-   "id": "1e010f44aa0b17d6",
-   "title": "Ratssitzung: EZB-Rat diskutiert über höhere Mindestreserve für Banken",
-   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/ezb-diskutiert-hoehere-mindestreserve-fuer-banken-201716008.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-25T17:03:43Z",
-   "fetchedAt": "2026-11-25T18:05:14Z",
-   "summary": "Ein Beschluss könnte am 16. Dezember getroffen werden. Die Banken sind sehr beunruhigt. Es geht um viel Geld.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/d7045d849776/w3309h1861x0y413/202606/43601.0.2276794024/ezb-in-frankfurt-die-notenbank.webp"
-  },
-  {
-   "id": "004bd9227caef8bd",
-   "title": "Börse: Dax fällt, Aktien von VW, BMW und Mercedes gefragt, Nvidia & Co unter Druck",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-haelt-25-000-punkte-marke-mercedes-vw-und-bmw-gefragt-techwerte-unter-verkaufsdruck-a-f5d7abff-138c-4fe7-80dd-c7bb5e994e47#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-25T17:01:00Z",
-   "fetchedAt": "2026-12-03T16:05:10Z",
-   "summary": "Der Dax sinkt auf den niedrigsten Stand seit Juli. VW und BMW verzeichnen nach einer Branchenstudie Gewinne, Infineon-Titel stehen auf der Verkaufsliste. Und an der Wall Street geraten die Techaktien erneut kräftig unter Druck.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "f4e87d10897a798b",
-   "title": "EU bank watchdog seeks European Commission rules for crypto firms offering DeFi lending",
-   "url": "https://www.coindesk.com/policy/2026/11/25/eu-bank-watchdog-seeks-european-commission-rules-for-crypto-firms-offering-defi-lending",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-25T16:02:31Z",
-   "fetchedAt": "2026-11-25T17:05:20Z",
-   "summary": "The EBA renewed its call for the commission to propose rules for crypto firms granting client access to DeFi, particularly lending protocols.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/1b8af97c895160d3ed27ac10e9be7535ee79e1d6-3673x2449.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
