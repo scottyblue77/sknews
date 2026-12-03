@@ -1,6 +1,34 @@
 {
- "generatedAt": "2026-12-03T07:05:27Z",
+ "generatedAt": "2026-12-03T08:05:19Z",
  "articles": [
+  {
+   "id": "d9a2a37f669c822f",
+   "title": "The U.S. just issued an AI security warning that could put bitcoin’s math to the test",
+   "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-03T07:28:07Z",
+   "fetchedAt": "2026-12-03T08:05:19Z",
+   "summary": "U.S. agencies say AI discoveries have exposed weaknesses in cryptography already in use, prompting eight tech giants to call for faster security upgrades. Here's what the warning means for Bitcoin and Ethereum, and why researchers disagree over the risks.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/acf831401ea851c7551eb13183b3f53d9be886a8-7146x4766.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "0f44fb94f26b7d13",
+   "title": "Börse: Dax kaum verändert erwartet, Nvidia und Indexüberprüfung im Fokus",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-kaum-veraendert-erwartet-nvidia-und-indexueberpruefung-im-fokus-a-266cef6d-000d-4dda-b16d-4998f7c045bd#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-03T07:05:00Z",
+   "fetchedAt": "2026-12-03T08:05:19Z",
+   "summary": "Der Dax wird am Donnerstag der Kursentwicklung an den Terminmärkten ​zufolge kaum verändert in den Handel starten. Die ⁠Anleger blicken vor allem ⁠auf die Entwicklungen beim KI-Chipriesen Nvidia.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
   {
    "id": "b4b8110e0d9e0211",
    "title": "Leaked release notes suggest that Tesla FSD/TAD v14.3.13 is coming to Europe soon",
@@ -398,6 +426,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5WCFCMYFBV1HM5DA9T73R6P/hi-south-korea-virtual-currency-taxes-explained-basic-knowledge-for-beginners-including-calculation-methods-1.jpg"
   },
   {
+   "id": "51dac0fb8e0a524d",
+   "title": "Bitcoin nähert sich Jahrestief - Seit Ende 2025 deutlich im Minus",
+   "url": "https://www.finanzen.net/nachricht/devisen/ki-aktien-im-fokus-bitcoin-naehert-sich-jahrestief-seit-ende-2025-deutlich-im-minus-16099614",
+   "source": "finanzen.net",
+   "topic": "crypto",
+   "published": "2026-12-02T19:12:00Z",
+   "fetchedAt": "2026-12-03T08:05:19Z",
+   "summary": "Der Bitcoin ist am Donnerstag im frühen Handel massiv unter Druck geraten und nähert sich damit wieder dem Jahrestief von etwas mehr als 55.000 Dollar an.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.9iy28eov-yGaeDAFJHBArw&pid=News"
+  },
+  {
    "id": "ca88f844f4709749",
    "title": "Blizzard Acknowledges UI Issues with Patch 12.1.7 - Working on a Fix",
    "url": "https://www.wowhead.com/news=384052/blizzard-acknowledges-ui-issues-with-patch-12-1-7-working-on-a-fix",
@@ -558,6 +601,22 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.syHPGSGqncuKIeHIjzPLaA&pid=News"
+  },
+  {
+   "id": "eec9c87ef678234c",
+   "title": "Musk will Tesla mit SpaceX kaufen und bekommt die Mehrheit gratis dazu",
+   "url": "https://www.tz.de/wirtschaft/musk-will-tesla-mit-spacex-kaufen-und-bekommt-die-mehrheit-gratis-dazu-zr-94619731.html",
+   "source": "tz",
+   "topic": "aktien",
+   "published": "2026-12-02T16:00:00Z",
+   "fetchedAt": "2026-12-03T08:05:19Z",
+   "summary": "SpaceX und Tesla verhandeln laut Wall Street Journal über eine reine Aktienfusion, die Musks zwei größte Firmen mit zusammen rund 3,4 Billionen Dollar Börsenwert vereint. Nach einer Barclays-Rechnung",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.tz.de/asset/spacex-und-tesla-eine-hand-am-lenkrad-iao2rokykn6oazrx7cblicb.webp",
+   "imgTried": true
   },
   {
    "id": "49c7081f7760f7e7",
@@ -1103,6 +1162,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/43e93356c805/w3194h1797x0y0/202611/41b8934d-29b5-4546-87b8-b8f61658d7ea/tief-im-minus-wenn-die-dax.webp"
+  },
+  {
+   "id": "5d877c31598e90df",
+   "title": "Bitcoin pendelt um 60.000 US-Dollar: ADP-Daten leicht unter den Erwartungen, Fed-Zinserhöhung im Blick",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/bitcoin-pendelt-um-60-000-us-dollar-adp-daten-leicht-unter-den-erwartungen-fed-zinserh%C3%B6hung-im-blick/ar-AA2iIgix",
+   "source": "MSN",
+   "topic": "crypto",
+   "published": "2026-12-02T08:30:00Z",
+   "fetchedAt": "2026-12-03T08:05:19Z",
+   "summary": "Der ADP-Bericht fiel leicht schwächer aus als erwartet. Am Kryptomarkt bleiben jedoch die anhaltenden Bitcoin-ETF-Abflüsse und ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.SF4eNvzmuKO8jg5gpp0zGA&pid=News"
   },
   {
    "id": "68b5d4a3100245e0",
@@ -11260,75 +11334,6 @@
     "Tesla Cybercab"
    ],
    "image": ""
-  },
-  {
-   "id": "4f38b90f37123548",
-   "title": "Solana DEX Velocity halts trading over bug just months after relaunch",
-   "url": "https://cointelegraph.com/news/solana-dex-velocity-halts-transactions-over-bug-coming-2-months-after-relaunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-25T05:32:55Z",
-   "fetchedAt": "2026-11-25T06:05:13Z",
-   "summary": "Velocity relaunched in September as a rebuilt version of Drift Protocol, which was attacked by North Korean hackers in April.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M88JSSX9DYE28AA0D8E6126E/stop-hand-logo-laptop-sensor-switch.jpg"
-  },
-  {
-   "id": "e4fe49853edee382",
-   "title": "Tesla Aktie bei 350,89 Euro – 0,20 % gefallen",
-   "url": "https://www.tixio.de/1373092-tesla-aktie-bei-35089-euro-020-gefallen.html",
-   "source": "tixio",
-   "topic": "aktien",
-   "published": "2026-11-25T05:14:00Z",
-   "fetchedAt": "2026-11-25T14:05:14Z",
-   "summary": "Die Tesla-Aktie liegt laut Kursfeed bei 350,89 Euro. Abrufstand: 25. November 2026, 13:56 Uhr MEZ. Vom Anbieter gemeldeter Handelstag: 24. November 2026.Gegenüber dem Abrufstand vom 24. November 2026, ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.LBLT6jUHkzW7CmVWUIBXEA&pid=News"
-  },
-  {
-   "id": "dccf6ba0d1263500",
-   "title": "Crypto traders can now hedge Nvidia, Anthropic and oil bets on Derive",
-   "url": "https://www.coindesk.com/markets/2026/11/25/crypto-traders-can-now-hedge-nvidia-and-oil-bets-on-derive",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-25T04:57:22Z",
-   "fetchedAt": "2026-11-25T05:05:13Z",
-   "summary": "Derive’s new options on Nvidia, Anthropic, stock indices and oil bring hedging tools to onchain RWA markets.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/536d7d5e6cfaca6de1f092a21de7b4cf4d742687-1500x750.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "dae8df76efa7161c",
-   "title": "SpaceX Aktie: Kursziel 225 USD - kündigen Tesla und SpaceX schon Anfang 2027 ihre Fusion an?",
-   "url": "https://www.aktiencheck.de/artikel/spacex-aktie-kursziel-225-usd-kuendigen-tesla-und-spacex-schon-anfang-2027-ihre",
-   "source": "aktiencheck.de",
-   "topic": "aktien",
-   "published": "2026-11-25T04:57:00Z",
-   "fetchedAt": "2026-11-25T14:05:14Z",
-   "summary": "SpaceX fällt auf 125,81 USD, doch RBC bleibt bei 225 USD und hält eine Ankündigung zur Tesla-Fusion bis Anfang 2027 für möglich.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.gLhkZXrMT1ykNlBFBIYFhA&pid=News"
-  },
-  {
-   "id": "46bd29f491501c90",
-   "title": "A year after buying bitcoin, Czech central bank won't say what it's worth",
-   "url": "https://www.coindesk.com/markets/2026/11/23/a-year-after-buying-bitcoin-czech-central-bank-won-t-say-what-it-s-worth",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-25T04:50:08Z",
-   "fetchedAt": "2026-11-25T05:05:13Z",
-   "summary": "The Czech National Bank bought bitcoin a year ago as an experiment. The coin has fallen at least 40% since, and the bank's audited accounts carry it at cost rather than market value. The CNB told CoinDesk an outside custodian holds the coins.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/3343bd5e049a9fa2bb623680733a41f6c44169f7-2048x1330.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
