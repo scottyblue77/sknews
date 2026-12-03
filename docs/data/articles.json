@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-03T21:05:22Z",
+ "generatedAt": "2026-12-03T22:05:22Z",
  "articles": [
+  {
+   "id": "9a33cc487fbd2a55",
+   "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-03T21:42:27Z",
+   "fetchedAt": "2026-12-03T22:05:22Z",
+   "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "da5af7023b874a06",
+   "title": "All Datamined Mounts on Patch 12.2 PTR - Crystalline Elementals, Worms and Drakes",
+   "url": "https://www.wowhead.com/news=384085/all-datamined-mounts-on-patch-12-2-ptr-crystalline-elementals-worms-and-drakes",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-03T21:10:03Z",
+   "fetchedAt": "2026-12-03T22:05:22Z",
+   "summary": "We've datamined all the mounts on the Patch 12.2 PTR, which includes Crystalline Elementals, Worms and Drakes! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56327-all-datamined-mounts-on-patch-12-2-ptr-crystalline-elementals-worms-and-drakes.jpg"
+  },
+  {
+   "id": "8fab1978f3d8a79d",
+   "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+   "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-03T21:09:19Z",
+   "fetchedAt": "2026-12-03T22:05:22Z",
+   "summary": "Coinbase is accelerating quantum security upgrades as industry executives warn that security risks could reshape institutional crypto lending.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg"
+  },
   {
    "id": "cf3193f8645bcc00",
    "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
@@ -576,6 +616,22 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1bcd592f86f7d7dc8141a88b98e9022f6df8dc46-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "186edf7b784f2201",
+   "title": "Tesla Aktie News: Tesla am Donnerstagabend höher",
+   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-24-09-2026-14752043",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-03T11:25:00Z",
+   "fetchedAt": "2026-12-03T22:05:22Z",
+   "summary": "Zu den erfolgreicheren Aktien des Tages zählt am Mittwochabend der Anteilsschein von Tesla. Zuletzt konnte die Aktie von Tesla ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "5dc4d55793daa371",
@@ -4156,6 +4212,21 @@
     "DAX"
    ],
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
+   "id": "e3fe06827a544d9b",
+   "title": "Starlink-Affäre: Elon Musks Einfluss hat längst jedes Maß verloren",
+   "url": "https://www.sueddeutsche.de/meinung/kommentar-usa-iran-musk-starlink-li.3588674",
+   "source": "Süddeutsche Zeitung",
+   "topic": "spacex",
+   "published": "2026-12-01T07:51:00Z",
+   "fetchedAt": "2026-12-03T22:05:22Z",
+   "summary": "Hat der Iran Elon Musks Starlink genutzt, um US-Soldaten zu töten? Allein der Verdacht zeigt, wie ein System außer Kontrolle geraten ist.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.mvEJh9RjKFynNsa2oy_TJw&pid=News"
   },
   {
    "id": "7ba958cf060839e4",
@@ -11247,83 +11318,6 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261125_Starmind_rendering.jpeg"
-  },
-  {
-   "id": "5d86b72c83e66fe2",
-   "title": "Dax steigt über zwei Prozent - Stellenabbau-Gerüchte bei SAP",
-   "url": "https://www.onvista.de/news/2026/11-26-dax-steigt-ueber-zwei-prozent-stellenabbau-geruechte-bei-sap-41121301-19-26580983",
-   "source": "onvista",
-   "topic": "aktien",
-   "published": "2026-11-26T00:58:00Z",
-   "fetchedAt": "2026-11-26T18:05:26Z",
-   "summary": "Nach seinem Rutsch auf das tiefste Niveau seit Juli hat sich der Dax am Donnerstag ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://images.onvista.com/onvista-media/image/upload/w_1200,f_webp/v1/article/ren3pf4vu6rzl9hdk9bk",
-   "imgTried": true
-  },
-  {
-   "id": "28a20b5aac67458f",
-   "title": "ChatGPT, Claude, Gemini: Welche Dax-Konzerne die KI-Chatbots empfehlen",
-   "url": "https://www.spiegel.de/karriere/chatgpt-claude-gemini-welche-dax-konzerne-die-ki-chatbots-empfehlen-a-30335721-5866-4a9c-9ef9-a79da24e6f04",
-   "source": "DER SPIEGEL",
-   "topic": "aktien",
-   "published": "2026-11-26T00:55:00Z",
-   "fetchedAt": "2026-11-26T09:05:14Z",
-   "summary": "Chatbots werden zunehmend als Karriereberater genutzt. Welche Arbeitgeber empfehlen sie und warum? Ein Test zeigt: ChatGPT, Claude, Gemini und Perplexity bewerten die Dax-Konzerne sehr unterschiedlich ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.UwBE48NGkgeY8tklwySX0Q&pid=News"
-  },
-  {
-   "id": "361485f8d1e1dc80",
-   "title": "Tesla Aktie: Tesla überholt VW bei privaten E-Auto-Käufern in Deutschland",
-   "url": "https://goldesel.de/aktien/news/tesla-aktie-tesla-uberholt-vw-bei-privaten-e-auto-kaufern-in-deutschland",
-   "source": "goldesel",
-   "topic": "aktien",
-   "published": "2026-11-26T00:48:00Z",
-   "fetchedAt": "2026-11-26T09:05:14Z",
-   "summary": "KurzüberblickTesla erreichte in den ersten neun Monaten 2026 bei privaten Umsteigern auf Elektroautos in Deutschland 10,1 Prozent Anteil.Damit lag ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.tMISLVtEo7bpYnueXJhCQQ&pid=News"
-  },
-  {
-   "id": "a391adc34361c0e4",
-   "title": "iShares Core S&P 500 ETF mit Aufschlag",
-   "url": "https://www.finanzen.net/nachricht/etf/ishares-core-s-p-500-etf-kursbewegung-20-11-2026-10689698",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-11-26T00:39:00Z",
-   "fetchedAt": "2026-11-26T19:05:26Z",
-   "summary": "Der iShares Core S&P 500 ETF zog in der Spitze bis auf 65,56 EUR an. Zum Start in den Handelstag hatte der ETF einen Wert von 65 ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "3a84bbf0355acda8",
-   "title": "Bitcoin zurück über 60.000 Dollar – das ist jetzt entscheidend",
-   "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-zurueck-ueber-60000-dollar-das-ist-jetzt-entscheidend-20452626.html",
-   "source": "DER AKTIONÄR",
-   "topic": "crypto",
-   "published": "2026-11-26T00:12:00Z",
-   "fetchedAt": "2026-11-26T21:05:09Z",
-   "summary": "Der Bitcoin erholt sich leicht auf über 60.000 Dollar, bleibt jedoch 30% unter dem Vorjahresniveau und hat seit dem Hoch 2025 stark verloren.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Gq-WJymapufZmEd8I1sZSg&pid=News"
   }
  ]
 }
