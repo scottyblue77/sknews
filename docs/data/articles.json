@@ -1,6 +1,59 @@
 {
- "generatedAt": "2026-12-03T05:05:17Z",
+ "generatedAt": "2026-12-03T06:05:18Z",
  "articles": [
+  {
+   "id": "2a5439bbd916dd42",
+   "title": "Tesla firebomber pleads guilty as US Justice Dept. publishes full details",
+   "url": "https://www.teslarati.com/tesla-firebomber-guilty-us-justice/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-03T05:48:47Z",
+   "fetchedAt": "2026-12-03T06:05:18Z",
+   "summary": "Salem man pleads guilty to firebombing Tesla dealership with Molotov cocktails, causing over $500,000 damage. The post Tesla firebomber pleads guilty as US Justice Dept. publishes full details appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-crash-vandal-molatov-bomb-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "5cf586093d56ac8b",
+   "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
+   "url": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-03T05:46:06Z",
+   "fetchedAt": "2026-12-03T06:05:18Z",
+   "summary": "Patrick Witt, who helped negotiate the CLARITY Act, said chances of shipping parts of the stalled crypto bill are “less likely than not” but not zero.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8X6ZWC8GA8E88A2N5BYBEGF/hi-us-crypto-regulation-is-pushing-its-way-to-clarity-act-3.jpg"
+  },
+  {
+   "id": "709cc60e20676dfa",
+   "title": "Bitcoin falls under $58,000 on renewed 50bps Fed hike talk, Trump Media loan fallout",
+   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-03T05:45:09Z",
+   "fetchedAt": "2026-12-03T06:05:18Z",
+   "summary": "Markets are once again assigning a small possibility that the Fed could hike rates by 50 basis points this month. Trump Media's loan fiasco is further souring sentiment.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/26afa67860b8cc04128c29d4ea1f27275fb8403c-2190x1086.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "b12a2556194a270d",
+   "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+   "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-03T05:14:43Z",
+   "fetchedAt": "2026-12-03T06:05:18Z",
+   "summary": "Blockchain.com can sell or lend the coins without asking Trump Media, which would have an unsecured claim for their return if the lender failed.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/65bd684b67415bb4f57438bede69bae09f26621d-5031x3354.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "0b5395e68bcec23f",
    "title": "Rentenpunkte sichern: Wie Sie alles aus Ihrer Rente herausholen",
@@ -197,6 +250,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W189KV8Z6QKGD15QGXGM1M/hi-the-most-famous-financial-pyramids-in-the-crypto-world-1.png"
+  },
+  {
+   "id": "f4603ad01f43fc9c",
+   "title": "Starlink-Satellit stürzt ab: 2-Tonnen-Koloss nach Starship-Start von SpaceX außer Kontrolle",
+   "url": "https://www.msn.com/de-de/technik/weltraumforschung/starlink-satellit-st%C3%BCrzt-ab-2-tonnen-koloss-nach-starship-start-von-spacex-au%C3%9Fer-kontrolle/ar-AA2iL2YO",
+   "source": "Merkur.de via MSN",
+   "topic": "spacex",
+   "published": "2026-12-02T20:51:21Z",
+   "fetchedAt": "2026-12-03T06:05:18Z",
+   "summary": "Rückschlag für SpaceX: Ein zwei Tonnen schwerer Starlink-Satellit ist nach dem Starship-Start ausgefallen und stürzt nun unkontrolliert in die Atmosphäre.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship",
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.OicnS2vQ5_52pKLyGjVpaw&pid=News"
   },
   {
    "id": "3385de1901aec98b",
@@ -1973,6 +2042,23 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.2NdXfAtlZgWlCAtg2QvNGw&pid=News"
+  },
+  {
+   "id": "3fb79e44730e2f92",
+   "title": "DAX‑Prognose: Fest, Bitcoin tiefer – Salesforce, SAP, Nvidia, Tesla, Airbus, Siemens Energy im Fokus",
+   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-fest-bitcoin-tiefer-salesforce-sap-nvidia-tesla-airbus-siemens-energy-im-fokus-20459458.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-01T16:00:00Z",
+   "fetchedAt": "2026-12-03T06:05:18Z",
+   "summary": "Der DAX setzt Erholung fort. Salesforce enttäuscht mit Ausblick, SAP betroffen. Ölpreise stabil, Bitcoin unter Druck. Nvidia bleibt im Fokus.",
+   "via": "Suche: DAX",
+   "matched": [
+    "Bitcoin",
+    "DAX",
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.VzBFoG5WuF8RxHWhiS4YoA&pid=News"
   },
   {
    "id": "fa329ef049bc0981",
@@ -11245,95 +11331,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pdGLm4dluxknEbfT86ftow&pid=News"
-  },
-  {
-   "id": "67c4e0c65967af5e",
-   "title": "WoW Hotfixes - November 24, 2026",
-   "url": "https://www.mmo-champion.com/content/14718-WoW-Hotfixes-November-24-2026",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-11-25T02:33:00Z",
-   "fetchedAt": "2026-11-25T03:05:13Z",
-   "summary": "WoW Hotfixes - November 24, 2026 Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Items Ascendant Venomstones will now drop in greater quantities depending on content difficulty. More details about this change will be shared in an upcoming article. Content Type - ",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "c45082b270ae1af3",
-   "title": "Tesla FSD v15: Warum Faktor 25 die Haftung nicht senkt",
-   "url": "https://hh-autos.com/tesla-fsd-v15-reality-view-level-2/",
-   "source": "hh-autos",
-   "topic": "tesla",
-   "published": "2026-11-25T02:29:00Z",
-   "fetchedAt": "2026-11-25T11:05:14Z",
-   "summary": "Tesla verspricht mit FSD v15 den Faktor 25 bei Not-Eingriffen und fotorealistische 3D-Grafik. Warum das System rechtlich trotzdem reines Level 2 bleibt.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.9S8m2gLnSA2AcxrEPEJNIA&pid=News"
-  },
-  {
-   "id": "8283d2749ff5ca46",
-   "title": "CleanSpark weighs selling more Bitcoin than it mines to ‘de-risk’ books",
-   "url": "https://cointelegraph.com/news/cleanspark-weighs-selling-more-bitcoin-than-it-mines-to-de-risk-books?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-25T01:40:59Z",
-   "fetchedAt": "2026-11-25T02:05:18Z",
-   "summary": "The Bitcoin miner sold 2,102 BTC while it produced just 1,708 BTC in the September quarter.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M885KKJ586HHXXT0SHDZ35QT/hi-ai-is-now-paying-bitcoin-miners-more-than-mining-cleanspark-2.jpg"
-  },
-  {
-   "id": "dd4cdcb1fe91f468",
-   "title": "PCE-Daten um 14:30 Uhr: Bitcoin unter 60.000 Dollar – ETF-Abflüsse erreichen Rekord",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/pce-daten-um-14-30-uhr-bitcoin-unter-60-000-dollar-etf-abfl%C3%BCsse-erreichen-rekord/ar-AA2ibO44",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-11-25T01:15:00Z",
-   "fetchedAt": "2026-11-25T17:05:20Z",
-   "summary": "Bitcoin startet mit rund 59.200 Dollar unter der Marke von 60.000 Dollar in den Mittwoch, nachdem die US-Spot-Bitcoin-ETFs den sechsten Handelstag in Folge Kapitalabflüsse verzeichneten. Die um 14:30 ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "539af8f1bd2896af",
-   "title": "Dax fällt auf Julitief – KI-Ausverkauf und US-Zölle belasten",
-   "url": "https://www.onvista.de/news/2026/11-25-dax-faellt-auf-julitief-ki-ausverkauf-und-us-zoelle-belasten-41121301-19-26580566",
-   "source": "onvista",
-   "topic": "aktien",
-   "published": "2026-11-25T00:46:00Z",
-   "fetchedAt": "2026-11-26T06:05:14Z",
-   "summary": "Der deutsche Leitindex schloss mit einem Abschlag von 1,26 Prozent auf 24.702 Punkte. Das Börsenbarometer fiel auf den niedrigsten Stand seit Juli.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://images.onvista.com/onvista-media/image/upload/w_1200,f_webp/v1/article/wnvhplwba693lro3hqtn",
-   "imgTried": true
-  },
-  {
-   "id": "1bba36f1569a4d66",
-   "title": "Huang-Effekt verpufft: Bitcoin unter 60.000 Dollar",
-   "url": "https://www.krone.at/4389270",
-   "source": "Kronen Zeitung",
-   "topic": "crypto",
-   "published": "2026-11-25T00:42:00Z",
-   "fetchedAt": "2026-11-25T11:05:14Z",
-   "summary": "Der Bitcoin ist am Mittwoch im frühen Handel deutlich unter die Marke von 60.000 Dollar (54.729,55 Euro) gefallen. Damit ist die Erholung vom Montag ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT._QjHL1QwI5FadN3tNHQ1nA&pid=News"
   }
  ]
 }
