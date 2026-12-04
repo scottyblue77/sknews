@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-04T11:05:23Z",
+ "generatedAt": "2026-12-04T12:05:22Z",
  "articles": [
+  {
+   "id": "f245485d836c3dc5",
+   "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-04T11:55:07Z",
+   "fetchedAt": "2026-12-04T12:05:22Z",
+   "summary": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/36ee743ef95991d373291bcde1ffd918aaf8cb10-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "99e9a5ae31dddc85",
+   "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+   "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-04T11:20:46Z",
+   "fetchedAt": "2026-12-04T12:05:22Z",
+   "summary": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/dbdb1e8ceeb2441705d995c2b24bacd5c72c0738-3840x2160.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "66b1ed16c10e5667",
    "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
@@ -329,6 +355,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/ca2bce4dae5116a25566d49125e6287a980ee2e8-1900x1268.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "4dedf4911fbaec16",
+   "title": "Tesla Cybercab im exklusiven Erstkontakt: Wie sich ein Auto ohne Fahrer und Lenkrad anfühlt",
+   "url": "https://www.msn.com/de-de/nachrichten/other/tesla-cybercab-im-exklusiven-erstkontakt-wie-sich-ein-auto-ohne-fahrer-und-lenkrad-anf%C3%BChlt/ar-AA2iR3Kw",
+   "source": "InsideEVs.de via MSN",
+   "topic": "tesla",
+   "published": "2026-12-04T03:21:08Z",
+   "fetchedAt": "2026-12-04T12:05:22Z",
+   "summary": "Wir nehmen in Teslas autonomem Zweisitzer Platz und schauen uns an, wie der Hersteller Effizienz, Komfort und Alltagstauglichkeit verbindet ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.iy57dqrW_l5gTKj65ck3XQ&pid=News"
   },
   {
    "id": "3aceb577724e03f8",
@@ -7218,6 +7259,21 @@
    "imgTried": true
   },
   {
+   "id": "0bc4b4bcbdf436e2",
+   "title": "Crash statt Korrektur in 2027? S&P 500, Nasdaq 100, AMD, Intel, Nvidia, Dell, Bitcoin, Gold in der Analyse",
+   "url": "https://www.deraktionaer.de/videos/heavytraderz/crash-statt-korrektur-in-2027-sp-500-nasdaq-100-amd-intel-nvidia-dell-bitcoin-gold-in-der-analyse-20455661.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-11-30T02:07:00Z",
+   "fetchedAt": "2026-12-04T12:05:22Z",
+   "summary": "Die heftigen Kursbewegungen an den Weltbörsen werfen Fragen zur Stabilität der Märkte auf. Während einzelne Handelstage kräftige Gegenbewegungen bringen, bleiben viele Technologie- und Halbleiteraktie ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Pr5WXEe5Z0YeEFxPFG41XQ&pid=News"
+  },
+  {
    "id": "7faa1ff073095787",
    "title": "Ethereum: So viel Wert wäre mit einer Investition von vor 3 Jahren verloren gegangen",
    "url": "https://www.msn.com/de-de/finanzen/allgemein/ethereum-so-viel-wert-w%C3%A4re-mit-einer-investition-von-vor-3-jahren-verloren-gegangen/ar-AA2ixmrA",
@@ -11277,69 +11333,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8C8RT1W7XDK23XH1A1525VP/hi-the-digital-euro-project-how-it-will-impact-the-current-financial-system-ecb.png"
-  },
-  {
-   "id": "c3b83117296c09dc",
-   "title": "Ethereum-Entwickler setzen Hoodi-Rollout von Glamsterdam für Mitte Dezember an",
-   "url": "https://de.tradingview.com/news/cointelegraph:e777f1031600c:0/",
-   "source": "TradingView",
-   "topic": "crypto",
-   "published": "2026-11-26T16:35:00Z",
-   "fetchedAt": "2026-11-27T11:05:20Z",
-   "summary": "Ethereum-Core-Entwickler haben das Glamsterdam-Upgrade für das Hoodi-Testnet am 15. Dezember angesetzt, fast zwei Monate nachdem es ursprünglich live gehen sollte.Glamsterdam ändert unter anderem im R ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "70f2cb130e468dfc",
-   "title": "Starlink im Winter: So bleibt die Antenne schneefrei – und der Stromverbrauch im Griff",
-   "url": "https://www.digitalfernsehen.de/news/technik/starlink-im-winter-so-bleibt-die-antenne-schneefrei-und-der-stromverbrauch-im-griff-1191963/",
-   "source": "Digitalfernsehen.de",
-   "topic": "spacex",
-   "published": "2026-11-26T16:19:00Z",
-   "fetchedAt": "2026-11-27T14:05:26Z",
-   "summary": "Der Winter steht unmittelbar vor der Tür und damit die anspruchsvollste Zeit für den Internet-Zugang über die Starlink-Satelliten. Worauf sollte man besonders achten?",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.digitalfernsehen.de/wp-content/uploads/2026/11/Damit-man-mit-Starlink-gut-durch-den-Winter-kommt-sind-einige-Punkte-zu-beachten.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "e7b003d72beb5619",
-   "title": "Bitcoin Kurs Dollar (BTC/USD) - Kurs & Rechner",
-   "url": "https://coinmarketcap.com/de/currencies/bitcoin/btc/usd/",
-   "source": "coinmarketcap",
-   "topic": "crypto",
-   "published": "2026-11-26T16:00:00Z",
-   "fetchedAt": "2026-11-27T01:05:19Z",
-   "summary": "Diese Tabelle zeigt den Verlauf der Umrechnungskurse von BTC in USD für jeden Tag der Vorwoche an. Diese Kursverläufe werden ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://s2.coinmarketcap.com/static/cloud/img/splash_600x315_1.png?_=9097562",
-   "imgTried": true
-  },
-  {
-   "id": "99c982e4aec27e1e",
-   "title": "#97 - Tesla Cybercab, Reality View und Porsche 718 Elektro",
-   "url": "https://www.elektroquatsch.de/artikel/97-tesla-cybercab-reality-view-und-porsche-718-elektro",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-11-26T16:00:00Z",
-   "fetchedAt": "2026-11-27T06:05:26Z",
-   "summary": "Nico und Constantin sprechen über Teslas Cybercab ohne Lenkrad, die neue Reality View und den Stand von FSD Supervised in Europa.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.IFkKgig1mi2oz9Y9-HXByw&pid=News"
   }
  ]
 }
