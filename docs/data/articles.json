@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-04T21:05:25Z",
+ "generatedAt": "2026-12-04T22:05:22Z",
  "articles": [
+  {
+   "id": "6ed0c408e3aac4aa",
+   "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+   "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+   "source": "spaceflightnow.com",
+   "topic": "spacex",
+   "published": "2026-12-04T21:48:47Z",
+   "fetchedAt": "2026-12-04T22:05:22Z",
+   "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC), before tilting into a northeasterly trajectory and accelerating to more than 20 times the speed of sound, powering its payloads to their destination orbit",
+   "via": "https://spaceflightnow.com/feed/",
+   "matched": [],
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus-678x381.jpg"
+  },
+  {
+   "id": "a25c18dba22af605",
+   "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+   "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-04T21:48:33Z",
+   "fetchedAt": "2026-12-04T22:05:22Z",
+   "summary": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png"
+  },
+  {
+   "id": "c40adbec8101067c",
+   "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+   "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-04T21:18:52Z",
+   "fetchedAt": "2026-12-04T22:05:22Z",
+   "summary": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9198BB2H4D59K9J9C0MA3H7/hacking-access-attack-exploit-chrome.png"
+  },
   {
    "id": "7cbdb04e9081ed56",
    "title": "New Trinkets from Season 3 Raids in Patch 12.2",
@@ -1468,7 +1507,8 @@
    "summary": "Ab 2029 soll das Tesla Cybercab in Grünheide bei Berlin gebaut werden. AUTO BILD nahm in der Hauptstadt im fahrerlosen Elektrotaxi Platz.",
    "via": "Suche: Tesla Cybercab",
    "matched": [
-    "Tesla Cybercab"
+    "Tesla Cybercab",
+    "Tesla Roadster"
    ],
    "image": "https://i.auto-bild.de/ir_img/4/1/3/5/9/3/1/Tesla-Cybercab-2869-5440x3060-1a0680cd6ee377e9.jpg?impolicy=og_images",
    "imgTried": true
@@ -1600,6 +1640,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.p8s1m4Vn5Cx-befVp-2Q0w&pid=News"
+  },
+  {
+   "id": "6e66639cf8134488",
+   "title": "Bitcoin-Kurs fällt unter 50.000 US-Dollar: Anthropic-Forschung zu Verschlüsselung verunsichert Anleger",
+   "url": "https://www.finanzen.net/nachricht/devisen/ki-panik-uebertrieben-bitcoin-kurs-rutscht-erstmals-seit-2024-unter-50-000-dollar-marke-das-steckt-dahinter-00-16102563",
+   "source": "finanzen.net",
+   "topic": "crypto",
+   "published": "2026-12-03T20:12:00Z",
+   "fetchedAt": "2026-12-04T22:05:22Z",
+   "summary": "KI und Quantencomputer als Bitcoin-Killer? Die Kryptowährung fällt auf ein Mehrjahrestief, Anleger bangen um ihre Coins. Experten halten jedoch dagegen.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.lvqwE07Za-sXTshYMIh8bA&pid=News"
   },
   {
    "id": "9a3092ef901f7ba8",
@@ -11259,60 +11314,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/f456c8ffc9ab2b603ddbba9f8613cb0a168723e2-1280x853.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "8fe7e777643bfe30",
-   "title": "New York AG secures $1.37B court judgment against NovaTech founders",
-   "url": "https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-27T07:19:44Z",
-   "fetchedAt": "2026-11-27T08:05:20Z",
-   "summary": "The judgment follows an August 2025 default ruling against the founders over a Ponzi scheme that targeted Haitian and other immigrant communities.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25608EVZEXN61YVC0S0C6R6/regulation-judgement-judge-crypto-breaking-news.jpg"
-  },
-  {
-   "id": "aa9f1f3619ca6f93",
-   "title": "Commerzbank-Tochter: Was die M-Bank in Polen für Unicredit so wichtig macht",
-   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/unicredit-will-mit-commerzbanks-m-bank-fehler-in-polen-korrigieren-accg-201713951.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-27T07:15:44Z",
-   "fetchedAt": "2026-11-27T08:05:20Z",
-   "summary": "Im Jahr 2017 hatte sich Unicredit aus dem attraktiven, aber zuweilen schwierigen Finanzmarkt Polen zurückgezogen. Diesen Fehler will die italienische Bank durch den Kauf der Commerzbank korrigieren.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/6311162090c6/w6048h3402x0y0/202611/8f23460a-d4e7-4af0-8188-383a8a214e0a/aufgeweckt-die-zentrale-der-m.webp"
-  },
-  {
-   "id": "c09635db119073f3",
-   "title": "Marktbericht: Anleger bleiben risikofreudig",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-176.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-11-27T06:28:35Z",
-   "fetchedAt": "2026-11-27T07:05:20Z",
-   "summary": "Auch ohne die Impulse von der Wall Street bleibt die Marktstimmung zum Wochenschluss positiv. Der DAX dürfte seinen Erholungskurs fortsetzen und die starken Vorlagen aus Asien aufnehmen.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/ab0cc99f-d57a-49ec-98b4-d751e751f9fd/AAABocSGZAk/AAABnSSvrFg/16x9-big/boerse-560.jpg?width=1920"
-  },
-  {
-   "id": "b562c97d3460e206",
-   "title": "Börse am Nachmittag Dax legt zu, Techwerte im Fokus",
-   "url": "https://www.manager-magazin.de/finanzen/",
-   "source": "manager magazin",
-   "topic": "aktien",
-   "published": "2026-11-27T06:16:00Z",
-   "fetchedAt": "2026-11-27T15:05:49Z",
-   "summary": "Deutschlands erste Adresse für Wirtschaftsnachrichten. Alles Wichtige über Konzernriesen und Newcomer, Wirtschaftspolitik, Banken und Finanzen sowie Lifestyle.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Oq8NCKifLreMV5rxQh54WQ&pid=News"
   }
  ]
 }
