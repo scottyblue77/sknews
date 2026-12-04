@@ -1,6 +1,59 @@
 {
- "generatedAt": "2026-12-04T13:05:23Z",
+ "generatedAt": "2026-12-04T14:05:22Z",
  "articles": [
+  {
+   "id": "0c8be8b8588bf3e7",
+   "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+   "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-04T13:49:00Z",
+   "fetchedAt": "2026-12-04T14:05:22Z",
+   "summary": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging threat to encryption systems.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90KNM9452JGDVA38ZEQ2NM2/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto.jpg"
+  },
+  {
+   "id": "d09dc355ccb90fda",
+   "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+   "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-04T13:32:32Z",
+   "fetchedAt": "2026-12-04T14:05:22Z",
+   "summary": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/96315225ecbf1c0d74045ce4e0f98472d39ee7ec-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "29a352cac253dfeb",
+   "title": "Marktbericht: Anthropic steigt in den Nasdaq 100 auf",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-04T13:26:01Z",
+   "fetchedAt": "2026-12-04T14:05:22Z",
+   "summary": "Mit Anthropic steigt nach SpaceX ein weiterer Tech-Riese in den US-Auswahlindex Nasdaq 100 auf. OpenAI ist auf dem Sprung, musste aber zuletzt Rückschläge hinnehmen.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/7669917f-cf86-44a9-ab08-76ce5bf571f0/AAABohxjluw/AAABnSSvrFg/16x9-big/anthropic-158.jpg?width=1920"
+  },
+  {
+   "id": "4309e46f6036092f",
+   "title": "Tesla expands Austin Robotaxi geofence to include major suburbs",
+   "url": "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-04T13:24:35Z",
+   "fetchedAt": "2026-12-04T14:05:22Z",
+   "summary": "Tesla has once again expanded its geofence for the Robotaxi platform in Austin, Texas, which now spans 690 square miles. On December 2, Tesla revealed a new a map of Austin, Texas, stating, “Getting even bigger in Austin,” illustrating a substantial enlargement of the service’s o",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2025/06/robotaxi-austin-launch-1000x600.jpeg",
+   "imgTried": true
+  },
   {
    "id": "462e4087ac966930",
    "title": "Midnight's Edge - Caster Legendary Model Datamined",
@@ -13,6 +66,19 @@
    "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
    "matched": [],
    "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/MidnightsEdge.webp"
+  },
+  {
+   "id": "c52eaf8e5fec4bbb",
+   "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+   "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-04T13:01:00Z",
+   "fetchedAt": "2026-12-04T14:05:22Z",
+   "summary": "BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90HAMRVDEBXBK20HPQB1SEW/hi-blackrock-ethereum.jpg"
   },
   {
    "id": "2b83ef5e6a3bf45e",
@@ -1280,6 +1346,21 @@
    "image": "https://cdn.prod.www.manager-magazin.de/images/7844da79-57fc-4f14-8863-60f57b9d6caf_w520_r2.08_fpx52.65_fpy54.98.jpg"
   },
   {
+   "id": "2820530ac3186097",
+   "title": "Tesla gibt HW3 auf: Statt Nachrüstung gibt es Rabatt auf AI4-Neuwagen und kostenlose FSD-Übertragung",
+   "url": "https://www.notebookcheck.com/Tesla-gibt-HW3-auf-Statt-Nachruestung-gibt-es-Rabatt-auf-AI4-Neuwagen-und-kostenlose-FSD-UEbertragung.1468058.0.html",
+   "source": "Notebookcheck",
+   "topic": "tesla",
+   "published": "2026-12-03T16:28:00Z",
+   "fetchedAt": "2026-12-04T14:05:22Z",
+   "summary": "Ein Hardware-Bug im Netzwerk-Controller des HW3-Chips, der auf geistiges Eigentum von Drittanbietern zurückgeht, hat ältere Tesla-Fahrzeuge in Bezug auf FSD-Updates in eine Sackgasse geführt. Anstelle ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.WPG2siDyj_iVCFoZJSD19Q&pid=News"
+  },
+  {
    "id": "373280c035d1917a",
    "title": "Tesla: Tesla-Verwaltungsrat sieht Fortschritte bei Fusionsgesprächen mit SpaceX",
    "url": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/tesla-tesla-verwaltungsrat-sieht-fortschritte-bei-fusionsgespraechen-mit-spacex/100274135.html",
@@ -1362,6 +1443,22 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.uZ2fKxjOwDdvOYQAH6pvNQ&pid=News"
+  },
+  {
+   "id": "b2fc5318e2fccbc7",
+   "title": "Bitcoin unter Druck: Warum Sicherheitsängste jetzt Anleger beunruhigen",
+   "url": "https://t3n.de/news/bitcoin-unter-druck-warum-sicherheitsaengste-jetzt-anleger-beunruhigen-1776987/",
+   "source": "t3n",
+   "topic": "crypto",
+   "published": "2026-12-03T16:00:00Z",
+   "fetchedAt": "2026-12-04T14:05:22Z",
+   "summary": "Warnungen vor Sicherheitslücken führten zum Ausverkauf bei Kryptowährungen. Dabei kämpft Bitcoin bereits mit Kapitalabflüssen, steigenden Zinsängsten und einem massiven Vertrauensverlust.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://cdn.t3n.de/news/wp-content/uploads/2023/10/shutterstock_1897558246.jpg?class=og",
+   "imgTried": true
   },
   {
    "id": "5b8c6e6f365500c4",
@@ -4773,6 +4870,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.4KZyNDaeXw7HoxgUyes02Q&pid=News"
+  },
+  {
+   "id": "0c3f6b46e68e17e0",
+   "title": "Rheinmetall‑Aktie an der DAX‑Spitze: Kommt jetzt das neue Kaufsignal?",
+   "url": "https://www.deraktionaer.de/artikel/aktien/rheinmetall-aktie-an-der-dax-spitze-kommt-jetzt-das-neue-kaufsignal-20461282.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-01T16:00:00Z",
+   "fetchedAt": "2026-12-04T14:05:22Z",
+   "summary": "Die Rheinmetall-Aktie hat ihre zuletzt ins Stocken geratene Erholung zum Wochenausklang fortgesetzt. Mit einem Plus von 3,5 Prozent übernahm das Papier von Deutschlands größtem Rüstungskonzern am Frei ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.vYya8NZs_PmgUu-V6N7W2A&pid=News"
   },
   {
    "id": "fa329ef049bc0981",
@@ -11221,121 +11333,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CJBJZM1MK2FZDDPQ6PK8RE/token-character-pushing-gavel.png"
-  },
-  {
-   "id": "dbc213e85e59cc8a",
-   "title": "DAX: Käufer bleiben am Ball – Rheinmetall‑Aktie ganz oben",
-   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/dax-kaeufer-bleiben-am-ball-rheinmetall-aktie-ganz-oben-20454580.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-11-26T20:20:00Z",
-   "fetchedAt": "2026-11-27T18:05:19Z",
-   "summary": "Der DAX baut seine Gewinne weiter aus. Noch deutlicher erholen sich die deutschen Nebenwerte. Gegenwind gibt es für die Commerzbank, Adidas und Puma.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.MmyGYhR161ti_etipyyPWA&pid=News"
-  },
-  {
-   "id": "9161092f585744e2",
-   "title": "Japan weighs tighter oversight of DeFi, self-custodial wallets",
-   "url": "https://cointelegraph.com/news/japan-tighter-oversight-defi-self-custodial-wallets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-26T20:05:18Z",
-   "fetchedAt": "2026-11-26T21:05:09Z",
-   "summary": "Japan’s financial regulator is exploring measures to curb illicit finance risks, including potential restrictions on access to DeFi services.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CFDEDS67MYHD143YMVQP6X/g20-discuss-crypto-in-japan-desk-table-meeting-hand-paper-people-eth.png"
-  },
-  {
-   "id": "68bbbeb6ff7fd6ca",
-   "title": "Breitseite für Tesla: Dieser Automobilbauer setzt zum Überholen an",
-   "url": "https://www.boerse-online.de/nachrichten/aktien/breitseite-fuer-tesla-dieser-automobilbauer-setzt-zum-ueberholen-an-20454130.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "aktien",
-   "published": "2026-11-26T20:00:00Z",
-   "fetchedAt": "2026-11-27T17:05:21Z",
-   "summary": "XPeng greift Tesla an: 2026 sollen über 100.000 Fahrzeuge ins Ausland ausgeliefert werden, während der humanoide Roboter IRON 2027 auf den Markt kommt.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.1Mudx185u8HN24sMJrT3xg&pid=News"
-  },
-  {
-   "id": "afce633a0b11c72d",
-   "title": "Trading-Chance Ethereum: Ausverkauf, wenn diese Marke bricht",
-   "url": "https://www.onvista.de/news/2026/11-27-trading-chance-ethereum-ausverkauf-wenn-diese-marke-bricht-41121103-44-26581393",
-   "source": "onvista",
-   "topic": "crypto",
-   "published": "2026-11-26T19:50:00Z",
-   "fetchedAt": "2026-11-27T16:05:24Z",
-   "summary": "Wir rotieren mit der nächsten Chance in den zuletzt arg gebeutelten Bereich der Krypto-Währungen. Diese standen massiv unter Druck und näherten sich auf breiter Front den Jahrestiefstständen. Wir hatt ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://images.onvista.com/onvista-media/image/upload/w_1200,f_webp/v1/article/vsu04yqeygqhtqd2kr2h",
-   "imgTried": true
-  },
-  {
-   "id": "fce7f08a94fef543",
-   "title": "WoW: Die besten Talente und Builds für Furor-Krieger in Patch 12.1.5",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXdkWGpyWkdvV0thMTNQMnViQnJJYV92MlA2SHl1a0kwTHZUVTU2MEhnZmZLb2IyYlpxUDhQUDZ1YTloaTY2U2MwRHZTYW9sbC1Udm1aNnNOcE1HVHYxZFJGQjFmbl9HT2F6OU05NnpHd2pCY3R4VWd6Z2tUYWJzNVYzWC1femc3b211WEFpMDk2cjY0eUYwN3NxQkFNeWphM0dneDRZVTRyalFPZTZfLV90RjdyUDQ?oc=5",
-   "source": "games.gg",
-   "topic": "wow",
-   "published": "2026-11-26T18:56:30Z",
-   "fetchedAt": "2026-12-02T13:05:28Z",
-   "summary": "",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": ""
-  },
-  {
-   "id": "424aed40d1b2dcbe",
-   "title": "Fusionen und Übernahmen: 2026 kratzt am Rekordjahr",
-   "url": "https://www.faz.net/aktuell/finanzen/goldman-sachs-ma-volumen-2026-kratzt-am-rekord-von-2021-201717157.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-26T18:42:53Z",
-   "fetchedAt": "2026-11-26T19:05:26Z",
-   "summary": "Fusionen und Übernahmen erleben in diesem Jahr global wahrscheinlich das zweitstärkste Jahr der Geschichte, rechnet Goldman Sachs vor. Große Projekte und US-Transaktionen bestimmen das Bild. Und was kommt 2027?",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/afcd8952f420/w6144h3456x0y320/202606/43601.0.2257141924/groesste-uebernahme-des-jahres.webp"
-  },
-  {
-   "id": "719568056a2ea4be",
-   "title": "Spain moves to grant financial watchdog power to freeze crypto accounts",
-   "url": "https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-26T18:26:31Z",
-   "fetchedAt": "2026-11-26T19:05:26Z",
-   "summary": "A new decree would allow Spain’s financial intelligence unit to suspend crypto accounts, with firms facing fines for noncompliance.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CCD2RN9Y8M1ZHAA60WA1ZA/frozen-token-with-spanish-flag.png"
-  },
-  {
-   "id": "f79556d6a58f1b3a",
-   "title": "Tesla-Aktie: 220 Beschäftigte, ein Handelsregistereintrag in Salach – baut Tesla den Optimus-Zulieferer gleich selbst?",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS20telhWVjlMaWI4ZlJpd0lvd2VjdDhIeFV1ODBsVEdDeXBUTl9zZ2RLZllBMFo2UkEyOUVpU0theTQxbzZkT244dnphb1paOEF2Y1ZyODFGYkF0cS1raGhORmktYXJWLTRJRWZsRE5Vb1VrTkFJUWl2RDZXOFlTM1R2OThUSVpieWttWEZ6Q0RkcU9CMHpMcjlWX0FCeV9taEczc24zUllMNS1y?oc=5",
-   "source": "AktienCheck.de",
-   "topic": "aktien",
-   "published": "2026-11-26T18:18:25Z",
-   "fetchedAt": "2026-12-01T00:05:16Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
   }
  ]
 }
