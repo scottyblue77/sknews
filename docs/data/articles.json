@@ -1,6 +1,71 @@
 {
- "generatedAt": "2026-12-04T06:05:30Z",
+ "generatedAt": "2026-12-04T07:05:23Z",
  "articles": [
+  {
+   "id": "31b05ae9585b77ca",
+   "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+   "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-04T06:48:07Z",
+   "fetchedAt": "2026-12-04T07:05:23Z",
+   "summary": "Bitcoin’s volatility premium over gold has surged to its widest level since April 2025 as traders price in an unproven quantum risk.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/791b6442838fa5ca5b92c6faaf69857fb6be9b1b-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "8fbb088233bd5dbb",
+   "title": "Edelmetall-Studie: Wie die Anlage in Gold gelingt",
+   "url": "https://www.faz.net/aktuell/finanzen/universitaet-zuerich-und-degussa-was-anleger-beim-investment-in-edelmetalle-wie-gold-beachten-sollten-accg-201714328.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-04T06:40:32Z",
+   "fetchedAt": "2026-12-04T07:05:23Z",
+   "summary": "Eine Studie der Universität Zürich zeigt: Gold kann im Vermögensaufbau eine wichtige Rolle spielen. Allerdings müssen Anleger einiges beachten.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/9435ac327082/w4000h2250x0y44/202601/43601.0.1695341039/das-kerngeschaeft-der-degussa.webp"
+  },
+  {
+   "id": "b00f70ed44eafd1e",
+   "title": "Konflikt um Vorstände: Bundesbank kritisiert UniCredit nach Commerzbank-Eskalation",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/bundesbank-in-sorge-um-commerzbank-wegen-unicredit-accg-201742722.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-04T06:34:55Z",
+   "fetchedAt": "2026-12-04T07:05:23Z",
+   "summary": "UniCredit-Chef Andrea Orcel „verhält sich wie ein Elefant im Porzellanladen“, kritisiert ein ranghoher Bundesbanker. Der Aufsichtsrat der Commerzbank führe bereits Gespräche über Aufhebungsverträge mit dem Vorstand.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/49e248a4c042/w4184h2353x109y196/202612/28e85c5c-f7da-4c95-92d7-9af2e06747d7/ein-ranghoher-bundesbanker.webp"
+  },
+  {
+   "id": "e2352289fab7a4d1",
+   "title": "Marktbericht: Anleger warten auf US-Jobdaten",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-04T06:29:50Z",
+   "fetchedAt": "2026-12-04T07:05:23Z",
+   "summary": "Vor dem monatlichen US-Arbeitsmarktbericht dürften sich die Anleger zurückhalten. Er hat große Bedeutung für die Geldpolitik der US-Notenbank. Ist der Jobmarkt zu stark, könnte das den Aktienmarkt belasten.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/61ca22c3-28a1-4cca-93b6-77f4ec9d533e/AAABocSNXBk/AAABnSSvrFg/16x9-big/boerse-568.jpg?width=1920"
+  },
+  {
+   "id": "62d82962be242c85",
+   "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+   "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-04T06:05:43Z",
+   "fetchedAt": "2026-12-04T07:05:23Z",
+   "summary": "CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough in cryptography could put those holdings at risk without anyone stealing a password or accessing a wallet.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/50b7af90e499c5bbc3291d9e29b21fad2166871b-6001x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "425848f8e4e2c112",
    "title": "SpaceX breaks its silence as Texas revives Boca Chica park sale",
@@ -148,6 +213,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg"
   },
   {
+   "id": "54d0b15212aaf160",
+   "title": "Bitcoin-Kurs aktuell: BTC weiter unter Druck – Kurs gibt auch am Freitag nach",
+   "url": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-aktuell-btc-weiter-unter-druck-kurs-gibt-auch-am-freitag-nach/27382428.html",
+   "source": "WirtschaftsWoche",
+   "topic": "crypto",
+   "published": "2026-12-03T22:21:00Z",
+   "fetchedAt": "2026-12-04T07:05:23Z",
+   "summary": "Lesen Sie die aktuellsten Bitcoin-Nachrichten von heute im Newsblog der WirtschaftsWoche und prüfen Sie den aktuellen Bitcoin-Kurs in Euro (€) und US-Dollar ($).",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.JhFgXg3S4rdlT0jiEug1Qg&pid=News"
+  },
+  {
    "id": "de0296dabe6aa896",
    "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
    "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -159,6 +239,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png"
+  },
+  {
+   "id": "39cd40764fa96b70",
+   "title": "Ethereum-Kurs aktuell",
+   "url": "https://www.btc-echo.de/kurs/ethereum/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-03T22:10:00Z",
+   "fetchedAt": "2026-12-04T07:05:23Z",
+   "summary": "Der aktuelle Ethereum-Kurs liegt bei 1.414,13 € (1.530,08 $). ETH-Kursverlauf, Live-Chart und aktuelle News jetzt live verfolgen!",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.JQGoF9Pyw1dVDubA79BiKw&pid=News"
   },
   {
    "id": "7bdb6eede510347d",
@@ -612,6 +707,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/a5d0f75b04392e25a31f206a3e9a16e752cb4a2c-2872x1915.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "c0d7340760050f96",
+   "title": "Er wäre „schockiert“, wenn nicht: Musk will autonome Teslas weltweit ab 2027",
+   "url": "https://www.tagesspiegel.de/internationales/dpa-musk-will-autonome-teslas-weltweit-ab-2027-16367625.html",
+   "source": "Der Tagesspiegel",
+   "topic": "tesla",
+   "published": "2026-12-03T16:00:00Z",
+   "fetchedAt": "2026-12-04T07:05:23Z",
+   "summary": "Elon Musk ist bekannt für ambitionierte Vorhersagen, die Tesla später nicht einhalten kann. Diesmal geht es um autonomes Fahren mit seinen E-Autos auf der ganzen Welt – schon ab dem kommenden Jahr.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Xx9487ao2tYKSBs7eN9HYQ&pid=News"
   },
   {
    "id": "5b8c6e6f365500c4",
@@ -2226,6 +2336,22 @@
    ],
    "image": "https://www.tz.de/asset/spacex-und-tesla-eine-hand-am-lenkrad-iao2rokykn6oazrx7cblicb.webp",
    "imgTried": true
+  },
+  {
+   "id": "b26ab01273268560",
+   "title": "DAX‑Prognose: Stabil, Bitcoin schwach – US‑Jobdaten, Infineon, Crowdstrike, Nvidia, OpenAI im Fokus",
+   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-stabil-bitcoin-schwach-us-jobdaten-infineon-crowdstrike-nvidia-openai-im-fokus-20460750.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-02T16:00:00Z",
+   "fetchedAt": "2026-12-04T07:05:23Z",
+   "summary": "Der DAX wird stabil erwartet, während der US-Arbeitsmarktbericht und geopolitische Sorgen die Märkte beeinflussen. Öl- und Bitcoin-Preise fallen. Cybersecurity steht im Fokus.",
+   "via": "Suche: DAX",
+   "matched": [
+    "Bitcoin",
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
   },
   {
    "id": "49c7081f7760f7e7",
@@ -11185,133 +11311,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/4194d43220448d79587beee0fb55642b52881a6b-2352x1200.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "2ffc23ba8c372958",
-   "title": "Tesla-Aktie unter 50-Tage-Linie",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5bFhvbGJFMmNNSkdMaS1xNG5Oci01RlJ6SmMyTTc2SFJMMFhoQjhMZENvNzI0RklTQkxjLUphLUliY3YtLVAtaEt1V2poXzVvSExuckZVUEQ0bUtIel9KLXhCeHZfZzlUS05IUmlsTVpscjV3VUEtTU53MWhWWms?oc=5",
-   "source": "boerse.de",
-   "topic": "aktien",
-   "published": "2026-11-26T07:06:00Z",
-   "fetchedAt": "2026-12-01T00:05:16Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "3cb7937457aa879c",
-   "title": "Volkswagen: „Wenn ich nicht die Moral hätte, würde ich verkaufen“",
-   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/vw-krise-ernst-piech-wuerde-anteile-verkaufen-haelt-aber-aus-moral-durch-accg-201716307.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-26T06:47:57Z",
-   "fetchedAt": "2026-11-26T23:05:11Z",
-   "summary": "Die Familien Porsche und Piëch haben VW geprägt. Doch das Erbe wird zur Last: Wie lange wollen – und können – die Nachfahren daran festhalten? Eine neue Folge des Podcasts „Die VW-Story“ blickt hinter die Kulissen einer Unternehmerdynastie in der Krise.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/77636707a451/w6144h3456x0y320/202611/7b7e1ee5-4c39-438e-80d4-9f65d55670fd/goetterdaemmerung-in-wolfsburg.webp"
-  },
-  {
-   "id": "b6a4a313dcda9548",
-   "title": "Marktbericht: DAX könnte wieder über 25.000 Punkte springen",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-174.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-11-26T06:39:58Z",
-   "fetchedAt": "2026-11-26T07:05:14Z",
-   "summary": "Schnäppchenjäger sorgten am Mittwoch an der US-Tech-Börse Nasdaq nach dem Rücksetzer für Erholung. Der DAX zieht diese Rally zum Handelsstart offenbar nach und dürfte heute wieder über 25.000 Punkte springen.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/637010d4-8a67-4354-8847-b316454ab453/AAABocSOaSA/AAABnSSvrFg/16x9-big/boerse-572.jpg?width=1920"
-  },
-  {
-   "id": "78a0cba97d929777",
-   "title": "Over 1,000 Bitcoin miners were tricked into working for a thief by a fake internet route",
-   "url": "https://www.coindesk.com/markets/2026/11/26/hackers-hijacked-1-000-plus-bitcoin-mines-in-one-second-by-faking-internet-routes",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-26T06:19:09Z",
-   "fetchedAt": "2026-11-26T07:05:14Z",
-   "summary": "An attacker steered up to 1.9 EH/s of mining power to an impostor pool earlier in November using a weakness most of the industry's largest pools still carry.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/ff5cb9a14368e0ec679deae2d9127d7d94dd804e-5700x3800.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "4c53893e2ec01990",
-   "title": "Tesla Aktie: EU-Kommission lässt weiter warten",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYXRPQlhDVHp5RDRLQzQteWlhcFdzWlRoa25DSlZNbjdoNGcyVzV5S01aZDJDTUF0YXRoM1hmUGZrUXNkQjdtYWkzZm1ZNEw3QkpKcU5qa2loVHFBckM5a0FVQVdQb0ZDXzZqQ3QxcnUtUW1YajdnNVpraEhWUHlVME5tQkxaeEk?oc=5",
-   "source": "Finanztrends",
-   "topic": "aktien",
-   "published": "2026-11-26T06:18:28Z",
-   "fetchedAt": "2026-12-01T00:05:16Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "08c715c7f2433601",
-   "title": "Börse: Dax legt deutlich zu, Rüstungs- und Tech-Aktien gefragt",
-   "url": "https://www.msn.com/de-at/finanzen/top-aktien/b%C3%B6rse-dax-legt-deutlich-zu-r%C3%BCstungs-und-tech-aktien-gefragt/ar-AA2igV6h",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-11-26T06:18:01Z",
-   "fetchedAt": "2026-11-26T15:05:20Z",
-   "summary": "Mit positiven Vorgaben von der Wall Street geht es für den Dax am Donnerstag aufwärts. Gekauft werden vor allem Aktien, die zuletzt unter Druck standen, wie Rheinmetall oder Infineon.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.YC35OlmsWKFLazYI94XjJw&pid=News"
-  },
-  {
-   "id": "622ff9114a8adbd6",
-   "title": "Cybercab in Dallas: Buchung und Starlink im Video",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQTNfdTlGZS0wYzVOMU9aTG9LUXptN3N5MEo0aUpWZThFVWlUZE9tZWN2NDZCZ3VmRENLdzVLWGtfRWFHWFoxSjdFUkl1eDN6ZDFHYXhqX2N3ZXVjdjNXekNTeDFOUzVSNWlHRVllVzRERXIyTWJvdmhMZk5YR1J0SC1fcw?oc=5",
-   "source": "NeoTeo",
-   "topic": "tesla",
-   "published": "2026-11-26T05:56:02Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "412993cfcb95539f",
-   "title": "UK regulator plans tighter DeFi rules, citing $6.3B Binance hack: Report",
-   "url": "https://cointelegraph.com/news/uk-fca-defi-regulation-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-26T05:53:08Z",
-   "fetchedAt": "2026-11-26T06:05:14Z",
-   "summary": "North Korea-linked hackers used DeFi protocols to launder stolen Binance funds, while US prosecutors moved to recover more than $1.1 billion in crypto.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8B66VX8B7TPTQ4GVF2CXSJF/blockchainweekuk-fca-1.jpg"
-  },
-  {
-   "id": "4135dd73beece56f",
-   "title": "EU-Satellitennetz IRIS² startet erst ab 2029 als Alternative zu Starlink",
-   "url": "https://www.msn.com/de-de/nachrichten/other/eu-satellitennetz-iris-startet-erst-ab-2029-als-alternative-zu-starlink/ar-AA2ii91G",
-   "source": "Merkur.de via MSN",
-   "topic": "spacex",
-   "published": "2026-11-26T05:46:00Z",
-   "fetchedAt": "2026-11-26T15:05:20Z",
-   "summary": "Europa will sich mit IRIS² unabhängig von Elon Musks Starlink machen. Die 348 Satelliten des Milliardenprojekts liefern aber frühestens ab 2029 erste Dienste.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.hU36YWmlZxWnc9dco2ppQQ&pid=News"
   }
  ]
 }
