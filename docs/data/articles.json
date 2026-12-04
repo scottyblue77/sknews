@@ -1,6 +1,58 @@
 {
- "generatedAt": "2026-12-04T20:05:23Z",
+ "generatedAt": "2026-12-04T21:05:25Z",
  "articles": [
+  {
+   "id": "7cbdb04e9081ed56",
+   "title": "New Trinkets from Season 3 Raids in Patch 12.2",
+   "url": "https://www.wowhead.com/news=384098/new-trinkets-from-season-3-raids-in-patch-12-2",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-04T20:41:49Z",
+   "fetchedAt": "2026-12-04T21:05:25Z",
+   "summary": "Many new trinkets are coming from the new Season 3 raids in Patch 12.2! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56340-new-trinkets-from-season-3-raids-in-patch-12-2.png"
+  },
+  {
+   "id": "480a7d8b004e64e0",
+   "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+   "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-04T20:39:45Z",
+   "fetchedAt": "2026-12-04T21:05:25Z",
+   "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8FC70J7MM9A71X9NDVGCHMF/running-token.png"
+  },
+  {
+   "id": "c1f477b1fb628aa9",
+   "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-04T20:22:40Z",
+   "fetchedAt": "2026-12-04T21:05:25Z",
+   "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/728f1c4d7d3e3ad57795074a8f7602efad6c0fb7-5636x3170.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "bceed0a439f6f25c",
+   "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+   "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-04T20:15:03Z",
+   "fetchedAt": "2026-12-04T21:05:25Z",
+   "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5YMN410HHB04XQCTHZ2P4NF/crypto-bitcoin-storage.jpg"
+  },
   {
    "id": "c8ffcf1e82cea0a3",
    "title": "Token Terminal to acquire Artemis’ crypto data business",
@@ -358,6 +410,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss.jpg"
   },
   {
+   "id": "0c7cef50011e0052",
+   "title": "Bitcoin fällt unter 50.000 Dollar – erstmals seit Anfang 2024",
+   "url": "https://www.lessentiel.lu/de/story/kryptowaehrung-bitcoin-rutscht-erstmals-seit-2024-unter-50000-dollar-103679255",
+   "source": "L'essentiel",
+   "topic": "crypto",
+   "published": "2026-12-04T12:23:00Z",
+   "fetchedAt": "2026-12-04T21:05:25Z",
+   "summary": "Erstmals seit über zwei Jahren ist der Bitcoin unter die wichtige Marke von 50.000 US-Dollar gefallen. Der Grund ist die wachsende Sorge um Sicherheitslücken.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.R5X4iVMuc6RWoGWEtHvptg&pid=News"
+  },
+  {
    "id": "36a4f8096ce828cc",
    "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
    "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
@@ -382,6 +449,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/36ee743ef95991d373291bcde1ffd918aaf8cb10-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "5f57458839a4aa77",
+   "title": "Bitcoin Kurssturz unter 50.000 Dollar: Kryptowährung durch KI existenziell bedroht",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/bitcoin-kurssturz-unter-50-000-dollar-kryptow%C3%A4hrung-durch-ki-existenziell-bedroht/ar-AA2iQATR",
+   "source": "manager magazin via MSN",
+   "topic": "crypto",
+   "published": "2026-12-04T11:50:00Z",
+   "fetchedAt": "2026-12-04T21:05:25Z",
+   "summary": "Bitcoin basiert auf einem dezentralen Open-Source-Netzwerk. In Zeiten von KI wird dieses Merkmal zu einem Sicherheitsproblem, das im Extremfall die Existenz der Währung gefährdet. Die Kryptowährung st ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.5QccPwW0bQO37V5MGqdwzA&pid=News"
   },
   {
    "id": "99e9a5ae31dddc85",
@@ -1487,6 +1569,21 @@
    "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
    "matched": [],
    "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/SoulfirePegasus.jpg"
+  },
+  {
+   "id": "8b5b8aadaf8b0585",
+   "title": "Bitcoin: Darum crasht die wichtigste Kryptowährung",
+   "url": "https://www.spiegel.de/wirtschaft/service/das-ende-des-bitcoins-darum-crasht-die-wichtigste-kryptowaehrung-a-2d992a38-9bdf-47dd-ae99-bb171277d193",
+   "source": "DER SPIEGEL",
+   "topic": "crypto",
+   "published": "2026-12-03T20:17:00Z",
+   "fetchedAt": "2026-12-04T21:05:25Z",
+   "summary": "Vor einem Jahr war ein Bitcoin rund 126.000 Dollar wert. Nun ist der Kurs zeitweise unter 51.000 Dollar gefallen. Hinter dem Absturz steckt offenbar die Angst, dass Guthaben geknackt werden könnten. W ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.mbf-3F_OWnltBWBvJ1QN6w&pid=News"
   },
   {
    "id": "33e3346c104dff45",
@@ -4505,7 +4602,9 @@
    "fetchedAt": "2026-12-02T07:05:21Z",
    "summary": "Dem deutschen Aktienmarkt winkt eine weitere Kurserholung. Sowohl in den USA als auch in Asien sind die Kurse wieder gestiegen. Für Schlagzeilen sorgt weiter KI-Vorreiter Nvidia.",
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
+   "matched": [
+    "DAX"
+   ],
    "image": "https://images.tagesschau.de/image/11478f9f-f5e4-4ebf-b73b-b442495b2c01/AAABnWu-JDE/AAABnSSvrFg/16x9-big/boerse-502.jpg?width=1920"
   },
   {
@@ -11214,103 +11313,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Oq8NCKifLreMV5rxQh54WQ&pid=News"
-  },
-  {
-   "id": "8e9b9d0ef0874e81",
-   "title": "Tesla Cybercab exklusiv: Produktionsmodell vor Ort",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-cybercab-exklusiv-produktionsmodell-vor-ort",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-11-27T06:14:00Z",
-   "fetchedAt": "2026-11-27T15:05:49Z",
-   "summary": "Wir haben das Tesla Cybercab im Service Center Hamburg aus nächster Nähe erlebt, angefasst und ausprobiert. Das seriennähere Robotaxi überrascht mit breiten Sitzen, konsequent minimalistischem ...",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.oS0HimpXIAMC683bwFfDNw&pid=News"
-  },
-  {
-   "id": "430d5654f0f9321b",
-   "title": "Börsen-Beben: Was Anleger aus dem Crash der KI-Aktien lernen können",
-   "url": "https://www.manager-magazin.de/finanzen/geldanlage/geldanlage-extra-was-anleger-aus-dem-crash-der-ki-aktien-lernen-koennen-a-7cc15cb4-64a0-4da0-b554-ac910c463c80#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-27T06:07:00Z",
-   "fetchedAt": "2026-11-27T07:05:20Z",
-   "summary": "Seit Wochen rutschen weltweit Techaktien ab, der Spekulationsblase entweicht die Luft. Aus den Turbulenzen, die durch die Nvidia-Affäre um Jensen Huang nochmals verstärkt wurden, sollten Anleger vor allem drei Schlüsse ziehen.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/1c3b7784-de42-42f2-8bd2-202c5d992505_w520_r2.08_fpx49.99_fpy49.99.jpg"
-  },
-  {
-   "id": "823696b5e8ddd14c",
-   "title": "Japan’s crypto security group taps SEAL to speed up hack response",
-   "url": "https://cointelegraph.com/news/japans-crypto-security-group-taps-seal-to-speed-up-hack-response?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-27T05:22:36Z",
-   "fetchedAt": "2026-11-27T06:05:26Z",
-   "summary": "The partnership comes weeks after a third-party data breach exposed hundreds of thousands of customer email addresses belonging to two Japanese crypto exchanges.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8DPYBXC89VZD6RYR0TH6TY2/hi-sponsored-of-nexo-2.jpg"
-  },
-  {
-   "id": "2ff411450e5bfe45",
-   "title": "EU-Budget: Dann war es den sparsamen Staaten um Deutschland zu viel",
-   "url": "https://www.faz.net/aktuell/wirtschaft/eu-haushalt-das-scheitern-des-sondergipfels-wirft-zweifel-auf-accg-201721661.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-27T05:17:23Z",
-   "fetchedAt": "2026-11-28T09:05:14Z",
-   "summary": "Mit einer Einigung auf den EU-Haushalt auf dem Sondergipfel hatte kaum jemand gerechnet. Wie der gescheitert ist, wirft aber Fragen auf.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/89410aa6648f/w2000h1125x0y40/202611/830c8653-d817-4255-8c9c-46d493db63b3/einzeltherapie-ratspraesident.webp"
-  },
-  {
-   "id": "bfa3be38c7f501e9",
-   "title": "Börse: Dax notiert fest, Nasdaq-Rallye erwartet",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/b%C3%B6rse-dax-notiert-fest-nasdaq-rallye-erwartet/ar-AA2ilkIb",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-11-27T05:16:10Z",
-   "fetchedAt": "2026-11-27T14:05:26Z",
-   "summary": "Der Dax notiert am frühen Nachmittag fest im Plus. Infineon und Siemens Energy zählen zu den Gewinnern. Titel von Rheinmetall sind stark gefragt. Gegen den Trend verlieren Adidas und Puma. Techwerte a ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.pdGLm4dluxknEbfT86ftow&pid=News"
-  },
-  {
-   "id": "fbd1128937587a31",
-   "title": "Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins",
-   "url": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-27T05:06:32Z",
-   "fetchedAt": "2026-11-27T06:05:26Z",
-   "summary": "The vaults that would hold lenders' money are on track to switch on Dec. 9. The loan system that draws from them still needs one more validator to start its own two-week clock.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/7062083f3eac875ac832f0c15d78be2612e57afe-1440x810.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "d712de3b69f0dac5",
-   "title": "Kann ein Quantencomputer Bitcoin knacken – und warum setzen Miner auf KI?",
-   "url": "https://www.deraktionaer.de/videos/boersen-maerkte/kann-ein-quantencomputer-bitcoin-knacken-und-warum-setzen-miner-auf-ki-20454352.html",
-   "source": "DER AKTIONÄR",
-   "topic": "crypto",
-   "published": "2026-11-27T05:02:00Z",
-   "fetchedAt": "2026-11-27T14:05:26Z",
-   "summary": "Bitcoin fällt auf ein Jahrestief und reagiert stärker auf Finanzmarktentwicklungen. Quantencomputer und Hashrate-Themen werden ebenfalls behandelt.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.j-rNk5r6yIFlUN-h0wcl7Q&pid=News"
   }
  ]
 }
