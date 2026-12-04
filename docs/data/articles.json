@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-04T08:37:41Z",
+ "generatedAt": "2026-12-04T09:05:22Z",
  "articles": [
+  {
+   "id": "c24a288c0ed7a096",
+   "title": "New Datamined Mounts on Patch 12.2 PTR",
+   "url": "https://www.mmo-champion.com/content/14752-New-Datamined-Mounts-on-Patch-12-2-PTR",
+   "source": "mmo-champion.com",
+   "topic": "wow",
+   "published": "2026-12-04T08:37:00Z",
+   "fetchedAt": "2026-12-04T09:05:22Z",
+   "summary": "New Datamined Mounts on Patch 12.2 PTR We have datamined 34 mount models on Patch 12.2 PTR . Please note that some mount sources are unknown/unconfirmed and will likely be updated in future builds. Fragment of Midnight - Achievement: Midnight Keystone Master: Season 3 Midnight Si",
+   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
+   "matched": [],
+   "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/147800.jpg"
+  },
   {
    "id": "5614f070de634ebd",
    "title": "Börse: Dax fällt, Infineon und Siemens Energy unter Druck",
@@ -227,6 +240,36 @@
    "image": "https://wow.zamimg.com/uploads/blog/images/56332-players-should-now-be-able-to-safely-log-into-patch-12-1-7-without-losing-ui.jpg"
   },
   {
+   "id": "cb87a10101d6d487",
+   "title": "Bitcoin-Crash nach KI-Warnung der Tech-Riesen: Ist digitales Geld noch sicher?",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/bitcoin-crash-nach-ki-warnung-der-tech-riesen-ist-digitales-geld-noch-sicher/ar-AA2iMqcf",
+   "source": "Westdeutsche Allgemeine Zeitung via MSN",
+   "topic": "crypto",
+   "published": "2026-12-04T00:45:11Z",
+   "fetchedAt": "2026-12-04T09:05:22Z",
+   "summary": "Google und Co. sehen die Verschlüsselung in akuter Gefahr. Kurz danach stürzt die Krypto-Währung ein. 200 Milliarden Dollar verpuffen.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.9eWpMEuCDJI9kn_meOwNwQ&pid=News"
+  },
+  {
+   "id": "f9fab0416b559071",
+   "title": "Rückschlag für Elon Musk: Zwei-Tonnen-Starlink stürzt unkontrolliert ab – aktuelle Absturzprognose",
+   "url": "https://www.msn.com/de-de/nachrichten/other/r%C3%BCckschlag-f%C3%BCr-elon-musk-zwei-tonnen-starlink-st%C3%BCrzt-unkontrolliert-ab-aktuelle-absturzprognose/ar-AA2iIugd",
+   "source": "Frankfurter Rundschau via MSN",
+   "topic": "spacex",
+   "published": "2026-12-04T00:41:01Z",
+   "fetchedAt": "2026-12-04T09:05:22Z",
+   "summary": "Nach einem Starship-Start soll ein zwei Tonnen schwerer Starlink-Satellit von SpaceX abstürzen. Wann der Satellit abstürzt, wird immer deutlicher.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.SqSKs-IzwVtBLq-ZEy38HA&pid=News"
+  },
+  {
    "id": "e64d76c842088bdd",
    "title": "Trump signs law making data centers pay their own grid costs",
    "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -253,6 +296,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.7XzC4mDtJ4mK1E-xPS0lhA&pid=News"
+  },
+  {
+   "id": "7ce34dfe44f13820",
+   "title": "DAX-Check LIVE: Befesa, Infineon, Munich Re, OHB, Secunet, Singulus im Fokus",
+   "url": "https://www.deraktionaer.de/videos/dax-checklive/dax-check-live-befesa-infineon-munich-re-ohb-secunet-singulus-im-fokus-20460966.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-03T23:48:00Z",
+   "fetchedAt": "2026-12-04T09:05:22Z",
+   "summary": "Der DAX schloss stabil bei 25.813 Punkten. Steigende Zinsen und Sicherheitsthemen bei Künstlicher Intelligenz belasten die Märkte. Wichtige Hürden bleiben.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.6yKvst_8gvFT3KcU-sK0HQ&pid=News"
   },
   {
    "id": "bd6720c0824f78a0",
@@ -1065,6 +1123,21 @@
    ],
    "image": "https://mdb.ad-hoc-news.de/bild/bild-2671919_1200_675.webp",
    "imgTried": true
+  },
+  {
+   "id": "2aecd3e79c6e16c6",
+   "title": "Tesla FSD: EU sieht Sicherheitsbedenken - Musk hofft trotzdem auf Dezember-Freigabe",
+   "url": "https://www.notebookcheck.com/Tesla-FSD-EU-sieht-Sicherheitsbedenken-Musk-hofft-trotzdem-auf-Dezember-Freigabe.1467894.0.html",
+   "source": "Notebookcheck",
+   "topic": "tesla",
+   "published": "2026-12-03T12:03:00Z",
+   "fetchedAt": "2026-12-04T09:05:22Z",
+   "summary": "Elon Musk hofft noch im Dezember auf eine Freigabe für Tesla FSD in der gesamten EU und in China. Doch die EU-Kommission ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.iASJb4vsaZF5XABGVeRcvA&pid=News"
   },
   {
    "id": "9aa8f58181c4e76b",
@@ -11252,75 +11325,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/6c262ffb248f38b82738fd0f2bad6b32172b1d0f-1900x1268.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "f2bee553cf112fca",
-   "title": "Neue Gesetze: Wenn Genossenschaften Anleger teuer zu stehen kommen",
-   "url": "https://www.faz.net/aktuell/finanzen/wenn-genossenschaften-anleger-teuer-zu-stehen-kommen-accg-201694735.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-26T10:48:45Z",
-   "fetchedAt": "2026-11-26T11:05:15Z",
-   "summary": "Betrügerische Genossenschaften werden zu einem so großen Problem, dass der Gesetzgeber einschreiten muss. Vor allem im Bereich Geldanlage kommt es immer wieder zu hohen Schäden.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/d9d9c56cd801/w5313h2989x0y335/202611/46a000e4-60b3-4c26-83d2-0a1ab44d3765/die-staatsanwaltschaft-stade.webp"
-  },
-  {
-   "id": "451f3c5489bc69ee",
-   "title": "Breite DAX-Rally: Nur die Commerzbank schwächelt – SAP plant Kahlschlag",
-   "url": "https://www.deraktionaer.de/artikel/indizes/breite-dax-rally-nur-die-commerzbank-schwaechelt-sap-plant-kahlschlag-20452983.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-11-26T10:41:00Z",
-   "fetchedAt": "2026-11-26T19:05:26Z",
-   "summary": "DAX mit starkem Rebound zurück über 25.000 Punkten: VW, Rheinmetall und Siemens Energy ziehen an. Bei SAP droht ein großer Stellenabbau.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.szhH3TY5bZwRF8SedUt9Lw&pid=News"
-  },
-  {
-   "id": "6395aa894785b1a9",
-   "title": "New York Attorney General wins $1.4 billion ruling against founders of crypto trading firm NovaTech",
-   "url": "https://www.coindesk.com/policy/2026/11/26/new-york-attorney-general-wins-usd1-4-billion-ruling-against-founders-of-crypto-trading-firm-novatech",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-26T10:40:33Z",
-   "fetchedAt": "2026-11-26T11:05:15Z",
-   "summary": "AWS Mining and NovaTech founders Cynthia and Eddie Petion were ordered to pay $1.37 billion after defrauding hundreds of thousands of people, including 11,000 New Yorkers.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/0a3586cd61e30172e145dfc3a8aa574e5042c267-2306x1297.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "c1a2787678d080f9",
-   "title": "Zcash devs urge users to migrate 2% of ZEC supply to accelerate Sapling pool retirement",
-   "url": "https://cointelegraph.com/news/zcash-users-migrate-zec-supply-sapling-pool-retirement?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-26T10:15:28Z",
-   "fetchedAt": "2026-11-26T11:05:15Z",
-   "summary": "Zcash developers urged users to move funds out of an older shielded transaction pool over concerns that AI advances could compromise its cryptography.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BMN3WHTV269AC5GQXT90JH/hi-staking-explained-zcash-1.jpg"
-  },
-  {
-   "id": "2248d54880dd8fa1",
-   "title": "Tesla Aktie bei 346,37 Euro – 0,36 % gefallen",
-   "url": "https://www.tixio.de/1374409-tesla-aktie-bei-34637-euro-036-gefallen.html",
-   "source": "tixio",
-   "topic": "aktien",
-   "published": "2026-11-26T10:08:00Z",
-   "fetchedAt": "2026-11-26T23:05:11Z",
-   "summary": "Tesla Aktie bei 357,87 Euro Entscheidend: Der Kursstand der Tesla-Aktie für den 30. Oktober 2026 beträgt laut Kursfeed 357,87 EUR. Abrufstand: 1. November 2026 um 18:37:05 Uhr (Europe/Berlin). Tesla ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.UyTr6Ah1yBAehqGiW_xcnw&pid=News"
   }
  ]
 }
