@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:05:24Z",
+ "generatedAt": "2026-12-04T17:05:24Z",
  "articles": [
   {
    "id": "648b4058edb2a1a1",
@@ -13,6 +13,19 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56336-myth-9-6-loot-returns-on-last-two-mythic-bosses-on-patch-12-2-ptr.jpg"
+  },
+  {
+   "id": "7ce51aa2f310289c",
+   "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+   "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-04T16:00:00Z",
+   "fetchedAt": "2026-12-04T17:05:24Z",
+   "summary": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg"
   },
   {
    "id": "c80d40b54bdd0e14",
@@ -399,6 +412,36 @@
    "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
   },
   {
+   "id": "19b9e62599ba8fbe",
+   "title": "Nvidia Aktie mit Kursrutsch, Dax im Plus nach schwachen US-Jobdaten",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/nvidia-aktie-mit-kursrutsch-dax-im-plus-nach-schwachen-us-jobdaten/ar-AA2iPYJM",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-04T07:09:00Z",
+   "fetchedAt": "2026-12-04T17:05:24Z",
+   "summary": "Der Dax baut am Nachmittag seine Gewinne aus, da der US-Jobbericht in den USA sehr schwach ausfällt. Dies stärkt die Erwartung, dass die Fed auf eine Zinserhöhung verzichtet. Der Bitcoin gibt weiter n ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
+  },
+  {
+   "id": "2c7f56a44a6230ca",
+   "title": "Bitcoin auf Zwei-Jahres-Tief: KI und Quantencomputer schüren Verschlüsselungsangst",
+   "url": "https://www.lessentiel.lu/de/story/quantencomputer-bitcoin-auf-zwei-jahres-tief-ki-schuert-verschluesselungsangst-103678979",
+   "source": "L'essentiel",
+   "topic": "crypto",
+   "published": "2026-12-04T07:01:00Z",
+   "fetchedAt": "2026-12-04T17:05:24Z",
+   "summary": "Neue Forschungsergebnisse schüren Zweifel an der Sicherheit von Krypto. Fachleute halten die Panik für überzogen, doch für Bitcoin steht eine schwierige Debatte bevor.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.iSzYE2Jnhx7j3709qDQKhQ&pid=News"
+  },
+  {
    "id": "31b05ae9585b77ca",
    "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
    "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
@@ -734,6 +777,21 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.1Rt6LfBi-ax6so83Zs6H7Q&pid=News"
+  },
+  {
+   "id": "cbabc649dd0cdaae",
+   "title": "Bitcoin droht Kurssturz unter 50.000 Dollar: Kryptowährung durch KI existenziell bedroht",
+   "url": "https://www.msn.com/de-de/technik/kryptow%C3%A4hrungen/bitcoin-droht-kurssturz-unter-50-000-dollar-kryptow%C3%A4hrung-durch-ki-existenziell-bedroht/ar-AA2iQGbB",
+   "source": "manager magazin via MSN",
+   "topic": "crypto",
+   "published": "2026-12-04T01:31:00Z",
+   "fetchedAt": "2026-12-04T17:05:24Z",
+   "summary": "Bitcoin basiert auf einem dezentralen Open-Source-Netzwerk. In Zeiten von KI wird dieses Merkmal zu einem Sicherheitsproblem, das laut Experten im Extremfall die Existenz der Währung gefährdet.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.i43yB9kaKk3j8Pggyf3sMQ&pid=News"
   },
   {
    "id": "23df63de360dc9f2",
@@ -1153,6 +1211,37 @@
    "image": "https://www.bing.com/th?id=ONUT.G4_Uuyo_caGbTCExqbpxgw&pid=News"
   },
   {
+   "id": "cd257c4ab3c39a0b",
+   "title": "Bitcoin: Wie sicher ist die Kryptowährung wirklich?",
+   "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
+   "source": "Handelsblatt",
+   "topic": "crypto",
+   "published": "2026-12-03T19:49:00Z",
+   "fetchedAt": "2026-12-04T17:05:24Z",
+   "summary": "Die Verunsicherung am Kryptomarkt ist so groß wie lange nicht mehr. Eines der wichtigsten Verkaufsargumente des Bitcoins steht infrage – zu Recht?",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.hVs1xSvY0xmyNe8-DjR4OQ&pid=News"
+  },
+  {
+   "id": "a9b38c374963ef96",
+   "title": "Aktien Frankfurt Schluss: Dax trotzt KI-Sorgen - Zinsängste schwinden",
+   "url": "https://www.t-online.de/finanzen/boerse/ticker/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsaengste-schwinden/0DBB080049917A72/",
+   "source": "T-Online",
+   "topic": "aktien",
+   "published": "2026-12-03T19:46:00Z",
+   "fetchedAt": "2026-12-04T17:05:24Z",
+   "summary": "FRANKFURT (dpa-AFX) - Nach der Verschnaufpause am Vortag hat der Dax zum Wochenschluss an seine jüngste Erholung vom Kursrutsch ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
    "id": "5d122dd94774a245",
    "title": "Top 1% Mount for Midnight Season 2 Revealed as Primeval Venomwing",
    "url": "https://www.wowhead.com/news=384080/top-1-mount-for-midnight-season-2-revealed-as-primeval-venomwing",
@@ -1177,6 +1266,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56322-spoilers-models-and-animations-datamined-for-midnights-final-boss.jpg"
+  },
+  {
+   "id": "7f8ac61180d87c02",
+   "title": "Autonomes Taxi: Cybercab-Start und Musks Wette mit MKBHD",
+   "url": "https://www.golem.de/news/autonomes-taxi-cybercab-start-und-musks-wette-mit-mkbhd-2612-216025.html",
+   "source": "Golem.de",
+   "topic": "tesla",
+   "published": "2026-12-03T19:17:00Z",
+   "fetchedAt": "2026-12-04T17:05:24Z",
+   "summary": "Die ersten Cybercab-Verkäufe sollen auch eine Wette mit einem Youtuber entscheiden. Fragen zu Versicherung und Flottenbetrieb lässt Elon Musk offen.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dpN6mcR_0m7VUxWRzJWV2w&pid=News"
   },
   {
    "id": "0d85b1cba2c51619",
@@ -11226,111 +11330,6 @@
    ],
    "image": "https://s.yimg.com/lo/mysterio/api/0844ca2a9777ef77fbd416a82539248981f3b9e86bea1d3faf9d7f970088fc60/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fde%2Fbeincrypto_de_565%2Fe006d6e3400b7476dd1918f23314e111.png",
    "imgTried": true
-  },
-  {
-   "id": "33f7ab08b45d1444",
-   "title": "World of Warcraft: Housing-Guide für ein Haus in Midnight",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUNyZnFWdTVlOFExVkhzMV95NkM0c1ZjeUl6Yi1aX2JkSjd2ZHp3WWxCYnNkUGlpcmlnMWhteWtLSTlxNHJkeUpLRTdJNlRMejJZeXJaWDlqR01sWVhROE1fcmdTT242d2lfZWNlR3k1TUZhWk1hNDBIdWRqTGZMUWNLZXcxTGlFQlpocmpGcE1RcjNMaVZUVVdkNjNRcHJiZmRIYmRIc2dQcG00cURuVkV0dw?oc=5",
-   "source": "games.gg",
-   "topic": "wow",
-   "published": "2026-11-26T23:10:17Z",
-   "fetchedAt": "2026-12-02T13:05:28Z",
-   "summary": "",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": ""
-  },
-  {
-   "id": "c57bf4b61aa6c3ef",
-   "title": "Märkte am Morgen: Bitcoin, Rheinmetall, SAP, Infineon, Adidas, SMA Solar",
-   "url": "https://www.deraktionaer.de/videos/aktien/maerkte-am-morgen-bitcoin-rheinmetall-sap-infineon-adidas-sma-solar-20453825.html",
-   "source": "DER AKTIONÄR",
-   "topic": "crypto",
-   "published": "2026-11-26T23:00:00Z",
-   "fetchedAt": "2026-11-27T10:05:21Z",
-   "summary": "Bei den Einzelwerten geht es heute um den Bitcoin, Rheinmetall, SAP, Infineon, Adidas und SMA Solar. Martin Weiß, stellvertretender Chefredakteur vom Anlegermagazin DER AKTIONÄR, informiert über die ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.eS38SYNHLjSVqIgPQy34wQ&pid=News"
-  },
-  {
-   "id": "c704ca7c05651e31",
-   "title": "VANGUARD S&P 500 ETF Kurs | A2PFN2 | IE00BFMXXD54",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3alN1eHZDdG4xaEp2R2UtVGNEVnhUTW5kNHdFWmdvcFpLUFNUand4cU13UDdNRkM4MHI4eUFoUllGZUY3NGtKYUktWHpIeDZ6ejNPYkJ2bkRSa3UtVnloRjdDblg2NzFIRWRKODN3?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-26T23:00:00Z",
-   "fetchedAt": "2026-12-01T08:05:11Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "e852fbf37168060e",
-   "title": "ISHARES S&P 500 EQUAL WEIGHT ETF Kurs | A3DN3E | IE000MLMNYS0",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrRzl2VUZ0OExqbTJpZHBoV0xFY1BvSHFvU1pJLUNtRk84WVZ5TkRWQWJfZ3VBNEUtQzRldTlyczJ4a2htZnM2bmlLU05PNEpDRTNTZkdJbjhzQy0ydlZQc2FmTl8wQUhHWUxRSlFsRVBjTU0xcDRjTXdXa0toQQ?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-26T23:00:00Z",
-   "fetchedAt": "2026-12-01T08:05:11Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "272c06d82f0c2cd2",
-   "title": "STATE STREET SPDR S&P 500 ETF UNHEDGED Kurs | A1JULM | IE00B6YX5C33",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbjRGeXdUVUhNYjVwQkJhajYyVGIxd0pILUZMQm1FRlhrRlB2VFVHN3JlNWhmdzVCVHRMRXdUOVk4U0hncXV3LXdZeVg2WHRvZmR3c2VreGg1UkF1NWVoNnJOR3hCZEh5eVVTSDBKcXBZNXpGeWN2QmdvSWNUQ2RzVndVcUR5dw?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-26T23:00:00Z",
-   "fetchedAt": "2026-12-01T08:05:11Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "2797338dae0f583a",
-   "title": "GLOBAL X S&P 500® COVERED CALL ETF Kurs | A3DC8Q | IE0002L5QB31",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Wczl5cTQtWFlHcmdJN2FOUFo3OHZpWFZwbmswZFFfZFZwYlEtdllKRF8yVXEtMHRncjFBaXRjN0NPTU9oUVdMUXZNTkxWeG4xOE1UMTdtSHRhZzNhRl9oaW9NZVFSWVV0eExVaG5BQ0NIRUJqY3dtR2diR1R6Y0U?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-26T23:00:00Z",
-   "fetchedAt": "2026-12-01T08:05:11Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
-  },
-  {
-   "id": "b61da06931519a14",
-   "title": "ISHARES S&P 500 SWAP ETF Kurs | A2QAJB | IE00BMTX1Y45",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsblpwZkM5VktZV0VHSHd5bXNRVmgzZGZEeElXMHB4czktRXhRQ1Y1NjhyYnlOTmVDdlNLS252WjI0Y3Iyd2ZMT2otdVNTaDBKQWVqcWpHa0tQNWVUTkVCSGRuTS1nVXZCcHRfRDk2Uzc4SFU?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-26T23:00:00Z",
-   "fetchedAt": "2026-12-01T08:05:11Z",
-   "summary": "",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": ""
   }
  ]
 }
