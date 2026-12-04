@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-04T15:05:22Z",
+ "generatedAt": "2026-12-04T16:05:24Z",
  "articles": [
+  {
+   "id": "648b4058edb2a1a1",
+   "title": "Myth 9/6 Loot Returns on Last Two Mythic Bosses on Patch 12.2 PTR",
+   "url": "https://www.wowhead.com/news=384095/myth-9-6-loot-returns-on-last-two-mythic-bosses-on-patch-12-2-ptr",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-04T16:00:00Z",
+   "fetchedAt": "2026-12-04T16:05:24Z",
+   "summary": "On the Patch 12.2 PTR, Myth 9/6 loot has returned and drops off the last two Mythic bosses. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56336-myth-9-6-loot-returns-on-last-two-mythic-bosses-on-patch-12-2-ptr.jpg"
+  },
+  {
+   "id": "c80d40b54bdd0e14",
+   "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+   "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-04T15:10:31Z",
+   "fetchedAt": "2026-12-04T16:05:24Z",
+   "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/c357579ddef2051b405b9e89f8525dd02709081d-5760x3240.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "b41f68444f8790c9",
    "title": "Droht dem Bitcoin jetzt der Crash?",
@@ -330,6 +356,21 @@
    "image": "https://cdn.prod.www.manager-magazin.de/images/f0bc10b9-a381-4d12-895a-a8f21c8e96d2_w520_r2.08_fpx50_fpy48.jpg"
   },
   {
+   "id": "be696065b814f67a",
+   "title": "Seltene Sichtung: Cybertruck auf dem Weg nach Davos",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/seltene-sichtung-cybertruck-auf-dem-weg-nach-davos/ar-AA2iRZb3",
+   "source": "20 Minuten via MSN",
+   "topic": "tesla",
+   "published": "2026-12-04T07:38:22Z",
+   "fetchedAt": "2026-12-04T16:05:24Z",
+   "summary": "Ein News-Scout entdeckt einen Tesla Cybertruck auf dem Weg nach Davos. In der Schweiz hat das futuristische Fahrzeug jedoch keine Zulassung.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.B6VOM8iKPe-G-QORFVah1g&pid=News"
+  },
+  {
    "id": "e82a11347e7d2ad2",
    "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
    "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -341,6 +382,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY9TQJFKVCPHNWH668XC8T/doctor-medicine-crypto-eth-1.jpg"
+  },
+  {
+   "id": "517244987113be5d",
+   "title": "Börse: Dax im Plus nach schwachen US-Jobdaten",
+   "url": "https://www.msn.com/de-ch/finanzen/wirtschaft/b%C3%B6rse-dax-im-plus-nach-schwachen-us-jobdaten/ar-AA2iPYJM",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-04T07:09:00Z",
+   "fetchedAt": "2026-12-04T16:05:24Z",
+   "summary": "Der Dax baut am Nachmittag seine Gewinne aus, da der US-Jobbericht in den USA sehr schwach ausfällt. Dies stärkt die Erwartung, dass die Fed auf eine Zinserhöhung verzichtet. Der Bitcoin gibt weiter n ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
   },
   {
    "id": "31b05ae9585b77ca",
@@ -11275,62 +11331,6 @@
     "S&P 500"
    ],
    "image": ""
-  },
-  {
-   "id": "888aec057e566145",
-   "title": "‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express",
-   "url": "https://cointelegraph.com/magazine/very-racist-netflix-sbf-series-bitmarts-319m-shortfall-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-26T22:39:46Z",
-   "fetchedAt": "2026-11-26T23:05:11Z",
-   "summary": "Netflix’s The Altruist has been slammed for its ‘very racist’ portrayal of CZ. BitMart reportedly has a $319.5 million shortfall and just $1.9M in liquid assets.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M3WVGY0BWCZXBWJ212RM1CMX/magazineasia-expresshighway.jpg"
-  },
-  {
-   "id": "64307952ac6a6d52",
-   "title": "WoW: Beste Vergelter-Talente & Builds für Midnight Saison 2",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQnlXVG1TQl9va0NLdHFDSEF3OEg0YWI1OHdqTGFLNXItOFhvWE1pV3N1NENMVTNSYXRSZ0U0akdJSkFBMk5NY3dGWGRsdTZNMG14SzM0TGNrOHl0dzJCeFB0blZ1YWJJLXg3VVI1QmdZUXR1LVJYVHNoNDV1SXVtOXFNc0JPMFNib2ZsM2dEdGRoVmlNYUY1aHlwTWJlMHhaNXhRR3FmN3ZaZ0ZBbFUzcTFDSHdZVXJkWml4OGR2bzRUdkVwUlFtc3JB?oc=5",
-   "source": "games.gg",
-   "topic": "wow",
-   "published": "2026-11-26T22:23:13Z",
-   "fetchedAt": "2026-12-02T13:05:28Z",
-   "summary": "",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": ""
-  },
-  {
-   "id": "b5b8e01518fd4702",
-   "title": "WoW Unheilig-DK: Beste Talent-Builds für Midnight Saison 2",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcDJlLUNqTWE1YkhkUndwV0dHcHNHNWU3TFp3M0FRRUczU2x1Ml90a2dDU0x5YXlKQk4yanc4Q1A0Z2hsQkdTQXZMY0lJZVA0WUwwR2RtaVVKZmxCOUV6Y3Z5TU5LTkd5YWxMc25Mbnk0R0lOckUzTGE4WGR2VTBGZy1IaWoyejRSOE9LUVpHVjllQlZLLXNzckVCTi15dEVEUGdlQmc5dExzb1JMTEZWc09iT1hwRzhsRl9aeEhwTTM1cTBPVzduSmtZdw?oc=5",
-   "source": "games.gg",
-   "topic": "wow",
-   "published": "2026-11-26T22:02:30Z",
-   "fetchedAt": "2026-12-02T13:05:28Z",
-   "summary": "",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": ""
-  },
-  {
-   "id": "99cba55e29d04481",
-   "title": "BNB Chain details new layer-1 for trading, private finance and AI",
-   "url": "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-26T21:42:43Z",
-   "fetchedAt": "2026-11-26T22:05:10Z",
-   "summary": "The proposed network will operate alongside BNB Smart Chain and retain BNB as its native token, with a public testnet targeted for the first quarter of 2027.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CNTJ5QY7JX07X77DZB8QA2/hi-malaysian-gvnt-backed-coin-1st-coin-to-fund-political-campaigns3.png"
   }
  ]
 }
