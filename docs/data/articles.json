@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-04T01:05:28Z",
+ "generatedAt": "2026-12-04T02:05:21Z",
  "articles": [
+  {
+   "id": "2be3f6b54015294b",
+   "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+   "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
+   "source": "spaceflightnow.com",
+   "topic": "spacex",
+   "published": "2026-12-04T01:38:38Z",
+   "fetchedAt": "2026-12-04T02:05:21Z",
+   "summary": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the opening of a 29-minute window.",
+   "via": "https://spaceflightnow.com/feed/",
+   "matched": [],
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg"
+  },
+  {
+   "id": "f2314e4cf66a4679",
+   "title": "New Cantrip Gear Datamined for Patch 12.2",
+   "url": "https://www.wowhead.com/news=384094/new-cantrip-gear-datamined-for-patch-12-2",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-04T01:32:41Z",
+   "fetchedAt": "2026-12-04T02:05:21Z",
+   "summary": "With the launch of the 12.2 PTR, we've discovered new, powerful cantrip weapons and armor that players will likely chase. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56335-new-cantrip-gear-datamined-for-patch-12-2.jpg"
+  },
   {
    "id": "73f432e105ed1425",
    "title": "Players Should Now Be Able to Safely Log Into Patch 12.1.7 Without Losing UI Settings",
@@ -1412,6 +1438,7 @@
    "summary": "Auch Ethereum verliert stark und steht bei rund 1570 Dollar. Der gesamte Kryptomarkt ist noch 1,9 Billionen Dollar wert.",
    "via": "Suche: Ethereum",
    "matched": [
+    "Bitcoin",
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.fvkB55jrMoN8lJmXh6AcOQ&pid=News"
@@ -11283,34 +11310,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.OitfMREukMpyA0NkTBWtTg&pid=News"
-  },
-  {
-   "id": "de92652f87dfa6eb",
-   "title": "Senate Democrats urge SEC to scrap crypto, tokenized stock exemptions",
-   "url": "https://cointelegraph.com/news/senate-democrats-urge-sec-to-scrap-crypto-tokenized-stock-exemptions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-26T04:24:45Z",
-   "fetchedAt": "2026-11-26T05:04:09Z",
-   "summary": "US Senators Elizabeth Warren and Chris Van Hollen, among others, have taken aim at two recent SEC efforts to ease regulatory requirements for the crypto industry.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8AYBSWPYBQEZSFKNS3QMFEP/hi-fungible-tokens-turn-monopoly-money-into-cryptocurrency-sec.jpg"
-  },
-  {
-   "id": "8fa18bc5318367fd",
-   "title": "Elon Musk verspricht jedem Kind in den USA zwei SpaceX-Aktien",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/elon-musk-verspricht-jedem-kind-in-den-usa-zwei-spacex-aktien/ar-AA2ihvBV",
-   "source": "Euronews Deutsch via MSN",
-   "topic": "spacex",
-   "published": "2026-11-26T04:01:00Z",
-   "fetchedAt": "2026-11-26T19:05:26Z",
-   "summary": "Tech-Milliardär Elon Musk kündigte am Mittwoch an, jedem Kind in den USA zwei Aktien seines Raumfahrtunternehmens SpaceX zu schenken – doppelt so viel wie sein Angebot im vergangenen Monat. View on eu ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.NCa87TW8QkQjLYMgHrgdNg&pid=News"
   }
  ]
 }
