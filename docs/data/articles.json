@@ -1,6 +1,58 @@
 {
- "generatedAt": "2026-12-04T09:05:22Z",
+ "generatedAt": "2026-12-04T10:05:22Z",
  "articles": [
+  {
+   "id": "118d93bdc9a2cc4a",
+   "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
+   "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-04T09:41:21Z",
+   "fetchedAt": "2026-12-04T10:05:22Z",
+   "summary": "The popular perp DEX has joined many other crypto native firms in announcing that a transition to post-quantum cryptography is a top priority.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/9292fbf8f55ce589ec030c33a429ef4520f5141d-7008x4672.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "125ba3a64261d78f",
+   "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+   "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-04T09:40:24Z",
+   "fetchedAt": "2026-12-04T10:05:22Z",
+   "summary": "Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RYVB0NEJ2WG2BZ7NP0BJR0/22222222222.png"
+  },
+  {
+   "id": "4a9fd8913b1ed760",
+   "title": "Bitcoin droht Sturz unter 50.000 Dollar: Kryptowährung laut Experten durch KI \"existenziell bedroht\"",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/bitcoin-droht-sturz-unter-50-000-dollar-kryptowaehrung-laut-experten-durch-ki-existenziell-bedroht-a-8a6f8bd5-2ef8-4c15-9038-5b8e1c7c7f33#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-04T09:31:00Z",
+   "fetchedAt": "2026-12-04T10:05:22Z",
+   "summary": "Bitcoin basiert auf einem dezentralen Open-Source-Netzwerk: In Zeiten von KI wird dieses Merkmal zu einem Sicherheitsproblem, das laut Experten ein \"existenzielles Risiko\" für die Währung darstellt.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/ddfb8da0-a0d0-476e-a4e4-c94a5ff9144c_w520_r2.08_fpx56.78_fpy49.98.jpg"
+  },
+  {
+   "id": "99f94cf645028f77",
+   "title": "Handel ohne Atempause: In New York gibt es künftig Aktienhandel auch nachts",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/nyse-und-nasdaq-starten-nachthandel-was-das-fuer-anleger-bedeutet-accg-201741783.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-04T09:16:00Z",
+   "fetchedAt": "2026-12-04T10:05:22Z",
+   "summary": "In New York wird von der kommenden Woche an auch nachts mit Aktien gehandelt. Die Amerikaner organisieren das anders als die Deutsche Börse. Worauf müssen sich Anleger einstellen?",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/dc106bc73379/w2000h1125x0y209/202612/b328bd93-1063-430e-b5e5-01b5faae25e8/haendler-an-der-wall-street.webp"
+  },
   {
    "id": "c24a288c0ed7a096",
    "title": "New Datamined Mounts on Patch 12.2 PTR",
@@ -162,6 +214,19 @@
    "imgTried": true
   },
   {
+   "id": "c0b7fa887cd82391",
+   "title": "Anhörung vor dem Senat: Die Demontage von Jensen Huang",
+   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/die-demontage-von-jensen-huang-accg-201743172.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-04T05:10:30Z",
+   "fetchedAt": "2026-12-04T10:05:22Z",
+   "summary": "Der Nvidia-Chef gibt vor dem Senat ein desaströses Bild ab und weckt weitere Zweifel an seiner Glaubwürdigkeit. Huang ist irreversibel beschädigt – und auch Trump rückt von ihm ab.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/40d12034c296/w4129h2323x0y158/202612/e1e3b2b0-54a8-4d21-89b9-65872af9c39b/glauben-sie-dass-elvis-noch-am.webp"
+  },
+  {
    "id": "9041572db3656ad9",
    "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
    "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
@@ -214,6 +279,36 @@
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg"
   },
   {
+   "id": "7b83b5eb440cf814",
+   "title": "Tesla Assisted Driving: Musk macht Hoffnung auf eine EU-Zulassung noch vor Weihnachten",
+   "url": "https://www.vybe.ch/tesla-assisted-driving-musk-macht-hoffnung-auf-eine-eu-zulassung-noch-vor-weihnachten/",
+   "source": "vybe",
+   "topic": "tesla",
+   "published": "2026-12-04T01:38:00Z",
+   "fetchedAt": "2026-12-04T10:05:22Z",
+   "summary": "Elon Musk hält die EU-Zulassung von Tesla Assisted Driving im Dezember für wahrscheinlich. Die Abstimmung soll am 15. Dezember folgen. Die Schweiz bleibt offen.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.0GHfrvwfBNd_0TagcleHSg&pid=News"
+  },
+  {
+   "id": "a58090bf073088ab",
+   "title": "Tesla-Hauptversammlung: Musk kündigt unbeaufsichtigtes FSD weltweit für 2027 an",
+   "url": "https://www.heise.de/news/Tesla-Hauptversammlung-Musk-kuendigt-unbeaufsichtigtes-FSD-weltweit-fuer-2027-an-11549114.html",
+   "source": "heise online",
+   "topic": "tesla",
+   "published": "2026-12-04T01:33:00Z",
+   "fetchedAt": "2026-12-04T10:05:22Z",
+   "summary": "Tesla-Chef Elon Musk erwartet, dass unbeaufsichtigtes FSD im kommenden Jahr weltweit funktioniert. Die Behörden sehen das System bislang als Fahrerassistenz.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.9TNjq3_-wRSGJR4WzNaWYw&pid=News"
+  },
+  {
    "id": "f2314e4cf66a4679",
    "title": "New Cantrip Gear Datamined for Patch 12.2",
    "url": "https://www.wowhead.com/news=384094/new-cantrip-gear-datamined-for-patch-12-2",
@@ -253,6 +348,21 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.9eWpMEuCDJI9kn_meOwNwQ&pid=News"
+  },
+  {
+   "id": "bf99cfd096fcbddc",
+   "title": "Starlink-Satellit steht nach Starship-Start vor dem Absturz – aktuelle Prognose",
+   "url": "https://www.msn.com/de-de/nachrichten/other/starlink-satellit-steht-nach-starship-start-vor-dem-absturz-aktuelle-prognose/ar-AA2iL2YO",
+   "source": "Merkur.de via MSN",
+   "topic": "spacex",
+   "published": "2026-12-04T00:44:33Z",
+   "fetchedAt": "2026-12-04T10:05:22Z",
+   "summary": "Rückschlag für SpaceX: Ein zwei Tonnen schwerer Starlink-Satellit ist nach dem Starship-Start ausgefallen und stürzt nun unkontrolliert in die Atmosphäre.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dFmPGFZz8C_2UtVlUbWIww&pid=News"
   },
   {
    "id": "f9fab0416b559071",
@@ -296,6 +406,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.7XzC4mDtJ4mK1E-xPS0lhA&pid=News"
+  },
+  {
+   "id": "931ff3e26ee2f8d6",
+   "title": "Dax schwächelt vor US-Arbeitsmarktdaten",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/dax-schw%C3%A4chelt-vor-us-arbeitsmarktdaten/ar-AA2iQodI",
+   "source": "Reuters via MSN",
+   "topic": "aktien",
+   "published": "2026-12-04T00:33:57Z",
+   "fetchedAt": "2026-12-04T10:05:22Z",
+   "summary": "Frankfurt, 04. Dez (Reuters) - Vor der Veröffentlichung der US-Arbeitsmarktdaten ist der Dax am Freitag im Minus gestartet. Der deutsche Leitindex verlor 0,5 Prozent auf 25.683 Zähler. Anleger erhofft ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.hAO_xCzTb4j9FmKXKaicCw&pid=News"
   },
   {
    "id": "7ce34dfe44f13820",
@@ -380,7 +505,8 @@
    "summary": "Teslas Verwaltungsratschefin Robyn Denholm spricht von Fortschritten bei den Gesprächen über eine Fusion mit SpaceX. Eine Einigung gebe es jedoch nicht. Für SpaceX-Aktionäre steckt die entscheidende F ...",
    "via": "Suche: SpaceX Starship",
    "matched": [
-    "SpaceX Starship"
+    "SpaceX Starship",
+    "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.QHE26B62UncHSbTJ_QMuNQ&pid=News"
   },
@@ -549,6 +675,7 @@
    "summary": "Tesla-Chef Elon Musk stellt in Aussicht, dass Autos des Konzerns bis Ende 2027 weltweit in der Lage sein werden, autonom unterwegs zu sein.",
    "via": "Suche: Tesla Cybercab",
    "matched": [
+    "Tesla Aktie",
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.p8s1m4Vn5Cx-befVp-2Q0w&pid=News"
@@ -855,6 +982,21 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/7844da79-57fc-4f14-8863-60f57b9d6caf_w520_r2.08_fpx52.65_fpy54.98.jpg"
+  },
+  {
+   "id": "373280c035d1917a",
+   "title": "Tesla: Tesla-Verwaltungsrat sieht Fortschritte bei Fusionsgesprächen mit SpaceX",
+   "url": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/tesla-tesla-verwaltungsrat-sieht-fortschritte-bei-fusionsgespraechen-mit-spacex/100274135.html",
+   "source": "Handelsblatt",
+   "topic": "aktien",
+   "published": "2026-12-03T16:24:00Z",
+   "fetchedAt": "2026-12-04T10:05:22Z",
+   "summary": "Auf der Hauptversammlung wollte Tesla die Fusion mit SpaceX eigentlich ausklammern. Dann spricht Verwaltungsratschefin Denholm doch von Fortschritten – und dämpft zugleich die Erwartungen.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.9Quf89etMFfhrr3FoRt0rw&pid=News"
   },
   {
    "id": "f9916681f5ab2643",
@@ -2046,6 +2188,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.7H2_uP7CyWD67sXz_22qNw&pid=News"
+  },
+  {
+   "id": "468086107b137bd4",
+   "title": "SpaceX lässt 1.000 Starlink-Satelliten abstürzen – mit Folgen für die Erde",
+   "url": "https://www.businessinsider.de/wirtschaft/spacex-laesst-1000-starlink-satelliten-abstuerzen-mit-folgen-fuer-die-erde/s5mf7gl/",
+   "source": "Business Insider Deutschland",
+   "topic": "spacex",
+   "published": "2026-12-03T02:21:00Z",
+   "fetchedAt": "2026-12-04T10:05:22Z",
+   "summary": "SpaceX will 1.000 Starlink-Satelliten abstürzen lassen. Experten warnen vor möglichen Folgen für die Atmosphäre.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.2ECw6_Y0m38bc2MKKrh2sw&pid=News"
   },
   {
    "id": "f8af18c0487b892d",
@@ -9063,6 +9220,21 @@
    "image": "https://www.bing.com/th?id=ONUT.pb-WSwx9UL_dGWaxqpfcsg&pid=News"
   },
   {
+   "id": "ad4f9aa9905990b2",
+   "title": "SpaceX und Tesla: Die Billionen-Fusion im Anlegercheck",
+   "url": "https://www.focus.de/finanzen/spacex-und-tesla-die-billionen-fusion-im-anlegercheck_cc7e3a4b-a5b0-4e20-ad7a-cb0353bf8e83.html",
+   "source": "FOCUS Online",
+   "topic": "aktien",
+   "published": "2026-11-27T23:51:00Z",
+   "fetchedAt": "2026-12-04T10:05:22Z",
+   "summary": "Eine Fusion von Tesla und SpaceX könnte die Börse erschüttern. Welche Chancen und Risiken der Billionen-Deal für Anleger birgt.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.W2yVeamdEJMnqaO9oPI_nQ&pid=News"
+  },
+  {
    "id": "9a8c2420d3da58d3",
    "title": "SpaceX-Aktie fällt um fast 37 % von Höchstständen nach Börsengang: Kann SPCX 2027 auf 200 $ zurückkehren?",
    "url": "https://www.tradingkey.com/de/analysis/stocks/us-stocks/262326490-spacex-stock-slides-post-ipo-peak-can-spcx-reclaim-200-by-2027-tradingkey",
@@ -11161,170 +11333,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/126370357bab503bb185dc1c4df52756ebf449e2-1280x960.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "0e6091ffe19465bc",
-   "title": "Tesla FSD V15: Reality View verändert die Anzeige",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-reality-view-neue-anzeige",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-11-26T12:25:00Z",
-   "fetchedAt": "2026-11-26T21:05:09Z",
-   "summary": "Tesla startet FSD V15 mit einer KI-generierten Reality View, erweiterter Parkplatzwahl und neuen Erkennungsfunktionen.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.HXEYcus2w8g7tXiST-Rw_A&pid=News"
-  },
-  {
-   "id": "e6008b81297fbe93",
-   "title": "Europas größte Satellitenfabrik baut die Antwort auf Starlink",
-   "url": "https://www.forschung-und-wissen.de/nachrichten/technik/europas-groesste-satellitenfabrik-baut-die-antwort-auf-starlink-133716365",
-   "source": "Forschung und Wissen",
-   "topic": "spacex",
-   "published": "2026-11-26T12:22:00Z",
-   "fetchedAt": "2026-11-27T10:05:21Z",
-   "summary": "Starlink bekommt Konkurrenz aus Europa: Eine neue Satellitenfabrik in Belgien soll bis zu 500 Raumfahrzeuge pro Jahr bauen.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.rqEyr0_QwXVuR7pe4V91sg&pid=News"
-  },
-  {
-   "id": "317d28e5f654e495",
-   "title": "Bitcoin ETFs are bleeding cash and the Fed is unlikely to help",
-   "url": "https://www.coindesk.com/daybook-us/2026/11/26/bitcoin-etfs-are-bleeding-cash-and-the-fed-is-unlikely-to-help",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-26T12:14:46Z",
-   "fetchedAt": "2026-11-26T13:05:23Z",
-   "summary": "Your day-ahead look for Nov. 26, 2026",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/7537396377d2a1b6e420708464dc0952068164d6-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "aec551095b6cd62d",
-   "title": "Vitalik Buterin calls for verifiable chips as hardware wallet threats evolve",
-   "url": "https://cointelegraph.com/news/vitalik-buterin-verifiable-chips-hardware-wallet-threats-evolve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-26T12:13:59Z",
-   "fetchedAt": "2026-11-26T13:05:23Z",
-   "summary": "Buterin warned that future attacks could use lookalike chips with hidden malicious functions, making hardware tampering harder to detect.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BRYP0VPBJMFGRFC0AZM22T/vitalik-buerin-on-chips.png"
-  },
-  {
-   "id": "1d7322509f460dc8",
-   "title": "Marktbericht: Aktieninvestoren blicken vorsichtig nach vorn",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/dax-erholung-chancen-risiken-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-11-26T12:04:38Z",
-   "fetchedAt": "2026-11-26T12:05:15Z",
-   "summary": "Nach einer massiven Talfahrt erholt sich der Aktienmarkt sprunghaft. Doch eine echte Trendwende an den Börsen ist derzeit nicht in Sicht. Chancen sind ebenso wie Risiken reichlich vorhanden.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/37015892-b7ac-40f4-8e71-c5b885175263/AAABofKLkVQ/AAABnSSvrFg/16x9-big/dax-leitindex-100.jpg?width=1920"
-  },
-  {
-   "id": "e203303e80fb1129",
-   "title": "Standard Chartered’s Zodia Custody suffers data breach: Report",
-   "url": "https://cointelegraph.com/news/standard-chartered-zodia-suffers-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-26T11:37:06Z",
-   "fetchedAt": "2026-11-26T12:05:15Z",
-   "summary": "Zodia Custody’s CEO said the breach exposed names and email addresses of some clients and employees and was detected by the company Monday.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BSHNWM38YRHP144TN1QGFW/hi-bithumb-hack-what-is-known2-1.jpg"
-  },
-  {
-   "id": "e1d46afb8b34a779",
-   "title": "Hong Kong-based crypto trading firm Auros is winding down operations",
-   "url": "https://www.coindesk.com/markets/2026/11/26/major-crypto-trading-firm-auros-is-winding-down-operations-sources",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-26T11:27:50Z",
-   "fetchedAt": "2026-11-26T12:05:15Z",
-   "summary": "The firm previously estimated it handled 4% of global crypto exchange trading volume and raised $17 million after the FTX collapse.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/df9f1a75636b8bc1ae82ee873b7d7a30e1b25182-1920x1440.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "376c88ef3127ea67",
-   "title": "Bitcoin price eyes $61K as Talos warns of thin Thanksgiving liquidity",
-   "url": "https://cointelegraph.com/markets/bitcoin-price-talos-warns-thin-thanksgiving-liquidity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-26T11:22:59Z",
-   "fetchedAt": "2026-11-26T12:05:15Z",
-   "summary": "Bitcoin joined US stock futures in a modest relief rally as Talos questioned crypto demand and the broader outlook for the AI trade.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BQ97HCB2ACESRYJR5JD6PP/article-covers-233023-bitcoin-bounces-seven-day-high-can-btc-break-95k-thanksgiving-960x640.webp"
-  },
-  {
-   "id": "398b10caf7e6855e",
-   "title": "Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving",
-   "url": "https://www.coindesk.com/markets/2026/11/26/bitcoin-little-changed-defi-tokens-lead-the-bounce-as-u-s-marks-thanksgiving",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-26T11:17:22Z",
-   "fetchedAt": "2026-11-26T12:05:15Z",
-   "summary": "Bitcoin is holding near $60,800 after rebounding from Wednesday's $57,500 low, while DeFi and infrastructure tokens are gaining nearly twice as much.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/55b49d453bf3450dcd675d81c5c526ac29136550-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "dcbbbdc808222b64",
-   "title": "Tesla peilt Starlink in allen Modellen für 2027 an",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-starlink-alle-modelle-ende-2027",
-   "source": "elektroquatsch",
-   "topic": "spacex",
-   "published": "2026-11-26T11:17:00Z",
-   "fetchedAt": "2026-11-26T20:05:27Z",
-   "summary": "Tesla will Starlink gegen Ende 2027 in sämtlichen Modellen anbieten und damit eine stabile Datenverbindung abseits guter Mobilfunknetze ermöglichen.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.UO10PWGhCUraxF9Eq_MwXQ&pid=News"
-  },
-  {
-   "id": "e9b2499526b63bd8",
-   "title": "Tesla Cybercab kostet 29.990 Dollar. Ohne 299-Dollar-Abo fährt es keinen Meter",
-   "url": "https://www.motorsport-magazin.com/auto-tuning/news-301293-tesla-cybercab-kostet-29990-dollar-ohne-299-dollar-abo-faehrt-es-keinen-meter/",
-   "source": "Motorsport-Magazin",
-   "topic": "tesla",
-   "published": "2026-11-26T11:00:00Z",
-   "fetchedAt": "2026-11-27T08:33:34Z",
-   "summary": "Tesla verkauft sein Cybercab für 29.990 Dollar an ausgewählte Kunden. Doch ohne 299-Dollar-Monatsabo fährt das Robotaxi nicht. Zudem darf es nur in freigegebenen Gebieten unterwegs sein.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.xT40b7CdsWFp0cTkTzZkOA&pid=News"
-  },
-  {
-   "id": "ee85802de06bdbaf",
-   "title": "Nvidia shipment freeze and U.S. chip curbs put AI stocks under pressure",
-   "url": "https://www.coindesk.com/markets/2026/11/26/nvidia-shipment-freeze-and-u-s-chip-curbs-put-ai-stocks-under-pressure",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-26T10:56:08Z",
-   "fetchedAt": "2026-11-26T11:05:15Z",
-   "summary": "U.S. export controls have halted Nvidia server shipments to four Southeast Asian countries and put billions in data centre financing under review.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/6c262ffb248f38b82738fd0f2bad6b32172b1d0f-1900x1268.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
