@@ -1,6 +1,21 @@
 {
- "generatedAt": "2026-12-04T08:05:22Z",
+ "generatedAt": "2026-12-04T08:37:41Z",
  "articles": [
+  {
+   "id": "5614f070de634ebd",
+   "title": "Börse: Dax fällt, Infineon und Siemens Energy unter Druck",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-faellt-infineon-und-siemens-energy-unter-druck-a-d2bc02ad-aeaf-4e74-aa1d-f2d35755ce38#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-04T08:19:00Z",
+   "fetchedAt": "2026-12-04T08:37:41Z",
+   "summary": "Ein Bericht über OpenAIs verfehlte Umsatzziele belastet die Aktienmärkte. Im Dax stehen besonders Infineon und Siemens Energy unter Druck. Der Bitcoin gibt nach der Warnung der US-Techkonzerne weiter nach.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
   {
    "id": "21b65613337e0ecd",
    "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
@@ -223,6 +238,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Z7NP3F525QB4R398KEN2EA/mining-outlook.jpg"
+  },
+  {
+   "id": "20faea306e472723",
+   "title": "Aktien»Nachrichten»SPACEX AKTIE»SpaceX-Aktie: Tesla-Deal könnte Altaktionäre auf 48% drücken!",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70303258-spacex-aktie-tesla-deal-koennte-altaktionaere-auf-48-druecken-486.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "aktien",
+   "published": "2026-12-04T00:34:00Z",
+   "fetchedAt": "2026-12-04T08:37:41Z",
+   "summary": "Teslas Verwaltungsratschefin Robyn Denholm spricht von Fortschritten bei den Gesprächen über eine Fusion mit SpaceX. Eine Einigung gebe es jedoch nicht. Für SpaceX-Aktionäre steckt die entscheidende F",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7XzC4mDtJ4mK1E-xPS0lhA&pid=News"
   },
   {
    "id": "bd6720c0824f78a0",
@@ -1117,6 +1147,36 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/2da9a6b82dc390b2d695ea5aa81f501be1758c14-1920x1350.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "04f2d894d6a44d57",
+   "title": "Bitcoin-Kurs aktuell: Bitcoin fällt unter die 51.000-Dollar-Marke",
+   "url": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-aktuell-bitcoin-faellt-unter-die-51.000-dollar-marke/27382428.html",
+   "source": "WirtschaftsWoche",
+   "topic": "crypto",
+   "published": "2026-12-03T11:15:00Z",
+   "fetchedAt": "2026-12-04T08:37:41Z",
+   "summary": "Lesen Sie die aktuellsten Bitcoin-Nachrichten von heute im Newsblog der WirtschaftsWoche und prüfen Sie den aktuellen Bitcoin-Kurs in Euro (€) und US-Dollar ($).",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.JhFgXg3S4rdlT0jiEug1Qg&pid=News"
+  },
+  {
+   "id": "2e15edbc58a63f12",
+   "title": "Musks zweifelhafte Prognose: Teslas sollen 2027 überall autonom fahren",
+   "url": "https://www.watson.ch/digital/strasse/366902833-musks-zweifelhafte-prognose-teslas-sollen-2027-ueberall-autonom-fahren",
+   "source": "watson",
+   "topic": "tesla",
+   "published": "2026-12-03T11:13:00Z",
+   "fetchedAt": "2026-12-04T08:37:41Z",
+   "summary": "Der Tesla-Chef verkündet ein ambitioniertes Ziel für 2027. Und baut auch gleich die Ausrede ein, falls es nicht klappt.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.gyEINg33x40CuGuTL4LS5w&pid=News"
   },
   {
    "id": "3691726cf768dbca",
@@ -11261,60 +11321,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.UyTr6Ah1yBAehqGiW_xcnw&pid=News"
-  },
-  {
-   "id": "1e62836265ccd8dc",
-   "title": "Eine Million Satelliten: SpaceX erhält die Genehmigung für ein gigantisches Rechenzentrum im All. Astronomen sind entsetzt",
-   "url": "https://www.nzz.ch/wissenschaft/eine-million-satelliten-spacex-erhaelt-die-genehmigung-fuer-ein-gigantisches-rechenzentrum-im-all-astronomen-sind-entsetzt-ld.10075345",
-   "source": "Neue Zürcher Zeitung",
-   "topic": "spacex",
-   "published": "2026-11-26T10:00:00Z",
-   "fetchedAt": "2026-11-27T08:05:20Z",
-   "summary": "Die Kommunikationsbehörde der USA hat grünes Licht für ein Weltraumprojekt der Superlative gegeben. Für Umweltfragen fühlt sich die Behörde nicht zuständig.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.syGiT6ATj2YLyCHbcOXmAA&pid=News"
-  },
-  {
-   "id": "9d308e3cf1172d1e",
-   "title": "Bitcoin ETF November outflows top $5B, Morgan Stanley bucks trend",
-   "url": "https://cointelegraph.com/markets/morgan-stanley-bitcoin-etf-trend-outflows-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-26T09:42:34Z",
-   "fetchedAt": "2026-11-26T10:05:21Z",
-   "summary": "The Morgan Stanley Bitcoin Trust drew $114.1 million in monthly net inflows through Wednesday, while US spot Bitcoin ETF outflows reached $5.39 billion.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25BCMVHPH5H5NSCSEW4N3JQ/hi-what-is-a-bitcoin-node-a-beginners-guide-on-blockchain-nodes-etf-1.jpg"
-  },
-  {
-   "id": "25592a29c6f7b482",
-   "title": "Switzerland’s first spot Bitcoin ETF ticks up 0.6% in opening hour",
-   "url": "https://cointelegraph.com/markets/bit-debuts-switzerlands-first-spot-bitcoin-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-26T09:18:15Z",
-   "fetchedAt": "2026-11-26T10:05:21Z",
-   "summary": "The spot Bitcoin ETF will be backed by Bitcoin held in cold storage at a Swiss bank, unlike prior Bitcoin ETPs structured as debt securities.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5CM5K1VY11KXJASBKDSS5M2/hi-inside-the-swiss-city-where-you-can-pay-for-almost-everything-in-bitcoin.jpg"
-  },
-  {
-   "id": "21f3460ebc1f8cf2",
-   "title": "Hans-Werner Sinn: „Die fetten Jahre sind vorbei“",
-   "url": "https://www.faz.net/aktuell/wirtschaft/hans-werner-sinn-ueber-merz-und-trump-die-fetten-jahre-sind-vorbei-accg-201716573.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-26T09:07:10Z",
-   "fetchedAt": "2026-11-26T13:05:23Z",
-   "summary": "Der Ökonom Hans-Werner Sinn über Deutschlands Aufrüstung, Rente ohne Kinder, hohe Stromkosten, Eurobonds gegen französische Atomwaffen, den richtigen Umgang mit China und die Zukunft der Arbeit im Zeitalter der Künstlichen Intelligenz.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/44470189a980/w4688h2637x645y253/202510/43601.0.1390983387/hans-werner-sinn-war.webp"
   }
  ]
 }
