@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-05T03:05:25Z",
+ "generatedAt": "2026-12-05T04:05:23Z",
  "articles": [
+  {
+   "id": "df66ff5a6b1c1d24",
+   "title": "WoW Hotfixes - December 4, 2026",
+   "url": "https://www.mmo-champion.com/content/14756-WoW-Hotfixes-December-4-2026",
+   "source": "mmo-champion.com",
+   "topic": "wow",
+   "published": "2026-12-05T03:59:00Z",
+   "fetchedAt": "2026-12-05T04:05:23Z",
+   "summary": "WoW Hotfixes - December 4, 2026 Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Housing Winter Veil Pine Tree decor can now be added to the Housing catalog. Omnium Folio Fixed an issue where the Runes could target an out of combat creature if the main target beca",
+   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
+   "matched": [],
+   "image": "",
+   "imgTried": true
+  },
   {
    "id": "19314cd722d81465",
    "title": "Omnium Folio Ninja-Pulling Fixed - Midnight Hotfixes for December 4th",
@@ -878,6 +892,22 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/4296db71a6f4f6a4b72545a11ef0192b23c4645e-2560x1707.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "74952906903f64fd",
+   "title": "Dow im Plus, Nasdaq verliert deutlich: Bitcoin, Nvidia, SentinelOne und Microsoft im Fokus",
+   "url": "https://www.deraktionaer.de/artikel/aktien/dow-im-plus-nasdaq-verliert-deutlich-bitcoin-nvidia-sentinelone-und-microsoft-im-fokus-20461622.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-04T10:20:00Z",
+   "fetchedAt": "2026-12-05T04:05:23Z",
+   "summary": "US-Technologieaktien fielen stark, belastet von einem OpenAI-Bericht und Nvidia-Problemen. Der Nasdaq 100 verlor 2,5 %, während der Dow Jones stabil blieb.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://images.boersenmedien.com/images/109ab7ad-8f27-418d-a64d-02c75c70df45.jpg?w=1280",
+   "imgTried": true
   },
   {
    "id": "c8112ac36bab922b",
@@ -11335,36 +11365,6 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.V3Dk2kLZXhLEUAdr8fwS9g&pid=News"
-  },
-  {
-   "id": "8b83f5b6e8bd0c43",
-   "title": "USA-News: Iran soll Musks Starlink für Angriffe gegen USA genutzt haben",
-   "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101545262/usa-news-iran-soll-musks-starlink-fuer-angriffe-gegen-usa-genutzt-haben.html",
-   "source": "t-online.de",
-   "topic": "spacex",
-   "published": "2026-11-28T05:11:00Z",
-   "fetchedAt": "2026-11-29T03:05:34Z",
-   "summary": "Der Iran soll Starlink benutzt haben. Die USA wehren einen Dohnenschwarm in England ab. Alle Nachrichten im Newsblog.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.XJasRM_JywpWFaM61KnZdQ&pid=News"
-  },
-  {
-   "id": "fa36087b34939852",
-   "title": "Wall Street: Kurse runter, Gewinne rauf – jetzt zugreifen?",
-   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/wall-street-kurse-runter-gewinne-rauf-jetzt-zugreifen-20454491.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-11-28T05:00:00Z",
-   "fetchedAt": "2026-11-28T13:05:12Z",
-   "summary": "An der Wall Street fallen die Kurse, während die Gewinne auf breiter Front steigen. Inzwischen ist der S&P 500 sogar unter seine 200-Tage-Linie gerutscht. Ist das die Gelegenheit, sich noch vor ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT._CXHTCvVivLu0GxNQNVi_g&pid=News"
   }
  ]
 }
