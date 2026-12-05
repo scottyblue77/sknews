@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T17:59:08Z",
+ "generatedAt": "2026-12-05T18:05:23Z",
  "articles": [
   {
    "id": "0e1d5b038ed59f66",
@@ -203,6 +203,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pKsApJOgPmgArC7elWojag&pid=News"
+  },
+  {
+   "id": "900bf77a42be663e",
+   "title": "Cybertruck vor dem Aus: Tesla-Aktionäre wollen ihn retten",
+   "url": "https://www.businessinsider.de/wirtschaft/cybertruck-vor-dem-aus-tesla-aktionaere-wollen-ihn-retten/rge930d/",
+   "source": "Business Insider Deutschland",
+   "topic": "tesla",
+   "published": "2026-12-05T05:01:00Z",
+   "fetchedAt": "2026-12-05T18:05:23Z",
+   "summary": "Tesla stellt die Produktion des Cybertrucks zugunsten des Robotaxis Cybercab ein. Auf der Hauptversammlung protestierten Aktionäre, Musk lässt die Zukunft offen.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.c_xLP93c4gAMR3jhnbfjeA&pid=News"
   },
   {
    "id": "c126db12f3780c3d",
@@ -11362,19 +11377,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.DF1Rf3uEK7pvhfO8Ed4L5g&pid=News"
-  },
-  {
-   "id": "541b938e9dfe97f4",
-   "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-   "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-28T16:01:54Z",
-   "fetchedAt": "2026-11-28T16:05:27Z",
-   "summary": "The purchase increased Tether's total holding by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/57505ab6bc21398fc0d1975404dca1a60d74b221-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
