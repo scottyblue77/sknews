@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-05T20:05:23Z",
+ "generatedAt": "2026-12-05T21:05:24Z",
  "articles": [
+  {
+   "id": "d1e6d6d7712ff9db",
+   "title": "Tesla, Zoox, Waymo get clear path for robotaxi airport pickups in California after CPUC vote",
+   "url": "https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-05T20:09:08Z",
+   "fetchedAt": "2026-12-05T21:05:24Z",
+   "summary": "Tesla, Zoox, and Waymo now have a clear path to executing autonomous, driverless airport pickups in California after a California Public Utilities Commission (CPUC) vote on December 3, 2026. In a unanimous 5-0 vote, the CPUC adopted Decision D.26-12-001, which supports and opens ",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2023/01/tesla-airport-airplane-e1675190314331-1000x600.jpeg",
+   "imgTried": true
+  },
   {
    "id": "fbbe21e2b914209a",
    "title": "Winter Veil Decor Available Now Ahead of Holiday",
@@ -1975,6 +1989,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.DHHQUw1jQ1O8APamv06K_Q&pid=News"
+  },
+  {
+   "id": "35bcfc7c3b7b7ed3",
+   "title": "Ripples Stablecoin läuft vor allem auf Ethereum: Was bedeutet das für XRP?",
+   "url": "https://www.btc-echo.de/news/ripples-stablecoin-auf-ethereum-was-bedeutet-das-fuer-xrp-241965/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-04T03:00:00Z",
+   "fetchedAt": "2026-12-05T21:05:24Z",
+   "summary": "Ripples Stablecoin RLUSD läuft zu knapp drei Vierteln auf Ethereum. Warum das für XRP vor allem das Sentiment trifft und was helfen könnte.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.4Kj6avBMke3TIuwSgIUNIg&pid=News"
   },
   {
    "id": "3aceb577724e03f8",
@@ -11342,36 +11371,6 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/10/spacex-starmind-satellite-safety-1000x600.jpg",
    "imgTried": true
-  },
-  {
-   "id": "c6168780a73051d5",
-   "title": "Ohne Zustimmung von Elon Musk: Iran nutzte wohl Starlink bei Angriffen auf US-Truppen",
-   "url": "https://www.msn.com/de-de/technik/weltraumforschung/ohne-zustimmung-von-elon-musk-iran-nutzte-wohl-starlink-bei-angriffen-auf-us-truppen/ar-AA2irm4i",
-   "source": "n-tv via MSN",
-   "topic": "spacex",
-   "published": "2026-11-28T18:13:32Z",
-   "fetchedAt": "2026-11-29T03:05:34Z",
-   "summary": "Das iranische Regime soll laut einem Medienbericht in zwei Fällen Starlinks Satellitennetz für Angriffe auf die US-Streitkräfte genutzt haben. Elon Musk sei wütend gewesen, als er von der unerlaubten ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.v6FIl2S3D1QhYwsSKai11Q&pid=News"
-  },
-  {
-   "id": "0e7445e50647ea7e",
-   "title": "Bund setzt auf Starlink – Iran soll Dienst missbraucht haben",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/bund-setzt-auf-starlink-iran-soll-dienst-missbraucht-haben/ar-AA2ishBf",
-   "source": "20 Minuten via MSN",
-   "topic": "spacex",
-   "published": "2026-11-28T17:26:49Z",
-   "fetchedAt": "2026-11-29T02:05:26Z",
-   "summary": "Der Bund will Starlink als Standarddienst beschaffen. Rund 170 Schweizer Auslandsvertretungen sollen davon profitieren.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.aN4k5k7EdjEa-h5Vp0OWig&pid=News"
   }
  ]
 }
