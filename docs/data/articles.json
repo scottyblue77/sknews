@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-05T08:05:23Z",
+ "generatedAt": "2026-12-05T09:04:31Z",
  "articles": [
+  {
+   "id": "ab3f6c63518c9358",
+   "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+   "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-05T09:00:00Z",
+   "fetchedAt": "2026-12-05T09:04:31Z",
+   "summary": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/ae67298326f644aa274bf9999ba37526e7377a80-2560x1920.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "52ad776bbfbd16f0",
    "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
@@ -94,6 +107,21 @@
     "Tesla Roadster"
    ],
    "image": ""
+  },
+  {
+   "id": "7dc8d9a5fad1b36d",
+   "title": "Tesla Cybercab: 1.000.000 Autos gegen 1.500 EU-Plätze",
+   "url": "https://hh-autos.com/tesla-cybercab-gruenheide-eu-zulassung/",
+   "source": "hh-autos",
+   "topic": "tesla",
+   "published": "2026-12-05T00:02:00Z",
+   "fetchedAt": "2026-12-05T09:04:31Z",
+   "summary": "Tesla investiert 3 Milliarden Euro in Grünheide für 1.000.000 Cybercabs, doch die EU erlaubt aktuell nur 1.500 autonome Zulassungen ohne Lenkrad.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.D6KsROJV_u3FSbi8BQSPkQ&pid=News"
   },
   {
    "id": "ac60dc43b6255358",
@@ -4302,6 +4330,22 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.-otK2HZyjCSD4mdfcJHKPg&pid=News"
+  },
+  {
+   "id": "31778fbc93819252",
+   "title": "Xtrackers S&P 500 Equal Weight ETF 1C",
+   "url": "https://www.finanzen.net/etf/xtrackers-sp-500-equal-weight-etf-1c-ie00blnmyc90",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-02T19:12:00Z",
+   "fetchedAt": "2026-12-05T09:04:31Z",
+   "summary": "So investiert der Xtrackers S&P 500 Equal Weight UCITS ETF 1C: Das Anlageziel besteht darin, die Wertentwicklung des S&P 500 (R ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "ca88f844f4709749",
@@ -11325,47 +11369,6 @@
     "SpaceX Starship"
    ],
    "image": ""
-  },
-  {
-   "id": "830b319a2f85b51e",
-   "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
-   "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
-   "source": "spaceflightnow.com",
-   "topic": "spacex",
-   "published": "2026-11-28T10:11:47Z",
-   "fetchedAt": "2026-11-28T20:05:26Z",
-   "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
-   "via": "https://spaceflightnow.com/feed/",
-   "matched": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127-Night-Owls-Never-Sleep.jpg"
-  },
-  {
-   "id": "092471646d9f78c5",
-   "title": "AfD-Chef: „Ich habe mich schon mit CEOs von Dax‑Unternehmen getroffen“",
-   "url": "https://www.handelsblatt.com/politik/deutschland/afd-chef-ich-habe-mich-schon-mit-ceos-von-daxunternehmen-getroffen/100272717.html",
-   "source": "Handelsblatt",
-   "topic": "aktien",
-   "published": "2026-11-28T09:59:00Z",
-   "fetchedAt": "2026-11-29T07:05:09Z",
-   "summary": "AfD-Chef Tino Chrupalla spricht im Handelsblatt-Interview über geheime Treffen mit Konzernchefs, Deals mit CDU-Abgeordneten und einen „Haarriss“ im Verhältnis zu Alice Weidel.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.q_1X4j0PtID9TdclGOexzw&pid=News"
-  },
-  {
-   "id": "219f59445d0a39eb",
-   "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-   "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-28T09:32:51Z",
-   "fetchedAt": "2026-11-28T10:05:12Z",
-   "summary": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/ebf836930e45ae5230a50827321bcd87a9019932-2211x1094.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
