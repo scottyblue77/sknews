@@ -1,6 +1,34 @@
 {
- "generatedAt": "2026-12-05T11:05:28Z",
+ "generatedAt": "2026-12-05T12:05:23Z",
  "articles": [
+  {
+   "id": "d36bcaa71287b339",
+   "title": "Aktiv oder passiv?: Welche ETF sind 2027 die richtigen?",
+   "url": "https://www.faz.net/aktuell/finanzen/etf-anleger-aufgepasst-klumpenrisiken-durch-passive-produkte-accg-201734178.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-05T11:31:57Z",
+   "fetchedAt": "2026-12-05T12:05:23Z",
+   "summary": "Wenige Aktien haben in den großen Indizes äußerst viel Gewicht. Ist es an der Zeit, 2027 die passiven ETF zu hinterfragen?",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/97292d902e55/w4000h2250x0y294/202610/b04cc28c-c8e7-403b-a221-fbc2e4b215f1/gleichlauf-mit-der-masse.webp"
+  },
+  {
+   "id": "7cea8f5ae12271e0",
+   "title": "Bitcoin beschleunigt Absturz – Binance kündigt Gegenwehr an",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/bitcoin-beschleunigt-absturz-binance-kuendigt-gegenwehr-an-a-b7ad0807-b981-4f16-b8df-e5a9c379e914#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-05T11:06:00Z",
+   "fetchedAt": "2026-12-05T12:05:23Z",
+   "summary": "Der Bitcoin fällt weiter auf zeitweise 42.000 Dollar. Während Experten schon die Existenz der Kryptowährung gefährdet sehen, will die Plattform Binance sie mit Millionen Dollar retten.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/e7374baa-73f4-496d-b7fb-c16857b8145b_w520_r2.08_fpx30_fpy54.99.jpg"
+  },
   {
    "id": "d88be9516b0cde52",
    "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
@@ -11350,34 +11378,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.TQZ4Om81OA0bJo-gqxmBdA&pid=News"
-  },
-  {
-   "id": "2df49c2f0226971b",
-   "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-   "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-28T13:02:18Z",
-   "fetchedAt": "2026-11-28T13:05:12Z",
-   "summary": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/14060945bd73c6a85d70f22a3dae78ed83576fe3-3534x2586.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "3903337d20ece678",
-   "title": "Iran nutzte laut „Washington Post“ Starlink bei Angriffen auf US-Truppen",
-   "url": "https://www.sueddeutsche.de/politik/liveblog-iran-angriffe-starlink-usa-li.3586371",
-   "source": "Süddeutsche Zeitung",
-   "topic": "spacex",
-   "published": "2026-11-28T11:17:00Z",
-   "fetchedAt": "2026-11-29T12:05:09Z",
-   "summary": "Iran soll das US-amerikanische Satellitennetzwerk des Unternehmers Elon Musk für Angriffe auf US-Streitkräfte genutzt haben. In Israel laufen Koalitionsverhandlungen.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ZZc4ybjNGt_hqpJ_Fd0Vsg&pid=News"
   }
  ]
 }
