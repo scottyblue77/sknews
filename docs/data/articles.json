@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T00:58:09Z",
+ "generatedAt": "2026-12-05T01:05:26Z",
  "articles": [
   {
    "id": "ac60dc43b6255358",
@@ -11002,6 +11002,19 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8EVTBT6HP6DPAEHWFE95N9V/stronger-china-flag-overlay.jpeg"
   },
   {
+   "id": "40320f043d5e31e6",
+   "title": "Börse: KI-Erholung zieht Dax weiter nach oben, Nasdaq stark, Nvidia gegen den Trend schwächer",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-mit-gewinnen-sap-aktie-im-minus-a-e4108963-38bc-4cce-9d31-61799fb21e59#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-11-27T17:15:00Z",
+   "fetchedAt": "2026-12-05T01:05:26Z",
+   "summary": "Der Dax profitiert am Freitag vom starken Anstieg der US-Technologiebörse. Auf Wochensicht steht ein Plus von 2,6 Prozent. Infineon, Siemens Energy und Rheinmetall gehören zur Spitzengruppe. Die Ölpreise drehen in die Verlustzone.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
    "id": "f6306eea748ec3ec",
    "title": "Nvidia-Chef ist zurück: Ohne Vertrauen ist alles nichts",
    "url": "https://www.faz.net/aktuell/finanzen/jensen-huangs-rueckkehr-zu-nvidia-warum-alle-warnlampen-auf-rot-stehen-201723035.html",
@@ -11310,19 +11323,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/b3ef28cb03d1dfa1b5ac880553d00076f4153845-874x492.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "03b8bfa58bc7e332",
-   "title": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives",
-   "url": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-27T11:14:28Z",
-   "fetchedAt": "2026-11-27T12:05:20Z",
-   "summary": "The seven-day moving average of Bitcoin’s supply profit/loss ratio hit an 11-year low as BTC price losses month-to-date remain near 20%.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8E8WVNGNK0E20925SNTZQAB/bitcoin-price-fall-960x640.webp"
   }
  ]
 }
