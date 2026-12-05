@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T09:05:30Z",
+ "generatedAt": "2026-12-05T10:05:24Z",
  "articles": [
   {
    "id": "ab3f6c63518c9358",
@@ -707,8 +707,25 @@
    "fetchedAt": "2026-12-04T15:05:22Z",
    "summary": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck. Risiken bei der Datenverschlüsselung sorgen für viel Verunsicherung. Sind Kryptowährungen insgesamt bedroht? Die wichtigsten Fragen und Antworten.",
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
+   "matched": [
+    "Bitcoin"
+   ],
    "image": "https://images.tagesschau.de/image/9a47edc9-1c88-4c95-93b4-480bd04bab75/AAABokAXG3s/AAABnSSvrFg/16x9-big/bitcoin-238.jpg?width=1920"
+  },
+  {
+   "id": "4833c7424c3d855d",
+   "title": "Schlussglocke: Dow und Nasdaq sinken, Bitcoin, Nvidia und OpenAI bereiten Sorgen",
+   "url": "https://www.deraktionaer.de/artikel/aktien/schlussglocke-dow-und-nasdaq-sinken-bitcoin-nvidia-und-openai-bereiten-sorgen-20461772.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-04T14:38:00Z",
+   "fetchedAt": "2026-12-05T10:05:24Z",
+   "summary": "Die US-Börsen litten unter KI-Zweifeln, insbesondere bei Tech-Aktien wie Nvidia. Bitcoin fiel unter 50.000 USD und erhöhte Anlegervorsicht.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.2hMm_ZlDrFU9tMUjvzuu7w&pid=News"
   },
   {
    "id": "047db4121ce37678",
@@ -3636,6 +3653,22 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.c4hi9Ye3A-MI5WuSUg4g0g&pid=News"
+  },
+  {
+   "id": "373a0c8db8a03aea",
+   "title": "iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc)",
+   "url": "https://www.finanzen.at/etf/ishares-sp-500-information-technology-sector-etf-ie00b3wjkg14",
+   "source": "finanzen",
+   "topic": "aktien",
+   "published": "2026-12-03T05:15:00Z",
+   "fetchedAt": "2026-12-05T10:05:24Z",
+   "summary": "So investiert der iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc): Der Fonds bildet möglichst genau die ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "b12a2556194a270d",
@@ -11341,34 +11374,6 @@
     "Tesla Cybercab"
    ],
    "image": ""
-  },
-  {
-   "id": "b9244c3003dd58ea",
-   "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-   "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-28T10:31:00Z",
-   "fetchedAt": "2026-11-28T11:05:12Z",
-   "summary": "A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8GV9V8Z9EXF3YR2PA2TVEJA/hi-crypto-paymentscoin.jpg"
-  },
-  {
-   "id": "663c94c0f5a049c1",
-   "title": "Starlink und russische Soldaten: So stark verzerrt Elon Musk die Fakten zur Ukraine",
-   "url": "https://www.msn.com/de-ch/nachrichten/news/starlink-und-russische-soldaten-so-stark-verzerrt-elon-musk-die-fakten-zur-ukraine/ar-AA2ir2pX",
-   "source": "watson via MSN",
-   "topic": "spacex",
-   "published": "2026-11-28T10:19:00Z",
-   "fetchedAt": "2026-11-28T20:05:26Z",
-   "summary": "SpaceX-Chef galt lange als wichtiger Ukraine-Unterstützer. Nun fiel er erneut mit fragwürdigen Aussagen zu Starlink und mit Narrativen der Kreml-Propaganda auf.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.MyrkWwMmnVUX314jNUEQmQ&pid=News"
   }
  ]
 }
