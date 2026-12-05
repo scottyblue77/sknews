@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T06:05:22Z",
+ "generatedAt": "2026-12-05T07:05:28Z",
  "articles": [
   {
    "id": "df66ff5a6b1c1d24",
@@ -573,6 +573,21 @@
    "image": "https://www.bing.com/th?id=ONUT.paPbGSStG_ZaM4LpJ2KiVQ&pid=News"
   },
   {
+   "id": "f0fab4af3f1b9d7a",
+   "title": "Börse: Bitcoin-Kurs fällt unter 45.000 Dollar",
+   "url": "https://www.msn.com/de-de/finanzen/allgemein/b%C3%B6rse-bitcoin-kurs-f%C3%A4llt-unter-45-000-dollar/ar-AA2iTO3J",
+   "source": "ZEIT ONLINE via MSN",
+   "topic": "crypto",
+   "published": "2026-12-04T16:01:39Z",
+   "fetchedAt": "2026-12-05T07:05:28Z",
+   "summary": "Anleger reagieren mit Panikverkäufen auf Berichte, dass KI Verschlüsselungen im Internet knacken könnte. Der Bitcoin-Kurs fällt auf den tiefsten Stand seit Januar 2024.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.kKDPiTS3GL1_RqH2l0YvrQ&pid=News"
+  },
+  {
    "id": "648b4058edb2a1a1",
    "title": "Myth 9/6 Loot Returns on Last Two Mythic Bosses on Patch 12.2 PTR",
    "url": "https://www.wowhead.com/news=384095/myth-9-6-loot-returns-on-last-two-mythic-bosses-on-patch-12-2-ptr",
@@ -597,6 +612,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg"
+  },
+  {
+   "id": "79303e2cbab52087",
+   "title": "Kritik an SpaceX-Vorhaben: Eine Million KI-Satelliten bedrohen Astronomie",
+   "url": "https://www.epochtimes.de/wissen/technik/spacex-bald-1-million-neue-ki-satelliten-im-orbit-organisationen-aeussern-kritik-a5677486.html",
+   "source": "Epoch Times",
+   "topic": "spacex",
+   "published": "2026-12-04T16:00:00Z",
+   "fetchedAt": "2026-12-05T07:05:28Z",
+   "summary": "SpaceX sprengt erneut die Maßstäbe: Das Weltraumunternehmen erhielt die Genehmigung, eine Million Satelliten in den Erdorbit zu schießen. Jeder von ihnen soll ein kleines Rechenzentrum beherbergen und ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.SyCQrGYPhuGwZELzlxHsUQ&pid=News"
   },
   {
    "id": "15ce002ab7b1ef79",
@@ -908,6 +938,21 @@
    ],
    "image": "https://images.boersenmedien.com/images/109ab7ad-8f27-418d-a64d-02c75c70df45.jpg?w=1280",
    "imgTried": true
+  },
+  {
+   "id": "34aca1635347f3c5",
+   "title": "Bitcoin-Kurs aktuell: Bitcoin stürzt schlagartig unter die 44.000-Dollar-Marke",
+   "url": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-aktuell-bitcoin-stuerzt-schlagartig-unter-die-44.000-dollar-marke/27382428.html",
+   "source": "WirtschaftsWoche",
+   "topic": "crypto",
+   "published": "2026-12-04T10:13:00Z",
+   "fetchedAt": "2026-12-05T07:05:28Z",
+   "summary": "Lesen Sie die aktuellsten Bitcoin-Nachrichten von heute im Newsblog der WirtschaftsWoche und prüfen Sie den aktuellen Bitcoin-Kurs in Euro (€) und US-Dollar ($).",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.JhFgXg3S4rdlT0jiEug1Qg&pid=News"
   },
   {
    "id": "c8112ac36bab922b",
@@ -9344,6 +9389,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8MKVK0RAQEKXNXHKKKQZK47/collage-2.jpg"
   },
   {
+   "id": "210949f30379e1b8",
+   "title": "Bitcoin vor neuem Rekordhoch? Experten mit Prognose für 2027",
+   "url": "https://www.boerse-online.de/nachrichten/rohstoffe/bitcoin-vor-neuem-rekordhoch-experten-mit-prognose-fuer-2027-20447510.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "crypto",
+   "published": "2026-11-29T22:54:00Z",
+   "fetchedAt": "2026-12-05T07:05:28Z",
+   "summary": "Nach einem Kursrutsch von mehr als 50 Prozent erwartet der Krypto-Anbieter 21shares für 2027 ein neues Bitcoin-Allzeithoch.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.B1em-qL4_Bfmawa-izaoAw&pid=News"
+  },
+  {
    "id": "587edfe66101dcba",
    "title": "SpaceX und Tesla stehen kurz vor einer Fusion zur Festigung von Musks Imperium",
    "url": "https://www.bilanz.ch/the-wall-street-journal/spacex-und-tesla-elon-musks-firmen-vor-moeglicher-fusion/6scrtqf",
@@ -11304,67 +11364,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8GHPP2BJM5QSYM4XB8W5TP3/hi-gate-bhutan2.jpg"
-  },
-  {
-   "id": "3738fd2211b11c63",
-   "title": "Werkleiter von Tesla im Interview: \"Deutschland ist ein guter Produktionsstandort\"",
-   "url": "https://www.msn.com/de-de/finanzen/allgemein/werkleiter-von-tesla-im-interview-deutschland-ist-ein-guter-produktionsstandort/ar-AA2iq2V1",
-   "source": "FAZ.NET via MSN",
-   "topic": "tesla",
-   "published": "2026-11-28T07:01:17Z",
-   "fetchedAt": "2026-11-28T16:05:27Z",
-   "summary": "Tesla will in Grünheide schon 2029 vollautonome Fahrzeuge bauen. Was macht Werkleiter André Thierig, wenn es bis dahin noch keine Zulassung gibt?",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.qxCOUQcm-wZuWuZXgJwE_Q&pid=News"
-  },
-  {
-   "id": "ebc764077c9e3b16",
-   "title": "Autonomes Fahren: Tesla hofft auf EU-weite Freigabe für Fahrassistenz",
-   "url": "https://www.tagesspiegel.de/berlin/dpa-autonomes-fahren-tesla-hofft-auf-eu-weite-freigabe-fur-fahrassistenz-16339138.html",
-   "source": "Der Tagesspiegel",
-   "topic": "tesla",
-   "published": "2026-11-28T06:26:00Z",
-   "fetchedAt": "2026-11-28T15:05:27Z",
-   "summary": "Tesla will den Markt mit seinem Robotaxi Cybercab aufmischen. Der Werksleiter in Grünheide hofft zunächst auf weitere Schritte für eine Zulassung automatisierter Systeme im Straßenverkehr.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.sTbBkA769rZL1fBmIrrhKg&pid=News"
-  },
-  {
-   "id": "9f86f770705c7c5c",
-   "title": "Tesla Aktie bei 365,06 Euro – 5,22 % gestiegen",
-   "url": "https://www.tixio.de/1376126-tesla-aktie-bei-36506-euro-522-gestiegen.html",
-   "source": "tixio",
-   "topic": "aktien",
-   "published": "2026-11-28T05:25:00Z",
-   "fetchedAt": "2026-11-28T15:30:25Z",
-   "summary": "Tesla Aktie bei 365,06 EUR: Der Kursstand vom 27. November 2026 und die Pläne für den Werksausbau und das Cybercab in Grünheide.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie",
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.LBLT6jUHkzW7CmVWUIBXEA&pid=News"
-  },
-  {
-   "id": "e93f23d96bfeb3fa",
-   "title": "Ethereum Kurs bei 1.508,12 Euro – 1,26 % gefallen",
-   "url": "https://www.tixio.de/1376066-ethereum-kurs-bei-1-50812-euro-126-gefallen.html",
-   "source": "tixio",
-   "topic": "crypto",
-   "published": "2026-11-28T05:23:00Z",
-   "fetchedAt": "2026-11-28T13:38:46Z",
-   "summary": "Ethereum steht bei 1.508,12 EUR. Für Glamsterdam ist ein Hoodi-Test geplant; neue Gasregeln könnten Smart Contracts betreffen.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.V3Dk2kLZXhLEUAdr8fwS9g&pid=News"
   }
  ]
 }
