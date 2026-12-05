@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T09:04:31Z",
+ "generatedAt": "2026-12-05T09:05:30Z",
  "articles": [
   {
    "id": "ab3f6c63518c9358",
@@ -1078,6 +1078,21 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/ddfb8da0-a0d0-476e-a4e4-c94a5ff9144c_w520_r2.08_fpx56.78_fpy49.98.jpg"
+  },
+  {
+   "id": "7211546e20626042",
+   "title": "Putin baut seine Antwort auf Elon Musks Starlink mit dem Start neuer Satelliten aus",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/putin-baut-seine-antwort-auf-elon-musks-starlink-mit-dem-start-neuer-satelliten-aus/ar-AA2iUZ15",
+   "source": "FOCUS Online via MSN",
+   "topic": "spacex",
+   "published": "2026-12-04T09:23:43Z",
+   "fetchedAt": "2026-12-05T09:05:30Z",
+   "summary": "Russland baut sein Pendant zu Elon Musks „Starlink“ aus. Am Donnerstag (3. Dezember) hat Russland mehrere neue Satelliten in die erdnahe Umlaufbahn gebracht. Damit beläuft sich die Zahl der für das „R ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.zg8Xw0x3JkX4Ok5NguRpLg&pid=News"
   },
   {
    "id": "99f94cf645028f77",
@@ -11354,21 +11369,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.MyrkWwMmnVUX314jNUEQmQ&pid=News"
-  },
-  {
-   "id": "404cac4298fa1d71",
-   "title": "Musk verdoppelt: Zwei SpaceX-Aktien für Kinder in den USA",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOemF3Zkk4dUJmNHFjdDlyaGZsbHkwaDU1WnQwOHpZRHR4eVl0bzdScVJzSmdSbVhWbkYwRkRkX3NuQm9QelozQTc5dGM4TXZ0ZHoxbUpRRXlROTZISVpXWUFGdDdjbkRQamlKMG5EOTBhdnA0Y3U2cmFSWnZHc0lvZUM3VklGX2ZvQ1FHLWhwZzdMbGkxakhEbWpaRnNBMjRFZFhPYzc4OU5rVVktdmpSdG56NA?oc=5",
-   "source": "Watson",
-   "topic": "spacex",
-   "published": "2026-11-28T10:13:00Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
   }
  ]
 }
