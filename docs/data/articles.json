@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-05T12:05:23Z",
+ "generatedAt": "2026-12-05T13:05:24Z",
  "articles": [
+  {
+   "id": "4f17cc931d226103",
+   "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+   "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-05T13:00:00Z",
+   "fetchedAt": "2026-12-05T13:05:24Z",
+   "summary": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/1f36f4b6075554c7a225b5bdef6b7d0bb9142a62-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "d36bcaa71287b339",
    "title": "Aktiv oder passiv?: Welche ETF sind 2027 die richtigen?",
@@ -67,6 +80,36 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg"
+  },
+  {
+   "id": "354f186815ee5870",
+   "title": "Tesla-Aktionäre wollen den Cybertruck retten – Elon Musk sagt „Wir werden sehen“",
+   "url": "https://www.msn.com/de-de/nachrichten/other/tesla-aktion%C3%A4re-wollen-den-cybertruck-retten-elon-musk-sagt-wir-werden-sehen/ar-AA2iUSm1",
+   "source": "Business Insider Deutschland via MSN",
+   "topic": "tesla",
+   "published": "2026-12-05T05:01:00Z",
+   "fetchedAt": "2026-12-05T13:05:24Z",
+   "summary": "Auf der Tesla-Hauptversammlung stand ein riesiger Elefant im Raum, und er war mit Edelstahl verkleidet.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.pKsApJOgPmgArC7elWojag&pid=News"
+  },
+  {
+   "id": "55eac92891e15dc8",
+   "title": "95 km/h ohne Haftung: Warum Mercedes Tesla schlägt",
+   "url": "https://hh-autos.com/mercedes-drive-pilot-vs-tesla-fsd/",
+   "source": "hh-autos",
+   "topic": "tesla",
+   "published": "2026-12-05T04:13:00Z",
+   "fetchedAt": "2026-12-05T13:05:24Z",
+   "summary": "Mercedes erlaubt 95 km/h mit echter Herstellerhaftung für 5.959 Euro, während Tesla bei 99 Euro Monatsgebühr die Verantwortung dem Fahrer überlässt.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.9Gk5hmLSY6kqzcCJENBRwQ&pid=News"
   },
   {
    "id": "df66ff5a6b1c1d24",
@@ -11337,47 +11380,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.NSUp6eVzYFk0OMiynv6WsA&pid=News"
-  },
-  {
-   "id": "8d0ef0663a403e48",
-   "title": "Palantir-Chef rechnet ab: „Wir können nicht investieren, wenn das Gegenüber ein Halbidiot ist“",
-   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/palantir-chef-karp-wir-koennen-nicht-investieren-wenn-der-gegenueber-ein-halbidiot-ist-accg-201725705.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-28T13:49:59Z",
-   "fetchedAt": "2026-11-29T00:05:31Z",
-   "summary": "Alex Karp kritisiert Deutschland und einige Nachbarländer scharf dafür, seine Sicherheitssoftware nicht einzusetzen und warnt vor einer ernsten Krise in Europa. Nun soll Polen zum Technologie-Hub ausgebaut werden.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/4fafbe07809f/w3425h1927x0y118/202611/6bad11fa-3159-4754-a604-a493f7d59ef5/klare-worte-palantir-chef-alex.webp"
-  },
-  {
-   "id": "aeeed7b25a1a5f28",
-   "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-   "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-28T13:28:00Z",
-   "fetchedAt": "2026-11-28T13:39:15Z",
-   "summary": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8H5C1A6GBRN04YFGTX7SKRM/justin-sun-vs-trump.jpg"
-  },
-  {
-   "id": "51ba7a7f732efd39",
-   "title": "Iran soll Starlink-Netz für Kriegs-Angriffe nutzen",
-   "url": "https://www.msn.com/de-at/nachrichten/other/iran-soll-starlink-netz-f%C3%BCr-kriegs-angriffe-nutzen/ar-AA2ir6eu",
-   "source": "oe24.at via MSN",
-   "topic": "spacex",
-   "published": "2026-11-28T13:17:03Z",
-   "fetchedAt": "2026-11-28T22:05:26Z",
-   "summary": "Musk stinksauer ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.TQZ4Om81OA0bJo-gqxmBdA&pid=News"
   }
  ]
 }
