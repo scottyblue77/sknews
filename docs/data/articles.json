@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T21:05:24Z",
+ "generatedAt": "2026-12-05T22:05:24Z",
  "articles": [
   {
    "id": "d1e6d6d7712ff9db",
@@ -135,6 +135,22 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg"
   },
   {
+   "id": "ca490374cadd0fa5",
+   "title": "Tesla Aktie: Terafab bekommt jetzt konkrete Termine",
+   "url": "https://www.finanztrends.de/news/tesla-aktie-terafab-bekommt-jetzt-konkrete-termine/",
+   "source": "Finanztrends",
+   "topic": "aktien",
+   "published": "2026-12-05T13:02:00Z",
+   "fetchedAt": "2026-12-05T22:05:24Z",
+   "summary": "In Texas sollen 2027 erste Anlagen anlaufen; die Serienproduktion ist für Ende 2028 vorgesehen, bleibt aber noch ein Zukunftsziel.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.finanztrends.de/wp-content/uploads/2026/12/Tesla-2382384-2026-12-05-21-02-17.webp",
+   "imgTried": true
+  },
+  {
    "id": "4f17cc931d226103",
    "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
    "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
@@ -146,6 +162,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1f36f4b6075554c7a225b5bdef6b7d0bb9142a62-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "7325d7d6b02c5150",
+   "title": "Tesla Cybertruck: Engerer Wendekreis fürs Finale",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-cybertruck-engerer-wendekreis-modelljahr-2027",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-05T12:53:00Z",
+   "fetchedAt": "2026-12-05T22:05:24Z",
+   "summary": "Tesla verbessert beim Cybertruck des Modelljahres 2027 die Lenkung und drückt den Wendekreis unter das Niveau des Model Y.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.w41198BMrSpo_LGLthjjCQ&pid=News"
   },
   {
    "id": "d36bcaa71287b339",
@@ -11344,33 +11375,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Fe9sqLDRTElmFqhYv5FjFA&pid=News"
-  },
-  {
-   "id": "2b3869e85a07e935",
-   "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-   "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-28T19:06:11Z",
-   "fetchedAt": "2026-11-28T20:05:26Z",
-   "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/8b9eafc261897071d833d5d80ed7831e8e6437d5-5712x4284.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "092da38dd0adf1d5",
-   "title": "Google wants more of SpaceX, reveals Elon Musk",
-   "url": "https://www.teslarati.com/google-wants-more-of-spacex-reveals-elon-musk/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-11-28T18:52:34Z",
-   "fetchedAt": "2026-11-28T18:57:32Z",
-   "summary": "Elon Musk says Google wants to rent more SpaceX compute as Anthropic renewal questions mount. The post Google wants more of SpaceX, reveals Elon Musk appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/10/spacex-starmind-satellite-safety-1000x600.jpg",
-   "imgTried": true
   }
  ]
 }
