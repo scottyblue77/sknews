@@ -1,6 +1,33 @@
 {
- "generatedAt": "2026-12-05T17:05:27Z",
+ "generatedAt": "2026-12-05T17:59:08Z",
  "articles": [
+  {
+   "id": "0e1d5b038ed59f66",
+   "title": "Tesla gets a big win regarding 2.2 million vehicle sudden acceleration recall",
+   "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-05T17:57:59Z",
+   "fetchedAt": "2026-12-05T17:59:08Z",
+   "summary": "Tesla has secured a big win after the NHTSA rejected a petition seeking the recall of an estimated 2.2 million vehicles over claims of sudden unintended acceleration. The agency concluded that the cited incidents were most likely caused by driver error rather than a defect in Tes",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2022/04/tesla-sales-6-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "09ff5f78cfd15abd",
+   "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+   "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-05T17:56:00Z",
+   "fetchedAt": "2026-12-05T17:59:08Z",
+   "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/f7984e16334ada4a66a960f49ac4931cf820bd4b-1124x533.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "af4dfc53a9601e76",
    "title": "Tesla’s Robovan Diner is coming to Superchargers, with one big catch",
@@ -6861,6 +6888,7 @@
    "summary": "Tesla-News & -Infos zu den Elektroautos Model 3, Model Y, Model S, Model X und Roadster. Weitere Themen wie Energie, Supercharger, Tesla Semi und vieles mehr!",
    "via": "Suche: Tesla Roadster",
    "matched": [
+    "Tesla FSD",
     "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.teigFppSH1cyvrfH_11z8w&pid=News"
@@ -8368,6 +8396,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "fb70e45e737d1673",
+   "title": "Invesco S&P 500 UCITS ETF (Dist) Kurs - 1 Jahr",
+   "url": "https://www.finanzen.ch/etf/invesco-sp-500-etf-ie00byml9w36",
+   "source": "finanzen.ch",
+   "topic": "aktien",
+   "published": "2026-11-30T17:12:00Z",
+   "fetchedAt": "2026-12-05T17:59:08Z",
+   "summary": "INVESCO S&P 500 UCITS ETF (DIST) - (Valor:29885363/ ISIN: IE00BYML9W36 ) - Alle wichtigen Informationen, Kursdaten, Charts und News.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.qklqnqwzgq9aivlUkudsXg&pid=News"
   },
   {
    "id": "d130737e61639dfb",
@@ -11332,53 +11375,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/57505ab6bc21398fc0d1975404dca1a60d74b221-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "572923397c956d1a",
-   "title": "Starlink im Iran: Elon Musks Satellitennetz gerät in den Fokus des Krieges",
-   "url": "https://ms-aktuell.de/welt/starlink-iran-pentagon-29-11-2026/",
-   "source": "ms-aktuell",
-   "topic": "spacex",
-   "published": "2026-11-28T16:00:00Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "Starlink hilft Iranern, staatliche Internetsperren zu umgehen. Nun steht eine mögliche militärische Nutzung von Elon Musks Satellitennetz im Fokus.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://ms-aktuell.de/wp-content/uploads/2024/01/grzegorz-walczak-yoIIPcrWhjI-unsplash-scaled-e1776707130981.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "2a8d6c0a2338013e",
-   "title": "S&P 500 verzeichnet stärksten Wochengewinn seit Bestehen des Index",
-   "url": "https://www.aktien.news/sp-500-verzeichnet-starksten-wochengewinn-seit-bestehen-des-index",
-   "source": "aktien.news",
-   "topic": "aktien",
-   "published": "2026-11-28T16:00:00Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "Die Thanksgiving-Woche überraschte mit spektakulären Marktbewegungen und kräftigen Gewinnen an den führenden US-Indizes.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.mi5fSSlpZ0yHv-YFuji3qA&pid=News"
-  },
-  {
-   "id": "f9295cad20c69bab",
-   "title": "Ethereum-Preis",
-   "url": "https://www.okx.com/de/price/ethereum-eth",
-   "source": "okx",
-   "topic": "crypto",
-   "published": "2026-11-28T16:00:00Z",
-   "fetchedAt": "2026-11-29T10:05:09Z",
-   "summary": "Ethereum ist eine dezentralisierte Blockchain. Seine Kryptowährung ETH oder Ether hilft bei der Erstellung und Bereitstellung ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.okx.com/cdn/assets/imgs/778/CACC5AC2797F48E5A126C1DF834D970F.jpg",
-   "imgTried": true
   }
  ]
 }
