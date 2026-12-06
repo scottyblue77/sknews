@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-06T16:05:24Z",
+ "generatedAt": "2026-12-06T17:05:25Z",
  "articles": [
+  {
+   "id": "75d1b6261ef08968",
+   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-06T16:31:23Z",
+   "fetchedAt": "2026-12-06T17:05:25Z",
+   "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/cfe2ef347863944795f81e69419784ac8b4b7f7d-1600x1162.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "cc4b40925083c22e",
+   "title": "Bonusprogramme: Die Apps der Supermärkte im Check",
+   "url": "https://www.faz.net/aktuell/finanzen/supermarkt-apps-mit-bonusprogramm-lohnt-sich-das-wirklich-accg-201711625.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-06T16:09:34Z",
+   "fetchedAt": "2026-12-06T17:05:25Z",
+   "summary": "Mit Bonusprogrammen locken Supermärkte die Kunden in den Laden. Nicht immer spart man damit tatsächlich Geld.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/6ae56e11ed29/w3688h2074x0y88/202609/43601.0.2607905734/prospekte-werden-seltener.webp"
+  },
   {
    "id": "7f6f13a1f4a1c52f",
    "title": "Elon Musk calls Lewis Hamilton a ‘hypocrite’ after criticism of trillionaire status",
@@ -11328,36 +11354,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.RUc-g3PN_WtzcgAeBIyDyg&pid=News"
-  },
-  {
-   "id": "c6e4f52f8f480122",
-   "title": "WoW Midnight: How to Earn Two Myth Gear Pieces in One Labyrinth Run",
-   "url": "https://www.masterofwarcraft.net/2026/11/wow-midnight-labyrinth-myth-gear-catch-up.html",
-   "source": "Master of Warcraft",
-   "topic": "wow",
-   "published": "2026-11-29T06:18:00Z",
-   "fetchedAt": "2026-11-29T15:05:18Z",
-   "summary": "Earn two Myth 2/6 gear pieces and 12,000 Undercoin in WoW Midnight by completing Wah’du’s six Labyrinth quests in a single run.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.4deb1zYzlb0-0i1v0UFE9g&pid=News"
-  },
-  {
-   "id": "700462e2fc72f3d7",
-   "title": "Raketenwissenschaft oder PR-Gag? Ein Blick in Teslas neuesten Roadster",
-   "url": "https://www.msn.com/de-de/nachrichten/other/raketenwissenschaft-oder-pr-gag-ein-blick-in-teslas-neuesten-roadster/ar-AA2itT9L",
-   "source": "Deutsche Wirtschafts Nachrichten via MSN",
-   "topic": "tesla",
-   "published": "2026-11-29T06:06:00Z",
-   "fetchedAt": "2026-11-29T15:05:18Z",
-   "summary": "Ein Sportwagen, der fliegen, kopfüber fahren und in weniger als einer Sekunde auf fast 100 Kilometer pro Stunde beschleunigen soll? Elon Musk verspricht mit dem neuen Tesla Roadster eine technische Re ...",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.NjAqj9MtxAUAD_Zr3fkqAw&pid=News"
   }
  ]
 }
