@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-06T14:05:25Z",
+ "generatedAt": "2026-12-06T15:05:26Z",
  "articles": [
+  {
+   "id": "74e78f382e583b3f",
+   "title": "Weapon Models in Patch 12.2: Azerite, Void, and Legendary",
+   "url": "https://www.wowhead.com/news=384111/weapon-models-in-patch-12-2-azerite-void-and-legendary",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-06T15:00:00Z",
+   "fetchedAt": "2026-12-06T15:05:26Z",
+   "summary": "We've datamined the weapon models from Patch 12.2, and from open-world to raid, there are azerite themes, void everywhere, and of course the legendary dagger. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56355-weapon-models-in-patch-12-2-azerite-void-and-legendary.jpg"
+  },
+  {
+   "id": "d27e482961b0367b",
+   "title": "Payward wins conditional OCC approval for US national trust bank",
+   "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-06T14:08:00Z",
+   "fetchedAt": "2026-12-06T15:05:26Z",
+   "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg"
+  },
+  {
+   "id": "fe541ab392a5d65f",
+   "title": "France’s DeFi liability proposal could leave platforms paying",
+   "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-06T14:00:00Z",
+   "fetchedAt": "2026-12-06T15:05:26Z",
+   "summary": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg"
+  },
   {
    "id": "42ba7e0d74ec221e",
    "title": "NYSE und Nasdaq starten nächtlichen Handel",
@@ -11322,51 +11361,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.72pGQub3Wa-EEDTW-CIY5A&pid=News"
-  },
-  {
-   "id": "5572c034f0b7af3b",
-   "title": "Angriffe auf US-Stützpunkte: Iran nutzte offenbar Starlink – Elon Musk außer sich",
-   "url": "https://www.msn.com/de-de/technik/technologieunternehmen/angriffe-auf-us-st%C3%BCtzpunkte-iran-nutzte-offenbar-starlink-elon-musk-au%C3%9Fer-sich/ar-AA2itArB",
-   "source": "Kölner Stadt-Anzeiger via MSN",
-   "topic": "spacex",
-   "published": "2026-11-29T03:51:00Z",
-   "fetchedAt": "2026-11-29T14:05:09Z",
-   "summary": "Das Mullah-Regime soll zu Beginn des Irankrieges unberechtigterweise Starlink eingesetzt haben – für Attacken gegen die USA.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.sy8kdTJKKi4FrYglnhenDg&pid=News"
-  },
-  {
-   "id": "ee0ae1dd3612483e",
-   "title": "Iran soll Starlink für Angriffe auf US-Truppen benutzt haben",
-   "url": "https://www.msn.com/de-ch/technologie/allgemein/iran-soll-starlink-f%C3%BCr-angriffe-auf-us-truppen-benutzt-haben/ar-AA2iscXh",
-   "source": "DER SPIEGEL via MSN",
-   "topic": "spacex",
-   "published": "2026-11-29T03:27:18Z",
-   "fetchedAt": "2026-11-29T12:05:09Z",
-   "summary": "Elon Musks Satellitendienst wurde laut »Washington Post« vom iranischen Militär für Attacken auf US-Ziele eingesetzt. Demnach soll der Techmogul äußerst ungehalten auf diese Neuigkeit reagiert haben.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.9SGP6SC8XLB2ymHw8uJ_lg&pid=News"
-  },
-  {
-   "id": "beee43c82b370f9b",
-   "title": "Tesla FSD v15 erkennt Schlaglöcher und Tiere besser",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-schlagloecher-tiere-erkennung",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-11-29T03:10:00Z",
-   "fetchedAt": "2026-11-29T12:05:09Z",
-   "summary": "Tesla startet den begrenzten Rollout von FSD Supervised v15 mit einer umfassend überarbeiteten Fahrsoftware. Schlaglöcher, Tiere, Gegenstände und Wasser auf der Fahrbahn sollen zuverlässiger erkannt ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.2BVI0MpSBTGsvzh-DXD1Bg&pid=News"
   }
  ]
 }
