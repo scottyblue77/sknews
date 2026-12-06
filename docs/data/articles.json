@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-06T19:05:26Z",
+ "generatedAt": "2026-12-06T20:05:24Z",
  "articles": [
+  {
+   "id": "d0b75335b05b1d79",
+   "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+   "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+   "source": "coindesk.com",
+   "topic": "crypto",
+   "published": "2026-12-06T19:30:00Z",
+   "fetchedAt": "2026-12-06T20:05:24Z",
+   "summary": "For a few hours — twice — the sky was falling on encryption. Turns out digital armageddon may not be immediate, but it's still likely imminent. How should that have been communicated?",
+   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "matched": [],
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/39aef47b93f60ebf7e668e371d51320693bb79e3-3364x1894.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
   {
    "id": "8812b11c6044b06c",
    "title": "New Knight Armor Sets Coming in Patch 12.2",
@@ -11340,19 +11353,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/570ff6e2c351/w2777h1562x0y258/202611/f8ef0278-4156-4fb3-af5b-a99b6f7bacd8/mehr-als-sechs-millionen.webp"
-  },
-  {
-   "id": "ec4ec473db3db354",
-   "title": "Kunst-Markt: Warum Jean-Michel Basquiat der verlässlichste Bluechip für Investoren ist",
-   "url": "https://www.manager-magazin.de/finanzen/geldanlage/kunst-markt-warum-jean-michel-basquiat-der-verlaesslichste-bluechip-fuer-investoren-ist-a-21efc8ea-b00e-42b1-bc12-08d5b0ae6564#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-29T09:05:00Z",
-   "fetchedAt": "2026-11-29T10:05:09Z",
-   "summary": "Wenn der Kunstmarkt zittert, sind Spitzenobjekte besonders gefragt. Die Streetart-Ikone Basquiat liefert regelmäßig Traumrenditen.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/fd0a19cd-c500-4abe-b3de-7354cb3186d1_w520_r2.08_fpx50_fpy48.96.jpg"
   }
  ]
 }
