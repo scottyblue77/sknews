@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-06T09:05:32Z",
+ "generatedAt": "2026-12-06T10:05:24Z",
  "articles": [
+  {
+   "id": "bf52635c5a441d72",
+   "title": "Staranleger: Warren Buffett: Ein Leben in 15 Börsentipps",
+   "url": "https://www.faz.net/aktuell/finanzen/warren-buffett-ist-tot-seine-15-wichtigsten-boersentipps-accg-201738647.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-06T09:48:08Z",
+   "fetchedAt": "2026-12-06T10:05:24Z",
+   "summary": "Warren Buffett, der berühmteste Investor der Welt, ist gestorben. Ein Nachruf auf einen außergewöhnlichen Menschen – und was sich von ihm lernen lässt.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/ec1973c80b6f/w3600h2025x0y232/202505/43601.0.1008154267/mach-s-gut-warren-warren.webp"
+  },
   {
    "id": "6bc72be00f51fa51",
    "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
@@ -13,6 +26,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
+  },
+  {
+   "id": "c81c9c86bf540b8e",
+   "title": "Bitcoin-Absturz - KI wirft Fragen zu Sicherheit des Finanzsystems auf",
+   "url": "https://www.srf.ch/news/international/bitcoin-absturz-ki-wirft-fragen-zu-sicherheit-des-finanzsystems-auf",
+   "source": "Schweizer Radio und Fernsehen (SRF)",
+   "topic": "crypto",
+   "published": "2026-12-06T01:26:00Z",
+   "fetchedAt": "2026-12-06T10:05:24Z",
+   "summary": "Der Bitcoin ist dieser Tage massiv unter Druck. Aufgeschreckt hat die Anlegerinnen und Anleger der amerikanische Geheimdienst NSA. Er warnte diese Woche, dass die Künstliche Intelligenz bald ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.LHDmJlX81WHS9FhaNM0d-g&pid=News"
   },
   {
    "id": "34146b33e68439c6",
@@ -28,6 +56,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.dFmPGFZz8C_2UtVlUbWIww&pid=News"
+  },
+  {
+   "id": "6d6b176e968d1802",
+   "title": "Tesla-Aktie steigt 23 Prozent: Analyst sieht Kaufpreis bei 258 Dollar",
+   "url": "https://www.aktien.news/tesla-aktie-steigt-23-prozent-analyst-sieht-kaufpreis-bei-258-dollar",
+   "source": "aktien.news",
+   "topic": "aktien",
+   "published": "2026-12-05T23:55:00Z",
+   "fetchedAt": "2026-12-06T10:05:24Z",
+   "summary": "Zwischen dem 20. November und dem 3. Dezember legte die Tesla-Aktie rund 23 Prozent zu – ein Motley-Fool-Analyst nennt dennoch einen deutlich niedrigeren Kaufpreis.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dGNrhKG0sSsG493D1CcLfQ&pid=News"
   },
   {
    "id": "fe156c6426492d69",
@@ -11332,51 +11375,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.BhgHHMoQIj2nDKsjlLgk1Q&pid=News"
-  },
-  {
-   "id": "ebbe9019dd4ae29b",
-   "title": "Tesla Aktie Prognose 2027 & Kursziel",
-   "url": "https://www.boerse-express.com/analyse/tesla-aktie-kaufen-oder-verkaufen",
-   "source": "Börse Express",
-   "topic": "aktien",
-   "published": "2026-11-28T23:52:00Z",
-   "fetchedAt": "2026-11-29T10:05:09Z",
-   "summary": "Tesla Aktie kaufen, halten oder verkaufen? Aktuelle Analyse mit Analysten-Kurszielen, Pro & Contra, Bewertung und Prognose – laufend aktualisiert.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.A8ataWHsW-LaC82OOBUL9g&pid=News"
-  },
-  {
-   "id": "6094c6acfb0d6841",
-   "title": "WeakAuras in WoW: Midnight: Funktioniert das Addon noch?",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWY3Znd4c2hzQWR0TEd5M1BPUjBmYWtQOG5UMVlfSkdOaWxRT3BJYm9CMnNsdm40amUtVXFRMDhNMThRNTNuQmh4SUJrbXVndVoyYW1UQ2NEUDZ6RW9kb3dSckM1OEVNcFJwMWczanZmMVlTNHZIMlNZYjNFTndSVVpqamhLYXJ3SlNuT3RIRDhJQ2ZNOHotS3UwazhtNVJPT3c?oc=5",
-   "source": "games.gg",
-   "topic": "wow",
-   "published": "2026-11-28T23:49:07Z",
-   "fetchedAt": "2026-12-02T13:05:28Z",
-   "summary": "",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": ""
-  },
-  {
-   "id": "7638c27237534a81",
-   "title": "\"Washington Post\": Iran nutzte amerikanisches \"Starlink\"-Satellitensystem bei Angriffen auf US-Truppen",
-   "url": "https://www.deutschlandfunk.de/washington-post-iran-nutzte-amerikanisches-starlink-satellitensystem-bei-angriffen-auf-us-truppen-100.html",
-   "source": "Deutschlandfunk",
-   "topic": "spacex",
-   "published": "2026-11-28T23:41:00Z",
-   "fetchedAt": "2026-11-29T08:47:29Z",
-   "summary": "Das iranische Militär hat einem Medienbericht zufolge den Satelliten-Internetdienst Starlink des amerikanischen Unternehmen \"SpaceX\" bei Angriffen auf US-Streitkräfte genutzt.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ElAT-pmSznsMJEM6DEIhZw&pid=News"
   }
  ]
 }
