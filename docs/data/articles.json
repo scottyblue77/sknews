@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-06T07:32:57Z",
+ "generatedAt": "2026-12-06T08:05:29Z",
  "articles": [
+  {
+   "id": "6bc72be00f51fa51",
+   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+   "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-06T07:40:00Z",
+   "fetchedAt": "2026-12-06T08:05:29Z",
+   "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
+  },
   {
    "id": "fe156c6426492d69",
    "title": "Künstliche Intelligenz: Anthropic und OpenAI schlagen Verschlüsselungs-Alarm – der Bitcoin bricht ein",
@@ -250,6 +263,21 @@
     "Bitcoin"
    ],
    "image": "https://cdn.prod.www.manager-magazin.de/images/e7374baa-73f4-496d-b7fb-c16857b8145b_w520_r2.08_fpx30_fpy54.99.jpg"
+  },
+  {
+   "id": "df91ed9b59aa8210",
+   "title": "Tesla-Fans rufen „Rettet den Cybertruck“ – doch Musk setzt aufs Cybercab",
+   "url": "https://www.businessinsider.de/wirtschaft/tesla-fans-rufen-rettet-den-cybertruck-doch-musk-setzt-aufs-cybercab/rge930d/",
+   "source": "Business Insider Deutschland",
+   "topic": "tesla",
+   "published": "2026-12-05T10:46:00Z",
+   "fetchedAt": "2026-12-06T08:05:29Z",
+   "summary": "Tesla stellt die Produktion des Cybertrucks zugunsten des Robotaxis Cybercab ein. Auf der Hauptversammlung protestierten Aktionäre, Musk lässt die Zukunft offen.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.c_xLP93c4gAMR3jhnbfjeA&pid=News"
   },
   {
    "id": "d88be9516b0cde52",
@@ -11349,36 +11377,6 @@
     "World of Warcraft Midnight"
    ],
    "image": ""
-  },
-  {
-   "id": "aac76d6e523253f7",
-   "title": "Kontrollverlust für Tech-Milliardär: Iran soll Musks Starlink gegen US-Truppen genutzt haben",
-   "url": "https://www.msn.com/de-de/technik/weltraumforschung/kontrollverlust-f%C3%BCr-tech-milliard%C3%A4r-iran-soll-musks-starlink-gegen-us-truppen-genutzt-haben/ar-AA2isKUN",
-   "source": "Frankfurter Rundschau via MSN",
-   "topic": "spacex",
-   "published": "2026-11-28T23:06:29Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "Das iranische Militär hat offenbar Elon Musks Starlink genutzt, um Angriffe auf US-Truppen zu steuern. Der Bericht offenbart gravierende Sicherheitslücken.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.eEOyA8mXh8H14YaHGoFVRw&pid=News"
-  },
-  {
-   "id": "639aed6f4f3e686d",
-   "title": "Iran nutze wohl Starlink für Angriffe auf US-Armee",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/iran-nutze-wohl-starlink-f%C3%BCr-angriffe-auf-us-armee/ar-AA2isbtE",
-   "source": "Blick via MSN",
-   "topic": "spacex",
-   "published": "2026-11-28T22:49:41Z",
-   "fetchedAt": "2026-11-29T07:05:09Z",
-   "summary": "Der Iran könnte Starlink bei Angriffen auf US-Truppen genutzt haben. Laut «Washington Post» erfuhr Elon Musk Anfang März von zwei Fällen unerlaubter Nutzung, die wohl mit dem iranischen Vorgehen zusam ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Q7piPbXAYLdkk2feU4e6eA&pid=News"
   }
  ]
 }
