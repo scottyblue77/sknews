@@ -1,9 +1,9 @@
 {
- "lastRun": "2026-12-06T07:05:31Z",
+ "lastRun": "2026-12-06T07:32:57Z",
  "added": 37,
  "total": 800,
  "errors": {
-  "Feed https://www.teslaoracle.com/feed/": "kein RSS-Feed auf der Seite gefunden"
+  "Feed https://www.teslarati.com/feed/": "HTTP Error 502: Bad Gateway"
  },
  "videos": {
   "geminiKey": false,

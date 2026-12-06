@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T07:05:31Z",
+ "generatedAt": "2026-12-06T07:32:57Z",
  "articles": [
   {
    "id": "fe156c6426492d69",
@@ -7863,6 +7863,21 @@
    "imgTried": true
   },
   {
+   "id": "87dc047101c722b7",
+   "title": "SpaceX: Neuigkeiten zu Elon Musks Raumfahrtunternehmen",
+   "url": "https://winfuture.de/special/spacex/",
+   "source": "WinFuture.de",
+   "topic": "spacex",
+   "published": "2026-12-01T06:08:00Z",
+   "fetchedAt": "2026-12-06T07:32:57Z",
+   "summary": "SpaceX, auch bekannt als Space Exploration Technologies Corp., ist ein amerikanisches Raumfahrtunternehmen, das im Jahr 2002 von Elon Musk gegründet wurde. Das Hauptziel von SpaceX besteht darin, die ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.yYn7Kqaltu0bek2RJoEJDQ&pid=News"
+  },
+  {
    "id": "7f397944829ceda0",
    "title": "Tesla und SpaceX vor der Mega-Fusion – was der Deal für Aktionäre bedeuten würde",
    "url": "https://www.msn.com/de-de/nachrichten/other/tesla-und-spacex-vor-der-mega-fusion-was-der-deal-f%C3%BCr-aktion%C3%A4re-bedeuten-w%C3%BCrde/ar-AA2iCAra",
@@ -11364,21 +11379,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Q7piPbXAYLdkk2feU4e6eA&pid=News"
-  },
-  {
-   "id": "b9b931c8f7f50026",
-   "title": "Bund setzt auf Elon Musks Starlink – und weckt damit Sicherheitsbedenken",
-   "url": "https://www.bluewin.ch/de/news/politik/bund-starlink-elon-musk-auslandsvertretungen-sicherheit-li.3690923",
-   "source": "bluewin",
-   "topic": "spacex",
-   "published": "2026-11-28T22:29:00Z",
-   "fetchedAt": "2026-11-29T07:05:09Z",
-   "summary": "Der Bund will Starlink und Oneweb als Standarddienst für rund 170 Schweizer Auslandsvertretungen beschaffen. In der Politik gibt es Sicherheitsbedenken.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT._CJIholJE6203oviTjLW1A&pid=News"
   }
  ]
 }
