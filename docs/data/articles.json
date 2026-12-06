@@ -1,6 +1,21 @@
 {
- "generatedAt": "2026-12-06T06:05:27Z",
+ "generatedAt": "2026-12-06T07:05:31Z",
  "articles": [
+  {
+   "id": "fe156c6426492d69",
+   "title": "Künstliche Intelligenz: Anthropic und OpenAI schlagen Verschlüsselungs-Alarm – der Bitcoin bricht ein",
+   "url": "https://www.msn.com/de-de/technik/cybersicherheit/k%C3%BCnstliche-intelligenz-anthropic-und-openai-schlagen-verschl%C3%BCsselungs-alarm-der-bitcoin-bricht-ein/ar-AA2iXiDF",
+   "source": "FAZ.NET via MSN",
+   "topic": "crypto",
+   "published": "2026-12-05T22:19:13Z",
+   "fetchedAt": "2026-12-06T07:05:31Z",
+   "summary": "„Forschern haben Schwachstellen in einigen der kryptografischen Verfahren entdeckt, die das Internet schützen“, heißt es in einer gemeinsamen Erklärung der KI-Unternehmen. Auch der amerikanische Gehei ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Nkx4NQv-USTG2P5u4wK2Tg&pid=News"
+  },
   {
    "id": "b8d33fac673b56e4",
    "title": "Wann entscheidet die EU über Teslas assistiertes Fahren?",
@@ -109,6 +124,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/35efd4d2f1355b77e45c3fa0354688b974aa2550-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "3e78a234b499c8b8",
+   "title": "Bitcoin-Panik: Barometer zeigt „extreme Angst“",
+   "url": "https://insideparadeplatz.ch/2026/12/06/bitcoin-panik-barometer-zeigt-extreme-angst/",
+   "source": "Inside Paradeplatz",
+   "topic": "crypto",
+   "published": "2026-12-05T16:01:00Z",
+   "fetchedAt": "2026-12-06T07:05:31Z",
+   "summary": "Leitwährung bricht ein: Krypto-Papst sieht Verschlüsselungs-Technik als gehackt. KI-Titanen stehen auf Bremse, Bitcoin-Wale bewegen sich.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Mk1Lb5gm9LHYbaLg2zIfuQ&pid=News"
   },
   {
    "id": "cf4c9229ab6b303d",
@@ -11349,36 +11379,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT._CJIholJE6203oviTjLW1A&pid=News"
-  },
-  {
-   "id": "4490181fa127671a",
-   "title": "Medienbericht Irans Mullahs nutzten Starlink im Krieg gegen USA – Musk sauer!",
-   "url": "https://nius.de/ausland/iran-starlink-krieg-usa-musk",
-   "source": "NIUS.de",
-   "topic": "spacex",
-   "published": "2026-11-28T20:07:00Z",
-   "fetchedAt": "2026-11-29T14:05:09Z",
-   "summary": "Der Iran soll einem Medienbericht zufolge das Satelliten-Internetsystem Starlink von Elon Musk für Angriffe gegen US-Streitkräfte genutzt haben.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ps-0G6sbsrc8TDHwW9Xpiw&pid=News"
-  },
-  {
-   "id": "a9aa3831824d2f7f",
-   "title": "Iran: Militär soll Starlink für Angriffe auf US-Truppen genutzt haben",
-   "url": "https://www.msn.com/de-de/nachrichten/other/iran-milit%C3%A4r-soll-starlink-f%C3%BCr-angriffe-auf-us-truppen-genutzt-haben/ar-AA2irLss",
-   "source": "DER SPIEGEL via MSN",
-   "topic": "spacex",
-   "published": "2026-11-28T20:02:00Z",
-   "fetchedAt": "2026-11-29T04:05:28Z",
-   "summary": "Elon Musks Satellitendienst wurde laut »Washington Post« vom iranischen Militär für Attacken auf US-Ziele eingesetzt. Demnach soll der Techmogul äußerst ungehalten auf diese Neuigkeit reagiert haben.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ORMS.db7ebde5e23bacec7252340341b84ae4&pid=News"
   }
  ]
 }
