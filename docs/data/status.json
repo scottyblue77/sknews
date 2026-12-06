@@ -1,9 +1,9 @@
 {
- "lastRun": "2026-12-06T00:05:35Z",
- "added": 40,
+ "lastRun": "2026-12-06T01:05:23Z",
+ "added": 41,
  "total": 800,
  "errors": {
-  "Feed https://www.teslarati.com/feed/": "The read operation timed out"
+  "Feed https://www.teslarati.com/feed/": "HTTP Error 504: Gateway Time-out"
  },
  "videos": {
   "geminiKey": false,
