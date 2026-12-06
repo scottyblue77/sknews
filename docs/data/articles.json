@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T00:04:52Z",
+ "generatedAt": "2026-12-06T00:05:35Z",
  "articles": [
   {
    "id": "d1e6d6d7712ff9db",
@@ -3718,6 +3718,22 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1300f1efb8ca22390aec28514ec7b5e445a3d9e8-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "8f21cbb16731e5cf",
+   "title": "Ethereum-Prognose aktuell: Ausblick für heute, morgen & diese Woche",
+   "url": "https://www.n-tv.de/broker-vergleich/kursprognosen/krypto/ethereum/",
+   "source": "n-tv Nachrichten",
+   "topic": "crypto",
+   "published": "2026-12-03T08:30:00Z",
+   "fetchedAt": "2026-12-06T00:05:35Z",
+   "summary": "Der Dauerdruck auf Ethereum lässt nicht nach. Am Wochenende verlor die Kryptowährung nach einem weiteren Ausverkauf eine ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.n-tv.de/broker-vergleich/wp-content/uploads/sites/3/2026/09/Ethereum-Prognose.jpg.webp",
+   "imgTried": true
   },
   {
    "id": "1c79db6188d2ded9",
@@ -11361,21 +11377,6 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127_Cygnus_NG-25.jpeg"
-  },
-  {
-   "id": "54b385b888dc48d3",
-   "title": "USA wehrten wohl Drohnen an britischer Militärbasis ab",
-   "url": "https://www.msn.com/de-de/nachrichten/other/usa-wehrten-wohl-drohnen-an-britischer-milit%C3%A4rbasis-ab/ar-AA2ic2PH",
-   "source": "t-online via MSN",
-   "topic": "spacex",
-   "published": "2026-11-28T19:10:00Z",
-   "fetchedAt": "2026-11-29T06:05:09Z",
-   "summary": "Ein Hackerangriff auf die US-Luftwaffe könnte sensible Militärdaten gefährden. Alle Nachrichten im Newsblog.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Fe9sqLDRTElmFqhYv5FjFA&pid=News"
   }
  ]
 }

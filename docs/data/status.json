@@ -1,8 +1,10 @@
 {
- "lastRun": "2026-12-06T00:04:52Z",
+ "lastRun": "2026-12-06T00:05:35Z",
  "added": 40,
  "total": 800,
- "errors": {},
+ "errors": {
+  "Feed https://www.teslarati.com/feed/": "The read operation timed out"
+ },
  "videos": {
   "geminiKey": false,
   "analysed": 0,
