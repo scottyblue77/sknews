@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T02:05:25Z",
+ "generatedAt": "2026-12-06T03:05:23Z",
  "articles": [
   {
    "id": "d1e6d6d7712ff9db",
@@ -289,6 +289,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg"
+  },
+  {
+   "id": "d7f6caa769bfe24e",
+   "title": "Mit diesen Dividenden können Anleger im neuen Jahr bei DAX-Werten rechnen",
+   "url": "https://www.msn.com/de-de/finanzen/top-aktien/mit-diesen-dividenden-k%C3%B6nnen-anleger-im-neuen-jahr-bei-dax-werten-rechnen/ar-AA2iWG9s",
+   "source": "WirtschaftsWoche via MSN",
+   "topic": "aktien",
+   "published": "2026-12-05T07:28:00Z",
+   "fetchedAt": "2026-12-06T03:05:23Z",
+   "summary": "Mit diesen Dividenden können Anleger im neuen Jahr bei Dax-Werten rechnen ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.L1sHjy2SEjNydvcUBR2P8A&pid=News"
   },
   {
    "id": "354f186815ee5870",
@@ -11364,19 +11379,6 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.kzTwhgKEDcd0h1v1bvB-DQ&pid=News"
-  },
-  {
-   "id": "044db0cd4d2dfbce",
-   "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
-   "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
-   "source": "spaceflightnow.com",
-   "topic": "spacex",
-   "published": "2026-11-28T19:17:04Z",
-   "fetchedAt": "2026-11-28T20:05:26Z",
-   "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
-   "via": "https://spaceflightnow.com/feed/",
-   "matched": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127_Cygnus_NG-25.jpeg"
   }
  ]
 }
