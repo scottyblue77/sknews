@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T08:05:29Z",
+ "generatedAt": "2026-12-06T09:05:32Z",
  "articles": [
   {
    "id": "6bc72be00f51fa51",
@@ -13,6 +13,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
+  },
+  {
+   "id": "34146b33e68439c6",
+   "title": "Musks Zwei-Tonnen-Koloss rauscht zurück zur Erde: Starlink-Satellit nach Fehlfunktion abgestürzt",
+   "url": "https://www.msn.com/de-de/nachrichten/other/musks-zwei-tonnen-koloss-rauscht-zur%C3%BCck-zur-erde-starlink-satellit-nach-fehlfunktion-abgest%C3%BCrzt/ar-AA2iL2YO",
+   "source": "Merkur.de via MSN",
+   "topic": "spacex",
+   "published": "2026-12-06T00:35:07Z",
+   "fetchedAt": "2026-12-06T09:05:32Z",
+   "summary": "Ein zwei Tonnen schwerer Starlink-Satellit ist nach dem Starship-Start ausgefallen und unkontrolliert abgestürzt. Jetzt ist er wieder in die Atmosphäre eingtreten.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dFmPGFZz8C_2UtVlUbWIww&pid=News"
   },
   {
    "id": "fe156c6426492d69",
@@ -235,6 +250,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.w41198BMrSpo_LGLthjjCQ&pid=News"
+  },
+  {
+   "id": "8633c86f6a528679",
+   "title": "Tesla: Elon Musk räumt Chip-Defekt bei vier Millionen Elektroautos ein",
+   "url": "https://winfuture.de/news,163139.html",
+   "source": "WinFuture.de",
+   "topic": "tesla",
+   "published": "2026-12-05T11:44:00Z",
+   "fetchedAt": "2026-12-06T09:05:32Z",
+   "summary": "Ein Designfehler drosselt die Fahrcomputer der Generation Hardware 3 (HW3), die in rund vier Millionen Tesla-Elektroautos verbaut sind. Das räumte Konzernchef Elon Musk auf der jüngsten Aktionärsversa ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.TTZG7jJg2PTG2qAScD_pPQ&pid=News"
   },
   {
    "id": "d36bcaa71287b339",
@@ -11347,36 +11377,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ElAT-pmSznsMJEM6DEIhZw&pid=News"
-  },
-  {
-   "id": "4adb3edba3a22514",
-   "title": "„Auch CEOs von Dax‑Unternehmen“ – Chrupalla berichtet von neuen AfD-Kontakten in die Wirtschaft",
-   "url": "https://www.msn.com/de-de/nachrichten/other/auch-ceos-von-dax-unternehmen-chrupalla-berichtet-von-neuen-afd-kontakten-in-die-wirtschaft/ar-AA2ish4x",
-   "source": "WELT via MSN",
-   "topic": "aktien",
-   "published": "2026-11-28T23:39:53Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "Handwerker, Mittelstand, aber auch immer mehr große Unternehmen suchten zunehmend den Kontakt zur AfD, sagt Parteichef Tino Chrupalla. Allerdings müssten die Gespräche unter größter Diskretion erfolge ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.pfkfJJBcxh9fW6o4PzgAOQ&pid=News"
-  },
-  {
-   "id": "16bb757453dc8502",
-   "title": "WoW: Beste Schutzkrieger-Talente für Midnight Saison 2",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFF0ZEdyb2R2N0d2TmloNnF2TFk5TFZRbEVrT1NMSEJKeEktcFJlMVp3dWRKS05oa0xCbDNsaUYxSnRNRHh5c1VmZkk2M3YtU185QXhidGpfV1JwSGRfblNhTWlla3p2ZTctZWlaUWNVQnRGN0xUaEkxa25qZ1lQXzd1STd1UlZ4aFdQT0N4NnJ5dUxPY2d4Wk9wUFNyUDA0ZHdwTDVqOGV2amVGeUM3UzFDY19ianZ3SEE?oc=5",
-   "source": "games.gg",
-   "topic": "wow",
-   "published": "2026-11-28T23:30:10Z",
-   "fetchedAt": "2026-12-02T13:05:28Z",
-   "summary": "",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": ""
   }
  ]
 }
