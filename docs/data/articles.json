@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T13:05:26Z",
+ "generatedAt": "2026-12-06T14:05:25Z",
  "articles": [
   {
    "id": "42ba7e0d74ec221e",
@@ -65,6 +65,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
+  },
+  {
+   "id": "b56d293403d36c0d",
+   "title": "Aufatmen am Kryptomarkt: Bitcoin stoppt Talfahrt vorerst – Experten warnen vor Vertrauenskrise",
+   "url": "https://www.msn.com/de-de/finanzen/allgemein/aufatmen-am-kryptomarkt-bitcoin-stoppt-talfahrt-vorerst-experten-warnen-vor-vertrauenskrise/ar-AA2iXJfH",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-06T03:57:00Z",
+   "fetchedAt": "2026-12-06T14:05:25Z",
+   "summary": "Nach dem Absturz auf den tiefsten Stand seit Januar 2024 hat sich der Bitcoin am Sonntag etwas gefangen. Experten warnen jedoch vor einer möglichen Vertrauenskrise am Kryptomarkt.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.YXAc0h2CVlH4S28jTUI5Og&pid=News"
   },
   {
    "id": "c81c9c86bf540b8e",
@@ -207,6 +222,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/f7984e16334ada4a66a960f49ac4931cf820bd4b-1124x533.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "b572b4058d699688",
+   "title": "Elon Musk äußert sich zur Sicherheit von Bitcoin",
+   "url": "https://www.btc-echo.de/news/elon-musk-aeussert-sich-zur-sicherheit-von-bitcoin-242132/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-05T17:00:00Z",
+   "fetchedAt": "2026-12-06T14:05:25Z",
+   "summary": "Die Angst vor einem KI-Durchbruch hinterließ ein Beben am Krypto-Markt. Ausgerechnet Elon Musk, der diese zuvor selbst angestachelt hatte, gibt nun Entwarnung.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.9amD7CVpyogt-4TVGyja1A&pid=News"
   },
   {
    "id": "af4dfc53a9601e76",
@@ -11337,36 +11367,6 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.2BVI0MpSBTGsvzh-DXD1Bg&pid=News"
-  },
-  {
-   "id": "701a6864c8adc21d",
-   "title": "Tesla Cybercab und Nissan Micra: Zwei E-Auto-Konzepte",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-cybercab-und-nissan-micra-zwei-e-auto-konzepte",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-11-29T03:00:00Z",
-   "fetchedAt": "2026-11-30T00:15:22Z",
-   "summary": "Nico Pliquett stellt Teslas Cybercab einem Nissan Micra gegenüber. Dabei prallen ein Auto ohne Lenkrad und ein deutlich ...",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Y6wjy7r4Ri8u5sOUOdz3Fg&pid=News"
-  },
-  {
-   "id": "a5fd3983131264b0",
-   "title": "Satelliteninternet: Iran hat offenbar Musks Starlink gegen US-Truppen genutzt",
-   "url": "https://www.golem.de/news/satelliteninternet-iran-hat-offenbar-musks-starlink-gegen-us-truppen-genutzt-2611-215785.html",
-   "source": "Golem.de",
-   "topic": "spacex",
-   "published": "2026-11-29T02:59:00Z",
-   "fetchedAt": "2026-11-30T00:15:22Z",
-   "summary": "Irans Militär soll über Starlink Truppen geführt und Drohnen überwacht haben. Elon Musk hat Berichten zufolge wütend reagiert.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ft0ZPcmUq9zfaMtfGmPNFQ&pid=News"
   }
  ]
 }
