@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-06T18:05:25Z",
+ "generatedAt": "2026-12-06T19:05:26Z",
  "articles": [
+  {
+   "id": "8812b11c6044b06c",
+   "title": "New Knight Armor Sets Coming in Patch 12.2",
+   "url": "https://www.wowhead.com/news=384107/new-knight-armor-sets-coming-in-patch-12-2",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-06T19:00:00Z",
+   "fetchedAt": "2026-12-06T19:05:26Z",
+   "summary": "New Filigreed Knight sets have been discovered on the Patch 12.2 PTR, with full ensembles and matching weapons! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56349-new-knight-armor-sets-coming-in-patch-12-2.jpg"
+  },
+  {
+   "id": "de5ebb3bf4393553",
+   "title": "Tesla expands the Austin, Texas, Robotaxi/Cybercab geofence by ~56%, highway operations coming soon, says Musk",
+   "url": "https://www.teslaoracle.com/2026/12/06/tesla-expands-the-austin-texas-robotaxi-cybercab-geofence-by-56-highway-operations-coming-soon-says-musk/",
+   "source": "teslaoracle.com",
+   "topic": "tesla",
+   "published": "2026-12-06T18:30:37Z",
+   "fetchedAt": "2026-12-06T19:05:26Z",
+   "summary": "Tesla (TSLA) has once again significantly expanded the Robotaxi and Cybercab geofence area in Austin, Texas. The automaker last expanded the Austin Robotaxi geofence in October, ahead of the 2026 US Grand Prix. The expansion statistics are interesting. Tesla influencer Sawyer Mer",
+   "via": "https://www.teslaoracle.com/feed/",
+   "matched": [],
+   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Tesla-Robotaxi-Austin-Geo-56p-Dec-5-2026-772x1024.jpg"
+  },
   {
    "id": "75d1b6261ef08968",
    "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
@@ -133,6 +159,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95F0MX1166SFQPZ12FXWFD1/judge-hammer-regulation-court-law-judgment-australia.jpg"
   },
   {
+   "id": "13366bef00036b74",
+   "title": "Ethereum Kurs bei 1.334,31 Euro – 2,92 % gestiegen",
+   "url": "https://www.tixio.de/1384453-ethereum-kurs-bei-1-33431-euro-292-gestiegen.html",
+   "source": "tixio",
+   "topic": "crypto",
+   "published": "2026-12-06T10:33:00Z",
+   "fetchedAt": "2026-12-06T19:05:26Z",
+   "summary": "Ethereum steht bei 1.334,31 EUR. Erfahren Sie, was das geplante Update Glamsterdam für Smart Contracts und Speichergebühren vorsieht.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ibNrn22Dgf5CGWVhepMy9A&pid=News"
+  },
+  {
    "id": "bf52635c5a441d72",
    "title": "Staranleger: Warren Buffett: Ein Leben in 15 Börsentipps",
    "url": "https://www.faz.net/aktuell/finanzen/warren-buffett-ist-tot-seine-15-wichtigsten-boersentipps-accg-201738647.html",
@@ -144,6 +185,36 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/ec1973c80b6f/w3600h2025x0y232/202505/43601.0.1008154267/mach-s-gut-warren-warren.webp"
+  },
+  {
+   "id": "7b12d81e2687dcfa",
+   "title": "Fliegender Tesla: Beim TÜV würde man Vollgas geben",
+   "url": "https://www.msn.com/de-de/technik/technologieunternehmen/fliegender-tesla-beim-t%C3%BCv-w%C3%BCrde-man-vollgas-geben/ar-AA2iYfKj",
+   "source": "Markt und Mittelstand via MSN",
+   "topic": "tesla",
+   "published": "2026-12-06T09:13:27Z",
+   "fetchedAt": "2026-12-06T19:05:26Z",
+   "summary": "Würde Elon Musks fliegender Roadster an deutschen Vorschriften scheitern? TÜV-Experte Thomas Quernheim sieht durchaus einen Weg.",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.gv5ZNrofB9I77Hi_2w9Rww&pid=News"
+  },
+  {
+   "id": "266736b75a82a221",
+   "title": "Bitcoin über 46.000 Dollar – Ethereum wieder zweitgrößte Kryptowährung",
+   "url": "https://www.btc-echo.de/news/bitcoin-ueber-46-000-dollar-ethereum-wieder-zweitgroesste-kryptowaehrung-242135/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-06T09:00:00Z",
+   "fetchedAt": "2026-12-06T19:05:26Z",
+   "summary": "Nach dem heftigen Ausverkauf erholen sich die Kurse am Krypto-Markt. On-Chain-Daten zeigen, dass Anleger die niedrigen Kurse zum Kauf nutzen.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.mfjzKu1Cqiekyn9Opu1tgA&pid=News"
   },
   {
    "id": "1b84d6b5ce028693",
@@ -11282,78 +11353,6 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/fd0a19cd-c500-4abe-b3de-7354cb3186d1_w520_r2.08_fpx50_fpy48.96.jpg"
-  },
-  {
-   "id": "62caa3de3f72cace",
-   "title": "Kunst-Markt: Jean-Michel Basquiat ist der verlässlichste Bluechip für Investoren",
-   "url": "https://www.manager-magazin.de/finanzen/geldanlage/kunst-markt-jean-michel-basquiat-ist-der-verlaesslichste-bluechip-fuer-investoren-a-21efc8ea-b00e-42b1-bc12-08d5b0ae6564#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-29T09:05:00Z",
-   "fetchedAt": "2026-11-30T11:05:08Z",
-   "summary": "Wenn der Kunstmarkt zittert, sind Spitzenobjekte besonders gefragt. Die Streetart-Ikone Basquiat liefert regelmäßig Traumrenditen.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/fd0a19cd-c500-4abe-b3de-7354cb3186d1_w520_r2.08_fpx50_fpy48.96.jpg"
-  },
-  {
-   "id": "0b5766bbe22ea3b5",
-   "title": "Enthüllung über Starlink: Iran soll Musks Starlink im Krieg gegen USA genutzt haben",
-   "url": "https://taz.de/Iran-soll-Musks-Starlink-im-Krieg-gegen-USA-genutzt-haben/!6234260/",
-   "source": "taz",
-   "topic": "spacex",
-   "published": "2026-11-29T07:59:00Z",
-   "fetchedAt": "2026-11-29T16:05:17Z",
-   "summary": "Elon Musk sei „außer sich“ gewesen, als er von der Nutzung seines Dienstes erfuhr, heißt es in einem US-Medienbericht. Offiziell ist Starlink in Iran verboten.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.irsndJejiJcFss17ond8Aw&pid=News"
-  },
-  {
-   "id": "9ff211abcc2ebc30",
-   "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-   "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-29T07:55:00Z",
-   "fetchedAt": "2026-11-29T08:05:09Z",
-   "summary": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8K4S4JASSB2XJ1DC8S8CKYD/elon-striped-bg.jpg"
-  },
-  {
-   "id": "a9598331412432b1",
-   "title": "IranTeheran soll im Krieg Musks Internetsystem benutzt haben",
-   "url": "https://www.sueddeutsche.de/politik/iran-teheran-soll-im-krieg-musks-internetsystem-benutzt-haben-li.3588075",
-   "source": "Süddeutsche Zeitung",
-   "topic": "spacex",
-   "published": "2026-11-29T07:36:00Z",
-   "fetchedAt": "2026-11-30T03:05:09Z",
-   "summary": "Iran soll einem Medienbericht zufolge das Satelliten-Internetsystem Starlink von US-Tech-Unternehmer Elon Musk für Angriffe gegen US-Streitkräfte genutzt haben. Musk habe davon in der ersten Woche des",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.sueddeutsche.de/szde-assets/img/szde-article-sharing-image-no-teaser-image-fallback.png",
-   "imgTried": true
-  },
-  {
-   "id": "5535cacb415af300",
-   "title": "Starlink: Iran soll Satellitennetz gegen US-Truppen genutzt haben",
-   "url": "https://winfuture.de/news,162992.html",
-   "source": "WinFuture.de",
-   "topic": "spacex",
-   "published": "2026-11-29T06:24:00Z",
-   "fetchedAt": "2026-12-05T20:05:23Z",
-   "summary": "Bereits im Januar kappte SpaceX in der Ukraine nach Hinweisen auf russische Drohnen mit Starlink-Terminals die Verbindung ab einer Geschwindigkeit von 70 km/h und führte im Februar eine Positivliste ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.RUc-g3PN_WtzcgAeBIyDyg&pid=News"
   }
  ]
 }
