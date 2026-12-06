@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-06T10:05:24Z",
+ "generatedAt": "2026-12-06T11:05:24Z",
  "articles": [
+  {
+   "id": "72091499b7653c3e",
+   "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+   "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-06T10:40:00Z",
+   "fetchedAt": "2026-12-06T11:05:24Z",
+   "summary": "Regulations went into effect last December to address concerns about children’s health.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95F0MX1166SFQPZ12FXWFD1/judge-hammer-regulation-court-law-judgment-australia.jpg"
+  },
   {
    "id": "bf52635c5a441d72",
    "title": "Staranleger: Warren Buffett: Ein Leben in 15 Börsentipps",
@@ -8053,6 +8066,21 @@
    "image": "https://www.bing.com/th?id=ONUT.rx7osRnoOM0Nliws6RA9Ig&pid=News"
   },
   {
+   "id": "669208f2868f0795",
+   "title": "„Auch CEOs von Dax‑Unternehmen“ – Chrupalla berichtet von neuen AfD-Kontakten in die Wirtschaft",
+   "url": "https://www.msn.com/de-de/finanzen/allgemein/auch-ceos-von-dax-unternehmen-chrupalla-berichtet-von-neuen-afd-kontakten-in-die-wirtschaft/ar-AA2ish4x",
+   "source": "WELT via MSN",
+   "topic": "aktien",
+   "published": "2026-12-01T05:17:00Z",
+   "fetchedAt": "2026-12-06T11:05:24Z",
+   "summary": "Handwerker, Mittelstand, aber auch immer mehr große Unternehmen suchten zunehmend den Kontakt zur AfD, sagt Parteichef Tino Chrupalla. Allerdings müssten die Gespräche unter größter Diskretion erfolge ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.pfkfJJBcxh9fW6o4PzgAOQ&pid=News"
+  },
+  {
    "id": "ef6d17d8143f83c3",
    "title": "Bitcoin beendet schwächsten Monat seit 2022: ETF-Rekordabflüsse belasten weiter",
    "url": "https://www.msn.com/de-de/finanzen/allgemein/bitcoin-beendet-schw%C3%A4chsten-monat-seit-2022-etf-rekordabfl%C3%BCsse-belasten-weiter/ar-AA2iCI0Y",
@@ -11344,37 +11372,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.B0QCA3bzEEfoCJfnE6RKJw&pid=News"
-  },
-  {
-   "id": "38a067c4d3266b95",
-   "title": "Starlink: Wurde Musks Technologie US-Soldaten im Iran-Krieg zum Verhängnis?",
-   "url": "https://www.msn.com/de-at/technik/technologieunternehmen/starlink-wurde-musks-technologie-us-soldaten-im-iran-krieg-zum-verh%C3%A4ngnis/ar-AA2it6j9",
-   "source": "Thüringer Allgemeine via MSN",
-   "topic": "spacex",
-   "published": "2026-11-29T01:13:57Z",
-   "fetchedAt": "2026-11-29T11:05:09Z",
-   "summary": "Geheimbericht: Amerikas Gegner im Nahen Osten sollen von SpaceX-Technik profitiert haben. Das Pentagon gibt sich ahnungslos.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "81d780f46a94dc13",
-   "title": "Bericht: Iran nutzte Starlink bei Angriffen auf US-Streitkräfte – Musk verärgert",
-   "url": "https://www.berliner-zeitung.de/article/bericht-iran-nutzte-starlink-bei-angriffen-gegen-us-streitkraefte-musk-veraergert-10646621",
-   "source": "Berliner Zeitung",
-   "topic": "spacex",
-   "published": "2026-11-29T00:00:00Z",
-   "fetchedAt": "2026-11-29T16:05:17Z",
-   "summary": "Der Iran soll Starlink laut einem Bericht bei Angriffen auf US-Streitkräfte genutzt haben. Auch das US-Militär soll einen SpaceX-Satellitendienst offenbar nicht vertragsgemäß eingesetzt haben.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.BhgHHMoQIj2nDKsjlLgk1Q&pid=News"
   }
  ]
 }
