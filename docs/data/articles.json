@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T19:05:14Z",
+ "generatedAt": "2026-12-07T20:05:13Z",
  "articles": [
   {
    "id": "f2f56df2c5a45dd7",
@@ -223,6 +223,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg"
+  },
+  {
+   "id": "da4722bf179cf675",
+   "title": "Wahl in Sachsen-Anhalt: Kein Chef eines DAX-Konzerns trifft sich mit Chrupalla",
+   "url": "https://www.msn.com/de-de/finanzen/allgemein/wahl-in-sachsen-anhalt-kein-chef-eines-dax-konzerns-trifft-sich-mit-chrupalla/ar-AA2j3jlu",
+   "source": "FAZ.NET via MSN",
+   "topic": "aktien",
+   "published": "2026-12-07T11:16:16Z",
+   "fetchedAt": "2026-12-07T20:05:13Z",
+   "summary": "Die AfD will in Sachsen-Anhalt regieren und plant, die dortige Wirtschaft zu stärken. Parteichef Tino Chrupalla will sich schon mit mehreren DAX-Vorständen getroffen haben. Die F.A.Z. hat nachgefragt.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.liU7pcMGEB_P49nbHLYZOQ&pid=News"
   },
   {
    "id": "d5dfaba2219eb3ed",
@@ -699,6 +714,22 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.vNGSFV5Hcl6rHofiAEmyLw&pid=News"
+  },
+  {
+   "id": "565208b18bede6f8",
+   "title": "Trotz neuem China‑Meilenstein: Tesla‑Aktie unter Druck",
+   "url": "https://www.deraktionaer.de/artikel/aktien/trotz-neuem-china-meilenstein-tesla-aktie-unter-druck-20462789.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-07T03:16:00Z",
+   "fetchedAt": "2026-12-07T20:05:13Z",
+   "summary": "Tesla hat in China das fünfmillionste Fahrzeug in Giga Shanghai produziert, was den Erfolg des Werks trotz Herausforderungen im Heimatmarkt zeigt.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://images.boersenmedien.com/images/c7409089-5df9-49eb-bcf6-0086ac6adfc6.jpg?w=1280",
+   "imgTried": true
   },
   {
    "id": "6c12b53efd510110",
@@ -11324,32 +11355,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/d9828d5a1dcf4e1f9551968a3a6c2c75a4fc3166-3657x2057.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "303afc2c08ba0c92",
-   "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
-   "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-30T13:07:10Z",
-   "fetchedAt": "2026-11-30T14:05:16Z",
-   "summary": "Selected Hong Kong stocks will also be offered as tokenized bStocks, with round-the-clock trading and conversion into underlying shares.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P7C208S84M8KYHK8T0G2JK/hi-binance-spotlight-1.jpg"
-  },
-  {
-   "id": "f2f450216f792c51",
-   "title": "November: Inflation in Deutschland sinkt auf 2,6 Prozent",
-   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/inflation-in-deutschland-sinkt-auf-2-6-prozent-entwarnung-ist-noch-zu-frueh-201729601.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-30T13:03:48Z",
-   "fetchedAt": "2026-11-30T14:05:16Z",
-   "summary": "Benzin ist von Monat zu Monat etwas billiger geworden. Dafür steigen jetzt andere Preise. Für Entwarnung ist es noch zu früh.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/e1fe8ce836b9/w5568h3132x0y255/202611/3a90d28c-0497-4ce5-ad02-3a0f336c761d/gemuese-ist-teurer-geworden.webp"
   }
  ]
 }
