@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-07T17:05:13Z",
+ "generatedAt": "2026-12-07T18:05:13Z",
  "articles": [
+  {
+   "id": "e2bafe2aa405107a",
+   "title": "BlizzCon Returns on November 18th and 19th, 2028",
+   "url": "https://www.wowhead.com/news=384126/blizzcon-returns-on-november-18th-and-19th-2028",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-07T18:01:56Z",
+   "fetchedAt": "2026-12-07T18:05:13Z",
+   "summary": "BlizzCon is returning on November 18th and 19th, 2028! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56362-blizzcon-returns-on-november-18th-and-19th-2028.jpg"
+  },
+  {
+   "id": "10db6fc6f67f82d0",
+   "title": "BlizzCon Returns November 2028",
+   "url": "https://www.mmo-champion.com/content/14759-BlizzCon-Returns-November-2028",
+   "source": "mmo-champion.com",
+   "topic": "wow",
+   "published": "2026-12-07T18:01:00Z",
+   "fetchedAt": "2026-12-07T18:05:13Z",
+   "summary": "BlizzCon Returns November 2028 BlizzCon returns on November 18-19, 2028!",
+   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
+   "matched": [],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "2499c6541e9c45bb",
+   "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+   "url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-07T17:17:35Z",
+   "fetchedAt": "2026-12-07T18:05:13Z",
+   "summary": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98NWD44PFFMBTSD7W9P0MH1/article-covers-159187-bitcoin-fomc-reaction-btc-price-new-76-5-k-record-1280x853.webp"
+  },
   {
    "id": "67fbf44b70b6d215",
    "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
@@ -196,6 +236,52 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1KWG2BF4FVCFASCKG2BAG5D/peace-and-friendship-uk-1.jpg"
+  },
+  {
+   "id": "92229564f4399dba",
+   "title": "Fusion von Tesla und SpaceX vorerst gescheitert - Tesla-Aktie fällt",
+   "url": "https://www.cash.ch/news/fusion-von-tesla-und-spacex-vorerst-gescheitert-tesla-aktie-fallt-991019",
+   "source": "cash",
+   "topic": "aktien",
+   "published": "2026-12-07T09:42:00Z",
+   "fetchedAt": "2026-12-07T18:05:13Z",
+   "summary": "Elon Musks Traum von einem Mega-Konzern aus dem Elektroautobauer Tesla und der Weltraumfirma SpaceX ist vorerst geplatzt. Die beiden vom Tech-Milliardär geführten Unternehmen stellten die Gespräche üb ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.TL-DvLxH0t6J5I2dzY4Itg&pid=News"
+  },
+  {
+   "id": "2508c92b0e879554",
+   "title": "Musk: Starlink-V4-Satelliten könnten Unterseekabel ersetzen",
+   "url": "https://winfuture.de/news,163168.html",
+   "source": "WinFuture.de",
+   "topic": "spacex",
+   "published": "2026-12-07T09:30:00Z",
+   "fetchedAt": "2026-12-07T18:05:13Z",
+   "summary": "Gerade in der Finanzwelt ist man von einer zuverlässigen und zudem extrem schnellen Kommunikation über das Internet abhängig. Weil autoritär regierte Staaten wie Russland, China und Iran immer häufige ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Sk-clPlApuGv0XYu1I3yMQ&pid=News"
+  },
+  {
+   "id": "e35dd811bdb541b0",
+   "title": "VANEA Aktie: Entwicklungsauftrag der Deutschen Raumfahrtagentur - KI-Technologie soll Abhängigkeit von Starlink reduzieren!",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70323582-vanea-aktie-entwicklungsauftrag-der-deutschen-raumfahrtagentur-ki-technologie-soll-abhaengigkeit-von-starlink-reduzieren-617.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "spacex",
+   "published": "2026-12-07T09:19:00Z",
+   "fetchedAt": "2026-12-07T18:05:13Z",
+   "summary": "Die VANEA AG meldet einen weiteren technologischen Meilenstein und positioniert sich zunehmend als innovativer Anbieter europäischer Sicherheits- und Verteidigungstechnologie. Gemeinsam mit ihrem Tech ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.finanznachrichten.de/content/g/fb.png",
+   "imgTried": true
   },
   {
    "id": "2288cbd02e94623c",
@@ -504,6 +590,7 @@
    "summary": "Aus Tesla und Spacex sollte noch vor Jahresende ein gemeinsamer Konzern entstehen. Doch die Verhandlungspartner finden keine Einigung über die Bedingungen.",
    "via": "Suche: Tesla Cybercab",
    "matched": [
+    "Tesla Aktie",
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.W-Ga1eZy-acbVXOIPxV66Q&pid=News"
@@ -519,7 +606,8 @@
    "summary": "Ein Zusammenschluss von Elon Musks Firmen Tesla und ​SpaceX ist vorerst vom Tisch. Wie aus einer Börsenmitteilung hervorgeht, konnten sich die Unterhändler beider Unternehmen nicht einigen.",
    "via": "Suche: SpaceX Starship",
    "matched": [
-    "SpaceX Starship"
+    "SpaceX Starship",
+    "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.rcPOv_J_KQU-vWebYqE3Rw&pid=News"
   },
@@ -961,6 +1049,19 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.f0psNWVrts_BGE9XzKsnRw&pid=News"
+  },
+  {
+   "id": "08bbabd4bec301de",
+   "title": "Kernfusion: Das sind Deutschlands Hoffnungsträger",
+   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kernfusion-das-sind-deutschlands-hoffnungstraeger-fuer-die-loesung-der-energieprobleme-201740104.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-06T17:59:19Z",
+   "fetchedAt": "2026-12-07T18:05:13Z",
+   "summary": "Die EU-Kommission arbeitet an klaren Regeln für die Kernfusion. Auf der Jagd nach dem Heiligen Gral der Energieversorgung liegen deutsche Unternehmen aussichtsreich im Rennen. Wir stellen sie vor.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/315cba5f61ab/w3000h1687x0y0/202611/3c9cdddf-b77b-4e7d-8fae-9ee48ed58d91/ein-blick-in-die-zukunft-die.webp"
   },
   {
    "id": "533cc25c1dcf9aee",
@@ -7219,6 +7320,21 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/59bc07b4bc22ec60bab2b41026c4883efdb12f2e-1920x1132.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "b34a2f9121eadd21",
+   "title": "Ethereum Spot ETF genehmigt – was heißt das für Privatanleger?",
+   "url": "https://www.handelsblatt.com/vergleich/ethereum-etf/",
+   "source": "Handelsblatt",
+   "topic": "crypto",
+   "published": "2026-12-02T15:52:00Z",
+   "fetchedAt": "2026-12-07T18:05:13Z",
+   "summary": "Nein, Ethereum Spot ETFs sind derzeit in Deutschland nicht verfügbar. Allerdings können Anleger dennoch von möglichen Kurssteigerungen von Ethereum profitieren, indem sie in alternative Anlageprodukte ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.kw_Wh0RRCTU-tZiZqkupbg&pid=News"
+  },
+  {
    "id": "dbae8e4fb05ddf9b",
    "title": "NA WoW Token Price Skyrockets to New Highs",
    "url": "https://www.wowhead.com/news=384048/na-wow-token-price-skyrockets-to-new-highs",
@@ -11233,120 +11349,6 @@
    "matched": [],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "054606f2249441e1",
-   "title": "7.500 Euro für FSD: Warum Tesla an der EU scheitert",
-   "url": "https://hh-autos.com/tesla-fsd-eu-zulassung-blockade/",
-   "source": "hh-autos",
-   "topic": "tesla",
-   "published": "2026-11-30T12:04:00Z",
-   "fetchedAt": "2026-11-30T21:05:16Z",
-   "summary": "Die EU blockiert Teslas FSD-Rollout trotz Zulassung in Holland: Warum Käufer 7.500 Euro zahlen, am Steuer aber weiterhin voll für jeden Fahrfehler haften.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.i4aHkQ3NE-gEi2oekBluQA&pid=News"
-  },
-  {
-   "id": "6e07fb20fc312c82",
-   "title": "WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny",
-   "url": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-30T12:02:54Z",
-   "fetchedAt": "2026-11-30T13:05:11Z",
-   "summary": "World Liberty owed $31.2 million to a Dolomite USD1 pool with almost no funds available for withdrawals on Sunday, according to Bitquery.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg"
-  },
-  {
-   "id": "e233eca249c0222e",
-   "title": "News - World of WarCraft: Midnight: Roguelike-Modus Taleboung startet heute",
-   "url": "https://www.gameswelt.de/world-of-warcraft/news/roguelike-modus-taleboung-startet-heute-335627",
-   "source": "Gameswelt",
-   "topic": "wow",
-   "published": "2026-11-30T11:38:00Z",
-   "fetchedAt": "2026-12-01T09:05:10Z",
-   "summary": "Blizzard ergänzt World of Warcraft um den eigenständigen Roguelike-Action-RPG-Modus Talebound mit düsterem Themenfokus, eigenen Klassen und wiederholbaren Durchläufen.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://img.gameswelt.de/public/images/202612/fbb868980e3e8460bbf65ed7828d504d.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "d398a98d64caf759",
-   "title": "Bitcoin set for November drop as stocks rebound, options traders turn to puts",
-   "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-30T11:30:00Z",
-   "fetchedAt": "2026-11-30T12:05:11Z",
-   "summary": "Bitcoin (BTC) started the week lower, and is on course for its worst month since June 2022 with the price stuck in a range as stocks rebound.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/29a7ff879d2c2875342b39a328da3c2cab5122b8-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "435166cd0c05fa22",
-   "title": "Iran: Nutzt das Regime heimlich Starlink-Terminals aus den USA?",
-   "url": "https://www.spiegel.de/ausland/iran-nutzt-das-regime-heimlich-starlink-terminals-aus-den-usa-a-e833d455-4cf2-4795-bb82-3a751543cdf9",
-   "source": "DER SPIEGEL",
-   "topic": "spacex",
-   "published": "2026-11-30T11:23:00Z",
-   "fetchedAt": "2026-11-30T22:35:39Z",
-   "summary": "Irans Militär soll im Krieg gegen die USA und Israel Elon Musks Starlink verwendet haben – mit Terminals, die Washington für die Opposition ins Land schmuggeln ließ. Was hinter dem Vorwurf steckt und ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "SpaceX Starship",
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.dqVMRp5fbDxH5wDObl0zpw&pid=News"
-  },
-  {
-   "id": "e7dfcb780c513509",
-   "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
-   "url": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-30T11:16:39Z",
-   "fetchedAt": "2026-11-30T12:05:11Z",
-   "summary": "The former Binance Labs deployed a total of $905 million across 134 investments in 2025 and 2026, including $242 million for robotics.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P034YN3F5GPFSZVW08HSHK/hi-banks-and-blockchain-binance.jpg"
-  },
-  {
-   "id": "510cd7f34009e11c",
-   "title": "Allianz: Lebensversicherung erhöht Zinsen auf bis zu 4,1 Prozent",
-   "url": "https://www.manager-magazin.de/finanzen/versicherungen/allianz-lebensversicherung-erhoeht-zinsen-auf-bis-zu-4-1-prozent-a-7d14def3-12e1-4198-9004-8f315f1605a0#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-30T11:15:00Z",
-   "fetchedAt": "2026-11-30T12:05:11Z",
-   "summary": "Frohe Botschaft für Millionen Lebensversicherungskunden in Deutschland: Die Zinsen in der populärsten Form der privaten Altersvorsorge sollen im kommenden Jahr deutlich steigen.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/74a00efd-0001-0004-0000-000000349521_w520_r2.08_fpx55.84_fpy50.jpg"
-  },
-  {
-   "id": "72b17ca5b68c336e",
-   "title": "SpaceX Aktie: Starlink, Starship und Milliardenfantasie – startet Elon Musks Weltraumkonzern jetzt richtig durch?",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTBoUTZPM0o3WTNPODZFRjhxbkMyZjFGdC1oRkNsOWlkejZrUVNOay1uQVJlSkNWODVxVWQwVGVYQ3JkeHlfNFN3SnUxWE9hUE1HSW84bkJ4d216TTZ6ZzAwcGRxWV9EUFZQYXdaZ2JuZ0d4Uy1tVjZGckNweko2X3lOUkM0S2tYUWVWOWRhdGtFS0tlbHpuaTlTX2dia0N6SUxvaEZ3?oc=5",
-   "source": "AktienCheck.de",
-   "topic": "spacex",
-   "published": "2026-11-30T11:14:34Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
   }
  ]
 }
