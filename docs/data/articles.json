@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-07T12:05:13Z",
+ "generatedAt": "2026-12-07T13:05:23Z",
  "articles": [
+  {
+   "id": "391c5349dc0cd3b4",
+   "title": "Private Altersvorsorge: Drum prüfe, wer sein Geld auf Jahrzehnte bindet",
+   "url": "https://www.faz.net/aktuell/finanzen/neue-altersvorsorge-warum-sie-sich-bei-der-wahl-nicht-hetzen-lassen-sollten-201730688.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-07T12:49:22Z",
+   "fetchedAt": "2026-12-07T13:05:23Z",
+   "summary": "Die staatlich geförderte Altersvorsorge steht vor der Tür. Den Überblick zu behalten, fällt schwer. Voreilige Entscheidungen kosten Geld im Alter.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/b7b4bac28629/w6000h3375x0y313/202611/77f8652f-2b5b-4c07-b9d1-df6bf2514421/das-schreiben-der-deutschen.webp"
+  },
+  {
+   "id": "c4a55fde845cf794",
+   "title": "Hohe Kursverluste: Asiens Börsen rüsten sich für den nächsten KI-Crash",
+   "url": "https://www.faz.net/aktuell/finanzen/ki-absturz-an-asiens-boersen-seoul-ruestet-sich-mit-strengeren-regeln-accg-201750914.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-07T11:52:28Z",
+   "fetchedAt": "2026-12-07T13:05:23Z",
+   "summary": "Die Skepsis zum weiteren Ausbau der Künstlichen Intelligenz hat an den Börsen in Seoul und Tokio viele Kurse abrutschen lassen. Strengere Regeln sollen einen weiteren Absturz verhindern.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/94e411a95286/w6144h3456x0y614/202612/99c1bea9-9f16-477e-97b4-879dbbce1abb/boersenhaendler-in-einem.webp"
+  },
   {
    "id": "2cf3b811c9d7e133",
    "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
@@ -123,6 +149,36 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
   },
   {
+   "id": "8efe22cfdc0ca72f",
+   "title": "Debakel für Tesla: Musk gibt Chip-Defekt bei vier Millionen Teslas zu",
+   "url": "https://www.watson.ch/digital/auto/500895652-debakel-fuer-tesla-musk-gibt-chip-defekt-bei-vier-millionen-teslas-zu",
+   "source": "watson",
+   "topic": "tesla",
+   "published": "2026-12-07T04:59:00Z",
+   "fetchedAt": "2026-12-07T13:05:23Z",
+   "summary": "Elon Musk räumt erstmals ein, dass der Bordcomputer Hardware 3 (HW3) in rund vier Millionen Teslas einen Hardwarefehler aufweise.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ytNNAFCOL9afLEwZmodX2w&pid=News"
+  },
+  {
+   "id": "07ad03a43063ddb2",
+   "title": "Tesla und Spacex stoppen Fusionsgespräche – es geht um 3,6 Billionen Dollar",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/tesla-und-spacex-stoppen-fusionsgespr%C3%A4che-es-geht-um-36-billionen-dollar/ar-AA2j2i4P",
+   "source": "Tages-Anzeiger via MSN",
+   "topic": "tesla",
+   "published": "2026-12-07T04:46:01Z",
+   "fetchedAt": "2026-12-07T13:05:23Z",
+   "summary": "Aus Tesla und Spacex sollte noch vor Jahresende ein gemeinsamer Konzern entstehen. Doch die Verhandlungspartner finden keine Einigung über die Bedingungen.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.W-Ga1eZy-acbVXOIPxV66Q&pid=News"
+  },
+  {
    "id": "6c12b53efd510110",
    "title": "Tesla-Aktie vor heikler Entscheidung: Wird Musks China-Werk zum Preis der SpaceX-Fusion?",
    "url": "https://www.msn.com/de-de/finanzen/technik/tesla-aktie-vor-heikler-entscheidung-wird-musks-china-werk-zum-preis-der-spacex-fusion/ar-AA2j18Tw",
@@ -182,6 +238,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.HCdvoisx0Mhu1i1G8j50vg&pid=News"
+  },
+  {
+   "id": "59fb232f9e90fa3a",
+   "title": "Börse: Dax tritt nach Verlusten auf der Stelle, Mercedes-Aktie legt zu, Bitcoin erholt sich",
+   "url": "https://www.msn.com/de-de/nachrichten/other/b%C3%B6rse-dax-tritt-nach-verlusten-auf-der-stelle-mercedes-aktie-legt-zu-bitcoin-erholt-sich/ar-AA2j0Dp4",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-07T01:31:00Z",
+   "fetchedAt": "2026-12-07T13:05:23Z",
+   "summary": "Der deutsche Leitindex tritt nach anfänglichen Verlusten auf der Stelle. Anleger sorgen sich weiter um den KI-Sektor. Die Aktie von Mercedes legt zu nach der Einigung auf ein Sparpaket. Der Bitcoin er ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.kqQqc4qzXDqOrPafSGg0RA&pid=News"
   },
   {
    "id": "566793159a9501b3",
@@ -524,6 +595,37 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/elon-hamilton-header-1200x800-1-1000x600.jpg",
    "imgTried": true
+  },
+  {
+   "id": "77c481e763ccf305",
+   "title": "KI-Panik: \"Existenzielle Bedrohung\" für Bitcoin",
+   "url": "https://www.oe24.at/a/ki-panik-existenzielle-bedrohung-fuer-bitcoin-900139975",
+   "source": "oe24.at",
+   "topic": "crypto",
+   "published": "2026-12-06T15:49:00Z",
+   "fetchedAt": "2026-12-07T13:05:23Z",
+   "summary": "Nach mehreren turbulenten Handelstagen ist beim Bitcoin wieder etwas Ruhe eingekehrt. Am Montagnachmittag betrug der Preis der ältesten Kryptowährung auf der Handelsplattform Bitstamp rund 47.300 US-D",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://i.oe24.at/2026/11/13/254c9d9d-adb6-4c1b-bc68-c89655b5db7c.jpg?precrop=6000%2C3000%2Cx0%2Cy500&crop=1200:630&enable=upscale&width=1200&quality=80&format=jpg",
+   "imgTried": true
+  },
+  {
+   "id": "671d46f35bcb0223",
+   "title": "Tesla-Aktie bricht 10% ein: Die Hintergründe",
+   "url": "https://www.boerse-online.de/nachrichten/aktien/tesla-aktie-bricht-10-ein-die-hintergruende-20462992.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "aktien",
+   "published": "2026-12-06T15:19:00Z",
+   "fetchedAt": "2026-12-07T13:05:23Z",
+   "summary": "Tesla hat die Fusionsgespräche mit SpaceX abgebrochen, was zu einem Aktienrückgang von bis zu 10% führte, während SpaceX um fast 4% zulegte.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.yLO6FzpKNY6x80SuRcxIpA&pid=News"
   },
   {
    "id": "cab5cae21a2a3bf4",
@@ -898,6 +1000,21 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Nkx4NQv-USTG2P5u4wK2Tg&pid=News"
+  },
+  {
+   "id": "5012574d6ff8eb99",
+   "title": "Citis gewagte Prognose: So hoch soll der S&P 500 2027 steigen",
+   "url": "https://www.wallstreet-online.de/nachricht/21788477-trotz-ki-absturz-citis-gewagte-prognose-s-p-500-2027",
+   "source": "wallstreet-online",
+   "topic": "aktien",
+   "published": "2026-12-05T22:12:00Z",
+   "fetchedAt": "2026-12-07T13:05:23Z",
+   "summary": "Trotz KI-Sorgen und Nvidia-Absturz rechnet Citi mit steigenden Aktienkursen. Das Kursziel für den S&P 500 fällt überraschend optimistisch aus. Trotz ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Wu0Is-4nQX0LRBrU-_4IFQ&pid=News"
   },
   {
    "id": "b8d33fac673b56e4",
@@ -6519,6 +6636,21 @@
    "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
   },
   {
+   "id": "6942476c78835064",
+   "title": "Bitcoin: Kursziel halbiert – das ist der Grund",
+   "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-kursziel-halbiert-das-ist-der-grund-20462708.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-02T16:00:00Z",
+   "fetchedAt": "2026-12-07T13:05:23Z",
+   "summary": "Standard Chartered senkt die Bitcoin-Kursziele bis 2030 deutlich. Quantencomputing bedroht Krypto-Sicherheit, Anleger zeigen sich nervös.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ggF9uyIg-eVAZ82X5QILNg&pid=News"
+  },
+  {
    "id": "49c7081f7760f7e7",
    "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
    "url": "https://www.teslarati.com/tesla-fsd-pick-your-parking-spot-this-weekend/",
@@ -10314,6 +10446,21 @@
    "imgTried": true
   },
   {
+   "id": "14091336fcf0b7bb",
+   "title": "WoW Midnight: Ruf der Legenden braucht einen eigenen Helden und startet am 2. Dezember",
+   "url": "https://www.gameforest.de/game-news/wow-midnight-ruf-der-legenden-talebound-dezember/",
+   "source": "Gameforest",
+   "topic": "wow",
+   "published": "2026-11-30T14:22:00Z",
+   "fetchedAt": "2026-12-07T13:05:23Z",
+   "summary": "Ruf der Legenden (Talebound) bringt einen PvE-Modus mit drei Klassen, vier Geschichten und eigenem Fortschritt. So funktioniert der Einstieg.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.jf5_RFJoznXUMrS0D1De5g&pid=News"
+  },
+  {
    "id": "7881bd903e03f042",
    "title": "Tesla-Aktie: Lohnt sich der Einstieg jetzt?",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX0FEYUJRUGJ3MWZhQlAxTkFCR0VSTGc4THRyZmZXV2hkanVJbkNXM2ZjaEhfMU41QXltemlZaDNvdENyNXU1VzlsTGdfVUhWTkViSzd5TW9FenMwakU4TFRab2ZKZ0dMN21fRTdZZWMxQjJoU0xNWHpjSVN4aTNnZF9hZDktSDNkdzhxWtIBkgFBVV95cUxPVE5qZzVHbkw4Q1MxMGhVZkIyYXQzbjJ3Q1NKUzh3NVk0YmN4Z1UxUXo1VS1RdTl5MTQ4bDlLd1ZNUFU5WW1ya2dlZjVicFpuZkZBT0VfOUZNUGZ3WWRydmJJNTdhM05TWUNUeEIzYkRBWHBOZWlWYlk5TUplWTAwdGNVaFA3SW42ZWlPQW5GSDZsUQ?oc=5",
@@ -11202,151 +11349,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/8d6f6cbe9bbb/w5595h3147x0y351/202608/43601.0.2478795622/ein-banner-fuer-die.webp"
-  },
-  {
-   "id": "4f5571c8b8eb4a63",
-   "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-   "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-30T05:13:26Z",
-   "fetchedAt": "2026-11-30T06:05:08Z",
-   "summary": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/b870a99b3666942b2ac0a5c20219248585e42b45-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "a32aea969564d0ba",
-   "title": "Tesla Aktie: CLSA schiebt das Kursziel auf 520 Dollar",
-   "url": "https://www.finanztrends.de/news/tesla-aktie-clsa-schiebt-kursziel-auf-520-dollar/",
-   "source": "Finanztrends",
-   "topic": "aktien",
-   "published": "2026-11-30T04:47:00Z",
-   "fetchedAt": "2026-11-30T14:05:16Z",
-   "summary": "CLSA setzt auf einen möglichen Zusammenschluss, während Umtauschverhältnis, Aktionärszustimmung und Genehmigungen noch ausstehen.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ZN21N6GRcDVw-awt-94Zpw&pid=News"
-  },
-  {
-   "id": "0cecc3e7f9755a04",
-   "title": "SpaceX und Tesla stehen kurz vor einer möglichen Fusion, die komplett in Aktien erfolgen könnte.",
-   "url": "https://de.qz.com/spacex-tesla-all-stock-merger-deal-talks-113026",
-   "source": "de.qz",
-   "topic": "aktien",
-   "published": "2026-11-30T04:47:00Z",
-   "fetchedAt": "2026-11-30T14:05:16Z",
-   "summary": "Die Gespräche konzentrieren sich auf ein Austauschverhältnis, und ein Deal würde die Zustimmung von Tesla-Aktionären und weltweiten Regulierungsbehörden benötigen.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.jbts46cI74vEZQQ4REXIVA&pid=News"
-  },
-  {
-   "id": "f4eb92731501fb34",
-   "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
-   "url": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-30T04:44:54Z",
-   "fetchedAt": "2026-11-30T05:05:08Z",
-   "summary": "The Latin American crypto exchange said customer funds and wallets were unaffected.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NBXR4WQ1HXN7G7321QEYZ5/hi-dexs-and-kyc-red.jpg"
-  },
-  {
-   "id": "74de3a6a7b3cb1a0",
-   "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
-   "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-30T04:15:23Z",
-   "fetchedAt": "2026-11-30T05:05:08Z",
-   "summary": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/78571c25d77a3d47cd7ae81da5db0b5367935120-1498x830.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "b1245c4678d2aead",
-   "title": "Tesla-Aktie im Fusionsfieber: Wie viel ist der Musk-Deal wirklich wert?",
-   "url": "https://www.ariva.de/news/tesla-aktie-im-fusionsfieber-wie-viel-ist-der-musk-deal-rsf-12224545",
-   "source": "ARIVA.DE",
-   "topic": "aktien",
-   "published": "2026-11-30T03:44:00Z",
-   "fetchedAt": "2026-12-07T05:05:15Z",
-   "summary": "SpaceX und Tesla verhandeln laut Wall Street Journal über die größte Fusion aller Zeiten. Was der Deal für die Tesla-Aktie bedeutet und wo die Risiken lauern.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.CWXh4Z9jWtsksuVZFTGiZQ&pid=News"
-  },
-  {
-   "id": "3f3123d1a47ff62c",
-   "title": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Mittag",
-   "url": "https://www.msn.com/de-de/nachrichten/other/so-bewegen-sich-die-kurse-von-bitcoin-ripple-bitcoin-cash-und-ethereum-am-mittag/ar-AA2ixzRx",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-11-30T03:43:07Z",
-   "fetchedAt": "2026-11-30T13:05:11Z",
-   "summary": "Bitcoinkurs & Co. aktuell: So steht es am Montagmittag um die Kurse der Digitalwährungen.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Bitcoin",
-    "Ethereum"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "ca225256851b777a",
-   "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
-   "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-30T03:00:46Z",
-   "fetchedAt": "2026-11-30T04:05:08Z",
-   "summary": "The two companies, with a combined market capitalization of $3.4 trillion, would be the biggest corporate deal in history.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8N4V10NEAQ99FHQ7ZHC4TNJ/elon-portrait.jpg"
-  },
-  {
-   "id": "fa29e33788111254",
-   "title": "Dax: Dividenden 2027 auf Rekordkurs – diese Aktien bringen besonders viel",
-   "url": "https://www.bild.de/politik/dax-dividenden-2027-auf-rekordkurs-diese-aktien-bringen-besonders-viel-6b0d2b85741a4ef94784d5fd",
-   "source": "BILD.de",
-   "topic": "aktien",
-   "published": "2026-11-30T02:40:00Z",
-   "fetchedAt": "2026-11-30T18:05:13Z",
-   "summary": "Dax-Konzerne könnten 2027 Rekorddividenden von 57,4 Milliarden Euro ausschütten. Welche Aktien mehr bringen und wo Anleger weniger bekommen.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT._DsQnQHwgNNlSl1Mom8w0w&pid=News"
-  },
-  {
-   "id": "e173d06af7d352e3",
-   "title": "Börse: Dax gibt Gewinne ab, Techaktien im Aufwind",
-   "url": "https://www.msn.com/de-de/nachrichten/other/b%C3%B6rse-dax-gibt-gewinne-ab-techaktien-im-aufwind/ar-AA2ivTal",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-11-30T02:11:44Z",
-   "fetchedAt": "2026-11-30T13:05:11Z",
-   "summary": "Der Dax knüpft an die klare Erholung in der Vorwoche an. Von seinem jüngsten Rekordhoch bei knapp über 27.000 Punkten ist der deutsche Leitindex aber noch weit entfernt. In Asien legen vor allem Techw ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
