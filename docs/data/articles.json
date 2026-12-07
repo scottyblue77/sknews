@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T09:05:22Z",
+ "generatedAt": "2026-12-07T10:05:13Z",
  "articles": [
   {
    "id": "2288cbd02e94623c",
@@ -82,6 +82,36 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
+  },
+  {
+   "id": "6d2f2529d1af3d51",
+   "title": "Aktien»Nachrichten»CATL AKTIE»Nach Hacker-Angriff: Batteriehersteller stellt Produktion ein: Tesla & GM betroffen, CATL profitiert!",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70318127-nach-hacker-angriff-batteriehersteller-stellt-produktion-ein-tesla-gm-betroffen-catl-profitiert-049.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "aktien",
+   "published": "2026-12-07T01:33:00Z",
+   "fetchedAt": "2026-12-07T10:05:13Z",
+   "summary": "© Foto: Ahn Young-Joon/AP/dpa - dpaDer südkoreanische Batteriehersteller LG Energy Solution ist Opfer einer Cyberattacke geworden. Der Produktionsausfall betrifft auch Tesla und General Motors Enthalt ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.HCdvoisx0Mhu1i1G8j50vg&pid=News"
+  },
+  {
+   "id": "566793159a9501b3",
+   "title": "Bitcoin erholt sich nach Kursturz - Hoffnung auf Entspannung bei Krypto-Anlegern",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/bitcoin-erholt-sich-nach-kursturz-hoffnung-auf-entspannung-bei-krypto-anlegern/ar-AA2j0dN5",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-07T01:13:00Z",
+   "fetchedAt": "2026-12-07T10:05:13Z",
+   "summary": "Der Bitcoin hat sich am Montag weiter vom jüngsten Kurseinbruch erholt. Das steckt hinter der Stabilisierung.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Lud8BO1xnCDww0dqDxzoOw&pid=News"
   },
   {
    "id": "5ecb0ed8d0562bc8",
@@ -6475,6 +6505,21 @@
    "image": "https://www.bing.com/th?id=ONUT.UotQTML0C3eT-BCUhRwedw&pid=News"
   },
   {
+   "id": "4bc51ebf4478d5f2",
+   "title": "S&P 500 ETF Rechner – Wie viel Rendite hätte ich bekommen?",
+   "url": "https://www.handelsblatt.com/vergleich/sp-500-etf-rechner/",
+   "source": "Handelsblatt",
+   "topic": "aktien",
+   "published": "2026-12-02T11:51:00Z",
+   "fetchedAt": "2026-12-07T10:05:13Z",
+   "summary": "Der S&P 500 ETF Rechner hat als Standardeinstellung den S&P 500 Index. Bei der Berechnung legt er meist einen ETF mit langer Historie zugrunde, um eine gründliche Analyse der möglichen Renditen zu ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.MHXqcOyIxWkXm_85UJLeXA&pid=News"
+  },
+  {
    "id": "803a384029824943",
    "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
    "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
@@ -7553,6 +7598,19 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2TJB7047S01XKJY4FWVJGEK/judge-hammer-regulation-cftc-2.jpg"
+  },
+  {
+   "id": "19c26eca00c3a7fd",
+   "title": "Kritik an Schwarz-Rot: Schnitzer: Kompromiss zur „Rente mit 63“ ist eine „Bankrotterklärung“",
+   "url": "https://www.faz.net/aktuell/wirtschaft/warum-ein-kompromiss-zur-rente-mit-63-eine-bankrotterklaerung-ist-201733982.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-01T20:09:21Z",
+   "fetchedAt": "2026-12-07T10:05:13Z",
+   "summary": "Union und SPD wollen die „Rente mit 63“ nicht abschaffen, sondern schrittweise reduzieren. Mitglieder der Rentenkommission kritisieren das in der F.A.Z. scharf, die Vorsitzende des Sachverständigenrats wird deutlich.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/b5f98b3d7f63/w4512h2538x217y597/202612/b5c4d460-ffae-4bd3-8622-54a93361e2d3/kritik-von-der-chefin-der.webp"
   },
   {
    "id": "17bc3d3c339f545d",
@@ -11289,65 +11347,6 @@
    "via": "https://www.teslaoracle.com/feed/",
    "matched": [],
    "image": "https://www.teslaoracle.com/wp-content/uploads/2026/11/Tesla-FSD-v15-Summon-Issue-Blank-Screen-1024x576.jpg"
-  },
-  {
-   "id": "f17ddbc5881072cf",
-   "title": "In Nürtingen festgenommenDeutschland wird Verdächtige von Starlink-Angriff an Polen ausliefern",
-   "url": "https://www.n-tv.de/politik/Deutschland-wird-Verdaechtige-von-Starlink-Angriff-an-Polen-ausliefern-id31595003.html",
-   "source": "n-tv Nachrichten",
-   "topic": "spacex",
-   "published": "2026-11-29T18:53:00Z",
-   "fetchedAt": "2026-11-30T17:05:12Z",
-   "summary": "Das System Starlink ist für die Ukraine bei der Abwehr der russischen Invasion essenziell. In Polen kommt es im September zu ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.n-tv.de/img/31594994/1796054021/Img_16_9/1200/624964747.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "b9cab9827a1b0556",
-   "title": "Der Börsen-TagBitcoin kämpft um die Marke",
-   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Bitcoin-kaempft-um-die-Marke-id31592467.html",
-   "source": "n-tv Nachrichten",
-   "topic": "crypto",
-   "published": "2026-11-29T18:49:00Z",
-   "fetchedAt": "2026-11-30T16:05:11Z",
-   "summary": "Der Bitcoin verliert 1,9 Prozent nach und notiert aktuell bei 58.820 US-Dollar. Damit bleibt die Kryptowährung unter der Marke ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.p-QloF_PJHRE4zKDQkjebQ&pid=News"
-  },
-  {
-   "id": "8c23eb3a27ce89f9",
-   "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-   "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-29T18:27:05Z",
-   "fetchedAt": "2026-11-29T19:05:08Z",
-   "summary": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/089bca49d9f5290ea633539b959092655e4d5dd0-1250x654.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "9273664703943ebf",
-   "title": "Iran soll Starlink bei Angriffen auf US-Truppen genutzt haben",
-   "url": "https://www.msn.com/de-de/nachrichten/other/musk-angeblich-w%C3%BCtend-iran-nutzte-starlink-gegen-us-truppen/ar-AA2irKOo",
-   "source": "WELT via MSN",
-   "topic": "spacex",
-   "published": "2026-11-29T18:21:00Z",
-   "fetchedAt": "2026-11-30T04:05:08Z",
-   "summary": "Die US-Regierung hat Tausende Starlink-Terminals in den Iran schmuggeln lassen. Nun kam heraus, dass der Iran den ⁠Satelliten-Internetdienst militärisch genutzt hat – gegen die USA.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.dRRynGby_clyHgB0HypIaQ&pid=News"
   }
  ]
 }
