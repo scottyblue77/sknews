@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T07:05:13Z",
+ "generatedAt": "2026-12-07T08:05:11Z",
  "articles": [
   {
    "id": "ef8f6b79da369f88",
@@ -366,6 +366,21 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ibNrn22Dgf5CGWVhepMy9A&pid=News"
+  },
+  {
+   "id": "c536a935991cda36",
+   "title": "KI-Boom vor der Vollbremsung? Warum Goldman Sachs den S&P 500 2028 deutlich tiefer sieht",
+   "url": "https://www.boerse-online.de/nachrichten/aktien/ki-boom-vor-der-vollbremsung-warum-goldman-sachs-den-sp-500-2028-deutlich-tiefer-sieht-20462585.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "aktien",
+   "published": "2026-12-06T10:30:00Z",
+   "fetchedAt": "2026-12-07T08:05:11Z",
+   "summary": "Goldman Sachs warnt vor sinkendem Gewinnwachstum im S&P 500, das 2027 bei 18% liegen könnte, stark abhängig von wenigen Unternehmen wie Nvidia.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.O5l_jzGxaKDl2Ob8nfLhdg&pid=News"
   },
   {
    "id": "7f9685f415e9b096",
@@ -3900,6 +3915,21 @@
     "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.t65fsqzmAPygf4hTOQV0ag&pid=News"
+  },
+  {
+   "id": "ddd8bceb64989a33",
+   "title": "DAX scheitert an 26.000 – Nvidia belastet Infineon",
+   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/dax-scheitert-an-26000-nvidia-belastet-infineon-20462598.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-03T16:00:00Z",
+   "fetchedAt": "2026-12-07T08:05:11Z",
+   "summary": "Der DAX startet schwächer in die Woche, belastet von US- und Asienverlusten sowie Nvidias Prüfung der Taiwan-Lieferungen, was den KI-Sektor betrifft.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.XBObXULARF1Rgbh0hi3Qdw&pid=News"
   },
   {
    "id": "5b8c6e6f365500c4",
@@ -11319,36 +11349,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.sZNn8XmufhdewJwh1lyvVQ&pid=News"
-  },
-  {
-   "id": "4917dd1eafa9876f",
-   "title": "Trotz Dividendenerhöhung: DAX-Aktie schmiert nach dieser Nachricht ab",
-   "url": "https://www.boerse-online.de/nachrichten/aktien/trotz-dividendenerhoehung-dax-aktie-schmiert-nach-dieser-nachricht-ab-20455981.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "aktien",
-   "published": "2026-11-29T16:15:00Z",
-   "fetchedAt": "2026-11-30T14:05:16Z",
-   "summary": "MTU-Aktien fallen trotz angekündigter Dividendenerhöhung um bis zu 7%. Analysten äußern Bedenken zu angepassten Zielen. Charttechnisch bleibt die Aktie stabil.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.SK4raFaJfV5BgkFfbbtVmA&pid=News"
-  },
-  {
-   "id": "16c4bee1019fae16",
-   "title": "Tesla Aktie: Ausschüsse feilschen ums Umtauschverhältnis",
-   "url": "https://www.boerse-express.com/news/articles/tesla-aktie-ausschuesse-feilschen-ums-umtauschverhaeltnis-967964",
-   "source": "Börse Express",
-   "topic": "aktien",
-   "published": "2026-11-29T16:00:00Z",
-   "fetchedAt": "2026-11-30T02:05:08Z",
-   "summary": "Ein Aktientausch ist noch nicht vereinbart; Zustimmungshürden und das Verhältnis der Anteile bestimmen den möglichen Zusammenschluss.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ryYeCDZj4z6nkwtAsLeVlg&pid=News"
   }
  ]
 }
