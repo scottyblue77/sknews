@@ -1,6 +1,59 @@
 {
- "generatedAt": "2026-12-07T20:05:13Z",
+ "generatedAt": "2026-12-07T21:05:13Z",
  "articles": [
+  {
+   "id": "8dc2cc35eb7b4862",
+   "title": "Elon Musk predicts when SpaceX will land on the Moon and Mars",
+   "url": "https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-07T20:55:51Z",
+   "fetchedAt": "2026-12-07T21:05:13Z",
+   "summary": "In a wide-ranging interview on the Tim Pool Show, Elon Musk outlined SpaceX’s projected timelines for Starship missions to the Moon and Mars. The discussion focused on the practical steps required before human landings, emphasizing uncrewed tests to validate systems. Musk stated ",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2025/07/elon-musk-xai-grok-4-unveiling-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "4ec813ed42897176",
+   "title": "Updated Mythic+ Page Features Seasonal Goals and In-Game Leaderboard on Patch 12.2 PTR",
+   "url": "https://www.wowhead.com/news=384125/updated-mythic-page-features-seasonal-goals-and-in-game-leaderboard-on-patch-12",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-07T20:38:53Z",
+   "fetchedAt": "2026-12-07T21:05:13Z",
+   "summary": "The Mythic+ Season page has been updated on the Patch 12.2 PTR and now shows future seasonal goals and an in-game leaderboard. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56361-updated-mythic-page-features-seasonal-goals-and-in-game-leaderboard-on-patch-12.jpg"
+  },
+  {
+   "id": "3d4b9b3bb3c68715",
+   "title": "Kalshi asks Supreme Court to hold off on sports betting case",
+   "url": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-07T20:21:25Z",
+   "fetchedAt": "2026-12-07T21:05:13Z",
+   "summary": "The prediction market operator argues that new CFTC rules could resolve a split among US courts over whether states can regulate sports event contracts.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M990CJ47X8RFV1XWYJPWDKBM/court-vs-kalshi-2.png"
+  },
+  {
+   "id": "81788969626e8ecc",
+   "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+   "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-07T19:56:18Z",
+   "fetchedAt": "2026-12-07T21:05:13Z",
+   "summary": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98XC10P8CHR41FRRTE9HHGC/hi-dr-reichentals-digital-future-quantum-computing.png"
+  },
   {
    "id": "f2f56df2c5a45dd7",
    "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
@@ -238,6 +291,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.liU7pcMGEB_P49nbHLYZOQ&pid=News"
+  },
+  {
+   "id": "a4545b66db332146",
+   "title": "Wie viel Anleger mit einem Ethereum Classic-Investment von vor 5 Jahren verloren hätten",
+   "url": "https://www.msn.com/de-de/nachrichten/other/wie-viel-anleger-mit-einem-ethereum-classic-investment-von-vor-5-jahren-verloren-h%C3%A4tten/ar-AA2j3y8E",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-07T10:43:04Z",
+   "fetchedAt": "2026-12-07T21:05:13Z",
+   "summary": "Bei einem frühen Ethereum Classic-Engagement müssten Anleger so viel Verlust verbuchen.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Tqg2HXhMwI3HzP3jNhvvkA&pid=News"
   },
   {
    "id": "d5dfaba2219eb3ed",
@@ -11288,73 +11356,6 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/91eaa593-0a72-4089-bf24-85e1a659578c/AAABocSN6bk/AAABnSSvrFg/16x9-big/boerse-570.jpg?width=1920"
-  },
-  {
-   "id": "b7a90676dd2c5e5d",
-   "title": "Deutschland: Inflationsrate fällt im November auf 2,6 Prozent",
-   "url": "https://www.manager-magazin.de/finanzen/deutschland-inflationsrate-faellt-im-november-auf-2-6-prozent-a-be3af2b4-8de7-441c-968d-7d957004e432#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-30T13:32:00Z",
-   "fetchedAt": "2026-11-30T14:05:16Z",
-   "summary": "Die Inflation hat im November weiter nachgelassen. Die Verbraucherpreise stiegen im Vergleich zum Vorjahresmonat um 2,6 Prozent. Die Energiepreise bleiben der wichtigste Treiber.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/cffac856-cd63-4f68-803f-12b1d65654a7_w520_r2.08_fpx51.32_fpy50.98.jpg"
-  },
-  {
-   "id": "4ea42172017194b2",
-   "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
-   "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-30T13:21:58Z",
-   "fetchedAt": "2026-11-30T14:05:16Z",
-   "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M3V0V4DAMBZA0R7RFXS3ES6D/hi-why-low-latency-is-important-for-cryptocurrency-exchanges-explained-strategy.jpg"
-  },
-  {
-   "id": "ebaa56972cc2b423",
-   "title": "Tesla-Aktie auf Hoch seit Juli vor Fusion mit SpaceX per Aktientausch: Wer hat am Ende das Sagen?",
-   "url": "https://www.msn.com/de-de/nachrichten/other/tesla-aktie-auf-hoch-seit-juli-vor-fusion-mit-spacex-per-aktientausch-wer-hat-am-ende-das-sagen/ar-AA2izlIL",
-   "source": "finanzen.net via MSN",
-   "topic": "aktien",
-   "published": "2026-11-30T13:15:00Z",
-   "fetchedAt": "2026-12-01T03:05:21Z",
-   "summary": "SpaceX und Tesla könnten zu einem Konzern verschmelzen – und zwar ohne einen einzigen Dollar in bar. Für Aktionäre stehen damit wichtige Fragen im Raum.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.O67OSdshIGAXYFQHa4Fsxw&pid=News"
-  },
-  {
-   "id": "eaff6cb5522aeb32",
-   "title": "Stärkste Woche seit 2022: Warum das Kursplus am Aktienmarkt Tücken hat",
-   "url": "https://www.faz.net/aktuell/finanzen/aktienmarkt-warum-das-kursplus-auf-duennem-eis-steht-201729674.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-30T13:11:41Z",
-   "fetchedAt": "2026-11-30T14:05:16Z",
-   "summary": "Auch in der neuen Woche legen die Aktienkurse weltweit zu. Die Erholung steht aber auf dünnem Eis.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/571fc6f1ff8b/w2000h1125x0y126/202611/e241b537-f155-4243-99fd-175bafd037d3/thanksgiving-mit-hello-kitty.webp"
-  },
-  {
-   "id": "093b3ec432ba55f4",
-   "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-   "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-30T13:11:34Z",
-   "fetchedAt": "2026-11-30T14:05:16Z",
-   "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor its own rules set.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/d9828d5a1dcf4e1f9551968a3a6c2c75a4fc3166-3657x2057.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
