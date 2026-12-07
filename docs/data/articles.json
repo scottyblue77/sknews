@@ -1,6 +1,33 @@
 {
- "generatedAt": "2026-12-07T14:05:12Z",
+ "generatedAt": "2026-12-07T15:05:14Z",
  "articles": [
+  {
+   "id": "64f6450b5bc060dc",
+   "title": "New Timewalking Vendor Decor Coming in Patch 12.2 for WoD and Legion",
+   "url": "https://www.wowhead.com/news=384104/new-timewalking-vendor-decor-coming-in-patch-12-2-for-wod-and-legion",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-07T15:00:00Z",
+   "fetchedAt": "2026-12-07T15:05:14Z",
+   "summary": "Warlords of Draenor and Legion aren't included in this round of Turbulent Timeways, but they're still getting new decor as of Patch 12.2. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56346-new-timewalking-vendor-decor-coming-in-patch-12-2-for-wod-and-legion.jpg"
+  },
+  {
+   "id": "f5807b4ea1ec4014",
+   "title": "Tesla and SpaceX call off merger talks officially",
+   "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-07T14:53:18Z",
+   "fetchedAt": "2026-12-07T15:05:14Z",
+   "summary": "Tesla and SpaceX announced this morning that the two companies are no longer in talks to merge, ending perhaps the largest potential conglomeration between two companies in modern times. Tesla filed an 8-K with the SEC this morning that confirmed the two companies have ended talk",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/10/cybertruck-rocket-spacex-1000x600.jpg",
+   "imgTried": true
+  },
   {
    "id": "c64aae91bbc7baaa",
    "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
@@ -161,6 +188,21 @@
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   },
   {
+   "id": "d367012b33eed2f1",
+   "title": "Vier Millionen Teslas betroffen! Elon Musk gesteht Hardware-Fehler",
+   "url": "https://www.msn.com/de-de/nachrichten/other/vier-millionen-teslas-betroffen-elon-musk-gesteht-hardware-fehler/ar-AA2j23Ot",
+   "source": "TECHBOOK via MSN",
+   "topic": "tesla",
+   "published": "2026-12-07T06:38:00Z",
+   "fetchedAt": "2026-12-07T15:05:14Z",
+   "summary": "Ein Designproblem im sogenannten Fahrcomputer Hardware 3 bremst rund vier Millionen Tesla-Fahrzeuge aus. Elon Musk hat den Fehler nun eingeräumt, doch statt einer Nachrüstung zeichnet sich für viele K ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Up_l4oZGe44xDZtJh3-w2A&pid=News"
+  },
+  {
    "id": "ef8f6b79da369f88",
    "title": "Marktbericht: Fed-Zinsentscheid macht Anleger unruhig",
    "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
@@ -224,6 +266,7 @@
    "summary": "Tesla und SpaceX wollten ihre Geschäfte unter einem gemeinsamen Dach bündeln – doch die Verhandlungen sind gescheitert.",
    "via": "Suche: Tesla Cybercab",
    "matched": [
+    "Tesla Aktie",
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Yp5XagN6u_qCsCBiLTb0mA&pid=News"
@@ -239,9 +282,25 @@
    "summary": "Die SpaceX-Aktie steht nach dem Ende der Fusionsgespräche mit Tesla im Fokus. Ausschlaggebend war ein Streit über die Bewertung. Tesla und SpaceX haben ihre Gespräche über einen möglichen ...",
    "via": "Suche: SpaceX Starship",
    "matched": [
-    "SpaceX Starship"
+    "SpaceX Starship",
+    "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.VEHlgf2LyctdwADZkwv8ow&pid=News"
+  },
+  {
+   "id": "cf7d4e14e6bd1ecf",
+   "title": "Fusion von Elon Musks Firmen Tesla und SpaceX gescheitert",
+   "url": "https://www.msn.com/de-at/nachrichten/other/fusion-von-elon-musks-firmen-tesla-und-spacex-gescheitert/ar-AA2j23l0",
+   "source": "DW via MSN",
+   "topic": "aktien",
+   "published": "2026-12-07T05:43:00Z",
+   "fetchedAt": "2026-12-07T15:05:14Z",
+   "summary": "Die beiden Unternehmen von Elon Musk werden vorerst nicht zusammengelegt. Bei den Verhandlungen gab es Streit über die Bewertung der Konzerne. Es wäre die bislang größte Unternehmensfusion der Geschic ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.1o3YG1kmgmB54qk0_JVarw&pid=News"
   },
   {
    "id": "8c8a46b17a3074df",
@@ -254,7 +313,8 @@
    "summary": "Tesla beendet Gespräche über Zusammenschluss mit SpaceX vorerst. Das teilte das Unternehmen von Elon Musk mit.",
    "via": "Suche: SpaceX Starship",
    "matched": [
-    "SpaceX Starship"
+    "SpaceX Starship",
+    "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Ho4s0P75xgMECwKWpzMShA&pid=News"
   },
@@ -289,6 +349,21 @@
    "image": "https://www.bing.com/th?id=ONUT.4LWVNpJEA5B0VaI2illAMQ&pid=News"
   },
   {
+   "id": "e172dd4d8beaff9a",
+   "title": "Börse: Dax mit Verlusten, Mercedes-Aktie legt zu, TKMS rutscht ab, Bitcoin erholt sich",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/b%C3%B6rse-dax-mit-verlusten-mercedes-aktie-legt-zu-tkms-rutscht-ab-bitcoin-erholt-sich/ar-AA2j0Dp4",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-07T04:52:48Z",
+   "fetchedAt": "2026-12-07T15:05:14Z",
+   "summary": "Der deutsche Leitindex startet mit Verlusten in die neue Woche. Anleger sorgen sich weiter um den KI-Sektor. Die Aktie von Mercedes legt zu nach der Einigung auf ein Sparpaket. Der Bitcoin erholt sich ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.kqQqc4qzXDqOrPafSGg0RA&pid=News"
+  },
+  {
    "id": "07ad03a43063ddb2",
    "title": "Tesla und Spacex stoppen Fusionsgespräche – es geht um 3,6 Billionen Dollar",
    "url": "https://www.msn.com/de-ch/nachrichten/other/tesla-und-spacex-stoppen-fusionsgespr%C3%A4che-es-geht-um-36-billionen-dollar/ar-AA2j2i4P",
@@ -317,6 +392,21 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.rcPOv_J_KQU-vWebYqE3Rw&pid=News"
+  },
+  {
+   "id": "859412254f698e32",
+   "title": "Fusion von Tesla und SpaceX geplatzt - Tesla-Aktie rutscht ab",
+   "url": "https://www.boerse-online.de/dpa-afx/fusion-von-tesla-und-spacex-geplatzt-tesla-aktie-rutscht-ab-571204.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "aktien",
+   "published": "2026-12-07T04:12:00Z",
+   "fetchedAt": "2026-12-07T15:05:14Z",
+   "summary": "AUSTIN/STARBASE (dpa-AFX) - Der diskutierte Zusammenschluss der von Elon Musk geführten Unternehmen Tesla und SpaceX ist geplatzt. Beide Seiten hätten sich nicht auf eine Bewertung der beiden Unterneh ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Ar_Ca5EcYwqeG5wfuaMhqg&pid=News"
   },
   {
    "id": "432e6b9ac9e8bb27",
@@ -629,6 +719,21 @@
    "image": "https://www.bing.com/th?id=ONUT.-Ttho0zeNt3dtylf67VVNg&pid=News"
   },
   {
+   "id": "2db26ed3c442e28e",
+   "title": "Tesla- und SpaceX-Fusionsgespräche gescheitert: Was bedeutet das für die Aktienkurse?",
+   "url": "https://de.finance.yahoo.com/nachrichten/tesla-spacex-fusionsgespr%C3%A4che-gescheitert-bedeutet-115958836.html",
+   "source": "Yahoo Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-06T19:59:00Z",
+   "fetchedAt": "2026-12-07T15:05:14Z",
+   "summary": "Tesla beendete die Gespräche mit SpaceX über eine Fusion wegen der Bewertung, woraufhin Tesla vorbörslich um 9% fiel und SpaceX stieg. Hier erfahren Sie, was beide als Nächstes bewegen könnte.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT._GEUz1VZfQlgL5DQ57LZhA&pid=News"
+  },
+  {
    "id": "d0b75335b05b1d79",
    "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
    "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
@@ -681,6 +786,51 @@
    "via": "https://www.teslaoracle.com/feed/",
    "matched": [],
    "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Tesla-Robotaxi-Austin-Geo-56p-Dec-5-2026-772x1024.jpg"
+  },
+  {
+   "id": "533cc25c1dcf9aee",
+   "title": "Aktien»Nachrichten»TESLA AKTIE»AKTIE IM FOKUS: Kursrutsch bei Tesla wegen Fusionsabsage - SpaceX robuster",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70321880-aktie-im-fokus-kursrutsch-bei-tesla-wegen-fusionsabsage-spacex-robuster-016.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "aktien",
+   "published": "2026-12-06T17:35:00Z",
+   "fetchedAt": "2026-12-07T15:05:14Z",
+   "summary": "NEW YORK (dpa-AFX) - Die für viele Anleger doch etwas überraschende Absage an eine Fusion von Elon Musks Tech-Riesen belastet am Montag die Tesla-Aktien . Sie sackten vorbörslich um neun Prozent ab ge ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.zVw7vFYKpwJ5iSmYsLwPgQ&pid=News"
+  },
+  {
+   "id": "102f690b09463e63",
+   "title": "Jahrelang kämpfte er um seine Bitcoin-Millionen – jetzt können Gamer danach suchen",
+   "url": "https://www.notebookcheck.com/Jahrelang-kaempfte-er-um-seine-Bitcoin-Millionen-jetzt-koennen-Gamer-danach-suchen.1470803.0.html",
+   "source": "Notebookcheck",
+   "topic": "crypto",
+   "published": "2026-12-06T17:22:00Z",
+   "fetchedAt": "2026-12-07T15:05:14Z",
+   "summary": "Fast jeder kennt die Geschichte eines Walisers, der ein Bitcoin-Vermögen auf einer Müllkippe verlor. Allerdings bekam er nie die Erlaubnis, danach zu suchen. In Lost Bitcoin kann man sich jetzt zumind ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.jvX9gR3oXZpbMVX2qfdh9Q&pid=News"
+  },
+  {
+   "id": "54ea3a64f708b17d",
+   "title": "S&P 500 bei 8.700 Punkten: Morgan Stanley ruft die nächste Etappe des Bullenmarkts aus – die Hälfte des Anstiegs müsste aus einer höheren Bewertung kommen",
+   "url": "https://aktiencheck.de/artikel/sp-500-8700-punkte-morgan-stanley-mike-wilson-bullenmarkt-ausblick-2027",
+   "source": "aktiencheck.de",
+   "topic": "aktien",
+   "published": "2026-12-06T17:14:00Z",
+   "fetchedAt": "2026-12-07T15:05:14Z",
+   "summary": "Morgan Stanley hält die Korrektur an der Wall Street für beendet und sieht den S&P 500 Ende 2027 bei 8.700 Punkten. Vom aktuellen Stand wären das gut 19 ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.fYQytHIT8CNcEqQUL4kxEA&pid=News"
   },
   {
    "id": "75d1b6261ef08968",
@@ -767,6 +917,19 @@
    ],
    "image": "https://i.oe24.at/2026/11/13/254c9d9d-adb6-4c1b-bc68-c89655b5db7c.jpg?precrop=6000%2C3000%2Cx0%2Cy500&crop=1200:630&enable=upscale&width=1200&quality=80&format=jpg",
    "imgTried": true
+  },
+  {
+   "id": "0fbafb59d4b2436a",
+   "title": "Wichtige Sozialreformen: Jetzt kommt die Rente mit 70",
+   "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/merz-klingbeil-und-die-reform-jetzt-kommt-die-rente-mit-70-accg-201735130.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-06T15:47:48Z",
+   "fetchedAt": "2026-12-07T15:05:14Z",
+   "summary": "Der Streit um die „Rente mit 63“ hat auch etwas Gutes: Er erstickt den Widerstand gegen viel wichtigere Reformen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/de1dd28cc40d/w5315h2990x0y277/202511/43601.0.1438891448/ein-rentnerehepaar-geniesst-am.webp"
   },
   {
    "id": "671d46f35bcb0223",
@@ -4754,6 +4917,22 @@
    "image": "https://www.bing.com/th?id=ONUT.XBObXULARF1Rgbh0hi3Qdw&pid=News"
   },
   {
+   "id": "027f36603d02b07f",
+   "title": "Opening Bell: S&P 500, Nvidia, Tesla, Anthropic, Eli Lilly, Intercontinental Exchange, Rigetti, Beyond Meat",
+   "url": "https://www.deraktionaer.de/videos/boersen-maerkte/opening-bell-sp-500-nvidia-tesla-anthropic-eli-lilly-intercontinental-exchange-rigetti-beyond-meat-20463112.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-03T16:00:00Z",
+   "fetchedAt": "2026-12-07T15:05:14Z",
+   "summary": "US-Börsen starten schwächer, Nvidia und Tesla belasten den Nasdaq. Fed-Sitzung und Broadcom-Zahlen stehen bevor. Eli Lilly und Quantencomputer-Aktien zeigen Potenzial.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://images.boersenmedien.com/images/af779865-1747-45a2-8158-33ba23f813b6.jpg?w=1280",
+   "imgTried": true
+  },
+  {
    "id": "5b8c6e6f365500c4",
    "title": "Kurz vor Übernahme: UniCredit will Misstrauensvotum gegen ganzen Vorstand der Commerzbank",
    "url": "https://www.faz.net/aktuell/finanzen/unicredit-will-misstrauensvotum-gegen-ganzen-vorstand-der-commerzbank-201742411.html",
@@ -6805,6 +6984,21 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ggF9uyIg-eVAZ82X5QILNg&pid=News"
+  },
+  {
+   "id": "15ca0725d2d5acb9",
+   "title": "Opening Bell: Wall Street startet uneinheitlich; Nvidia, Tesla, Anthropic, Beyond Meat, Rigetti, Eli Lilly, Intercontinental Exchange im Fokus",
+   "url": "https://www.deraktionaer.de/artikel/aktien/opening-bell-wall-street-startet-uneinheitlich-nvidia-tesla-anthropic-beyond-meat-rigetti-eli-lilly-intercontinental-exchange-im-fokus--20463172.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-02T16:00:00Z",
+   "fetchedAt": "2026-12-07T15:05:14Z",
+   "summary": "Tesla-Aktien fallen nach gescheiterten Kooperationsgesprächen mit SpaceX. Nasdaq 100 und Dow Jones starten mit moderaten Verlusten in den Handel.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.d4vb_3awQP7-F0AGrx0gtg&pid=News"
   },
   {
    "id": "49c7081f7760f7e7",
@@ -11152,196 +11346,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NPC6CGC2BF2YTTC8FCG3Q3/hi-while-the-crypto-market-dropped-bitcoin.jpg"
-  },
-  {
-   "id": "e80ef1b1ff41b4eb",
-   "title": "In Nürtingen festgenommenDeutschland wird Verdächtige des Starlink-Angriffs an Polen ausliefern",
-   "url": "https://www.n-tv.de/politik/Deutschland-wird-Verdaechtige-des-Starlink-Angriffs-an-Polen-ausliefern-id31595003.html",
-   "source": "n-tv",
-   "topic": "spacex",
-   "published": "2026-11-30T08:52:00Z",
-   "fetchedAt": "2026-11-30T19:05:12Z",
-   "summary": "Das System Starlink ist für die Ukraine bei der Abwehr der russischen Invasion essenziell. In Polen kommt es im September zu einem Anschlag auf eine Station des Satellitensystems. Zwei Verdächtige wer",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.n-tv.de/img/31594994/1796054021/Img_16_9/1200/624964747.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "3dcd5064f7baaa48",
-   "title": "Bitcoin, Dogecoin, Ethereum & Co. am Montagnachmittag",
-   "url": "https://www.msn.com/de-de/nachrichten/other/bitcoin-dogecoin-ethereum-co-am-montagnachmittag/ar-AA2iyyeP",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-11-30T08:23:15Z",
-   "fetchedAt": "2026-11-30T19:05:12Z",
-   "summary": "So entwickeln sich Bitcoin & Co. am Montagnachmittag.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "64688e137e99e6d9",
-   "title": "FCC chief makes bold SpaceX prediction after historic approval",
-   "url": "https://www.teslarati.com/fcc-chief-makes-bold-spacex-prediction-after-historic-approval/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-11-30T08:20:00Z",
-   "fetchedAt": "2026-11-30T08:34:55Z",
-   "summary": "FCC Chairman Brendan Carr says SpaceX's first Starmind data center satellites will launch next year. The post FCC chief makes bold SpaceX prediction after historic approval appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/09/spacex-starship-flight-14-sunset-starbase-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "59fc471bb6616cc7",
-   "title": "AKTIEN IM FOKUS 2: Tesla auf Hoch seit Juli - Fusion mit SpaceX rückt näher",
-   "url": "https://de.finance.yahoo.com/nachrichten/aktien-fokus-2-tesla-hoch-211453426.html",
-   "source": "Yahoo Finanzen",
-   "topic": "aktien",
-   "published": "2026-11-30T08:15:00Z",
-   "fetchedAt": "2026-12-01T03:05:21Z",
-   "summary": "Die Spekulation über eine Fusion hatte die Aktien von Tesla seit Ende Juli deutlich angetrieben, bevor der Wahlsieg der Demokraten zuletzt eine vorübergehend bremsende Wirkung hatte. Bei SpaceX hat ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News"
-  },
-  {
-   "id": "cd5111191dc89d1e",
-   "title": "Tesla und SpaceX: Kommt jetzt die größte Fusion aller Zeiten?",
-   "url": "https://www.merkur.de/wirtschaft/tesla-und-spacex-kommt-jetzt-die-groesste-fusion-aller-zeiten-zr-94615546.html",
-   "source": "Merkur.de",
-   "topic": "aktien",
-   "published": "2026-11-30T08:11:00Z",
-   "fetchedAt": "2026-12-01T15:05:21Z",
-   "summary": "Laut Wall Street Journal kommen die Fusionsgespräche zwischen Tesla und SpaceX voran. Was die Hochzeit im Musk-Imperium für Stimmrechte, Synergien und die Tesla-Aktionäre bedeuten würde.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.oaeCcglTNRQ-85Ff7wRfCg&pid=News"
-  },
-  {
-   "id": "4461bce83e55268d",
-   "title": "Tesla Aktie in Zahlen: Auslieferungen, Robotaxi und die Messlatte des Musk-Pakets",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XV2k5RzFKVl81YkJ3UndDb3lBS1JwMDVvZVNQZ2JrbzlqTVNkeTh6Q1FBTTdSTEVQOGpyYXI4Q2ZhV196V01iQk8wTV9WM3lHRmFsZWstaFpYb3Y0RXVXbWh4dGphTjJULXB3WVdUWnppNzFRZmI4?oc=5",
-   "source": "Investing.com Deutsch",
-   "topic": "aktien",
-   "published": "2026-11-30T08:00:00Z",
-   "fetchedAt": "2026-12-05T00:58:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "3fb869865d8b4d27",
-   "title": "Börse: Dax setzt Erholung fort, Abstand zum Rekordhoch bleibt groß",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-setzt-erholung-fort-abstand-zum-rekordhoch-bleibt-gross-a-c7bbe366-712e-4ad3-931e-74b07815e891#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-30T07:56:00Z",
-   "fetchedAt": "2026-11-30T08:05:10Z",
-   "summary": "Der Dax dürfte an die klare Erholung in der Vorwoche anknüpfen. Von seinem jüngsten Rekordhoch bei knapp über 27.000 Punkten ist der deutsche Leitindex aber noch weit entfernt. In Asien legen vor allem Techwerte zu.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "0dd3ebec04a2ac6d",
-   "title": "SpaceX-Aktienkursprognose: Aktie vor Erholung auf $141, da Google Anmietung weiterer Rechenleistung erwägt, Kraftwerk in Texas genehmigt",
-   "url": "https://www.tradingkey.com/de/analysis/stocks/us-stocks/262328010-spacex-stock-forecast-google-compute-texas-permit-tesla-merger-dilution-risk-tradingkey",
-   "source": "tradingkey",
-   "topic": "aktien",
-   "published": "2026-11-30T07:42:00Z",
-   "fetchedAt": "2026-11-30T16:05:11Z",
-   "summary": "Das Rechenleistungsgeschäft von SpaceX (SPCX) hat kürzlich zwei positive Impulse erhalten. Musk erklärte am Samstag, dass Google beabsichtigt, über den bestehenden Mietvertrag hinaus zusätzliche Reche ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.jFtVpoyk_p618xEnrWcXQw&pid=News"
-  },
-  {
-   "id": "5731a17f9b3c24e7",
-   "title": "Anlegen wie Markowitz: Mit dem Pantoffel-Portfolio den MSCI World zähmen",
-   "url": "https://www.faz.net/aktuell/finanzen/wie-etf-anleger-mit-markowitz-den-msci-world-zaehmen-koennen-accg-201719078.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-30T07:33:31Z",
-   "fetchedAt": "2026-11-30T08:05:10Z",
-   "summary": "Wie ein Nobelpreisträger mit dem populären Aktienindex MSCI World umgehen würde und wie Sparer das recht bequem nachahmen können.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/d8b47b085dca/w5000h2813x0y426/202306/43600.0.1897899493/der-oekonom-und.webp"
-  },
-  {
-   "id": "9ae9da1f71c90492",
-   "title": "Anlegen wie Markowitz: So zähmen Sie mit dem Pantoffel-Portfolio den MSCI World",
-   "url": "https://www.faz.net/aktuell/finanzen/pantoffel-portfolio-wie-harry-markowitz-privatanleger-sicherer-macht-accg-201719078.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-11-30T07:33:31Z",
-   "fetchedAt": "2026-11-30T12:05:11Z",
-   "summary": "Wie ein Nobelpreisträger mit dem populären Aktienindex MSCI World umgehen würde und wie Sparer das recht bequem nachahmen können.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/d8b47b085dca/w5000h2813x0y426/202306/43600.0.1897899493/der-oekonom-und.webp"
-  },
-  {
-   "id": "b38ba4237d4f6f12",
-   "title": "Tesla Aktie: Kurssprung über den GD200 - UBS",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uOUhiaUJfbnlqWXJmSjJBUjFsanJpZUl4cWhWU2h6Ym5MNlN2ZzlBYS1teHNVRFl0bDJ4aTUxa2JBaUVrQzRGMGczWlZ2MUVQbXE4Ukk2aElWMmxtU000eDlWNUN5d1N4eWJWeEhGd1ZqU0FBUWU4R2hjYTY?oc=5",
-   "source": "4investors.de",
-   "topic": "aktien",
-   "published": "2026-11-30T07:23:47Z",
-   "fetchedAt": "2026-12-01T00:05:16Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "b8793f721a8ba8be",
-   "title": "Merger von SpaceX und Tesla wäre ein fauler Deal zur Unzeit",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNREU5RHhzUk5mR2tUOGhwdlYtMXZNY2ZJVDNZOUpIYkxYNWhpRjFpUHdPbFFOakU5LUlnQzhoRTRsS1VzWV9Jak43R2JkR3NkS2IxOTlpZWhNalNhcTBwMVlqR0RZbUxBTDhXNE9DSjZUMDRLNGFJNElxMUV6dlRGbVJJTzRNY19EUmFvYmZWbjhVVVhaY0N5TXgwVUFrZGVURFdxVEE1d21JUnM?oc=5",
-   "source": "Börsen-Zeitung",
-   "topic": "spacex",
-   "published": "2026-11-30T07:03:00Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
-  },
-  {
-   "id": "3a0ee2f506e0d1cd",
-   "title": "WDH/AKTIEN IM FOKUS: Tesla auf Hoch seit Juli - Fusion mit SpaceX rückt näher",
-   "url": "https://de.finance.yahoo.com/nachrichten/wdh-aktien-fokus-tesla-hoch-195907562.html",
-   "source": "Yahoo Finanzen",
-   "topic": "aktien",
-   "published": "2026-11-30T06:59:00Z",
-   "fetchedAt": "2026-12-03T16:05:10Z",
-   "summary": "Die Spekulation über eine Fusion hatte die Aktien von Tesla seit Ende Juli deutlich angetrieben, bevor der Wahlsieg der Demokraten zuletzt eine vorübergehend bremsende Wirkung hatte. Bei SpaceX hat ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News"
   }
  ]
 }
