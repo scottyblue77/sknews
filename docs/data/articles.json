@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-07T00:05:12Z",
+ "generatedAt": "2026-12-07T01:05:21Z",
  "articles": [
+  {
+   "id": "5ecb0ed8d0562bc8",
+   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-07T00:57:00Z",
+   "fetchedAt": "2026-12-07T01:05:21Z",
+   "summary": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg"
+  },
   {
    "id": "1e0ca1ac6c252a83",
    "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
@@ -11345,19 +11358,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.3oBRAsFEAILLnl5kPrh7Cg&pid=News"
-  },
-  {
-   "id": "0c0902ea10ffebb7",
-   "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
-   "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-29T13:18:00Z",
-   "fetchedAt": "2026-11-29T14:05:09Z",
-   "summary": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8KQ5K66T2B82JT01V6NF7SC/atm-cash.jpg"
   }
  ]
 }
