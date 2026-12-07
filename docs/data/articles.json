@@ -1,6 +1,35 @@
 {
- "generatedAt": "2026-12-07T08:11:21Z",
+ "generatedAt": "2026-12-07T09:05:22Z",
  "articles": [
+  {
+   "id": "2288cbd02e94623c",
+   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+   "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-07T08:40:22Z",
+   "fetchedAt": "2026-12-07T09:05:22Z",
+   "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2M5WQHM74XV1CTRDCQ9ZXS3/bitcoin-etf-4.jpg"
+  },
+  {
+   "id": "ad4491b1b7d5220d",
+   "title": "Börse: Dax im Minus zum Wochenstart, Bitcoin erholt sich vom Kursrutsch",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-im-minus-zum-wochenstart-bitcoin-erholt-sich-vom-kursrutsch-a-cf98d99d-ee5a-4272-88af-91fb9c2e897e#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-07T08:14:00Z",
+   "fetchedAt": "2026-12-07T09:05:22Z",
+   "summary": "Der deutsche Leitindex startet mit leichten Verlusten in die neue Woche. Anleger sorgen sich weiter um den KI-Sektor. Der Bitcoin erholt sich von seinem jüngsten Kursrutsch.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [
+    "Bitcoin",
+    "DAX"
+   ],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
   {
    "id": "ef8f6b79da369f88",
    "title": "Marktbericht: Fed-Zinsentscheid macht Anleger unruhig",
@@ -68,6 +97,51 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg"
   },
   {
+   "id": "17bd8bd85decbef7",
+   "title": "Nvidia-Sorgen drücken weiter auf Dax - Mercedes gefragt",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/nvidia-sorgen-dr%C3%BCcken-weiter-auf-dax-mercedes-gefragt/ar-AA2j0IJ7",
+   "source": "Reuters via MSN",
+   "topic": "aktien",
+   "published": "2026-12-07T00:41:17Z",
+   "fetchedAt": "2026-12-07T09:05:22Z",
+   "summary": "Frankfurt, 07. Dez (Reuters) - Sorgen um den KI-Chipkonzern Nvidia haben den Dax am Montag erneut belastet. Der geringe Anteil an Technologiewerten im deutschen Leitindex begrenzte jedoch die Verluste ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.kL5JbsScxtrLlx9KBZ3BHA&pid=News"
+  },
+  {
+   "id": "8b63550f59aa21b3",
+   "title": "Batteriehersteller stellt Produktion ein: Tesla & GM betroffen, CATL profitiert!",
+   "url": "https://www.wallstreet-online.de/nachricht/21800858-hacker-angriff-batteriehersteller-stellt-produktion-ein-tesla-gm-betroffen-catl-profitiert",
+   "source": "wallstreet-online",
+   "topic": "aktien",
+   "published": "2026-12-07T00:41:00Z",
+   "fetchedAt": "2026-12-07T09:05:22Z",
+   "summary": "Der südkoreanische Batteriehersteller LG Energy Solution ist Opfer einer Cyberattacke geworden. Der Produktionsausfall betrifft auch Tesla und General Motors.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.td8XSUf_6so0gL3oFi8O8w&pid=News"
+  },
+  {
+   "id": "5eab7ffac9f48be3",
+   "title": "Tesla Roadster: Details zu Preis und geplanter Auslieferung",
+   "url": "https://www.msn.com/de-at/technik/technologieunternehmen/tesla-roadster-details-zu-preis-und-geplanter-auslieferung/vi-AA2j12vk",
+   "source": "YouTube via MSN",
+   "topic": "tesla",
+   "published": "2026-12-07T00:30:00Z",
+   "fetchedAt": "2026-12-07T09:05:22Z",
+   "summary": "Der geplante Tesla Roadster soll in den drei Modellvarianten Performance, Thrust und Rocket erscheinen. Insbesondere die Thrust-Version verspricht durch den Einsatz von Kaltgastriebwerken eine Beschle ...",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.8CklcDDwHcbSUOnZEF3IwQ&pid=News"
+  },
+  {
    "id": "1e0ca1ac6c252a83",
    "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
    "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -79,6 +153,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg"
+  },
+  {
+   "id": "104c505bf6bb1248",
+   "title": "Tesla Vision 2026: Cybercab, FSD 15 und humanoide Roboter",
+   "url": "https://www.msn.com/de-de/auto/allgemein/tesla-vision-2026-cybercab-fsd-15-und-humanoide-roboter/vi-AA2j0WSE",
+   "source": "YouTube via MSN",
+   "topic": "tesla",
+   "published": "2026-12-06T23:30:00Z",
+   "fetchedAt": "2026-12-07T09:05:22Z",
+   "summary": "Auf der Tesla-Hauptversammlung 2026 in der Gigafactory Texas skizziert Elon Musk die Zukunft des Unternehmens mit einem Fokus auf künstliche Intelligenz und Robotik. Die Präsentation umfasst die Weite ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.mbC5tvntPEYTYukGDvGygg&pid=News"
   },
   {
    "id": "1a7c34d9a925cb85",
@@ -192,6 +281,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56349-new-knight-armor-sets-coming-in-patch-12-2.jpg"
+  },
+  {
+   "id": "9fe9be464aae97ee",
+   "title": "Elon Musk räumt ein, hereingelegt worden zu sein: Der HW3 wird kein FSD-Upgrade mehr erhalten.",
+   "url": "https://eu.36kr.com/de/p/4101679277835273",
+   "source": "eu.36kr",
+   "topic": "tesla",
+   "published": "2026-12-06T18:35:00Z",
+   "fetchedAt": "2026-12-07T09:05:22Z",
+   "summary": "Laut aktuellen Branchenberichten wird die einmalige Kaufoption für Tesla Full Self-Driving (FSD) zum bisherigen Preis von 64.000 Yuan offiziell eingestellt – diese Änderung betrifft die beliebte einma ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.WxI0kB-D_8u9FcklNA3izg&pid=News"
   },
   {
    "id": "de5ebb3bf4393553",
@@ -338,6 +442,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/f3475be8fc9e/w4898h2755x0y255/202609/43601.0.2496860164/dws-chef-stefan-hoops-kommt-in.webp"
+  },
+  {
+   "id": "f50bbd63a4b5f898",
+   "title": "Bitcoin-Kurs aktuell: Bitcoin bewegt sich nahe seines Drei-Jahres-Tief",
+   "url": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-aktuell-bitcoin-bewegt-sich-nahe-seines-drei-jahres-tief/27382428.html",
+   "source": "WirtschaftsWoche",
+   "topic": "crypto",
+   "published": "2026-12-06T11:17:00Z",
+   "fetchedAt": "2026-12-07T09:05:22Z",
+   "summary": "Lesen Sie die aktuellsten Bitcoin-Nachrichten von heute im Newsblog der WirtschaftsWoche und prüfen Sie den aktuellen Bitcoin-Kurs in Euro (€) und US-Dollar ($).",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.JhFgXg3S4rdlT0jiEug1Qg&pid=News"
   },
   {
    "id": "72091499b7653c3e",
@@ -11229,126 +11348,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.dRRynGby_clyHgB0HypIaQ&pid=News"
-  },
-  {
-   "id": "aa69a68dbc5402ac",
-   "title": "Starlink: SpaceX bestreitet Nutzung durch Iran",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2eTZUd2JtWEk2N1p6QkdyRHZqTG44RWdpMElVX0lDYmt1V0psSjh3enpYb0llY2w2Sllvcm41NXZnN0x0TlE?oc=5",
-   "source": "ORF",
-   "topic": "spacex",
-   "published": "2026-11-29T17:50:28Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
-  },
-  {
-   "id": "b2e0ff2d240ea440",
-   "title": "Starship-Konkurrenz aus Deutschland: Isar Aerospace will über 100 Meter hohe Riesenrakete bauen",
-   "url": "https://t3n.de/news/starship-konkurrenz-deutschland-isar-aerospace-riesenrakete-100-meter-1776068/",
-   "source": "t3n",
-   "topic": "spacex",
-   "published": "2026-11-29T17:30:00Z",
-   "fetchedAt": "2026-11-30T15:05:13Z",
-   "summary": "Das Starship ist die bislang größte Rakete der Welt. Bald könnte Konkurrenz aus Deutschland dazu kommen. Isar Aerospace arbeitet an einer Riesenrakete.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.jeh6Nkw0Xb7v0MWZ8cVoHg&pid=News"
-  },
-  {
-   "id": "3d73d226ef9b0289",
-   "title": "Anschlag im Auftrag Russlands?: Mutmaßliche Starlink-Saboteure werden an Polen ausgeliefert",
-   "url": "https://www.zeit.de/news/2026-11/30/mutmassliche-starlink-saboteure-werden-an-polen-ausgeliefert",
-   "source": "ZEIT ONLINE",
-   "topic": "spacex",
-   "published": "2026-11-29T17:28:00Z",
-   "fetchedAt": "2026-11-30T15:05:13Z",
-   "summary": "Hier finden Sie Informationen zu dem Thema „Anschlag im Auftrag Russlands?“. Lesen Sie jetzt „Mutmaßliche Starlink-Saboteure werden an Polen ausgeliefert“.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.qI7bYxqFQtbCI6Rb1Ew_5w&pid=News"
-  },
-  {
-   "id": "f1227571266add09",
-   "title": "SpaceX Aktie: Tesla-Fusion rückt näher, Einigung bis Jahresende bleibt offen",
-   "url": "https://goldesel.de/aktien/news/spacex-aktie-tesla-fusion-ruckt-naher-einigung-bis-jahresende-bleibt-offen",
-   "source": "goldesel",
-   "topic": "aktien",
-   "published": "2026-11-29T16:36:00Z",
-   "fetchedAt": "2026-11-30T14:05:16Z",
-   "summary": "KurzüberblickSpaceX und Tesla verhandeln laut Berichten über einen Zusammenschluss gegen Aktien.Eine Einigung könnte noch 2026 zustande ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.vpOeumIskcuYkqq58BgyWw&pid=News"
-  },
-  {
-   "id": "1d5831678ed99838",
-   "title": "TÜV-Report 2027: Tesla Model Y und MG4 mit deutlichen Mängeln",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRmJCVTBkOWI4R1JhM0lTNURIZEotLXVPUVp5SnRrVmJPTWtMR0FMWTk3NzFtbWtodXNLcUhLMEpJbnU0VE1JZnlwY19sRkJjZzE2MHM4Rk5PaDJpTUFUM1hraHNnZWRVNjR0VVZKcVVVRC1RWWdwZ2d0dUtESk5VTVNIS25Tc25oX0gxVExkUUI1MWpyWFdYWWp5N3RWX1E2VWdZdWRXdldLcXpqV0ZoS0t0a1U?oc=5",
-   "source": "Motorsport-Total.com",
-   "topic": "tesla",
-   "published": "2026-11-29T16:26:04Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "7e3a3637cd49c9bb",
-   "title": "Die Patchnotes für Patch 12.1.5: Alle Klassenänderungen für World of Warcraft: Midnight",
-   "url": "https://www.msn.com/de-at/nachrichten/other/die-patchnotes-f%C3%BCr-patch-1215-alle-klassen%C3%A4nderungen-f%C3%BCr-world-of-warcraft-midnight/vi-AA2iv9gL",
-   "source": "YouTube via MSN",
-   "topic": "wow",
-   "published": "2026-11-29T16:25:02Z",
-   "fetchedAt": "2026-11-30T01:05:09Z",
-   "summary": "Wir gucken uns in diesem Video alle Klassenänderungen an, die mit Patch 12.1.5 von World of Warcraft: Midnight ins Spiel kommen. Quelle: ► Abo und Like nicht vergessen! ► Kanalmitglied werden und exkl ...",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Ghup0Vh2b8W6eywPTxpPdQ&pid=News"
-  },
-  {
-   "id": "3f6411645f2cc66e",
-   "title": "World of Warcraft: Forever ist nicht der \"Retail-Killer\" - sondern Midnight ist das gerade selbst",
-   "url": "https://www.msn.com/de-at/gaming/allgemein/world-of-warcraft-forever-ist-nicht-der-retail-killer-sondern-midnight-ist-das-gerade-selbst/vi-AA2iuzRl",
-   "source": "YouTube via MSN",
-   "topic": "wow",
-   "published": "2026-11-29T16:25:02Z",
-   "fetchedAt": "2026-11-30T01:05:09Z",
-   "summary": "Vier Bosse, viel Trash und eine Reihe cooler Mechaniken. Das ist die nekrotische Schneise, ein neuer Dungeon im Gebiet Bastion. Alles, was ihr über die Bosse wissen müsst, erfahrt ihr im Video. Abo ...",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.or1Ud_bmpBpo-LEmwXoyKA&pid=News"
-  },
-  {
-   "id": "4fbdc383d10f317e",
-   "title": "Tesla: Kurs steigt bei Fusionsplänen mit SpaceX",
-   "url": "https://www.wallstreet-online.de/nachricht/21768338-blickpunkt-tesla-kurs-fusionsplaenen-spacex",
-   "source": "wallstreet-online",
-   "topic": "aktien",
-   "published": "2026-11-29T16:17:00Z",
-   "fetchedAt": "2026-11-30T14:05:16Z",
-   "summary": "Tesla legt um 4,65 % zu und gewinnt damit deutlich stärker als Volkswagen (VW) Vz, Toyota und Ford Motor. 30.11.2026 ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.sZNn8XmufhdewJwh1lyvVQ&pid=News"
   }
  ]
 }
