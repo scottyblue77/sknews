@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-07T16:05:14Z",
+ "generatedAt": "2026-12-07T17:05:13Z",
  "articles": [
+  {
+   "id": "67fbf44b70b6d215",
+   "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+   "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-07T16:52:29Z",
+   "fetchedAt": "2026-12-07T17:05:13Z",
+   "summary": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98KY9P0E3ZXRH7G3TZ70SFT/hi-how-binance-legal-victory-turned-it-into-wall-streets-favorite-crypto.png"
+  },
   {
    "id": "67fc6c06964dfd36",
    "title": "What’s the Tesla Rocket Roadster doing at the Starship launch pad",
@@ -245,6 +258,21 @@
    "imgTried": true
   },
   {
+   "id": "de06e35e83f0104c",
+   "title": "Bitcoin steigt nach Verlusten wegen US-Warnung zu KI-Verschlüsselungsrisiken",
+   "url": "https://www.msn.com/de-ch/finanzen/allgemein/bitcoin-steigt-nach-verlusten-wegen-us-warnung-zu-ki-verschl%C3%BCsselungsrisiken/ar-AA2j26Fk",
+   "source": "Euronews Deutsch via MSN",
+   "topic": "crypto",
+   "published": "2026-12-07T07:08:56Z",
+   "fetchedAt": "2026-12-07T17:05:13Z",
+   "summary": "Bitcoin erholt sich am Montag nach einer Woche mit schweren Verlusten. Auslöser war eine US-Warnung, dass KI Verschlüsselung knacken könnte. Banken und Zahlungsdienste haben dasselbe Problem, nur acht ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.PSik4j-PV0yAOaTLPLsZMw&pid=News"
+  },
+  {
    "id": "2e245daa1c22eb21",
    "title": "Börse: Dax unter Druck, KI-Sektor verunsichert Anleger, Tesla fällt zweistellig",
    "url": "https://www.msn.com/de-de/nachrichten/other/b%C3%B6rse-dax-unter-druck-ki-sektor-verunsichert-anleger-tesla-f%C3%A4llt-zweistellig/ar-AA2j0Dp4",
@@ -390,6 +418,21 @@
    "image": "https://www.bing.com/th?id=ONUT.1o3YG1kmgmB54qk0_JVarw&pid=News"
   },
   {
+   "id": "c335b805a116f936",
+   "title": "Was wird 1 Bitcoin 2030 wert sein?",
+   "url": "https://www.handelsblatt.com/vergleich/was-wird-1-bitcoin-2030-wert-sein/",
+   "source": "Handelsblatt",
+   "topic": "crypto",
+   "published": "2026-12-07T05:21:00Z",
+   "fetchedAt": "2026-12-07T17:05:13Z",
+   "summary": "Wie viel ein Bitcoin im Jahr 2030 wert sein wird, hängt maßgeblich von der Haltung der Staaten gegenüber Kryptowährungen ab. El Salvador hatte Bitcoin zeitweise als offizielles Zahlungsmittel ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.TP3f_bOtJadO5kjZsWbAEQ&pid=News"
+  },
+  {
    "id": "8c8a46b17a3074df",
    "title": "Fusion von Tesla und SpaceX vorerst gescheitert",
    "url": "https://www.ksta.de/wirtschaft/fusion-von-tesla-und-spacex-vorerst-gescheitert-1434415",
@@ -494,6 +537,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Ar_Ca5EcYwqeG5wfuaMhqg&pid=News"
+  },
+  {
+   "id": "61deeb660898f89e",
+   "title": "Digitalwährungen im Fokus: So bewegen sich Bitcoin & Co. am Mittag",
+   "url": "https://www.msn.com/de-de/nachrichten/other/digitalw%C3%A4hrungen-im-fokus-so-bewegen-sich-bitcoin-co-am-mittag/ar-AA2j1SfY",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-07T03:43:07Z",
+   "fetchedAt": "2026-12-07T17:05:13Z",
+   "summary": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Mittag.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.VKSbSrRK3fx5JKwtBr4s9Q&pid=News"
   },
   {
    "id": "432e6b9ac9e8bb27",
@@ -11289,65 +11347,6 @@
     "SpaceX Starship"
    ],
    "image": ""
-  },
-  {
-   "id": "d069d98ac7245299",
-   "title": "Tesla-Aktie: Spielen Roboter schon eine größere Rolle als Autos?",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMkNJcm05MDc1UnlZM3JyMEVzbmotUEJrSWhDakVMeXlWdEx0a1JlZnhJX2pKdzZJQ1hGVGpOTVUzQVpmYzNoeUpndzAxVlZleERnNFhJZ2RTNUp4eHRrR1pWWVBVSFNzOUNydDlzUWhUanl1ZXgtTnA1RkxaazVJVFZERlZYSG9GQ09NcHlQLXduOUFRQmc?oc=5",
-   "source": "sharedeals.de",
-   "topic": "aktien",
-   "published": "2026-11-30T11:07:07Z",
-   "fetchedAt": "2026-12-01T00:05:16Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "2e77a9e69e1c80c6",
-   "title": "Aktuell: SpaceX-Angebot für Tesla noch diese Woche möglich, Knackpunkt Aktien-Prämie",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFBXV2czcXlraExvVzcyaVp3cEFqRUVUMTl0Q1JJcGJ1QmFSOTdtVFNFMXlHeWJFaHlHalZPN3ZybElBQy1OZG5RNU1WZnVYdFRBZFM4Tk9WU29DWXZVbGNOWnpvdjdYMGVqNGRScHJNenZmNHFrdkNHaEZDODFJMEpFRDVvR1NPZUwyX2t6UHVvWGE1S2d3ZVpLR3VyWm_SAaQBQVVfeXFMTWpIeUY5Q1N1SC0teTJGYjlfc2dLQmg2V1pqZnlJVVFMRVRUaDduem1RaHNHRURUN25uZWJCQ0lrVGNuYXI4Q2NEa1BjcjlnTVVsY0FhNVdkSHNwWkNMcXdxX2RXNWdRZWdteG91Q0Q3RFMta19fVGRvQmUwR0k5a0F5NXVQVTdZaUFDekVMRVAzMi05WVY3enljbmJfQV82TGdMUFI?oc=5",
-   "source": "Teslamag.de",
-   "topic": "tesla",
-   "published": "2026-11-30T11:02:03Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "0222afb3ab4e11dc",
-   "title": "So viel hätten Anleger mit einem Investment in Ethereum Classic von vor 3 Jahren verloren",
-   "url": "https://www.msn.com/de-de/nachrichten/other/so-viel-h%C3%A4tten-anleger-mit-einem-investment-in-ethereum-classic-von-vor-3-jahren-verloren/ar-AA2iyTKd",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-11-30T10:43:04Z",
-   "fetchedAt": "2026-11-30T20:05:13Z",
-   "summary": "Bei einer frühen Ethereum Classic-Investition müssten Investoren so viel Verlust verbuchen.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "e916bccdcffb2825",
-   "title": "Worst November since 2018: Three things to know in Bitcoin this week",
-   "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-30T10:19:57Z",
-   "fetchedAt": "2026-11-30T11:05:08Z",
-   "summary": "Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NVGW5AHHBY82RRAGGK1WFC/sad-graphics-960x640.webp"
   }
  ]
 }
