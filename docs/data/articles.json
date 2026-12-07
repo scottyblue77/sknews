@@ -1,6 +1,59 @@
 {
- "generatedAt": "2026-12-07T06:05:12Z",
+ "generatedAt": "2026-12-07T07:05:13Z",
  "articles": [
+  {
+   "id": "ef8f6b79da369f88",
+   "title": "Marktbericht: Fed-Zinsentscheid macht Anleger unruhig",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-07T06:30:44Z",
+   "fetchedAt": "2026-12-07T07:05:13Z",
+   "summary": "Vor dem Zinsentscheid der US-Notenbank am Mittwoch bleiben die Anleger zurückhaltend. Nach zwei Gewinnwochen in Folge dürften einige auch zu Gewinnmitnahmen neigen. Der Bitcoin bleibt ebenfalls ein Thema.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/60328dbe-55d8-4ee8-b40f-4767492cbee2/AAABocRyROQ/AAABnSSvrFg/16x9-big/boerse-548.jpg?width=1920"
+  },
+  {
+   "id": "450acc4b8db4c318",
+   "title": "Mein Geld: Wie lasse ich mir meine Abfindung auszahlen?",
+   "url": "https://www.faz.net/aktuell/finanzen/abfindung-auf-einen-schlag-oder-in-raten-was-ist-steuerlich-sinnvoller-accg-201696112.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-07T06:16:48Z",
+   "fetchedAt": "2026-12-07T07:05:13Z",
+   "summary": "Ein Ingenieur wird entlassen. Die Abfindung kann er auf einen Schlag oder in Raten bekommen. Nun fragt er sich, was er tun soll.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/ecd22f7ccbcd/w4009h2255x504y0/202401/43601.0.66887037/langjaehrige-mitarbeiter-mit.webp"
+  },
+  {
+   "id": "038009325680f544",
+   "title": "Elon Musk’s pitch to Uber drivers: stop driving, start owning",
+   "url": "https://www.teslarati.com/elon-musks-pitch-to-uber-drivers-stop-driving-start-owning/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-07T06:11:59Z",
+   "fetchedAt": "2026-12-07T07:05:13Z",
+   "summary": "Elon Musk says Uber drivers could own Tesla robotaxi fleets that earn them money nonstop. The post Elon Musk’s pitch to Uber drivers: stop driving, start owning appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2025/12/tesla-robotaxi-app-expansion-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "a22532d2747bde57",
+   "title": "BN254 explained: What Ethereum’s warning means for crypto",
+   "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-07T06:00:11Z",
+   "fetchedAt": "2026-12-07T07:05:13Z",
+   "summary": "Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
+  },
   {
    "id": "5ecb0ed8d0562bc8",
    "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
@@ -41,6 +94,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96K0GYCS8MRXPFTPDS193Y4/screenshot-2026-12-07-080840.jpg"
   },
   {
+   "id": "d3088ffc53182df5",
+   "title": "Dax tiefer erwartet - Konjunktur und Thyssenkrupp-Töchter im Blick",
+   "url": "https://www.msn.com/de-de/nachrichten/other/dax-tiefer-erwartet-konjunktur-und-thyssenkrupp-t%C3%B6chter-im-blick/ar-AA2j0ChI",
+   "source": "Reuters via MSN",
+   "topic": "aktien",
+   "published": "2026-12-06T22:42:06Z",
+   "fetchedAt": "2026-12-07T07:05:13Z",
+   "summary": "Frankfurt, 07. Dez (Reuters) - Der Dax wird am Montag der Kursentwicklung an den Terminmärkten zufolge mit Verlusten in den Handel starten. Am Freitag hatte der deutsche Leitindex 0,4 Prozent höher be ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.90FKSqazYJX_euXPULb5aA&pid=News"
+  },
+  {
    "id": "7be4a262445ccf27",
    "title": "SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield",
    "url": "https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/",
@@ -53,6 +121,36 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/10/spacex-gwynne-shotwell-flag-1000x600.jpg",
    "imgTried": true
+  },
+  {
+   "id": "3e4637d413760b11",
+   "title": "Bitcoin in Unternehmensbilanzen: Was die Kryptokrise für die Aktien von Strategy & Co. heißt",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/bitcoin-in-unternehmensbilanzen-was-die-kryptokrise-f%C3%BCr-die-aktien-von-strategy-co-hei%C3%9Ft/ar-AA2j0eeT",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-06T22:06:00Z",
+   "fetchedAt": "2026-12-07T07:05:13Z",
+   "summary": "Jahrelang galt in der Branche das Gebot, Bitcoin niemals zu verkaufen, doch nun schreibt ausgerechnet die Nummer zwei ihre Regeln um. Schuld ist eine unscheinbare Kennzahl.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.4I--3QkaU7v8GkRMr1CHAA&pid=News"
+  },
+  {
+   "id": "92851bed39718668",
+   "title": "Bitcoin droht Drei-Jahres-Tief: Prognose halbiert sich auf 100.000 Dollar",
+   "url": "https://www.msn.com/de-at/finanzen/allgemein/bitcoin-droht-drei-jahres-tief-prognose-halbiert-sich-auf-100-000-dollar/ar-AA2j08cY",
+   "source": "Die Presse via MSN",
+   "topic": "crypto",
+   "published": "2026-12-06T21:51:30Z",
+   "fetchedAt": "2026-12-07T07:05:13Z",
+   "summary": "Die Sorge, dass immer leistungsfähigere KI-Modelle gängige Verschlüsselungssysteme knacken könnten, erschüttert den Kryptomarkt. Seit Donnerstag hat der Bitcoin rund 20 Prozent verloren, während Techn ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.g9874NSNwM0f2eGT-6ZFrQ&pid=News"
   },
   {
    "id": "088b0c2488594b04",
@@ -133,6 +231,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/6ae56e11ed29/w3688h2074x0y88/202609/43601.0.2607905734/prospekte-werden-seltener.webp"
+  },
+  {
+   "id": "fbc3c6cc358a7c63",
+   "title": "Tesla FSD v15: Reality View startet im neuen Model Y",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-reality-view-neues-model-y",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-06T16:00:00Z",
+   "fetchedAt": "2026-12-07T07:05:13Z",
+   "summary": "Tesla überarbeitet mit FSD (Supervised) v15.0.2 das komplette Fahrnetzwerk und führt die neue Reality View ein.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.HoxNDO00oOGoM62cDWP-PA&pid=News"
   },
   {
    "id": "7f6f13a1f4a1c52f",
@@ -253,6 +366,22 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ibNrn22Dgf5CGWVhepMy9A&pid=News"
+  },
+  {
+   "id": "7f9685f415e9b096",
+   "title": "Bitcoin: Kurs schmiert ab - Angst in der Kryptobranche",
+   "url": "https://www.n-tv.de/wirtschaft/Bitcoin-Kurs-schmiert-ab-Angst-in-der-Kryptobranche-id31616831.html",
+   "source": "n-tv Nachrichten",
+   "topic": "crypto",
+   "published": "2026-12-06T09:56:00Z",
+   "fetchedAt": "2026-12-07T07:05:13Z",
+   "summary": "Der Bitcoin-Kurs legt in Folge von Sicherheitsbedenken eine tagelange Talfahrt hin. Es wird zwar beschwichtigt, doch noch ist ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.n-tv.de/img/31616864/1796627943/Img_16_9/1200/572999603.jpg",
+   "imgTried": true
   },
   {
    "id": "bf52635c5a441d72",
@@ -11220,143 +11349,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ryYeCDZj4z6nkwtAsLeVlg&pid=News"
-  },
-  {
-   "id": "f979e7a0eb897bcd",
-   "title": "SpaceX Aktie: Sonderausschüsse feilschen um den Tausch",
-   "url": "https://www.finanztrends.de/news/spacex-aktie-sonderausschuesse-feilschen-um-tausch/",
-   "source": "Finanztrends",
-   "topic": "aktien",
-   "published": "2026-11-29T16:00:00Z",
-   "fetchedAt": "2026-11-30T05:05:08Z",
-   "summary": "Ein möglicher Aktientausch könnte SpaceX-Anteile verwässern; ein Angebot oder eine Einigung liegt bislang nicht vor.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.BiJbVjRY7UZyi0ea9FksJA&pid=News"
-  },
-  {
-   "id": "efebff0883a5a9a2",
-   "title": "Musk „außer sich vor Wut“: Iran soll mit Starlink US-Soldaten angegriffen haben",
-   "url": "https://www.heise.de/news/Irans-Militaer-hat-angeblich-Starlink-fuer-Angriffe-auf-US-Truppen-benutzt-11541964.html",
-   "source": "heise online",
-   "topic": "spacex",
-   "published": "2026-11-29T16:00:00Z",
-   "fetchedAt": "2026-11-30T08:05:10Z",
-   "summary": "Nach dem Angriff der USA und Israels auf den Iran hat die Islamische Republik laut einem Zeitungsbericht auch mithilfe von Starlink zurückgeschlagen.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.woptt6iqs2hVdCH6zrU-cQ&pid=News"
-  },
-  {
-   "id": "95dda912834321c4",
-   "title": "Tesla Holiday Update 2026: Was wirklich plausibel ist",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-holiday-update-2026-funktionen-geruechtecheck",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-11-29T16:00:00Z",
-   "fetchedAt": "2026-11-30T08:34:55Z",
-   "summary": "Teslas Holiday Update gehört traditionell zu den umfangreichsten Softwarepaketen des Jahres. Für 2026 gibt es erste Hinweise aus Firmware-Dateien, versteckten Software-Schaltern und bereits in China ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.-tdbe310ZifFyfwqACBaXg&pid=News"
-  },
-  {
-   "id": "984abf623fc70528",
-   "title": "DAX‑Prognose: Höher – SAP, Ottobock, Infineon, Siemens Energy, Rheinmetall, Nvidia, Marvell im Fokus",
-   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-hoeher-sap-ottobock-infineon-siemens-energy-rheinmetall-nvidia-marvell-im-fokus-20456702.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-11-29T16:00:00Z",
-   "fetchedAt": "2026-12-01T06:05:15Z",
-   "summary": "DAX schloss leicht im Minus. Zum Start in den Dienstag wird er wieder höher erwartet. Fokus heute auf Inflation in Europa und Quartalszahlen von Marvell Technology.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.VzBFoG5WuF8RxHWhiS4YoA&pid=News"
-  },
-  {
-   "id": "a8f268085d8a7ea5",
-   "title": "Märkte am Morgen: Nvidia, Anthropic, Tesla, SpaceX, Infineon, Hochtief, MTU",
-   "url": "https://www.deraktionaer.de/videos/aktien/maerkte-am-morgen-nvidia-anthropic-tesla-spacex-infineon-hochtief-mtu-20456830.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-11-29T16:00:00Z",
-   "fetchedAt": "2026-12-01T11:05:11Z",
-   "summary": "Bei den Einzelwerten geht es heute um Nvidia, Anthropic, Tesla, SpaceX, Infineon, Hochtief und MTU. Martin Weiß, stellvertretender Chefredakteur vom Anlegermagazin DER AKTIONÄR, informiert über die Lage an den Märkten.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://images.boersenmedien.com/images/e1a72192-ef43-46cb-b8b2-b433d98825e3.jpg?w=1280",
-   "imgTried": true
-  },
-  {
-   "id": "a38b085a158b4d4f",
-   "title": "Bitcoin Kurs Ethereum (BTC/ETH) - Kurs & Rechner",
-   "url": "https://coinmarketcap.com/de/currencies/bitcoin/btc/eth/",
-   "source": "coinmarketcap",
-   "topic": "crypto",
-   "published": "2026-11-29T16:00:00Z",
-   "fetchedAt": "2026-12-02T07:05:21Z",
-   "summary": "Diese Tabelle zeigt den Verlauf der Umrechnungskurse von BTC in ETH für jeden Tag der Vorwoche an. Diese Kursverläufe werden ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://s2.coinmarketcap.com/static/cloud/img/splash_600x315_1.png?_=9097562",
-   "imgTried": true
-  },
-  {
-   "id": "99f212589aae2845",
-   "title": "Satelliten-Dienst: Bericht: Teheran nutzte Musks Starlink im Krieg gegen USA",
-   "url": "https://www.zeit.de/news/2026-11/29/bericht-teheran-nutzte-musks-starlink-im-krieg-gegen-usa",
-   "source": "ZEIT ONLINE",
-   "topic": "spacex",
-   "published": "2026-11-29T15:40:00Z",
-   "fetchedAt": "2026-12-05T15:05:22Z",
-   "summary": "Hier finden Sie Informationen zu dem Thema „Satelliten-Dienst“. Lesen Sie jetzt „Bericht: Teheran nutzte Musks Starlink im Krieg gegen USA“.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.yEmnSlg-bmcFCUuFMM25XQ&pid=News"
-  },
-  {
-   "id": "340f54d3d94b0f9d",
-   "title": "Deutsche Bank Sees a 2030 “Launch Deficit” if SpaceX Keeps Starship for Itself. That’s Rocket Lab’s Opening",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSEpWUHRrOHVHX09OYWRvaVU1Z2g3VWJmZHpNcmYyQXljVExxTXVFS3NOSEJySDQ4Z2lmeTgzcFc1czFvZktxZnN0R3ZCak1wQ0p3UVBVQ2pFc2REUHM3N3E1RjFYdVRWVkpUZ2VoYVlTYVhsODZHTTNyblRWM0I1c0lSTTFqcHdhOUZNTWxsemh4Vm11cHoyODVJd0VuUU01TVVkVXpRaW14eWNzelBnM3BKaVF3Z2RKRDBlcXFLSm45UUQ1WHNPSnBDSQ?oc=5",
-   "source": "TIKR.com",
-   "topic": "spacex",
-   "published": "2026-11-29T15:10:30Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
-  },
-  {
-   "id": "cfb2e15b61d72b56",
-   "title": "Musk Backs Gavin Baker: SpaceX Engineers Have “Solved Those Problems” of Orbital Compute. Starship Reuse Is What’s Left",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUF81RWlrUEpOeUJjSHZLOXhCcDB2b1RPTnNWaTlaaGR5NnU2VjBrc2pGNjV4S2wyWjFHLWpxMzNZNEpTbWV5aU8yNXRfeGhaYlpFS2s3WXM3OXQ4Q2dreXNsbGMtQklzTjBVWG00V2NsMnB3TkVkdW5USDVkRl9Ha3V1MjBxMEp4dlRsNDYtOGF1bFh0QXoyUl9ZMXk1QVpTYzdHZEszUHVKR3FIT2dLVjlSSVl2YndjVWp2eTJ6YUdfWDVabGNfclZ4UTRQRUh3c0I5RUhOVmpCaUE?oc=5",
-   "source": "TIKR.com",
-   "topic": "spacex",
-   "published": "2026-11-29T15:10:30Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
   }
  ]
 }
