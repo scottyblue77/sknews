@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-06T23:22:28Z",
+ "generatedAt": "2026-12-07T00:05:12Z",
  "articles": [
+  {
+   "id": "1e0ca1ac6c252a83",
+   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+   "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-06T23:49:31Z",
+   "fetchedAt": "2026-12-07T00:05:12Z",
+   "summary": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg"
+  },
+  {
+   "id": "1a7c34d9a925cb85",
+   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+   "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-06T23:18:18Z",
+   "fetchedAt": "2026-12-07T00:05:12Z",
+   "summary": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96K0GYCS8MRXPFTPDS193Y4/screenshot-2026-12-07-080840.jpg"
+  },
   {
    "id": "7be4a262445ccf27",
    "title": "SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield",
@@ -244,6 +270,21 @@
    "image": "https://www.bing.com/th?id=ONUT.mfjzKu1Cqiekyn9Opu1tgA&pid=News"
   },
   {
+   "id": "d444f0d18d6b067f",
+   "title": "Rückschlag für Elon Musk: Zwei-Tonnen-Starlink nach Fehlfunktion unkontrolliert abgestürzt",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd2pEOGZHTnRwNkNRa1B0ckdWbXFmbjAtV2xXb2lTRmFvLW55bXMzUGk2Mk1MMFMxMEZOSVZBZUpjLW5aNVFZT293cW9wSWdXcnNQaVBFTW5ET3c4UnRuRllzc3RZRHBIVFVyRGlDX1FmVFpWa24tLXZFVUg5NXhtaXpKckxQMjhjejB0Z3d5RkZxcF9NLUpYZkhfc3ZOMXkzSGtJODlZZkg?oc=5",
+   "source": "Frankfurter Rundschau",
+   "topic": "spacex",
+   "published": "2026-12-06T08:39:00Z",
+   "fetchedAt": "2026-12-07T00:05:12Z",
+   "summary": "",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": ""
+  },
+  {
    "id": "1b84d6b5ce028693",
    "title": "Musk: „Drittanbieter“ soll an Teslas HW3-Debakel schuld sein",
    "url": "https://www.heise.de/news/Musk-Drittanbieter-soll-an-Teslas-HW3-Debakel-schuld-sein-11550928.html",
@@ -312,6 +353,7 @@
    "summary": "Ein zwei Tonnen schwerer Starlink-Satellit ist nach dem Starship-Start ausgefallen und unkontrolliert abgestürzt. Jetzt ist er wieder in die Atmosphäre eingtreten.",
    "via": "Suche: Starlink",
    "matched": [
+    "SpaceX Starship",
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.dFmPGFZz8C_2UtVlUbWIww&pid=News"
@@ -497,6 +539,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56357-all-returning-pvp-elite-transmog-sets-on-patch-12-2-ptr.png"
+  },
+  {
+   "id": "5de8c5934e577166",
+   "title": "FCC erlaubt SpaceX eine Million Starmind-Satelliten bis 2040",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdHZFMGhReG56cmRJNFNpQXhHcGNKMEhqektPMy1McDI0VF9ybEFLYUNfUjlWTTZNVERSdWxYTnR1UlM5emF1VXZfMzY5My02MUw0Ym5nOXJ3T1ByYnhsQlRnNHRSWUt4T3U1eEFJemc0elh1ZldpVEJkYktuRmdIRjNwQ3h1YkV1d2ZrYw?oc=5",
+   "source": "aktien.news",
+   "topic": "spacex",
+   "published": "2026-12-05T14:52:18Z",
+   "fetchedAt": "2026-12-07T00:05:12Z",
+   "summary": "",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": ""
   },
   {
    "id": "5b41c56222541141",
@@ -784,6 +841,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.zILimjJdYZV2gLQhK_CVTQ&pid=News"
+  },
+  {
+   "id": "cb01c804fa248d4d",
+   "title": "Musks Weltraumfirma SpaceX-Börsendebüt macht Musk zum Billionär",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbXp0X1hrN05SdnVHVkMxQ0RxLWRJMmtraGROcXBWYmF0X2Jvcnk4UXM0OVBiTW5FbG50azJqT1NVZUxHcnZuWHJIUktFOGxMYmRhOU9UZjJDSFpVUmFDNmhpaUlMWTdzZWJlMnJZUXBNZzB0R2ZnYzdqNzl3dG9sQVhoWnRfZDdtaVBKbTN0dGVfWk1xTGxORlQtdDh4b2pLSkhTcVRjRC1KNnFxc3FqUlk1REo?oc=5",
+   "source": "Hit Radio FFH",
+   "topic": "spacex",
+   "published": "2026-12-05T04:37:02Z",
+   "fetchedAt": "2026-12-07T00:05:12Z",
+   "summary": "",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": ""
   },
   {
    "id": "2f503c58dd1175d9",
@@ -1463,6 +1535,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp"
   },
   {
+   "id": "54821a9541b8a50b",
+   "title": "Starmind Could Help SPCX Stock Double In Value, Says Bernstein – Firm Sees SpaceX Revenue At $792B In 2031",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQSy1iWkk3WENUY1ZfX1k4TjdNaGpJSXB5T1YzcWx6Y3hvTktndlVlNzlLbTJ0V3p1bXNfSFRFOHp0NTE0Q0xyX3E3enlweUFZZ2l0eWxzc2tnOUZVc2RIdmJqaHB3ZFhwdmFLeG9WQnJFeG9YOTl2MktOdWZTTUxXcXJ4REVFci1IdnBrbUlWaXpHR1BKdlppRGxma0ltWGtxWmN2UF9KVko5UVdrNVdUQ3N2T1hDQnJmY2JQWXRlaTJPcC1Sc005bWFIaFFydm50VjFnRTdrekRnLVY5VElIUTlOUEJucndKVmZ0a1VGZWhsQXFETV9rcVEtVV96ZzNlZGFXcWhlTEtVLXlBTXc?oc=5",
+   "source": "TradingView",
+   "topic": "spacex",
+   "published": "2026-12-04T16:52:04Z",
+   "fetchedAt": "2026-12-07T00:05:12Z",
+   "summary": "",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": ""
+  },
+  {
    "id": "ad94a6853adb55ad",
    "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
    "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
@@ -2115,6 +2202,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.B6VOM8iKPe-G-QORFVah1g&pid=News"
+  },
+  {
+   "id": "351ff0bc1a19407c",
+   "title": "Tesla und SpaceX noch nicht einig: Fusion würde Konzern von 3,5 Billionen Dollar schaffen",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWFp5eUY2Z2JDc044M214NHRFUWd0YlFYaUllRllNcGNxU0lFLUxQenlhZF93b0ZxdlhOczVySlRIM2Npdng0RmRUQXJQSGxyU3JCeEVrY2hYc3lQZ3lld0d5SzNnRGZLY2EtZ2hUMy1sWHY0LUpCWUtOUGt2UTdkTE9LcUNoemUwX0VxV3ZjZXFhbERM?oc=5",
+   "source": "Finanz und Wirtschaft",
+   "topic": "spacex",
+   "published": "2026-12-04T07:24:24Z",
+   "fetchedAt": "2026-12-07T00:05:12Z",
+   "summary": "",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": ""
   },
   {
    "id": "18125d81918d9c77",
@@ -3669,6 +3771,21 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/336743f78c53d04b5160b60dfd044bfac13cf97a-2048x1365.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "418ef59288e54add",
+   "title": "Rocket Lab Just Gained 24% in a Week: Take Profits, or Buy More?",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSkpZTnM4RWRIeVdGcWV2Vk5jN1JGMXB2cU5uNVY1YmZvZlJJekk5MmlPWTBiSlRlNnhwRFY4YkI0ekJrbmZKRVFkUXN5ZkxfVnRFSGlBNzJEc3R6SV8tUGZuY0pyTy05QkRuZ0M5OWhfT3Y2bm5jWTd0QXpwcG81Nlo1ckRWRXE0SDRBd1lmWTl3eW8?oc=5",
+   "source": "TIKR.com",
+   "topic": "spacex",
+   "published": "2026-12-03T15:25:42Z",
+   "fetchedAt": "2026-12-07T00:05:12Z",
+   "summary": "",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": ""
+  },
+  {
    "id": "4846c8fd5debab73",
    "title": "Altersvorsorge: Mehr Geld fürs Alter vom Staat",
    "url": "https://www.faz.net/premium/meine-finanzen/staatliche-foerderung-fuers-alter-so-holen-sie-mehr-geld-heraus-201742233.html",
@@ -5031,6 +5148,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pdGLm4dluxknEbfT86ftow&pid=News"
+  },
+  {
+   "id": "577d20ebe4867357",
+   "title": "SpaceX Is Building “Something Truly Extraordinary” in Louisiana. That’s Another Long-Dated Bill for SpaceX",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMlYwUDZCRkpTYVhlV0JWTVp6d0cyd1VPTWdqdFdaaHpUMldyZHhSclh5U0ZoUktxMlRsUVJVV1dSWU81TDU2czdyOUE1T0ZDMVh2OW5ISVo0TjUwRHgwM0FuaElCNTFfQ1VMbFJSLXllYXBaZlU1VElUQUsxVTBpbmxRUm1XNXJRajd4eTYySmVZSTZGRVFUa1lMTnBfeXM3eXhBZFMxMExqcWtHbjNrbDN5OS03ZDJYalI2NUFIZUVudUJkVDVadUc1czRsNl9HUTBTV0RzTlNHLThZ?oc=5",
+   "source": "TIKR.com",
+   "topic": "spacex",
+   "published": "2026-12-03T00:14:58Z",
+   "fetchedAt": "2026-12-07T00:05:12Z",
+   "summary": "",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": ""
   },
   {
    "id": "c57e8691701bd6c5",
@@ -7074,6 +7206,21 @@
    "image": ""
   },
   {
+   "id": "1c07d432fe7ac723",
+   "title": "RKLB Aktie steigt 6,6 % da Deutsche Bank Notizen SpaceX-Startlücke anmerken",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yakhYbzlUb2taMW1nYUpHVXk0TS1WNVRZMWY3ckYyZXNpSTFYeHZBOFdGTk1qUDFwUmpjRjhWdHJ2ZzFJQ0NLQkpWOXZfYjFGRWY2YzhNSVZkeFVRZXh3eG13Y00zRlAyMGs2VTF6M1JhMlJzSGxpQU1zTHRobGM?oc=5",
+   "source": "FinanceFeeds",
+   "topic": "spacex",
+   "published": "2026-12-01T20:35:07Z",
+   "fetchedAt": "2026-12-07T00:05:12Z",
+   "summary": "",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": ""
+  },
+  {
    "id": "bd312cec1c97acf7",
    "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
    "url": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -7899,6 +8046,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RGH00KX7X9BMZ6WNKKP3QQ/article-covers-152014-bitcoin-price-2-month-highs-soft-landing-precede-sub-60k-dip-960x640.webp"
+  },
+  {
+   "id": "29ff8c2ac7d88147",
+   "title": "Rocket Lab Soars 6% as Deutsche Bank Warns of a 2030 SpaceX “Launch Deficit”",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRTdsQ2wzcmJCYVZUZnZVaUhfa3JzQV9OMU9hWEN2YUZfNDdRTEtPS19DbEE2NnZaT2kxdzdNQ2NsR3FjQWlONW5lcEdscS1tbEp5R2JaXzVBenhIMXNkOFpLeE5IWFNZeUJFZncwSFhyY2hEY1NCcHlLdDRjbHd1SmNMcjhZY0xuQnhmSzk1QVg2Y0pGVk11S0dqWmlnM1dRNWYzNw?oc=5",
+   "source": "TIKR.com",
+   "topic": "spacex",
+   "published": "2026-12-01T10:27:56Z",
+   "fetchedAt": "2026-12-07T00:05:12Z",
+   "summary": "",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": ""
   },
   {
    "id": "b3b6f088bb07b061",
@@ -8844,6 +9006,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PQTWSH0F3X1H3GKQVQ8VA8/ripple-vs-xrp-vs-xrp-ledger.jpg"
+  },
+  {
+   "id": "628bfa5c4896be10",
+   "title": "SpaceX Aktie: Startturm fängt erstmals ein Raumschiff aus dem Orbit – Was Starship für die Bewertung bedeutet",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRzZteDBwLU9fSXRJNElCWWc5aFhKX3BKMFk2X1I5V2g1MmFPQ29OTm85MVJWQklrYm9QQ2RNS2hZYS04U2RwZkV1cVc4c3lLWE1WbmMxeFRhQUNta2QxcDhPUnhFOVd3MmlBeURhd2ZMUTVNclhNUjJOcG5LekVKVllKSHVvN3NaMkNMRUw0UmFQd010OVpHY0E3UHJpdHYtNWoydmZSaWx6LVI5bkxzaA?oc=5",
+   "source": "AktienCheck.de",
+   "topic": "spacex",
+   "published": "2026-11-30T19:25:32Z",
+   "fetchedAt": "2026-12-07T00:05:12Z",
+   "summary": "",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": ""
   },
   {
    "id": "2339283c82049e82",
@@ -11181,181 +11358,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8KQ5K66T2B82JT01V6NF7SC/atm-cash.jpg"
-  },
-  {
-   "id": "18bf8ae3c1e123bf",
-   "title": "Bericht \"offenkundig falsch\": SpaceX hat keine Hinweise auf iranische Starlink-Nutzung",
-   "url": "https://www.msn.com/de-de/technik/technologieunternehmen/bericht-offenkundig-falsch-spacex-hat-keine-hinweise-auf-iranische-starlink-nutzung/ar-AA2iu4H1",
-   "source": "n-tv via MSN",
-   "topic": "spacex",
-   "published": "2026-11-29T13:04:36Z",
-   "fetchedAt": "2026-11-30T00:15:22Z",
-   "summary": "Das Satelliten-Internet Starlink von SpaceX wird für bewaffnete Konflikte immer wichtiger. Nun soll es vom Iran bei seinen Angriffen auf US-Truppen im Nahen Osten eingesetzt worden sein. Doch das Unte ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Xzw9uYEpYy4xMb1Cs6UicA&pid=News"
-  },
-  {
-   "id": "6213f4e180f24018",
-   "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-   "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-29T12:43:57Z",
-   "fetchedAt": "2026-11-29T13:05:10Z",
-   "summary": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/d3b0012ee91ace25714d9cd726e345705bb5bdd1-3000x1688.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "3f7847ecd41631e1",
-   "title": "Iran nutzte angeblich Elon Musks Starlink bei Angriffen auf US-Truppen",
-   "url": "https://www.msn.com/de-at/nachrichten/other/iran-nutzte-angeblich-elon-musks-starlink-bei-angriffen-auf-us-truppen/ar-AA2iuyYl",
-   "source": "Die Presse via MSN",
-   "topic": "spacex",
-   "published": "2026-11-29T12:30:43Z",
-   "fetchedAt": "2026-11-30T00:15:22Z",
-   "summary": "Der Iran soll laut einem Bericht der „Washington Post“ Elon Musks Satelliten-Internetdienst Starlink für Angriffe auf US-Truppen genutzt haben. SpaceX bestreitet dies vehement und fordert eine Richtig ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.M1D-CMbr9NB4MMx-XwkbFQ&pid=News"
-  },
-  {
-   "id": "28a2cf1fe96651c3",
-   "title": "Tesla-Aktie im Plus: Grünheide hofft auf EU-weite Freigabe für autonomes Fahren",
-   "url": "https://www.finanzen.net/nachricht/aktien/vollautonome-zukunft-tesla-aktie-im-plus-gruenheide-hofft-auf-eu-weite-freigabe-fuer-autonomes-fahren-16091561",
-   "source": "finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-29T12:29:00Z",
-   "fetchedAt": "2026-11-30T10:05:09Z",
-   "summary": "Der Werksleiter des US-Elektroautobauers Tesla in Grünheide, André Thierig, hat sich zuversichtlich gezeigt, dass die Freigabe für automatisiert und autonom fahrende Autos in Europa vorankommt.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.hM0Vu9eODWQwCu0FE_WQ0A&pid=News"
-  },
-  {
-   "id": "e56fc58effcf19e0",
-   "title": "Tesla FSD in Deutschland: EU-Abstimmung am 15. Dezember möglich",
-   "url": "https://www.netz-trends.de/tesla-fsd-eu-abstimmung-dezember-2026/",
-   "source": "Netz-Trends",
-   "topic": "tesla",
-   "published": "2026-11-29T11:55:00Z",
-   "fetchedAt": "2026-11-29T20:05:13Z",
-   "summary": "Tesla FSD in Deutschland: Der EU-Ausschuss berät am 15. Dezember über Tesla Assisted Driving, eine Abstimmung ist möglich. Deutschland fehlt bisher.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.gzfUHUETz5CpOH9IVQgTsA&pid=News"
-  },
-  {
-   "id": "09102797ba39fa4b",
-   "title": "AI agents can already move money — who is accountable when they get it wrong?",
-   "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-29T11:30:00Z",
-   "fetchedAt": "2026-11-29T12:05:09Z",
-   "summary": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86STMDET0X5JZYXJXFQJM9E/hi-trading-bots-vs-ai-agents-everything-you-need-to-know2.jpg"
-  },
-  {
-   "id": "0e3709b916f1ca93",
-   "title": "SpaceX dementiert iranischen Starlink-Zugriff bei Angriffen auf US-Truppen",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/spacex-dementiert-iranischen-starlink-zugriff-bei-angriffen-auf-us-truppen/ar-AA2iuNM8",
-   "source": "Blick via MSN",
-   "topic": "spacex",
-   "published": "2026-11-29T11:01:25Z",
-   "fetchedAt": "2026-11-30T04:05:08Z",
-   "summary": "Dank Elon Musks Satelliten-Internetdienst Starlink soll der Iran Angriffe auf US-Truppen durchgeführt haben können. Der Konzern SpaceX reagiert nun und behauptet, das sei nie passiert.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.s3lx6F7h7Tw0sIhEzsZ9ag&pid=News"
-  },
-  {
-   "id": "d645edd03023f5a3",
-   "title": "Tesla Aktie: Musk greift im Schwabenland zu - EMAG-Übernahme für Optimus, SpaceX-Fusion im Visier, und am 15. Dezember tagt Brüssel",
-   "url": "https://aktiencheck.de/artikel/tesla-aktie-musk-greift-im-schwabenland-zu-emag-uebernahme-fuer-optimus-spacex",
-   "source": "aktiencheck.de",
-   "topic": "aktien",
-   "published": "2026-11-29T10:59:00Z",
-   "fetchedAt": "2026-11-30T08:34:55Z",
-   "summary": "Tesla will den kriselnden Maschinenbauer EMAG aus Salach übernehmen, um den größten Engpass seines Roboters Optimus zu knacken. Gleichzeitig verhandeln ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.vNxDhxtqxwFT9kTD3D4VXg&pid=News"
-  },
-  {
-   "id": "ffb979a6ad78dab6",
-   "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-   "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-29T10:38:00Z",
-   "fetchedAt": "2026-11-29T11:05:09Z",
-   "summary": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20CE9T36VRN8990HWRW8AJS/hi-ledger-is-in-deep-trouble-that-may-only-just-be-starting.jpg"
-  },
-  {
-   "id": "2df760c15f18a900",
-   "title": "Iran soll Starlink-Internet bei Angriffen auf US-Truppen verwendet haben",
-   "url": "https://www.msn.com/de-at/technik/technologieunternehmen/iran-soll-starlink-internet-bei-angriffen-auf-us-truppen-verwendet-haben/ar-AA2isTcb",
-   "source": "Die Presse via MSN",
-   "topic": "spacex",
-   "published": "2026-11-29T10:17:50Z",
-   "fetchedAt": "2026-11-29T21:05:08Z",
-   "summary": "Die „Washington Post“ berichtet, Elon Musk soll wütend reagiert haben. Der Einsatz des Satelliten-Internetdiensts in Krisengebieten wird kritisch beobachtet.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.sNSw1kDIMS3mrFNtnP50mQ&pid=News"
-  },
-  {
-   "id": "473ded7d93ffe35c",
-   "title": "Iran hatte laut SpaceX bei Angriffen auf US-Truppen keinen Zugriff auf Starlink",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/iran-hatte-laut-spacex-bei-angriffen-auf-us-truppen-keinen-zugriff-auf-starlink/ar-AA2itUPa",
-   "source": "DER SPIEGEL via MSN",
-   "topic": "spacex",
-   "published": "2026-11-29T10:06:00Z",
-   "fetchedAt": "2026-11-29T21:05:08Z",
-   "summary": "»Diese Meldung ist offensichtlich falsch«: Das US-Raumfahrtunternehmen SpaceX hat einen Bericht der »Washington Post« dementiert. Darin hieß es, Iran habe bei Attacken auf US-Streitkräfte Starlink ein ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.nsqsrYVnnHRrojzKHmvtAg&pid=News"
-  },
-  {
-   "id": "4ae57891f001f73e",
-   "title": "Bitcoin: Folgt jetzt das nächste massive Verkaufssignal?",
-   "url": "https://www.boerse-online.de/nachrichten/rohstoffe/bitcoin-folgt-jetzt-das-naechste-massive-verkaufssignal--20455398.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "crypto",
-   "published": "2026-11-29T10:00:00Z",
-   "fetchedAt": "2026-11-30T07:05:18Z",
-   "summary": "Bitcoin steht unter Druck: Hohe Verluste, ETF-Abflüsse und ein drohendes Todeskreuz deuten auf mögliche Rückgänge in den Bereich von 50.000 bis 52.000 US-Dollar hin.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://images.boersenmedien.com/images/17de2fc9-8ff2-4bac-93fa-79ed768d22d0.jpg?w=1280",
-   "imgTried": true
   }
  ]
 }
