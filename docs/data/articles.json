@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-08T09:05:13Z",
+ "generatedAt": "2026-12-08T10:05:13Z",
  "articles": [
+  {
+   "id": "436649355106a84b",
+   "title": "Ökonom Volker Wieland: „De Cos wird zeigen müssen, dass er unabhängig ist“",
+   "url": "https://www.faz.net/aktuell/finanzen/ezb-unter-druck-volker-wieland-ueber-den-neuen-kurs-der-notenbank-accg-201744832.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-08T09:13:21Z",
+   "fetchedAt": "2026-12-08T10:05:13Z",
+   "summary": "Der Geldpolitik-Fachmann Volker Wieland spricht über die neue Spitze der Europäischen Zentralbank, den Druck der Politik auf die Notenbank und den wahrscheinlichen Einsatz des Rettungsprogramms TPI.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/949d7974171d/w5722h3219x0y39/202612/d995f641-1901-4da2-8df9-99d60248709a/volker-wieland-ist-professor.webp"
+  },
   {
    "id": "aa7c827df657db2a",
    "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
@@ -217,6 +230,51 @@
    "image": "https://wow.zamimg.com/uploads/blog/images/56370-blizzard-reveals-new-wow-stats-for-wow-forever-midnight-and-mop-classic.jpg"
   },
   {
+   "id": "95c605314b424e9b",
+   "title": "Tesla FSD v15.0.1 erkennt mehr, zögert aber oft",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-0-1-erkennt-mehr-zoegert-aber-oft",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-08T01:20:00Z",
+   "fetchedAt": "2026-12-08T10:05:13Z",
+   "summary": "Tesla FSD v15.0.1 versteht regionale Verkehrszeichen und Zufahrten offenbar zuverlässiger. Gleichzeitig fällt die frühe Softwareversion durch zögerliches Anfahren, abrupte Bremsungen und Schwächen ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.bWl3hcQ7iyO7q-AMn0OP7Q&pid=News"
+  },
+  {
+   "id": "5ccd8e3927b11466",
+   "title": "Wie groß sind die Risiken für einen Crash? Nasdaq 100, S&P 500, Nvidia, SanDisk, Brent, Bitcoin",
+   "url": "https://www.deraktionaer.de/videos/heavytraderz/wie-gross-sind-die-risiken-fuer-einen-crash-nasdaq-100-sp-500-nvidia-sandisk-brent-bitcoin-20464025.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-08T01:05:00Z",
+   "fetchedAt": "2026-12-08T10:05:13Z",
+   "summary": "DAX bleibt stark, während Nasdaq 100 und Dow Jones schwächeln. Defensive Branchen ziehen Kapital an; KI-Aktien und Halbleiter verlieren. Bitcoin zeigt keine neuen Signale.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.pLKwL0o8mivrwTDJ6O5SJg&pid=News"
+  },
+  {
+   "id": "17fa2795fb31c158",
+   "title": "US-Wachstumstitel so günstig wie schon lange nicht mehr",
+   "url": "https://www.msn.com/de-ch/finanzen/top-aktien/us-wachstumstitel-so-g%C3%BCnstig-wie-schon-lange-nicht-mehr/ar-AA2j5duE",
+   "source": "Finanz und Wirtschaft via MSN",
+   "topic": "aktien",
+   "published": "2026-12-08T01:00:00Z",
+   "fetchedAt": "2026-12-08T10:05:13Z",
+   "summary": "Zum ersten Mal seit der globalen Finanzkrise 2008/09 sind Growth-Aktien im S&P 500 niedriger bewertet als Substanztitel.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.d7zOTRPawvykRMZye7qmag&pid=News"
+  },
+  {
    "id": "f41ec8724ccd0f56",
    "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
    "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -228,6 +286,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg"
+  },
+  {
+   "id": "a742535dad088180",
+   "title": "Dax-Anleger tasten sich voran",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/dax-anleger-tasten-sich-voran/ar-AA2j5fBH",
+   "source": "Reuters via MSN",
+   "topic": "aktien",
+   "published": "2026-12-08T00:35:19Z",
+   "fetchedAt": "2026-12-08T10:05:13Z",
+   "summary": "Frankfurt, 08. Dez (Reuters) - Nach dem schwachen Wochenauftakt greifen Dax-Anleger wieder bei Aktien zu. Der deutsche Leitindex stieg zur Eröffnung am Dienstag um 0,5 Prozent auf 25.912 Punkte. \"Die ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.iCeRTrGTLfN7nGsu4-jOwA&pid=News"
   },
   {
    "id": "ea96cb9d6362ef71",
@@ -270,6 +343,7 @@
    "summary": "Bei den Einzelthemen geht es heute um den Bitcoin, Öl, Gold, Nvidia, Tesla, Meta, BASF, Thyssenkrupp und ASML. Martin Weiß, stellvertretender Chefredakteur vom Anlegermagazin DER AKTIONÄR, informiert ...",
    "via": "Suche: Tesla Aktie",
    "matched": [
+    "Bitcoin",
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.2uK90_YrzXYbLCvjYf3rmQ&pid=News"
@@ -739,6 +813,21 @@
    "image": "https://media0.faz.net/image/b7b4bac28629/w6000h3375x0y313/202611/77f8652f-2b5b-4c07-b9d1-df6bf2514421/das-schreiben-der-deutschen.webp"
   },
   {
+   "id": "55f0d6a3bda89759",
+   "title": "Teslas Hardware-Debakel: Kunden sollen lieber ein neues Auto kaufen",
+   "url": "https://www.auto-motor-und-sport.de/tech-zukunft/teslas-hardware-debakel-kunden-sollen-lieber-ein-neues-auto-kaufen/",
+   "source": "AUTO MOTOR UND SPORT",
+   "topic": "tesla",
+   "published": "2026-12-07T12:09:00Z",
+   "fetchedAt": "2026-12-08T10:05:13Z",
+   "summary": "Tesla versprach jahrelang, seine Autos per Software-Update zum autonomen Fahren zu befähigen. Nun räumt Elon Musk ein, dass die dafür verbaute Hardware 3 einen folgenschweren Fehler aufweist, auch bei ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.zSa-vgIpXFS6iE1OopujFQ&pid=News"
+  },
+  {
    "id": "c4a55fde845cf794",
    "title": "Hohe Kursverluste: Asiens Börsen rüsten sich für den nächsten KI-Crash",
    "url": "https://www.faz.net/aktuell/finanzen/ki-absturz-an-asiens-boersen-seoul-ruestet-sich-mit-strengeren-regeln-accg-201750914.html",
@@ -1105,6 +1194,22 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/ecd22f7ccbcd/w4009h2255x504y0/202401/43601.0.66887037/langjaehrige-mitarbeiter-mit.webp"
+  },
+  {
+   "id": "789faf35c769f17d",
+   "title": "Jefferies hebt Ziel für Tesla auf 435 Dollar - 'Hold'",
+   "url": "https://www.t-online.de/finanzen/boerse/boerse-analysen/us88160r1014/jefferies-hebt-ziel-fuer-tesla-auf-435-dollar-hold-/20261207591022/",
+   "source": "t-online.de",
+   "topic": "aktien",
+   "published": "2026-12-07T06:14:00Z",
+   "fetchedAt": "2026-12-08T10:05:13Z",
+   "summary": "NEW YORK (dpa-AFX Analyser) - Das Analysehaus Jefferies hat das Kursziel für Tesla von 375 auf 435 US-Dollar angehoben, aber die Einstufung auf \"Hold\" belassen. Das Szenario einer Verschmelzung mit Sp ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "038009325680f544",
@@ -1486,6 +1591,22 @@
     "Tesla Cybercab"
    ],
    "image": ""
+  },
+  {
+   "id": "3020160380823567",
+   "title": "Die Diskussion zu ETH ist gespalten: Einige halten den aktuellen Kurs für günstig, andere warten auf noch niedrigere Preise. Das sind die derzeitigen Trends:",
+   "url": "https://coinmarketcap.com/de/cmc-ai/ethereum/latest-updates/",
+   "source": "coinmarketcap",
+   "topic": "crypto",
+   "published": "2026-12-07T01:04:00Z",
+   "fetchedAt": "2026-12-08T10:05:13Z",
+   "summary": "Die Einschätzungen zu ETH sind gemischt: Einige kaufen oder sind bullish, während ein anderer Beitrag mit deutlich niedrigeren ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://s2.coinmarketcap.com/static/cloud/img/splash_600x315_1.png?_=a55d345",
+   "imgTried": true
   },
   {
    "id": "5ecb0ed8d0562bc8",
@@ -11250,120 +11371,6 @@
    "matched": [],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "ba3361f706ec793f",
-   "title": "November 2026: Die Expertenmeinungen zur Tesla-Aktie",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORG9OdjhyLWVMTXZfVlpxVWI4NG1LWWJqYlA3MTZVcUd3NjQ4TEJoSWtFMGR3RzJMdU84RUJ2ZXZjUzJxOUhPMWtLS2xFTk1JaWkzN2dfeTlmV1VBOFBmRGpXWXhRZkcxVDJOal95VjJnSDBOR2FYaHpqeEZKU0VmR0tiSmRQR2Nqd0ttdTJqbEZnUlBwb1pPaFFxMEJGSXFQNG10Nw?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-30T21:30:38Z",
-   "fetchedAt": "2026-12-01T00:05:16Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "f6e77badec099c81",
-   "title": "Ion Hazzikostas is Taking Over as Executive Producer of WoW",
-   "url": "https://www.wowhead.com/news=384026/ion-hazzikostas-is-taking-over-as-executive-producer-of-wow",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-11-30T21:18:18Z",
-   "fetchedAt": "2026-11-30T22:05:12Z",
-   "summary": "Holly Longdale has announced that she is taking on a new role at Blizzard and Ion Hazzikostas will be the new Executive Producer of WoW. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56266-ion-hazzikostas-is-taking-over-as-executive-producer-of-wow.jpg"
-  },
-  {
-   "id": "e61404b6ba5d83c1",
-   "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
-   "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-30T21:08:37Z",
-   "fetchedAt": "2026-11-30T22:05:12Z",
-   "summary": "Anthropic is reportedly preparing to disclose findings on post-quantum cryptography as the company delays training its next AI model.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1.jpg"
-  },
-  {
-   "id": "20820db65d33ed47",
-   "title": "SpaceX Aktie: Tesla-Fusion rückt näher – Aufschlag und Prüfungen bleiben offen",
-   "url": "https://goldesel.de/aktien/news/spacex-aktie-tesla-fusion-ruckt-naher-aufschlag-und-prufungen-bleiben-offen",
-   "source": "goldesel",
-   "topic": "aktien",
-   "published": "2026-11-30T21:06:00Z",
-   "fetchedAt": "2026-12-01T08:05:11Z",
-   "summary": "KurzüberblickSpaceX und Tesla verhandeln laut Berichten über einen möglichen Zusammenschluss gegen Aktien.Eine Einigung könnte bis Ende 2026 oder ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.TcWPG_oB_-ZyLyiY9RqAGA&pid=News"
-  },
-  {
-   "id": "2efbf7a202be9da8",
-   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-30T20:38:01Z",
-   "fetchedAt": "2026-11-30T21:05:16Z",
-   "summary": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/097600320ce0236bbc342c014527badc709c73cc-651x488.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "2efe10c62e4abc77",
-   "title": "Fusionieren SpaceX und Tesla? Beide Aktien klar im Plus",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV2hRbXpJNWp0VlRvdXNOLV9PUjFkQmRZc0l3bFBybjFfbngyOVFZZXdJS0xZckdMZUNsME1UbUJXSHVTeWJiMkIwaDktc1NyWVdaS0tyQ3lYdEpidEFRS1FqQ0lQSEFvLWVZYzJNSE5XM0R1UFF4VzZ5ckV2UFQtWWdrY3JlSUNjN2Y0NHdCSTdLX1FmekZsTlVzTkdTMnBnWW9BM0toWEh4cDVSdmpncA?oc=5",
-   "source": "Der Aktionär",
-   "topic": "aktien",
-   "published": "2026-11-30T20:13:00Z",
-   "fetchedAt": "2026-12-05T00:58:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "86d1d5108ce9430d",
-   "title": "Aktientausch statt Milliardenüberweisung an der NASDAQ: Musk stellt die Tesla-Aktie vor eine neue Situation",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQmtLSHdjU0I3THI4S00zQjBPSWNvVnd1QUhqaU03WVliNVMySTR4VkQ4YU56eVotWHNZWGJEMll1dEZObk9sTVprNmZhTzgyNF85S2JQT0VfeFdJQVJHQzdYS2Eya2dST0I2bF9YSGEtcW5yREVWZU1hakdqaTRUaWhfTEQ2bGJmWm9YRXlLMV9LSFMtenZxNHJnd1VPVndqcGhfY1BBTHU1b3VUcEZUNGViUTloNmx2X1RyTmZZTDlXUjRzQi1NM3h3N3pESFBwSW5ybThEUzQxNTdFVjdpelZWQUl2djg3bWZoVWF6TXJxQWlQa3pkSW16djduU1FtY3pIeG1aVlY?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-30T20:07:00Z",
-   "fetchedAt": "2026-12-01T00:05:16Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "48c6c464b7c8a06b",
-   "title": "Bitcoin-Prognose: Hält die 57.600-Dollar-Zone nach dem November-Einbruch?",
-   "url": "https://www.ig.com/ch/nachrichten-und-trading-ideen/bitcoin-prognose-dezember-2026-november-einbruch-261201",
-   "source": "IG",
-   "topic": "crypto",
-   "published": "2026-11-30T20:06:00Z",
-   "fetchedAt": "2026-12-02T15:05:25Z",
-   "summary": "Nach dem November-Einbruch stabilisiert sich Bitcoin an einer wichtigen Unterstützung. Für eine nachhaltige Erholung fehlt jedoch weiterhin die Bestätigung.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.3VpiqN--eeRTjaFFhzEi1Q&pid=News"
   }
  ]
 }
