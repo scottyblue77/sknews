@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-08T01:05:13Z",
+ "generatedAt": "2026-12-08T02:05:12Z",
  "articles": [
+  {
+   "id": "f41ec8724ccd0f56",
+   "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+   "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-08T00:57:41Z",
+   "fetchedAt": "2026-12-08T02:05:12Z",
+   "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg"
+  },
   {
    "id": "0eaffccbcd07e87b",
    "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
@@ -11337,21 +11350,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/4776354d97fe/w2633h1481x0y137/202610/43601.0.2637750131/verkaufen-weiterhin-ihren.webp"
-  },
-  {
-   "id": "11f772e156cfb6db",
-   "title": "Tesla-Aktie an der NASDAQ im Plus: Milliardenprojekt in Grünheide soll Robotaxi-Produktion ermöglichen",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSVI3bXNTVGFEa09hWldRRDFBd0c0YVJra1BhM3V2YmRRb2pRUGxXYV93V0FUeDRla3dJOU1vazhXMG1pTnBURUo1bHpib3p2akZPQWRsTzdfakVheUpFOTNINnN0ZVpCYkZtMi05S2E3c1dGV0NXeXJhaDJxbnVVWG9MeUJzYTQzYS1TTm1mR2h6MElUZFZJYnppNFVTQlpSY2NaZUNBSTh2cFJEbEpUU0pwVzF3ekgyd3RQaGNYa1NDZXdwZDlaTDVYTmZqV2laVWxRbHBSN0RDLWpOaWotQXlQQjdhZ3M?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-30T14:33:00Z",
-   "fetchedAt": "2026-12-01T00:05:16Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
   }
  ]
 }
