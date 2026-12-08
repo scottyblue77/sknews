@@ -1,5 +1,5 @@
 {
- "updated": 1796659587,
+ "updated": 1796707444,
  "products": [
   {
    "id": "samsung-neo-g9-57-de",
@@ -18,8 +18,8 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "ALTERNATE GmbH",
-     "observed": 1796659587,
-     "cents": 144899,
+     "observed": 1796707444,
+     "cents": 147899,
      "available": 1,
      "url": "https://www.alternate.de/Samsung/Odyssey-Neo-G95NC-S57CG954NU-Gaming-Monitor/html/product/100012937",
      "campaign": "",
@@ -29,8 +29,8 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "BECHTLE",
-     "observed": 1796659587,
-     "cents": 152000,
+     "observed": 1796707444,
+     "cents": 151600,
      "available": 1,
      "url": "https://www.bechtle.com/shop/samsung-odyssey-neo-g95nc-curved-monitor--4767885--p",
      "campaign": "",
@@ -97,8 +97,8 @@
     "watch": "samsung-neo-g9-57-de",
     "source": "web",
     "merchant": "ALTERNATE GmbH",
-    "observed": 1796659587,
-    "cents": 144899,
+    "observed": 1796707444,
+    "cents": 147899,
     "available": 1,
     "url": "https://www.alternate.de/Samsung/Odyssey-Neo-G95NC-S57CG954NU-Gaming-Monitor/html/product/100012937",
     "campaign": "",
@@ -148,10 +148,14 @@
     {
      "day": 1796601600,
      "cents": 144899
+    },
+    {
+     "day": 1796688000,
+     "cents": 147899
     }
    ],
-   "history_days": 11,
-   "baseline_days": 10,
+   "history_days": 12,
+   "baseline_days": 11,
    "median30": null,
    "drop_percent_actual": null,
    "prior_low": 138097,
@@ -258,6 +262,10 @@
      [
       1796659587,
       144899
+     ],
+     [
+      1796707444,
+      147899
      ]
     ],
     "BECHTLE": [
@@ -360,6 +368,10 @@
      [
       1796659587,
       152000
+     ],
+     [
+      1796707444,
+      151600
      ]
     ],
     "notebook.de": [
@@ -538,21 +550,29 @@
    "source": "duckduckgo",
    "ok": true,
    "query": "LS57CG954NUXEN",
-   "hits": 38
+   "hits": 36
   },
   {
    "watch": "samsung-neo-g9-57-de",
    "source": "bing",
    "ok": true,
    "query": "LS57CG954NUXEN kaufen",
-   "hits": 0
+   "hits": 9
   },
   {
    "watch": "samsung-neo-g9-57-de",
    "source": "duckduckgo",
    "ok": true,
    "query": "LS57CG954NUXEN kaufen",
-   "hits": 34
+   "hits": 35
+  },
+  {
+   "watch": "samsung-neo-g9-57-de",
+   "source": "www.alternate.de",
+   "url": "https://www.alternate.de/Samsung/Odyssey-Neo-G95NC-S57CG954NU-Gaming-Monitor/html/product/100012937",
+   "ok": true,
+   "found": 142900,
+   "via": "web"
   },
   {
    "watch": "samsung-neo-g9-57-de",
@@ -563,18 +583,10 @@
   },
   {
    "watch": "samsung-neo-g9-57-de",
-   "source": "www.alternate.de",
-   "url": "https://www.alternate.de/Samsung/Odyssey-Neo-G95NC-S57CG954NU-Gaming-Monitor/html/product/100012937",
-   "ok": true,
-   "found": 139900,
-   "via": "web"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
    "source": "www.bechtle.com",
    "url": "https://www.bechtle.com/shop/samsung-odyssey-neo-g95nc-curved-monitor--4767885--p",
    "ok": true,
-   "found": 152000,
+   "found": 151600,
    "via": "web"
   },
   {
