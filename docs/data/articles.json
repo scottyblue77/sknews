@@ -1,6 +1,34 @@
 {
- "generatedAt": "2026-12-08T07:05:14Z",
+ "generatedAt": "2026-12-08T07:42:32Z",
  "articles": [
+  {
+   "id": "0ec33c84fe59b79e",
+   "title": "WoW Hotfixes - December 7, 2026",
+   "url": "https://www.mmo-champion.com/content/14763-WoW-Hotfixes-December-7-2026",
+   "source": "mmo-champion.com",
+   "topic": "wow",
+   "published": "2026-12-08T07:29:00Z",
+   "fetchedAt": "2026-12-08T07:42:32Z",
+   "summary": "WoW Hotfixes - December 7, 2026 Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Characters Fixed an issue where typing \"lol\" caused your character to punch the air. Apparently, the joke hit harder than intended. Classes Hunter Hunters with the Animal Companion ta",
+   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
+   "matched": [],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "b8ce5ab9351eccc1",
+   "title": "Keybindings, Macros, CVars and Edit Mode Settings Restoration - December 9",
+   "url": "https://www.mmo-champion.com/content/14762-Keybindings-Macros-CVars-and-Edit-Mode-Settings-Restoration-December-9",
+   "source": "mmo-champion.com",
+   "topic": "wow",
+   "published": "2026-12-08T07:20:00Z",
+   "fetchedAt": "2026-12-08T07:42:32Z",
+   "summary": "Keybindings, Macros, CVars and Edit Mode Settings Restoration - December 9 Originally Posted by Blizzard ( Blue Tracker / Official Forums ) With the launch of Talebound last week, we introduced a bug that could overwrite some players’ keybindings, macros, Edit Mode settings, and ",
+   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
+   "matched": [],
+   "image": "",
+   "imgTried": true
+  },
   {
    "id": "d22d2f0b533fc440",
    "title": "32 Millionen Euro?: Was Commerzbank-Vorstände zum Abschied kassieren könnten",
@@ -148,6 +176,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg"
   },
   {
+   "id": "55aed98c48a5b996",
+   "title": "Märkte am Morgen: Bitcoin, Öl, Gold, Nvidia, Tesla, Meta, BASF, Thyssenkrupp, ASML",
+   "url": "https://www.deraktionaer.de/videos/aktien/maerkte-am-morgen-bitcoin-oel-gold-nvidia-tesla-meta-basf-thyssenkrupp-asml-20463795.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-07T23:03:00Z",
+   "fetchedAt": "2026-12-08T07:42:32Z",
+   "summary": "Bei den Einzelthemen geht es heute um den Bitcoin, Öl, Gold, Nvidia, Tesla, Meta, BASF, Thyssenkrupp und ASML. Martin Weiß, stellvertretender Chefredakteur vom Anlegermagazin DER AKTIONÄR, informiert ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.2uK90_YrzXYbLCvjYf3rmQ&pid=News"
+  },
+  {
    "id": "a6226da513b666f9",
    "title": "Bitcoin: Musk gibt Entwarnung",
    "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-musk-gibt-entwarnung-20463552.html",
@@ -161,6 +204,21 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.9HTs-j9bhyPodJZo7L5TEg&pid=News"
+  },
+  {
+   "id": "1eadeb65307be7d4",
+   "title": "DAX stärker erwartet: Infineon, Munich Re, Thyssenkrupp, Rheinmetall und Siemens Energy im Fokus",
+   "url": "https://www.deraktionaer.de/artikel/aktien/dax-staerker-erwartet-infineon-munich-re-thyssenkrupp-rheinmetall-und-siemens-energy-im-fokus-20463555.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-07T22:52:00Z",
+   "fetchedAt": "2026-12-08T07:42:32Z",
+   "summary": "Der DAX startet schwach in die Woche, belastet von Nvidia-Sorgen. Thyssenkrupp präsentiert Jahreszahlen, während die Fed ihre Sitzung beginnt.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
   },
   {
    "id": "0eaffccbcd07e87b",
@@ -407,6 +465,22 @@
    "image": "https://www.bing.com/th?id=ONUT.e_qkVUvzM4eqap9P1V-QTw&pid=News"
   },
   {
+   "id": "f9295cad20c69bab",
+   "title": "Ethereum-Preis",
+   "url": "https://www.okx.com/de/price/ethereum-eth",
+   "source": "okx",
+   "topic": "crypto",
+   "published": "2026-12-07T16:00:00Z",
+   "fetchedAt": "2026-12-08T07:42:32Z",
+   "summary": "Ethereum ist eine dezentralisierte Blockchain. Seine Kryptowährung ETH oder Ether hilft bei der Erstellung und Bereitstellung ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.okx.com/cdn/assets/imgs/778/CACC5AC2797F48E5A126C1DF834D970F.jpg",
+   "imgTried": true
+  },
+  {
    "id": "67fc6c06964dfd36",
    "title": "What’s the Tesla Rocket Roadster doing at the Starship launch pad",
    "url": "https://www.teslaoracle.com/2026/12/07/whats-the-tesla-rocket-roadster-doing-at-the-starship-launch-pad/",
@@ -538,6 +612,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9810JSDZFEW1RXBSKQH5JE2/bitcoin-labirynth.jpg"
   },
   {
+   "id": "65a06fa520b3e164",
+   "title": "Tesla-Aktie bricht zweistellig ein: Musks Mega-Fusion mit SpaceX ist vorerst geplatzt",
+   "url": "https://www.msn.com/de-de/nachrichten/other/tesla-aktie-bricht-zweistellig-ein-musks-mega-fusion-mit-spacex-ist-vorerst-geplatzt/ar-AA2j3tga",
+   "source": "finanzen.net via MSN",
+   "topic": "aktien",
+   "published": "2026-12-07T13:04:00Z",
+   "fetchedAt": "2026-12-08T07:42:32Z",
+   "summary": "Tesla und SpaceX wollten ihre Geschäfte unter einem gemeinsamen Dach bündeln – doch die Verhandlungen sind gescheitert.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dMJugPCjYA_-lgoZ2C98mw&pid=News"
+  },
+  {
    "id": "391c5349dc0cd3b4",
    "title": "Private Altersvorsorge: Drum prüfe, wer sein Geld auf Jahrzehnte bindet",
    "url": "https://www.faz.net/aktuell/finanzen/neue-altersvorsorge-warum-sie-sich-bei-der-wahl-nicht-hetzen-lassen-sollten-201730688.html",
@@ -618,6 +707,37 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M32CF788SWBBCQ9G0KVD8FQK/article-covers-253627-bitcoin-bull-trap-bear-market-phase-middle-willy-woo-analyst-960x640.webp"
+  },
+  {
+   "id": "88642a746be960cb",
+   "title": "Intel-Aktie: Tesla erwägt Intel als KI-Chip-Backup",
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/intel-aktie-tesla-erwaegt-intel-als-ki-chip-backup/70655578",
+   "source": "AD HOC NEWS",
+   "topic": "aktien",
+   "published": "2026-12-07T10:24:00Z",
+   "fetchedAt": "2026-12-08T07:42:32Z",
+   "summary": "Tesla erwägt Intel als Ausweichfertiger für eigene KI-Chips, falls das gemeinsame Terafab-Projekt mit SpaceX hinter dem Zeitplan zurückbleibt. Intel lizenziert bereits seine 14A-Fertigungstechnologie ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Q7zNWux6eNfhhDkru41Ipg&pid=News"
+  },
+  {
+   "id": "fca8b01158ad58e4",
+   "title": "Aktien Frankfurt Ausblick: Dax winken nach Erholungspause wieder Gewinne",
+   "url": "https://www.t-online.de/finanzen/boerse/ticker/aktien-frankfurt-ausblick-dax-winken-nach-erholungspause-wieder-gewinne/0DBB1000522DC407/",
+   "source": "T-Online",
+   "topic": "aktien",
+   "published": "2026-12-07T10:23:00Z",
+   "fetchedAt": "2026-12-08T07:42:32Z",
+   "summary": "FRANKFURT (dpa-AFX) - Dank positiver Vorgaben der Übersee-Börsen dürfte der Dax am Dienstag zulegen. Knapp eine Stunde vor ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "c5ee74b2c896107a",
@@ -1440,6 +1560,23 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.g9874NSNwM0f2eGT-6ZFrQ&pid=News"
+  },
+  {
+   "id": "68d64f0f9d812b0e",
+   "title": "Tesla-SpaceX-Fusionsgespräche beendet: Drei Bewertungsszenarien für TSLA nach Vernichtung von 168 Milliarden US-Dollar an Marktkapitalisierung an einem einzigen Tag",
+   "url": "https://www.tradingkey.com/de/analysis/stocks/us-stocks/262339102-tesla-spacex-merger-talks-collapse-3-valuation-scenarios-after-tsla-tradingkey",
+   "source": "tradingkey",
+   "topic": "tesla",
+   "published": "2026-12-06T20:32:00Z",
+   "fetchedAt": "2026-12-08T07:42:32Z",
+   "summary": "TradingKey - SpaceX (SPCX) und Tesla (TSLA) haben ihre Fusionsgespräche offiziell beendet, was den Markt dazu veranlasst hat, einen Teil der zuvor in Tesla eingepreisten M&A-Prämie wieder abzubauen. D ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Aktie",
+    "Tesla Cybercab"
+   ],
+   "image": "https://resource.tradingkey.com/uploads/20260723/tsla-ab751e73e66347d89758b3348c90c5e5.jpg",
+   "imgTried": true
   },
   {
    "id": "088b0c2488594b04",
@@ -7799,6 +7936,21 @@
    "image": "https://www.bing.com/th?id=ONUT.d4vb_3awQP7-F0AGrx0gtg&pid=News"
   },
   {
+   "id": "fb70e45e737d1673",
+   "title": "Invesco S&P 500 UCITS ETF (Dist) Kurs - 1 Jahr",
+   "url": "https://www.finanzen.ch/etf/invesco-sp-500-etf-ie00byml9w36",
+   "source": "finanzen.ch",
+   "topic": "aktien",
+   "published": "2026-12-02T16:00:00Z",
+   "fetchedAt": "2026-12-08T07:42:32Z",
+   "summary": "INVESCO S&P 500 UCITS ETF (DIST) - (Valor:29885363/ ISIN: IE00BYML9W36 ) - Alle wichtigen Informationen, Kursdaten, Charts und News.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.qklqnqwzgq9aivlUkudsXg&pid=News"
+  },
+  {
    "id": "49c7081f7760f7e7",
    "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
    "url": "https://www.teslarati.com/tesla-fsd-pick-your-parking-spot-this-weekend/",
@@ -11207,149 +11359,6 @@
     "World of Warcraft Midnight"
    ],
    "image": ""
-  },
-  {
-   "id": "49bc21c91fee98ae",
-   "title": "Tesla Semi charging receipt highlights major energy cost edge over diesel",
-   "url": "https://www.teslarati.com/tesla-semi-charging-major-energy-cost-edge-over-diesel/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-11-30T18:51:56Z",
-   "fetchedAt": "2026-11-30T19:05:12Z",
-   "summary": "A recent charging session at Tesla’s new Megacharger for Semi in Hodgkins, Illinois, delivered 734.48 kWh to a Tesla Semi for just $161.58, a flat rate of $0.22 per kWh. The receipt, shared publicly, offers one of the first clear looks at public Megacharger pricing for the produc",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/07/tesla-semi-production-nevada-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "d80a1904cf272b38",
-   "title": "New Talebound Teaser Trailer for Patch 12.1.7",
-   "url": "https://www.wowhead.com/news=384020/new-talebound-teaser-trailer-for-patch-12-1-7",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-11-30T18:34:27Z",
-   "fetchedAt": "2026-11-30T19:05:12Z",
-   "summary": "Check out the teaser trailer for Talebound, a new Roguelite experience coming tomorrow to World of Warcraft with Patch 12.1.7! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56261-new-talebound-teaser-trailer-for-patch-12-1-7.jpg"
-  },
-  {
-   "id": "cef74d3149fa7ad1",
-   "title": "Talebound Trailer",
-   "url": "https://www.mmo-champion.com/content/14731-Talebound-Trailer",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-11-30T18:31:00Z",
-   "fetchedAt": "2026-11-30T19:05:12Z",
-   "summary": "Talebound Trailer Blizzard has released a trailer for Talebound, the new game mode coming in Patch 12.1.7 this week!",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "6726b8c7f762bf2b",
-   "title": "DAX-Prognose: 25.800 Punkte als Schlüssel zur Jahresendrally",
-   "url": "https://www.ig.com/ch/nachrichten-und-trading-ideen/dax-prognose-dezember-2026-jahresendrally-261201",
-   "source": "IG",
-   "topic": "aktien",
-   "published": "2026-11-30T18:22:00Z",
-   "fetchedAt": "2026-12-01T11:05:11Z",
-   "summary": "DAX-Prognose für Dezember: Die Unterstützung hält. Über 25.800 Punkten rückt das Jahreshoch bei 27.000 ins Visier. Unter 24.500 droht Verkaufsdruck.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.o0nXKALKCR1pxvEKV9qx_w&pid=News"
-  },
-  {
-   "id": "91a1df985f1edea3",
-   "title": "Chinas JD.com nimmt Ceconomy von der Börse",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/chinas-jd-com-nimmt-ceconomy-von-der-boerse-a-fdb83785-d8e9-4356-ab91-a82ccf9a01e0#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-30T18:04:00Z",
-   "fetchedAt": "2026-11-30T19:05:12Z",
-   "summary": "Chinas E-Commerce-Riese JD.com will die deutsche Handelskette Ceconomy so rasch wie möglich von der Börse nehmen. Bei einem Delisting bietet JD 4,60 Euro je Aktie.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/9f746d7e-1467-4952-b8be-b034a334dd5c_w520_r2.08_fpx40.46_fpy49.98.jpg"
-  },
-  {
-   "id": "3fb869865d8b4d27",
-   "title": "Infineon Aktie und Siemens Energy mit Kursgewinnen im Dax",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-setzt-erholung-fort-abstand-zum-rekordhoch-bleibt-gross-a-c7bbe366-712e-4ad3-931e-74b07815e891#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-11-30T17:53:00Z",
-   "fetchedAt": "2026-12-07T16:05:14Z",
-   "summary": "Gewinne von Infineon und Siemens Energy stützen den Dax. In den USA setzt die Techbörse Nasdaq ihre Erholung zunächst fort. Der November war dennoch mau.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "85666e7ee605e0ff",
-   "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
-   "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-30T17:12:32Z",
-   "fetchedAt": "2026-11-30T18:05:13Z",
-   "summary": "Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PKP8SQPG7Q6NT6635FGQQ6/big-wave-bitcoin-ethereum-market-fall-1-960x640.webp"
-  },
-  {
-   "id": "e720d0d6ba0d85da",
-   "title": "S&P 500-Papier Tesla-Aktie: So viel Gewinn hätte eine Tesla-Investition von vor 10 Jahren eingebracht",
-   "url": "https://www.finanzen.net/nachricht/aktien/s-p-500-papier-tesla-aktie-so-viel-gewinn-haette-eine-tesla-investition-von-vor-10-jahren-eingebracht-16096099",
-   "source": "finanzen.net",
-   "topic": "aktien",
-   "published": "2026-11-30T17:12:00Z",
-   "fetchedAt": "2026-12-01T16:05:24Z",
-   "summary": "Wer vor Jahren in Tesla-Aktien investiert hat, kann sich nun über so viel Gewinn freuen.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "1514d742df64a3b0",
-   "title": "Tesla Aktie News: Tesla tendiert am Dienstagabend fester",
-   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-19-10-2026-14752043",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-11-30T17:12:00Z",
-   "fetchedAt": "2026-12-02T16:05:23Z",
-   "summary": "Zu den Hoffnungsträgern des Tages zählt am Dienstagabend die Aktie von Tesla. Zuletzt stieg die Tesla-Aktie. In der NASDAQ ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "87dd10a4aad357e8",
-   "title": "Fidelity S&P 500 Index Fund P Fonds",
-   "url": "https://www.finanzen.net/fonds/fidelity-sp-500-index-fund-p-ie00byx5mx67",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-11-30T17:12:00Z",
-   "fetchedAt": "2026-12-03T00:05:19Z",
-   "summary": "So investiert der Fidelity S&P 500 Index Fund EUR P Acc Fonds: Ziel des Fonds ist es, den Anlegern eine Gesamtrendite unter ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
