@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-08T11:05:22Z",
+ "generatedAt": "2026-12-08T12:05:14Z",
  "articles": [
+  {
+   "id": "e7e034ca95dbb550",
+   "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+   "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-08T11:00:47Z",
+   "fetchedAt": "2026-12-08T12:05:14Z",
+   "summary": "Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AK1ZWSJFEPGBGJZJ780XMG/apecoin-token.jpg"
+  },
   {
    "id": "35f98d199290c13d",
    "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
@@ -228,6 +241,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56375-save-your-ui-now-blizzard-rolling-back-ui-of-all-players-on-wednesday-december.jpg"
+  },
+  {
+   "id": "d60b859700bd3fb0",
+   "title": "Studie: Selbst 1000 Starship-Starts im Jahr zu wenig für KI-Rechenzentren im All",
+   "url": "https://www.heise.de/news/Studie-Selbst-1000-Starship-Starts-im-Jahr-zu-wenig-fuer-KI-Rechenzentren-im-All-11552748.html",
+   "source": "heise online",
+   "topic": "spacex",
+   "published": "2026-12-08T02:58:00Z",
+   "fetchedAt": "2026-12-08T12:05:14Z",
+   "summary": "Weil KI-Rechenzentren auf der Erde unbeliebt sind, wollen immer mehr Tech-Konzerne sie ins All verlegen. Das sei aber ein Irrweg, warnt eine Forschungsgruppe.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.yA4oEajUCyAsNfrdnIJICQ&pid=News"
   },
   {
    "id": "ab0c769c1af47ef4",
@@ -711,6 +739,22 @@
    "imgTried": true
   },
   {
+   "id": "5e42d1d3388be1fd",
+   "title": "Wall Street unter Druck durch KI-Sorgen, Tesla-Aktie bricht um 10,2% ein",
+   "url": "https://www.idnfinancials.com/de/news/72867/wall-street-unter-druck-durch-ki-sorgen-tesla-aktie-bricht-um-10-2-ein",
+   "source": "idnfinancials",
+   "topic": "aktien",
+   "published": "2026-12-07T16:00:00Z",
+   "fetchedAt": "2026-12-08T12:05:14Z",
+   "summary": "Wall Street gerät unter Druck durch Sorgen um das Wachstum der künstlichen Intelligenz und die Zinsentscheidung der Fed.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://photo2.idnfinancials.com/fly/idn/adhy-2026/wallStreet-2-081226.jpg",
+   "imgTried": true
+  },
+  {
    "id": "67fc6c06964dfd36",
    "title": "What’s the Tesla Rocket Roadster doing at the Starship launch pad",
    "url": "https://www.teslaoracle.com/2026/12/07/whats-the-tesla-rocket-roadster-doing-at-the-starship-launch-pad/",
@@ -777,6 +821,21 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/10/cybertruck-rocket-spacex-1000x600.jpg",
    "imgTried": true
+  },
+  {
+   "id": "02b5cbf44038c607",
+   "title": "WoW: Blizzard warnt – Wer jetzt nicht sein UI sichert, ist selbst schuld",
+   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Midnight-Rollback-UI-1562067/",
+   "source": "PC Games",
+   "topic": "wow",
+   "published": "2026-12-07T14:30:00Z",
+   "fetchedAt": "2026-12-08T12:05:14Z",
+   "summary": "Blizzard ergreift harte Maßnahmen und führt in WoW Midnight einen Rollback durch. Wer jetzt nicht sein UI sichert, ist selbst schuld. Das müsst ihr tun: ...",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.q2aHkLorAqybxcwHPNAVHA&pid=News"
   },
   {
    "id": "b431ea497743c593",
@@ -11319,62 +11378,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8QDMYZ5JBJQ0XTDKV1VN0G6/stop-regulation-cryptocurrency-ban-stablecoin.jpg"
-  },
-  {
-   "id": "2475dde2d36f3163",
-   "title": "Nicht gut genug: SpaceX verliert Rennen um Auftrag für US-Raketenabwehr",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMUZ4MEVXbkF3Zm9ILTNReTBhMjUtcW5PdTNHaFVDVzdUOHBKR2NoSll5cW5GVEthZ3NqS1N5WkNwTW93NnJHU1hMeExTOWN4SS1SM2hxRERya3hRWlJoaC1DWmdOUUpZWGxGX0hiWTZWTnFyNWhFaWNLWVFyaGEwb0Z3WGkwOUsxcHFMSl9xbHFhN1MwYjVoVVlpZHJEeld6UHNZVGU2WV8?oc=5",
-   "source": "STERN.de",
-   "topic": "spacex",
-   "published": "2026-11-30T23:32:00Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
-  },
-  {
-   "id": "b6717f4b78f03bd2",
-   "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
-   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-30T23:29:27Z",
-   "fetchedAt": "2026-12-01T00:05:16Z",
-   "summary": "The Claude maker says its discovery could have implications for future encryption, but the attack cannot practically break systems used today.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/401bfec40039dbd71d0f355d9682b235969fc70b-6808x4539.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "5fa49bd8d821c602",
-   "title": "U.S. Senate committee advances CFTC nominees to final vote",
-   "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-30T23:14:31Z",
-   "fetchedAt": "2026-12-01T00:05:16Z",
-   "summary": "The Commodity Futures Trading Commission is closer to shedding the unusual status as a single-member commission, with a confirmation vote pending on two additions.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/9ed9d32e6d13c4d1774fc700a5049226f61c3eab-1927x1084.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "6595bda447c76d88",
-   "title": "Isar Aerospace - deutscher Raketen-Coup – die erstaunlichen Pläne des neuen SpaceX-Jägers",
-   "url": "https://www.msn.com/de-de/nachrichten/other/isar-aerospace-deutscher-raketen-coup-die-erstaunlichen-pl%C3%A4ne-des-neuen-spacex-j%C3%A4gers/ar-AA2iyqzm",
-   "source": "WELT via MSN",
-   "topic": "spacex",
-   "published": "2026-11-30T23:03:12Z",
-   "fetchedAt": "2026-12-01T08:05:11Z",
-   "summary": "Die deutsche Raumfahrtfirma Isar Aerospace plant eine Schwerlastrakete, die mehr als doppelt so viel Nutzlast transportieren kann wie Europas derzeit stärkste Rakete. Damit fordert der Newcomer den bi ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.QiGuUC2NYV6gUTfN9Nb8lw&pid=News"
   }
  ]
 }
