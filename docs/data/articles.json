@@ -1,6 +1,61 @@
 {
- "generatedAt": "2026-12-08T06:05:14Z",
+ "generatedAt": "2026-12-08T07:05:14Z",
  "articles": [
+  {
+   "id": "d22d2f0b533fc440",
+   "title": "32 Millionen Euro?: Was Commerzbank-Vorstände zum Abschied kassieren könnten",
+   "url": "https://www.faz.net/premium/meine-finanzen/commerzbank-was-die-sieben-vorstandsmitglieder-als-abfindung-kassieren-koennten-accg-201751512.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-08T06:44:35Z",
+   "fetchedAt": "2026-12-08T07:05:14Z",
+   "summary": "Die UniCredit will, dass der Aufsichtsrat der Commerzbank Verhandlungen über Aufhebungsverträge mit den sieben Vorstandsmitgliedern führt. Das kann teuer werden.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/ff2988598eb2/w5915h3327x0y53/7b06027e-90f8-41ff-99a8-0b4bb564d626-201641114_Innenstadt_Nebel_023.jpg/im-commerzbank-tower-hat-bald.webp"
+  },
+  {
+   "id": "21934766a17b63c8",
+   "title": "Kolumne Märkte Inside: Das nächste KI-Kapitel spielt nicht nur in den USA",
+   "url": "https://www.faz.net/premium/meine-finanzen/aktien/ki-boom-warum-china-und-deutschland-die-naechste-phase-praegen-koennten-accg-201753058.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-08T06:43:57Z",
+   "fetchedAt": "2026-12-08T07:05:14Z",
+   "summary": "Im ersten Kapitel des KI-Booms zählten Chips und Rechenzentren. Nun geht es um KI in Fabriken, Robotern und Lieferketten. Hier hat China seine Stärken – und es bieten sich Chancen für Deutschland.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/ae0f56cf4a45/w2000h1125x0y186/202610/43601.0.2655570834/enflame-ist-chinas-kleinere.webp"
+  },
+  {
+   "id": "cc0426371a9291a6",
+   "title": "Tesla Cybercab’s hidden Starlink feature is coming to riders",
+   "url": "https://www.teslarati.com/tesla-cybercabs-hidden-starlink-feature-is-coming-to-riders/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-08T06:34:52Z",
+   "fetchedAt": "2026-12-08T07:05:14Z",
+   "summary": "Elon Musk says Cybercab riders will get Starlink WiFi on their devices, everywhere they ride. The post Tesla Cybercab’s hidden Starlink feature is coming to riders appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/07/tesla-cybercab-employee-rides-removed-2-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "36dd7e680f278bda",
+   "title": "Marktbericht: Tech-Verluste bringen DAX nicht aus dem Tritt",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-08T06:29:48Z",
+   "fetchedAt": "2026-12-08T07:05:14Z",
+   "summary": "In den USA bleibt die KI-Branche unter Druck, aber der DAX stemmt sich gegen die negative Stimmung. Die Aktien von Tesla und Nvidia fallen weit zurück und der Fed-Zinsentscheid sorgt für Spannung.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://images.tagesschau.de/image/7de8811d-fb9e-46a1-ab3b-f0f51448e01d/AAABocSLp9g/AAABnSSvrFg/16x9-big/boerse-562.jpg?width=1920"
+  },
   {
    "id": "27fa5183e83d019a",
    "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
@@ -93,6 +148,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg"
   },
   {
+   "id": "a6226da513b666f9",
+   "title": "Bitcoin: Musk gibt Entwarnung",
+   "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-musk-gibt-entwarnung-20463552.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-07T23:00:00Z",
+   "fetchedAt": "2026-12-08T07:05:14Z",
+   "summary": "Bitcoin erlebte einen dramatischen Rückgang, während Elon Musk beruhigt. Er glaubt an die Anpassungsfähigkeit der Kryptowährung und skizziert eine Zukunft, in der Geld in Energie gemessen wird.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.9HTs-j9bhyPodJZo7L5TEg&pid=News"
+  },
+  {
    "id": "0eaffccbcd07e87b",
    "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
    "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
@@ -104,6 +174,21 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://live.staticflickr.com/65535/55695938833_95ebad448c_k.jpg"
+  },
+  {
+   "id": "f8eb9881b8bad88e",
+   "title": "Märkte-Dax höher erwartet - Konjunktur und Luftfahrtsektor im Blick",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/m%C3%A4rkte-dax-h%C3%B6her-erwartet-konjunktur-und-luftfahrtsektor-im-blick/ar-AA2j4Zzz",
+   "source": "Reuters via MSN",
+   "topic": "aktien",
+   "published": "2026-12-07T22:24:11Z",
+   "fetchedAt": "2026-12-08T07:05:14Z",
+   "summary": "Frankfurt, 08. Dez (Reuters) - Der Dax wird am Dienstag der Kursentwicklung an den Terminmärkten zufolge mit Gewinnen in den Handel starten. Am Montag hatte der deutsche Leitindex 0,4 Prozent tiefer b ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.5ll7iMSp9NOoGuPquNiS8Q&pid=News"
   },
   {
    "id": "640020957bca4171",
@@ -305,6 +390,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pJ-T7V3dIe5tzVPyZLMYZA&pid=News"
+  },
+  {
+   "id": "006bba086f207f3e",
+   "title": "Sorgen um Verschlüsselung: Bitcoin massenhaft auf neue Adressen verschoben",
+   "url": "https://www.heise.de/news/Sorgen-um-Verschluesselung-Bitcoin-massenhaft-auf-neue-Adressen-verschoben-11552440.html",
+   "source": "heise online",
+   "topic": "crypto",
+   "published": "2026-12-07T16:00:00Z",
+   "fetchedAt": "2026-12-08T07:05:14Z",
+   "summary": "Nach den vagen Andeutungen über angeblich per KI entdeckte Schwächen in Verschlüsselungsverfahren werden massenhaft Bitcoin transferiert – um sie zu schützen.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.e_qkVUvzM4eqap9P1V-QTw&pid=News"
   },
   {
    "id": "67fc6c06964dfd36",
@@ -592,6 +692,21 @@
    ],
    "image": "https://www.finanznachrichten.de/content/g/fb.png",
    "imgTried": true
+  },
+  {
+   "id": "1c5cb8a60ae919a3",
+   "title": "Hat Musks fliegendender Tesla die Chance auf eine Zulassung? TÜV-Experte Thomas Quernheim klärt auf",
+   "url": "https://www.focus.de/finanzen/hat-musks-fliegendender-tesla-die-chance-auf-eine-zulassung-tuev-experte-thomas-quernheim-klaert-auf_a669804b-1eee-4f6e-8564-7cfb43e0240e.html",
+   "source": "FOCUS Online",
+   "topic": "tesla",
+   "published": "2026-12-07T09:15:00Z",
+   "fetchedAt": "2026-12-08T07:05:14Z",
+   "summary": "Elon Musks Tesla Roadster soll mit Raketendüsen abheben können. Der TÜV-Experte Thomas Quernheim erklärt, ob das Auto in Deutschland eine Straßenzulassung bekommen könnte.",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.hnCYDtcpVu2PE2-jDyrRfQ&pid=News"
   },
   {
    "id": "2288cbd02e94623c",
@@ -11235,118 +11350,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "fb70e45e737d1673",
-   "title": "Invesco S&P 500 UCITS ETF (Dist) Kurs - 1 Jahr",
-   "url": "https://www.finanzen.ch/etf/invesco-sp-500-etf-ie00byml9w36",
-   "source": "finanzen.ch",
-   "topic": "aktien",
-   "published": "2026-11-30T17:12:00Z",
-   "fetchedAt": "2026-12-05T17:59:08Z",
-   "summary": "INVESCO S&P 500 UCITS ETF (DIST) - (Valor:29885363/ ISIN: IE00BYML9W36 ) - Alle wichtigen Informationen, Kursdaten, Charts und News.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.qklqnqwzgq9aivlUkudsXg&pid=News"
-  },
-  {
-   "id": "d130737e61639dfb",
-   "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
-   "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-30T17:02:15Z",
-   "fetchedAt": "2026-11-30T17:05:12Z",
-   "summary": "Localhost Research’s NAEST proposal would let users monitor funds with their spending keys offline and receive payments through reusable stealth addresses.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/9a84fbe2cba145481ac893c3d6eae7fd48a0165c-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "28acd5efac19850f",
-   "title": "Tesla Full Self-Driving v15.0.1: the good and the bad",
-   "url": "https://www.teslarati.com/tesla-full-self-driving-v15-good-bad-review/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-11-30T16:55:52Z",
-   "fetchedAt": "2026-11-30T17:05:12Z",
-   "summary": "Tesla Full Self-Driving version 15 has been out for a couple weeks now, and there is enough information out there from others, along with my own personal experiences, that shows the suite has some good and some bad tendencies. However, it is important to note that early versions ",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/11/tesla-fsd-v15-review-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "c2c3ae30ce105fc9",
-   "title": "Trump-backed World Liberty owed $100 million to a pool where it held 54% of deposits",
-   "url": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-30T16:50:00Z",
-   "fetchedAt": "2026-11-30T17:05:12Z",
-   "summary": "CoinDesk's analysis of onchain records shows how World Liberty remained a major depositor and net borrower over several months, and how holding both positions allowed it to repay debt without moving cash when the pool ran dry.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/0b437d3834df2f3b3dde5ced6f1bd53689384626-3265x1837.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "f640560d76f69faf",
-   "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
-   "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-30T16:47:12Z",
-   "fetchedAt": "2026-11-30T17:05:12Z",
-   "summary": "About $69 million will repay founder Rune Christensen’s stUSDS debt, which helped freeze withdrawals, while $34 million clears a separate Sky Foundation loan.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/75ec71b975d23c7a44a70066a9200a0c7f22017c-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "467ff055b9da828b",
-   "title": "Bitcoin-Hashrate und Difficulty aktuell",
-   "url": "https://cryptoticker.io/de/charts/bitcoin-network/",
-   "source": "cryptoticker.io",
-   "topic": "crypto",
-   "published": "2026-11-30T16:33:00Z",
-   "fetchedAt": "2026-12-01T01:05:25Z",
-   "summary": "Die Hashrate ist die gesamte Rechenleistung, mit der Miner das Bitcoin-Netzwerk absichern. Je höher sie ist, desto teurer wäre ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://cryptoticker.io/api/og/charts/de/bitcoin-network/",
-   "imgTried": true
-  },
-  {
-   "id": "322f03fa5ce95787",
-   "title": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-11-30T16:18:03Z",
-   "fetchedAt": "2026-11-30T17:05:12Z",
-   "summary": "Nvidia und andere Tech-Konzerne haben ein gigantisches Geflecht finanzieller Abhängigkeiten geschaffen. Ökonomen warnen vor Parallelen zur Dotcom-Blase - und vor einem gefährlichen Dominoeffekt. Von Angela Göpfert.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/323e8cf3-a96c-4c53-9c6f-581dc968ec0d/AAABoh61cBA/AAABnSSvrFg/16x9-big/messebesucher-leuchtdisplay-102.jpg?width=1920"
-  },
-  {
-   "id": "dd84ec5a0f19a313",
-   "title": "„Legitime Kriegsbeute“: Iranisches Regime gibt Besitz von Starlink-Terminals zu",
-   "url": "https://www.heise.de/news/Legitime-Kriegsbeute-Iranisches-Regime-gibt-Besitz-von-Starlink-Terminals-zu-11543720.html",
-   "source": "heise online",
-   "topic": "spacex",
-   "published": "2026-11-30T16:00:00Z",
-   "fetchedAt": "2026-12-01T08:05:11Z",
-   "summary": "Nach dem Bericht, der Iran habe das US-Militär auch mit Starlink angegriffen, bestätigt die Islamische Republik, die nötigen Terminals zu haben.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.n9qcmC8BuQdlTyFcKEA6Wg&pid=News"
   }
  ]
 }
