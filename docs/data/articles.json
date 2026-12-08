@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-08T04:05:12Z",
+ "generatedAt": "2026-12-08T05:05:13Z",
  "articles": [
+  {
+   "id": "c5bf01aeee12412a",
+   "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+   "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-08T04:57:35Z",
+   "fetchedAt": "2026-12-08T05:05:13Z",
+   "summary": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99YYRTJQD1PDYQAF4TGXVBX/hi-quantum-computers-could-bring-lost-bitcoin-back-to-life-heres-how-2.jpg"
+  },
   {
    "id": "aa3bc497505ab867",
    "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
@@ -264,6 +277,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98KY9P0E3ZXRH7G3TZ70SFT/hi-how-binance-legal-victory-turned-it-into-wall-streets-favorite-crypto.png"
+  },
+  {
+   "id": "195931ac8de09b93",
+   "title": "Privatkauf des Tesla Cybercab bleibt vorerst die Ausnahme",
+   "url": "https://www.elektroauto-news.net/news/privatkauf-tesla-cybercab-bleibt-ausnahme",
+   "source": "Elektroauto-News.net",
+   "topic": "tesla",
+   "published": "2026-12-07T16:00:00Z",
+   "fetchedAt": "2026-12-08T05:05:13Z",
+   "summary": "Tesla will das Cybercab ab 2027 in größerem Umfang privat verkaufen. Zum Preis von rund 27.590 Euro kommt ein Pflicht-Abo für monatlich 275 Euro hinzu.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.pJ-T7V3dIe5tzVPyZLMYZA&pid=News"
   },
   {
    "id": "67fc6c06964dfd36",
@@ -11321,35 +11349,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.VzBFoG5WuF8RxHWhiS4YoA&pid=News"
-  },
-  {
-   "id": "8dad401fbf8dc656",
-   "title": "iShares S&P 500 Information Technology Sector ETF",
-   "url": "https://www.finanzen.net/etf/ishares-sp-500-information-technology-sector-etf-ie00b3wjkg14",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-11-30T16:00:00Z",
-   "fetchedAt": "2026-12-02T22:05:21Z",
-   "summary": "Zwischenzeitlich weitete der iShares S&P 500 Information Technology Sector ETF die Kursverluste bis auf ein Tagestief bei 41,60 ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "e49060bbc7f6339e",
-   "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
-   "url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-11-30T15:53:47Z",
-   "fetchedAt": "2026-11-30T16:05:11Z",
-   "summary": "Shareholders may increasingly expect companies to take a more proactive approach to preempting or averting direct challenges from shareholders, write lawyers Karen Ubell and Leonard Wood.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/1b15518ba7673179e317b4dc76d978e8d626b4c1-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
