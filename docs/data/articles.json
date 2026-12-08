@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-08T10:05:13Z",
+ "generatedAt": "2026-12-08T11:05:22Z",
  "articles": [
+  {
+   "id": "35f98d199290c13d",
+   "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+   "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-08T10:31:57Z",
+   "fetchedAt": "2026-12-08T11:05:22Z",
+   "summary": "DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AJ6YKDE5HA46PWQ5BM8NE6/hi-what-are-tokenized-debt-instruments.jpg"
+  },
+  {
+   "id": "0f2e39869fea933b",
+   "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "url": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-08T10:03:06Z",
+   "fetchedAt": "2026-12-08T11:05:22Z",
+   "summary": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AFBT5PZP462XJZHNG33383/smaller-pink-suitcase.png"
+  },
   {
    "id": "436649355106a84b",
    "title": "Ökonom Volker Wieland: „De Cos wird zeigen müssen, dass er unabhängig ist“",
@@ -230,6 +256,21 @@
    "image": "https://wow.zamimg.com/uploads/blog/images/56370-blizzard-reveals-new-wow-stats-for-wow-forever-midnight-and-mop-classic.jpg"
   },
   {
+   "id": "701f18638d689b03",
+   "title": "Börse: Dax nimmt 26.000 Punkte ins Visier, Thyssenkrupp knickt nach Ausblick ein",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/b%C3%B6rse-dax-nimmt-26-000-punkte-ins-visier-thyssenkrupp-knickt-nach-ausblick-ein/ar-AA2j5TEm",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-08T02:08:21Z",
+   "fetchedAt": "2026-12-08T11:05:22Z",
+   "summary": "Der Dax legt zu. Die Stabilisierung gönnt Anlegern eine Atempause vor der Zinsentscheidung der US-Notenbank Fed am Mittwoch. Im Sog der jüngsten Nvidia-Stabilisierung geht es für deutsche Halbleiterwe ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.kqQqc4qzXDqOrPafSGg0RA&pid=News"
+  },
+  {
    "id": "95c605314b424e9b",
    "title": "Tesla FSD v15.0.1 erkennt mehr, zögert aber oft",
    "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-0-1-erkennt-mehr-zoegert-aber-oft",
@@ -243,6 +284,22 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.bWl3hcQ7iyO7q-AMn0OP7Q&pid=News"
+  },
+  {
+   "id": "3c38325e08948943",
+   "title": "Tesla hardware-Debakel um autonomes Fahren und FSD: Tesla-Kunden sollen lieber ein neues Auto kaufen",
+   "url": "https://www.msn.com/de-de/auto/allgemein/tesla-hardware-debakel-um-autonomes-fahren-und-fsd-tesla-kunden-sollen-lieber-ein-neues-auto-kaufen/ar-AA2j677f",
+   "source": "AUTO MOTOR UND SPORT via MSN",
+   "topic": "tesla",
+   "published": "2026-12-08T01:09:00Z",
+   "fetchedAt": "2026-12-08T11:05:22Z",
+   "summary": "Tesla versprach jahrelang, seine Autos per Software-Update zum autonomen Fahren zu befähigen. Nun räumt Elon Musk ein, dass die dafür verbaute Hardware 3 einen folgenschweren Fehler aufweist, auch bei ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "5ccd8e3927b11466",
@@ -693,6 +750,21 @@
    "image": "https://wow.zamimg.com/uploads/blog/images/56346-new-timewalking-vendor-decor-coming-in-patch-12-2-for-wod-and-legion.jpg"
   },
   {
+   "id": "d1f23e90d8b0cdd5",
+   "title": "Tesla-Aktie verliert zehn Prozent nach gescheiterter Fusion mit SpaceX",
+   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tesla-aktie-verliert-zehn-prozent-nach-gescheiterter-fusion-mit-spacex-accg-201752389.html",
+   "source": "FAZ.NET",
+   "topic": "spacex",
+   "published": "2026-12-07T14:55:00Z",
+   "fetchedAt": "2026-12-08T11:05:22Z",
+   "summary": "Tesla hat Gespräche über einen rekordträchtigen Zusammenschluss mit SpaceX vorerst beendet. Die Fusion hätte ein Unternehmen im Wert von rund 3,5 Billionen ⁠Dollar geschaffen. Die Aktie von Tesla gab ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.OZR34pIQhUOsu2GiPFG0xA&pid=News"
+  },
+  {
    "id": "f5807b4ea1ec4014",
    "title": "Tesla and SpaceX call off merger talks officially",
    "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
@@ -757,6 +829,21 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/21f4db5d-bb6e-4b63-8d45-71079cf73b9e/AAABolAx58U/AAABnSSvrFg/16x9-big/nvidia-boerse-102.jpg?width=1920"
+  },
+  {
+   "id": "62beeabc94fb6d63",
+   "title": "Tesla Aktie verliert 10,36% nach SpaceX-Fusionsaus – Tom Narayan bleibt bei 480 USD",
+   "url": "https://www.aktiencheck.de/artikel/tesla-aktie-verliert-1036-nach-spacex-fusionsaus-tom-narayan-bleibt-bei-480-usd",
+   "source": "aktiencheck.de",
+   "topic": "aktien",
+   "published": "2026-12-07T13:30:00Z",
+   "fetchedAt": "2026-12-08T11:05:22Z",
+   "summary": "Die Tesla-Aktie bricht nach dem Aus der SpaceX-Fusionsgespräche um 10,36% ein, doch RBC hält am Kursziel von 480 USD fest.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.GZ7KKTac24e2MUae8uuGTA&pid=News"
   },
   {
    "id": "04cf8b9758264965",
@@ -11288,89 +11375,6 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.QiGuUC2NYV6gUTfN9Nb8lw&pid=News"
-  },
-  {
-   "id": "971471ff90d437a0",
-   "title": "Dax dürfte höher starten – US-Chipwerte stützen",
-   "url": "https://www.onvista.de/news/2026/12-01-dax-duerfte-hoeher-starten-us-chipwerte-stuetzen-41121301-19-26583794",
-   "source": "onvista",
-   "topic": "aktien",
-   "published": "2026-11-30T23:03:00Z",
-   "fetchedAt": "2026-12-01T10:05:12Z",
-   "summary": "Der Broker IG taxierte den deutschen Leitindex gut eine Stunde vor dem Xetra-Start 0,4 Prozent höher auf 25.484 Punkte.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Lm61AGbzTFQIlfIEaf34OA&pid=News"
-  },
-  {
-   "id": "6c080e3f05cab17c",
-   "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
-   "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-30T22:42:35Z",
-   "fetchedAt": "2026-11-30T23:05:13Z",
-   "summary": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg"
-  },
-  {
-   "id": "9e50e626509bd1af",
-   "title": "Mercado Bitcoin restores more trading services after $49M hack",
-   "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-30T22:37:43Z",
-   "fetchedAt": "2026-11-30T23:05:13Z",
-   "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q60YT8VC80NW9F7R2QT7HN/crypto-trading-crypto-exchange-conveyor.jpg"
-  },
-  {
-   "id": "938d626e099119ec",
-   "title": "Dax höher erwartet - Inflation in Euro-Zone im Blick",
-   "url": "https://www.msn.com/de-de/nachrichten/other/dax-h%C3%B6her-erwartet-inflation-in-euro-zone-im-blick/ar-AA2iBoit",
-   "source": "Reuters via MSN",
-   "topic": "aktien",
-   "published": "2026-11-30T22:29:47Z",
-   "fetchedAt": "2026-12-01T07:05:18Z",
-   "summary": "Frankfurt, 01. Dez (Reuters) - Der Dax wird am Dienstag der Kursentwicklung an den Terminmärkten zufolge mit Gewinnen in den Handel starten. Am Montag hatte der deutsche Leitindex ins Minus gedreht un ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.HZ2lDUvoIPsDFNArZoGtyw&pid=News"
-  },
-  {
-   "id": "68c6f8181a9f874d",
-   "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
-   "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-11-30T22:16:24Z",
-   "fetchedAt": "2026-11-30T22:35:39Z",
-   "summary": "The sale of 3.2 billion SKY tokens helped repay nearly 93% of the debt owed by Sky co-founder Rune Christensen’s company to the stUSDS lending pool.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q58CZW90BJH28CWC6AKTDG/hi-how-to-use-galaxy-for-broad-market-exposure-1.jpg"
-  },
-  {
-   "id": "beba9736ceba7bc7",
-   "title": "A Note from Holly Longdale and Ion Hazzikostas",
-   "url": "https://www.mmo-champion.com/content/14733-A-Note-from-Holly-Longdale-and-Ion-Hazzikostas",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-11-30T21:33:00Z",
-   "fetchedAt": "2026-11-30T22:05:12Z",
-   "summary": "A Note from Holly Longdale and Ion Hazzikostas Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Hi everyone, These last couple of months have been something special. Seeing so many of you in person at BlizzCon and hearing about how the games we make have been part",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
