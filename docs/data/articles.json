@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-08T15:05:13Z",
+ "generatedAt": "2026-12-08T16:05:13Z",
  "articles": [
+  {
+   "id": "59e4300be0c12c74",
+   "title": "Märkte: Krise der Immobilienfonds spitzt sich zu",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/krise-der-offenen-immobilienfonds-immer-mehr-fonds-schraenken-ruecknahmen-ein-201755268.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-08T15:48:52Z",
+   "fetchedAt": "2026-12-08T16:05:13Z",
+   "summary": "Weitere Fonds begrenzen den Zugriff der Anleger auf ihr Geld. Ursache sind nicht allein die gestiegenen Zinsen. Auch am Immobilienmarkt selbst läuft es nicht rund. Mehr schlechte Nachrichten dürften folgen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/3d8f59b8b80e/w4500h2531x0y127/0905ed5a-17a4-47c4-8f4d-298a5bc2240d-LH-Herbst-Skyline-4.jpg/frankfurter-hochhaeuser.webp"
+  },
+  {
+   "id": "e06a0efb2a0b0d2a",
+   "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+   "url": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-08T15:43:28Z",
+   "fetchedAt": "2026-12-08T16:05:13Z",
+   "summary": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B0WJVKJ4TVGKKRKMW3A7VZ/magazineq-day-bitcoin-faces-6-massive-problems-upgrading-to-post-quantum.jpg"
+  },
+  {
+   "id": "d928cce93065cc5a",
+   "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+   "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-08T15:29:27Z",
+   "fetchedAt": "2026-12-08T16:05:13Z",
+   "summary": "Blockchain security firm Immunefi confirmed 37 critical security flaws in November, up from six a year earlier, with 19 putting user funds directly at risk.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg"
+  },
   {
    "id": "058f9ac713f0fe66",
    "title": "Digitale Wertpapiere: KfW will Milliarden an Anleihevolumen auf Blockchain bringen",
@@ -264,6 +303,21 @@
    "matched": [],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "81f5295ef8aa435e",
+   "title": "Börse: Dax-Erholung wackelt vor Fed-Zinsentscheid, Nvidia stützt Halbleiter",
+   "url": "https://www.msn.com/de-ch/finanzen/allgemein/b%C3%B6rse-dax-erholung-wackelt-vor-fed-zinsentscheid-nvidia-st%C3%BCtzt-halbleiter/ar-AA2j5Rf0",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-08T07:03:58Z",
+   "fetchedAt": "2026-12-08T16:05:13Z",
+   "summary": "Der Dax tritt vor der Zinsentscheidung der US-Notenbank Fed am Mittwoch auf der Stelle. Im Sog der jüngsten Nvidia-Stabilisierung geht es für deutsche Halbleiterwerte nach oben. Auch an der Wall Stree ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
   },
   {
    "id": "d22d2f0b533fc440",
@@ -881,6 +935,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98KY9P0E3ZXRH7G3TZ70SFT/hi-how-binance-legal-victory-turned-it-into-wall-streets-favorite-crypto.png"
+  },
+  {
+   "id": "ead68d1b5402160a",
+   "title": "S&P 500 steuert 2026 auf ein durchschnittliches Renditejahr zu",
+   "url": "https://www.aktien.news/sp-500-steuert-2026-auf-ein-durchschnittliches-renditejahr-zu",
+   "source": "aktien.news",
+   "topic": "aktien",
+   "published": "2026-12-07T16:37:00Z",
+   "fetchedAt": "2026-12-08T16:05:13Z",
+   "summary": "Der S&P 500 kommt 2026 auf eine annualisierte Gesamtrendite von 7,1 Prozent – knapp unter dem Jahrhundertschnitt von 8 Prozent.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.hsQOCUfyCNcYhx5ay9EUcw&pid=News"
   },
   {
    "id": "195931ac8de09b93",
@@ -2361,6 +2430,22 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.HoxNDO00oOGoM62cDWP-PA&pid=News"
+  },
+  {
+   "id": "6c8da64c95cfe220",
+   "title": "13:33 Cointelegraph Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+   "url": "https://www.finanzen.net/nachrichten/devisen/ethereum-euro-kurs",
+   "source": "Finanzen",
+   "topic": "crypto",
+   "published": "2026-12-06T16:00:00Z",
+   "fetchedAt": "2026-12-08T16:05:13Z",
+   "summary": "04.12.26 Finanzen.net Krypto-Marktbericht So entwickeln sich Bitcoin & Co. am Freitagnachmittag ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "7f6f13a1f4a1c52f",
@@ -11273,95 +11358,6 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.yYn7Kqaltu0bek2RJoEJDQ&pid=News"
-  },
-  {
-   "id": "7f397944829ceda0",
-   "title": "Tesla und SpaceX vor der Mega-Fusion – was der Deal für Aktionäre bedeuten würde",
-   "url": "https://www.msn.com/de-de/nachrichten/other/tesla-und-spacex-vor-der-mega-fusion-was-der-deal-f%C3%BCr-aktion%C3%A4re-bedeuten-w%C3%BCrde/ar-AA2iCAra",
-   "source": "Business Insider Deutschland via MSN",
-   "topic": "aktien",
-   "published": "2026-12-01T05:59:00Z",
-   "fetchedAt": "2026-12-01T15:05:21Z",
-   "summary": "Als SpaceX Anfang des Jahres seinen Mega-Börsengang hinlegte, standen eingefleischte Musk-Fans vor einer schwierigen Entscheidung: Sollten sie beim etablierten Geschäft mit Elektroautos und Robotaxis ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Wn4dOWt8zM6Sj_L-hn9yJw&pid=News"
-  },
-  {
-   "id": "e364c32051e0a5f2",
-   "title": "Bitcoin erlebt größten Hebel-Abbau seit 2023: Kommt jetzt eine Erholungsrallye?",
-   "url": "https://de.finance.yahoo.com/nachrichten/bitcoin-erlebt-gr%C3%B6%C3%9Ften-hebel-abbau-190000026.html",
-   "source": "Yahoo Finanzen",
-   "topic": "crypto",
-   "published": "2026-12-01T05:59:00Z",
-   "fetchedAt": "2026-12-02T01:05:21Z",
-   "summary": "Bitcoin zeigt klassische Kapitulationsanzeichen, während On-Chain-Daten auf einen Boden hindeuten, Analysten erwarten nun die nächste Bewegung.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.vp4zt5AueNN6Rv6hjE74zA&pid=News"
-  },
-  {
-   "id": "b82e2bb0a3e914d4",
-   "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
-   "url": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-01T05:41:39Z",
-   "fetchedAt": "2026-12-01T06:05:15Z",
-   "summary": "Nearly 99% of voting ZEC backed reducing block times from 25 seconds to 20, while Foundry said it could reconsider its opposition once developers make progress on reducing discarded blocks.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/6359a9ff83ee7ba7465c0ff2289cb8ae23e7ac43-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "9181e6f4b210a853",
-   "title": "Opening Bell: Nasdaq 100, Bitcoin, Robinhood, Nvidia, Marvell, Bloom Energy, Tesla, Disney",
-   "url": "https://www.deraktionaer.de/videos/boersen-maerkte/opening-bell-nasdaq-100-bitcoin-robinhood-nvidia-marvell-bloom-energy-tesla-disney-20457446.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-01T05:39:00Z",
-   "fetchedAt": "2026-12-01T15:05:21Z",
-   "summary": "DAX startet mit 0,5 % Plus, während Windkraftwerte steigen. Bayer profitiert von Analystenkommentar, Zalando verzeichnet Gewinnmitnahmen. Bitcoin stabilisiert sich.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Bitcoin",
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.MHOtwgqbVNQUJHJyK2etDw&pid=News"
-  },
-  {
-   "id": "a66acc93c425a9bb",
-   "title": "„Auch CEOs von Dax‑Unternehmen“ – Chrupalla berichtet von diskreten AfD-Kontakten",
-   "url": "https://www.welt.de/politik/deutschland/article6b0bd2207df78695bac977ad/auch-ceos-von-daxunternehmen-chrupalla-berichtet-von-diskreten-afd-kontakten.html",
-   "source": "WELT",
-   "topic": "aktien",
-   "published": "2026-12-01T05:17:00Z",
-   "fetchedAt": "2026-12-01T14:05:12Z",
-   "summary": "Handwerker, Mittelstand, aber auch immer mehr große Unternehmen suchten zunehmend den Kontakt zur AfD, sagt Parteichef Tino Chrupalla. Allerdings müssten die Gespräche unter größter Diskretion erfolge ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.rx7osRnoOM0Nliws6RA9Ig&pid=News"
-  },
-  {
-   "id": "669208f2868f0795",
-   "title": "„Auch CEOs von Dax‑Unternehmen“ – Chrupalla berichtet von neuen AfD-Kontakten in die Wirtschaft",
-   "url": "https://www.msn.com/de-de/finanzen/allgemein/auch-ceos-von-dax-unternehmen-chrupalla-berichtet-von-neuen-afd-kontakten-in-die-wirtschaft/ar-AA2ish4x",
-   "source": "WELT via MSN",
-   "topic": "aktien",
-   "published": "2026-12-01T05:17:00Z",
-   "fetchedAt": "2026-12-06T11:05:24Z",
-   "summary": "Handwerker, Mittelstand, aber auch immer mehr große Unternehmen suchten zunehmend den Kontakt zur AfD, sagt Parteichef Tino Chrupalla. Allerdings müssten die Gespräche unter größter Diskretion erfolge ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.pfkfJJBcxh9fW6o4PzgAOQ&pid=News"
   }
  ]
 }
