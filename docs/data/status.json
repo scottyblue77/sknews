@@ -1,8 +1,9 @@
 {
- "lastRun": "2026-12-08T22:05:23Z",
- "added": 41,
+ "lastRun": "2026-12-08T23:05:15Z",
+ "added": 43,
  "total": 800,
  "errors": {
+  "Feed https://www.teslarati.com/feed/": "HTTP Error 504: Gateway Time-out",
   "Feed https://www.coindesk.com/arc/outboundfeeds/rss/": "HTTP Error 429: Too Many Requests"
  },
  "videos": {
