@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-08T05:05:13Z",
+ "generatedAt": "2026-12-08T06:05:14Z",
  "articles": [
+  {
+   "id": "27fa5183e83d019a",
+   "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+   "url": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-08T05:57:10Z",
+   "fetchedAt": "2026-12-08T06:05:14Z",
+   "summary": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S2WWX28WTFRBM0ZT2S613A/magazineq-day-fact-check-all-21m-bitcoin-are-at-risk-to-quantum-computers.jpg"
+  },
   {
    "id": "c5bf01aeee12412a",
    "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
@@ -5027,6 +5040,22 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.lvqwE07Za-sXTshYMIh8bA&pid=News"
+  },
+  {
+   "id": "8dad401fbf8dc656",
+   "title": "iShares S&P 500 Information Technology Sector ETF",
+   "url": "https://www.finanzen.net/etf/ishares-sp-500-information-technology-sector-etf-ie00b3wjkg14",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-03T20:12:00Z",
+   "fetchedAt": "2026-12-08T06:05:14Z",
+   "summary": "iShares S&P 500 Information Technology Sector ETF in Rot Die Abwärtsbewegung des iShares S&P 500 Information Technology Sector ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "9a3092ef901f7ba8",
@@ -11318,37 +11347,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.n9qcmC8BuQdlTyFcKEA6Wg&pid=News"
-  },
-  {
-   "id": "b9525c120f9dd1c9",
-   "title": "iShares Core S&P 500 UCITS ETF USD (Acc)",
-   "url": "https://www.finanzen.at/etf/ishares-core-sp-500-etf-ie00b5bmr087",
-   "source": "finanzen",
-   "topic": "aktien",
-   "published": "2026-11-30T16:00:00Z",
-   "fetchedAt": "2026-12-02T02:05:30Z",
-   "summary": "So investiert der iShares Core S&P 500 UCITS ETF USD (Acc): Das Anlageziel des Fonds ist die Lieferung der Nettogesamtrendite ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "5abf5ef2b879eddf",
-   "title": "DAX‑Prognose: Stabil, Buffett ist tot – Siemens Energy, Bayer, SAP, MTU, Salesforce, Nvidia im Fokus",
-   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-stabil-buffett-ist-tot-siemens-energy-bayer-sap-mtu-salesforce-nvidia-im-fokus-20458087.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-11-30T16:00:00Z",
-   "fetchedAt": "2026-12-02T06:05:20Z",
-   "summary": "DAX wird nach dem Anstieg am Dienstag erneut ein paar Punkte höher erwartet. Warren Buffett ist verstorben. Fokus auf US-Arbeitsmarktdaten und Unternehmenszahlen, u.a. von Salesforce.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.VzBFoG5WuF8RxHWhiS4YoA&pid=News"
   }
  ]
 }
