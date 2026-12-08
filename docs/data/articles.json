@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-08T14:05:14Z",
+ "generatedAt": "2026-12-08T15:05:13Z",
  "articles": [
+  {
+   "id": "058f9ac713f0fe66",
+   "title": "Digitale Wertpapiere: KfW will Milliarden an Anleihevolumen auf Blockchain bringen",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/kfw-2027-mit-groesseren-dlt-anleihen-blockchain-beleben-201755676.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-08T14:46:16Z",
+   "fetchedAt": "2026-12-08T15:05:13Z",
+   "summary": "Für die staatliche Förderbank ist die Zeit reif für größere Blockchain-Anleihen. Größe sei ein Schlüssel für mehr Liquidität im Handel. Aber das allein wird nicht reichen, um DLT-Anleihen zum neuen Standard zu machen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/2082ca5bc910/w4074h2292x0y225/202602/43601.0.1734133556/die-kfw-mit-dem.webp"
+  },
+  {
+   "id": "4d554955fa9a61ea",
+   "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
+   "url": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-08T14:20:01Z",
+   "fetchedAt": "2026-12-08T15:05:13Z",
+   "summary": "A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later in 2028.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AY83XMZC2FDPMKTHV99APJ/regulations-eu-europe.jpg"
+  },
   {
    "id": "93c485b3daa4c0d1",
    "title": "New Azerite-Themed Outdoor Armor Sets in Patch 12.2",
@@ -801,6 +827,21 @@
    "imgTried": true
   },
   {
+   "id": "848366d540e38f6b",
+   "title": "Dow, S&P 500, Nasdaq: US-Börsen finden neuen Halt – Tesla-Aktie aber verliert weiter",
+   "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-finden-neuen-halt-tesla-aktie-aber-verliert-weiter/100276054.html",
+   "source": "Handelsblatt",
+   "topic": "aktien",
+   "published": "2026-12-07T17:50:00Z",
+   "fetchedAt": "2026-12-08T15:05:13Z",
+   "summary": "Bei Tech-Werten zeigt sich im frühen Handel am Dienstag eine leichte Gegenbewegung. Die Magnificent Seven liegen mehrheitlich im Plus – mit einer großen Ausnahme.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.qXxXAr2IDFTtlKUlbm3lYQ&pid=News"
+  },
+  {
    "id": "2499c6541e9c45bb",
    "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
    "url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -812,6 +853,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98NWD44PFFMBTSD7W9P0MH1/article-covers-159187-bitcoin-fomc-reaction-btc-price-new-76-5-k-record-1280x853.webp"
+  },
+  {
+   "id": "cbe25d452a856d06",
+   "title": "Bitcoin & Altcoins: Was steckt hinter dem Crash – und was jetzt?",
+   "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-altcoins-was-steckt-hinter-dem-crash-und-was-jetzt-20464556.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-07T17:09:00Z",
+   "fetchedAt": "2026-12-08T15:05:13Z",
+   "summary": "Bitcoin bei 41.000 Dollar: Chefkorrespondentin Johanna Krämer und Krypto-Experte Oliver Michel ordnen Crash, Fed, Inflation und Kaufchancen ein.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.gU8k84NzYXwKyGFBgtiRZg&pid=News"
   },
   {
    "id": "67fbf44b70b6d215",
@@ -11306,63 +11362,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pfkfJJBcxh9fW6o4PzgAOQ&pid=News"
-  },
-  {
-   "id": "ef6d17d8143f83c3",
-   "title": "Bitcoin beendet schwächsten Monat seit 2022: ETF-Rekordabflüsse belasten weiter",
-   "url": "https://www.msn.com/de-de/finanzen/allgemein/bitcoin-beendet-schw%C3%A4chsten-monat-seit-2022-etf-rekordabfl%C3%BCsse-belasten-weiter/ar-AA2iCI0Y",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-12-01T05:00:00Z",
-   "fetchedAt": "2026-12-01T15:05:21Z",
-   "summary": "Während die Wall Street ihre beste Thanksgiving-Woche seit 2008 feierte, beendete Bitcoin den November mit einem Minus von rund 23 Prozent. Die US-Spot-Bitcoin-ETFs verzeichneten mit Nettoabflüssen vo ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Bitcoin",
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.GMXScCVr7Hg8Nt4k_Tswdw&pid=News"
-  },
-  {
-   "id": "0fdf8bdbb042a3a8",
-   "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-   "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-01T04:30:35Z",
-   "fetchedAt": "2026-12-01T05:05:09Z",
-   "summary": "Crypto exchanges have been moving an increasing portion of their digital assets to cold storage since 2020, but there are still billions in crypto exposed in hot wallets today.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M341PM2NEVWDHH81XGPNVJZ5/purse-key-keyboard-sponsor3-1.jpg"
-  },
-  {
-   "id": "8c183dce275a4c28",
-   "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-   "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-01T04:24:06Z",
-   "fetchedAt": "2026-12-01T05:05:09Z",
-   "summary": "The Truth Social owner repaid $883.5 million in convertible notes and says it will look to turn more of its bitcoin holdings into cash to fund operations.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/84a461bc77fdc8be2e55a8cfa0a0aa196e958396-4928x2772.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "67331502684ed7f7",
-   "title": "Börse: Dax steigt, Siemens Energy an Spitze, Aktien von Nordex, Bayer und Gerresheimer gefragt",
-   "url": "https://www.msn.com/de-at/finanzen/wirtschaft/b%C3%B6rse-dax-steigt-siemens-energy-an-spitze-aktien-von-nordex-bayer-und-gerresheimer-gefragt/ar-AA2iBE9e",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-12-01T03:34:31Z",
-   "fetchedAt": "2026-12-01T11:51:06Z",
-   "summary": "In den USA haben Techwerte ihre Erholungsrallye fortgesetzt. Das sorgt auch hierzulande für gute Laune unter den Anlegern. Gefragt sind Aktien von Siemens Energy, Nordex und Gerresheimer. Unter Druck ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.YC35OlmsWKFLazYI94XjJw&pid=News"
   }
  ]
 }
