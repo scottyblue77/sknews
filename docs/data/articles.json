@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T23:05:14Z",
+ "generatedAt": "2026-12-08T00:05:14Z",
  "articles": [
   {
    "id": "0eaffccbcd07e87b",
@@ -237,6 +237,19 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/10/cybertruck-rocket-spacex-1000x600.jpg",
    "imgTried": true
+  },
+  {
+   "id": "b431ea497743c593",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-07T14:10:09Z",
+   "fetchedAt": "2026-12-08T00:05:14Z",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
   },
   {
    "id": "c64aae91bbc7baaa",
@@ -5446,6 +5459,21 @@
    ],
    "image": "https://images.boersenmedien.com/images/af779865-1747-45a2-8158-33ba23f813b6.jpg?w=1280",
    "imgTried": true
+  },
+  {
+   "id": "f26d975e9a579cbb",
+   "title": "Bitcoin: „Die Leute reagieren nur aus Angst“",
+   "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-die-leute-reagieren-nur-aus-angst-20463434.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-03T16:00:00Z",
+   "fetchedAt": "2026-12-08T00:05:14Z",
+   "summary": "Zu Wochenbeginn trat nun Richard Teng, Co-Chef der weltgrößten Krypto-Börse Binance, den grassierenden Ängsten entgegen. Am Rande einer Finanzkonferenz in Abu Dhabi bezeichnete Teng die Panik ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.2BXkXloJNMBbEYmEOjbwUQ&pid=News"
   },
   {
    "id": "5b8c6e6f365500c4",
@@ -11322,37 +11350,6 @@
     "Tesla Aktie"
    ],
    "image": ""
-  },
-  {
-   "id": "4935482e0b3d50db",
-   "title": "Starlink im Iran-Krieg: Washington Post reagiert auf Falschbericht-Vorwürfe",
-   "url": "https://www.msn.com/de-de/nachrichten/other/starlink-im-iran-krieg-washington-post-reagiert-auf-falschbericht-vorw%C3%BCrfe/ar-AA2izXO9?ocid=BingNewsVerp",
-   "source": "Frankfurter Rundschau via MSN",
-   "topic": "spacex",
-   "published": "2026-11-30T14:31:46Z",
-   "fetchedAt": "2026-12-01T11:05:11Z",
-   "summary": "Der Iran soll Starlink bei Angriffen auf US-Truppen genutzt haben. Während SpaceX das abstreitet, hält sich US-Präsident Donald Trump vage.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "14091336fcf0b7bb",
-   "title": "WoW Midnight: Ruf der Legenden braucht einen eigenen Helden und startet am 2. Dezember",
-   "url": "https://www.gameforest.de/game-news/wow-midnight-ruf-der-legenden-talebound-dezember/",
-   "source": "Gameforest",
-   "topic": "wow",
-   "published": "2026-11-30T14:22:00Z",
-   "fetchedAt": "2026-12-07T13:05:23Z",
-   "summary": "Ruf der Legenden (Talebound) bringt einen PvE-Modus mit drei Klassen, vier Geschichten und eigenem Fortschritt. So funktioniert der Einstieg.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.jf5_RFJoznXUMrS0D1De5g&pid=News"
   }
  ]
 }
