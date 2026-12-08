@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T00:05:14Z",
+ "generatedAt": "2026-12-08T01:05:13Z",
  "articles": [
   {
    "id": "0eaffccbcd07e87b",
@@ -603,7 +603,9 @@
    "fetchedAt": "2026-12-07T07:05:13Z",
    "summary": "Vor dem Zinsentscheid der US-Notenbank am Mittwoch bleiben die Anleger zurückhaltend. Nach zwei Gewinnwochen in Folge dürften einige auch zu Gewinnmitnahmen neigen. Der Bitcoin bleibt ebenfalls ein Thema.",
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
+   "matched": [
+    "DAX"
+   ],
    "image": "https://images.tagesschau.de/image/60328dbe-55d8-4ee8-b40f-4767492cbee2/AAABocRyROQ/AAABnSSvrFg/16x9-big/boerse-548.jpg?width=1920"
   },
   {
