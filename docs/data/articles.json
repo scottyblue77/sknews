@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-09T03:05:23Z",
+ "generatedAt": "2026-12-09T04:05:16Z",
  "articles": [
+  {
+   "id": "98e94feb9e7d9d6a",
+   "title": "Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts",
+   "url": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-09T03:20:41Z",
+   "fetchedAt": "2026-12-09T04:05:16Z",
+   "summary": "Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CCZY3MF7DXSJK2G6JXAVA7/mwallet-1.jpg"
+  },
   {
    "id": "1c84e78dd10fa96d",
    "title": "Anthropic restricts frontier AI models from code-breaking research",
@@ -11343,19 +11356,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RQZN0JFPSDZZKYSQQMDZ5Y/hi-what-is-a-binance-standard-an-overview-1.jpg"
-  },
-  {
-   "id": "3803f203db70cdfb",
-   "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-   "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-01T13:00:00Z",
-   "fetchedAt": "2026-12-01T13:05:18Z",
-   "summary": "The acquisition expands Uphold’s European business serving banks, brokers and fintechs that want to offer tokenized securities and other digital assets.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/408ed3165110133c7bac2891f74e905457686895-7352x5453.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
