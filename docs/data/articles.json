@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-09T15:05:16Z",
+ "generatedAt": "2026-12-09T16:05:16Z",
  "articles": [
+  {
+   "id": "729328b809890b1a",
+   "title": "New Auction House Filter in Patch 12.2 Makes for Easier Searches",
+   "url": "https://www.wowhead.com/news=384151/new-auction-house-filter-in-patch-12-2-makes-for-easier-searches",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-09T16:00:00Z",
+   "fetchedAt": "2026-12-09T16:05:16Z",
+   "summary": "In Patch 12.2, players can search the auction house for specific stats, making it easier to buy the things that you want! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56395-new-auction-house-filter-in-patch-12-2-makes-for-easier-searches.jpg"
+  },
   {
    "id": "c58d86d7ae8509f1",
    "title": "Polymarket says funding commitments exceed target amid delay report",
@@ -276,6 +289,21 @@
    "matched": [],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "3f8f724358fb3511",
+   "title": "Bitcoin notiert nach tiefem Absturz wieder über 50'000 Dollar",
+   "url": "https://www.bluewin.ch/de/news/wirtschaft/bitcoin-notiert-nach-tiefem-absturz-wieder-ueber-50-000-dollar-li.3705036",
+   "source": "bluewin",
+   "topic": "crypto",
+   "published": "2026-12-09T07:11:00Z",
+   "fetchedAt": "2026-12-09T16:05:16Z",
+   "summary": "Der Bitcoin-Kurs hat sich nach den herben Verlusten fangen können. Im Nachgang des grossen Ausverkaufs wegen der Sorgen um die Sicherheit des Bitcoin-Netzwerks ist die «Krypto-Leitwährung» am Mittwoch ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.R5Q_oe-E6fNI9lCe-alQ-A&pid=News"
   },
   {
    "id": "ec8b6b5971568d6d",
@@ -11333,36 +11361,6 @@
     "World of Warcraft Midnight"
    ],
    "image": ""
-  },
-  {
-   "id": "1c07d432fe7ac723",
-   "title": "RKLB Aktie steigt 6,6 % da Deutsche Bank Notizen SpaceX-Startlücke anmerken",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yakhYbzlUb2taMW1nYUpHVXk0TS1WNVRZMWY3ckYyZXNpSTFYeHZBOFdGTk1qUDFwUmpjRjhWdHJ2ZzFJQ0NLQkpWOXZfYjFGRWY2YzhNSVZkeFVRZXh3eG13Y00zRlAyMGs2VTF6M1JhMlJzSGxpQU1zTHRobGM?oc=5",
-   "source": "FinanceFeeds",
-   "topic": "spacex",
-   "published": "2026-12-01T20:35:07Z",
-   "fetchedAt": "2026-12-07T00:05:12Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
-  },
-  {
-   "id": "e597272072823609",
-   "title": "WoW: Macht heute einen Tag Pause von Forever, denn Retail hat den „Hades-Patch“",
-   "url": "https://mein-mmo.de/wow-midnight-patch-1217-talebound-modus/",
-   "source": "Mein-MMO.de",
-   "topic": "wow",
-   "published": "2026-12-01T20:30:00Z",
-   "fetchedAt": "2026-12-09T10:05:17Z",
-   "summary": "Ein neuer Patch für das moderne World of Warcraft steht an. Das spannendste dürfte aber nicht die Story sein, sondern ein ganz neuer Spielmodus.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.2NdXfAtlZgWlCAtg2QvNGw&pid=News"
   }
  ]
 }
