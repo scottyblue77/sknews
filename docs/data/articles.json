@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-09T05:45:57Z",
+ "generatedAt": "2026-12-09T06:05:16Z",
  "articles": [
+  {
+   "id": "7354ba3905c65df3",
+   "title": "US-Notenbank: Trumps Schonzeit für Fed-Chef Warsh ist vorbei",
+   "url": "https://www.faz.net/aktuell/finanzen/naechste-zinserhoehung-donald-trumps-schonzeit-fuer-fed-chef-kevin-warsh-ist-vorbei-accg-201757877.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-09T05:48:45Z",
+   "fetchedAt": "2026-12-09T06:05:16Z",
+   "summary": "Amerikas Präsident wird wieder laut und fordert deutlich niedrigere Zinsen. Dabei erwägt die US-Notenbank eine Zinserhöhung.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/44ebbdcf3299/w5500h3094x0y239/202609/43601.0.2585301072/donald-trump-und-kevin-warsh.webp"
+  },
+  {
+   "id": "b8aa85aa3a5a5c69",
+   "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
+   "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-09T05:44:07Z",
+   "fetchedAt": "2026-12-09T06:05:16Z",
+   "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg"
+  },
   {
    "id": "154e3d781781ea01",
    "title": "Vermögen aufbauen: So bessern Sie mit Wertpapieren Ihre Rente auf",
@@ -996,6 +1022,22 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.8kDg8IUrcqCfpe8nN8wUxA&pid=News"
+  },
+  {
+   "id": "e2ecb03071cbce29",
+   "title": "Bitcoinkurs & Co. aktuell: So steht es am Dienstagmittag um die Kurse der Digitalwährungen",
+   "url": "https://www.msn.com/de-de/nachrichten/other/bitcoinkurs-co-aktuell-so-steht-es-am-dienstagmittag-um-die-kurse-der-digitalw%C3%A4hrungen/ar-AA2j6cLx",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-08T03:43:06Z",
+   "fetchedAt": "2026-12-09T06:05:16Z",
+   "summary": "Bitcoin, Ethereum, Ripple & Co.: Wie sich die Kryptokurse am Mittag entwickeln.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "aa3bc497505ab867",
@@ -7929,6 +7971,21 @@
    "image": "https://www.bing.com/th?id=ONUT.K3CSco8n5CD0p0HgPJlvMg&pid=News"
   },
   {
+   "id": "d3fc897f7f6076a3",
+   "title": "Infront S&P 500 Index Empfehlungen",
+   "url": "https://www.deraktionaer.de/aktien/artikel/infrontsp500-de000db2kfc3/1",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-03T06:38:00Z",
+   "fetchedAt": "2026-12-09T06:05:16Z",
+   "summary": "An der Wall Street fallen die Kurse, während die Gewinne auf breiter Front steigen. Inzwischen ist der S&P 500 sogar unter seine 200-Tage-Linie gerutscht. Ist das die Gelegenheit, sich noch vor ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.pfJvDTas4brOH3H6k7ohng&pid=News"
+  },
+  {
    "id": "60799c725a7887bf",
    "title": "Marktbericht: Anleger warten auf Impulse vom US-Arbeitsmarkt",
    "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
@@ -11300,62 +11357,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/82d3f31f037c/w5900h3319x0y307/202501/43601.0.811285703/wichtiges-geschaeft-der.webp"
-  },
-  {
-   "id": "f8d3a6b8f3b57998",
-   "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-   "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-01T14:05:47Z",
-   "fetchedAt": "2026-12-01T15:05:21Z",
-   "summary": "Brent Kovar promised investors returns of up to 30% a year from a supposed AI-powered crypto mining business. More than 400 people lost money.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/140ea4eedef22aa3b252e5407e6a61d4334a9493-1030x579.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "718a28529538e3ce",
-   "title": "World of Warcraft: Midnight führt mit Patch 12.1.7 zurück nach Dornogal",
-   "url": "https://www.more-magazine.com/entertainment/wow-midnight-echos-des-weltenkerns/",
-   "source": "more-magazine.com",
-   "topic": "wow",
-   "published": "2026-12-01T14:00:00Z",
-   "fetchedAt": "2026-12-02T10:05:21Z",
-   "summary": "Patch 12.1.7 für World of Warcraft: Midnight führt zurück nach Dornogal. Welche Inhalte das Update bringt und wie der Einstieg in Ruf der Legenden klappt.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.B8cGoC3btynVx0ekKdqpbA&pid=News"
-  },
-  {
-   "id": "251792d2f7d787a5",
-   "title": "ECB digital euro initiative draws interest from 130 institutions",
-   "url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-01T13:53:35Z",
-   "fetchedAt": "2026-12-01T14:05:12Z",
-   "summary": "ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RX59XNMEVDFTDNN86610AJ/regulations-eu-europe-stablecoin.jpg"
-  },
-  {
-   "id": "68152f071c24ed26",
-   "title": "Tesla: Vor Fusion mit SpaceX? Analyst sieht Potenzial bis 500 Dollar",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcWplSzU4bE5NVHVrUFNiNWdlTHkzQ3ByQnY0bldwNmQ5dzJsckhyM0VPQW5INGI0cUUtMmtxcFoyUkdmREhjVmdwMV9mWFZQOEpGQk5jRHJWaWMwMnRGR1JuUEZGSzMxNTRxZTlaUXVHTkxmc2xpNVhsZklQUExCR0gtMmtXa2FHX3RnMjhlaVk4OEp2TEMtM3dtbTRycUdLeU9YTFljdXk5ZW9xVVdHa1hpS1h5TDQ3TVJCOTFqMEFrUQ?oc=5",
-   "source": "Der Aktionär",
-   "topic": "aktien",
-   "published": "2026-12-01T13:45:00Z",
-   "fetchedAt": "2026-12-05T00:58:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
   }
  ]
 }
