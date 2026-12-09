@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T02:05:15Z",
+ "generatedAt": "2026-12-09T03:05:23Z",
  "articles": [
   {
    "id": "1c84e78dd10fa96d",
@@ -330,6 +330,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg"
+  },
+  {
+   "id": "d858e602e681c9f3",
+   "title": "Ethereum schaltet auf den „Quanten-Kriegsmodus“: Ziel Erstes Quartal 2027, ETH-Kurs bleibt stabil",
+   "url": "https://de.finance.yahoo.com/nachrichten/ethereum-schaltet-quanten-kriegsmodus-ziel-020500421.html",
+   "source": "Yahoo Finanzen",
+   "topic": "crypto",
+   "published": "2026-12-08T16:01:00Z",
+   "fetchedAt": "2026-12-09T03:05:23Z",
+   "summary": "Die Ethereum Foundation ist in den kryptografischen Kriegsmodus gewechselt und setzt Post-Quantum- und Post-AI-Sicherheit an erste Stelle.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://s.yimg.com/lo/mysterio/api/aa3a10162019e5dd9e0a8aff0cecf1d6738b047bbb72ee10c4f4f87bca503a0f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fde%2Fbeincrypto_de_565%2Fc36afc086ca9b2b16763c918acc9bc64.jpg",
+   "imgTried": true
   },
   {
    "id": "59e4300be0c12c74",
@@ -11340,19 +11356,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/408ed3165110133c7bac2891f74e905457686895-7352x5453.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "624f354b6c17e3ed",
-   "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-   "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-01T12:55:42Z",
-   "fetchedAt": "2026-12-01T13:05:18Z",
-   "summary": "Researcher Justin Drake says Bitcoin and Ethereum picked the right shield against future quantum computers and wants other blockchains to copy it, while Ethereum cofounder Vitalik Buterin says the tools crypto uses to keep data private are now on shakier ground.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/7f2c2f65f6697797154dcc85bbeca255e8b1f00b-998x641.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
