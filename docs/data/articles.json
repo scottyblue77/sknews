@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-09T06:05:16Z",
+ "generatedAt": "2026-12-09T07:05:14Z",
  "articles": [
+  {
+   "id": "ec8b6b5971568d6d",
+   "title": "Marktbericht: DAX vor positivem Start",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-09T06:38:29Z",
+   "fetchedAt": "2026-12-09T07:05:14Z",
+   "summary": "Die weltweiten Sorgen um die Nachhaltigkeit des KI-Booms halten an, dennoch haben sich die US-Börsen am Dienstag im späten Geschäft noch deutlich erholt. Dem DAX winkt daher ein höherer Start.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/5c52df02-e6ba-4229-a355-64a0f5be2ce1/AAABnLJUK0w/AAABnSSvrFg/16x9-big/boerse-492.jpg?width=1920"
+  },
   {
    "id": "7354ba3905c65df3",
    "title": "US-Notenbank: Trumps Schonzeit für Fed-Chef Warsh ist vorbei",
@@ -695,6 +708,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/949d7974171d/w5722h3219x0y39/202612/d995f641-1901-4da2-8df9-99d60248709a/volker-wieland-ist-professor.webp"
+  },
+  {
+   "id": "b0e1d3f490b21c4a",
+   "title": "TÜV-Experte Thomas Quernheim sagt, ob Musks fliegender Tesla die Chance auf eine Zulassung hat",
+   "url": "https://www.focus.de/finanzen/tuev-experte-thomas-quernheim-sagt-ob-musks-fliegender-tesla-die-chance-auf-eine-zulassung-hat_a669804b-1eee-4f6e-8564-7cfb43e0240e.html",
+   "source": "FOCUS Online",
+   "topic": "tesla",
+   "published": "2026-12-08T09:09:00Z",
+   "fetchedAt": "2026-12-09T07:05:14Z",
+   "summary": "Elon Musks Tesla Roadster soll mit Raketendüsen abheben können. Der TÜV-Experte Thomas Quernheim erklärt, ob das Auto in Deutschland eine Straßenzulassung bekommen könnte.",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7E2lZNbdoYm9kJNzx3vy3A&pid=News"
   },
   {
    "id": "dd921bbd0d27fe5b",
@@ -11331,32 +11359,6 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2025/04/new-tesla-model-y-deliveries-1-1000x600.jpeg",
    "imgTried": true
-  },
-  {
-   "id": "6e17a918a02f5c1b",
-   "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-   "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-01T15:06:18Z",
-   "fetchedAt": "2026-12-01T16:05:24Z",
-   "summary": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/b17635bfebac96c999445b026ee1dbf672247028-1918x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "b19c916a112add8a",
-   "title": "Vor dem Aktionärstreffen: So könnte die UniCredit den Commerzbank-Vorstand ablösen",
-   "url": "https://www.faz.net/aktuell/finanzen/unicredit-und-commerzbank-wie-der-vorstand-abgeloest-werden-koennte-201733266.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-01T14:44:00Z",
-   "fetchedAt": "2026-12-01T15:05:21Z",
-   "summary": "Schon bald wird die UniCredit 49 Prozent an der Commerzbank halten und dann wohl auch direkten Einfluss auf das Management nehmen. Vorerst steht ein Alternativszenario im Raum.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/82d3f31f037c/w5900h3319x0y307/202501/43601.0.811285703/wichtiges-geschaeft-der.webp"
   }
  ]
 }
