@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-09T04:05:16Z",
+ "generatedAt": "2026-12-09T05:05:16Z",
  "articles": [
+  {
+   "id": "78701fdedf2d46bb",
+   "title": "Vermögen aufbauen: Wie Sie mit Wertpapieren die Rente aufbessern",
+   "url": "https://www.faz.net/aktuell/finanzen/tipps-von-profis-wie-man-mit-wertpapieren-die-rente-aufbessert-accg-201740776.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-09T04:48:23Z",
+   "fetchedAt": "2026-12-09T05:05:16Z",
+   "summary": "Sparen im Altersvorsorgedepot ist schön und gut. Doch mindestens so wichtig ist für Anleger die Strategie für ihre Rentenphase. Worauf Sie laut Vermögensverwalter achten sollten.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/70f2d75aaf9c/w8192h4608x0y428/202611/154087fc-c521-464b-a0e3-473313737a08/wer-geld-spart-und-dieses.webp"
+  },
   {
    "id": "98e94feb9e7d9d6a",
    "title": "Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts",
@@ -359,6 +372,21 @@
    ],
    "image": "https://s.yimg.com/lo/mysterio/api/aa3a10162019e5dd9e0a8aff0cecf1d6738b047bbb72ee10c4f4f87bca503a0f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fde%2Fbeincrypto_de_565%2Fc36afc086ca9b2b16763c918acc9bc64.jpg",
    "imgTried": true
+  },
+  {
+   "id": "854487f6e827dae0",
+   "title": "59 % der Aktien übertreffen jetzt den S&P 500: Ist die Dominanz der Mag7 vorbei?",
+   "url": "https://de.finance.yahoo.com/nachrichten/59-aktien-%C3%BCbertreffen-s-p-030000594.html",
+   "source": "Yahoo Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-08T16:01:00Z",
+   "fetchedAt": "2026-12-09T05:05:16Z",
+   "summary": "Die S&P 500-Breite wird bullisch, da 59% der Aktien den Index schlagen. Warum 1973 und 2000 das Signal jedoch komplex machen.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.KTobFv-wFL16HrFPbwp3mA&pid=News"
   },
   {
    "id": "59e4300be0c12c74",
@@ -11328,34 +11356,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6QG003R8ZCE5QP9PXM52EXH/cryptography.jpg"
-  },
-  {
-   "id": "bb41665365f768a4",
-   "title": "SpaceX Aktie: Genehmigung für Millionen-Konstellation",
-   "url": "https://www.finanztrends.de/news/spacex-aktie-genehmigung-fuer-millionen-konstellation/",
-   "source": "Finanztrends",
-   "topic": "spacex",
-   "published": "2026-12-01T13:14:00Z",
-   "fetchedAt": "2026-12-01T22:05:12Z",
-   "summary": "Starlink erwirtschaftet operativen Gewinn, während hohe KI-Ausgaben und die Bewertung die Finanzperspektive prägen.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.XLamPqv54YLNTNRVtwMMWQ&pid=News"
-  },
-  {
-   "id": "d0579e524ad3b084",
-   "title": "Judge backs six-week deadline to return crypto from Binance hack",
-   "url": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-01T13:05:43Z",
-   "fetchedAt": "2026-12-01T14:05:12Z",
-   "summary": "Binance’s lawyers reported progress on asset-return agreements and said tens of thousands of wallet addresses have been served onchain.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RQZN0JFPSDZZKYSQQMDZ5Y/hi-what-is-a-binance-standard-an-overview-1.jpg"
   }
  ]
 }
