@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-09T11:05:18Z",
+ "generatedAt": "2026-12-09T12:05:15Z",
  "articles": [
+  {
+   "id": "f4520092851929e4",
+   "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-09T11:05:16Z",
+   "fetchedAt": "2026-12-09T12:05:15Z",
+   "summary": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp"
+  },
+  {
+   "id": "f5f7ae1adfd680ea",
+   "title": "Jensen Huang: Frist für Nvidia-Quartalsbericht endet heute, Anleger warten ab",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/jensen-huang-frist-fuer-nvidia-quartalsbericht-endet-heute-anleger-warten-ab-a-99dc9ec5-fe44-4d16-9815-13413f9236c9#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-09T11:03:00Z",
+   "fetchedAt": "2026-12-09T12:05:15Z",
+   "summary": "Die Uhr tickt bei Nvidia: Bis Mittwochabend muss der Konzern seinen Quartalsbericht einreichen. Der Chipriese hatte die vorherige Frist wegen des Skandals um CEO Jensen Huang gerissen. Anleger sind nervös.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/ca71e6fa-ef8d-4d3d-9437-0635929931bb_w520_r2.08_fpx52.64_fpy52.99.jpg"
+  },
   {
    "id": "bb65f76206819f8b",
    "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
@@ -172,6 +198,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CCZY3MF7DXSJK2G6JXAVA7/mwallet-1.jpg"
+  },
+  {
+   "id": "b5ce58572bde8c6c",
+   "title": "„Ich erhielt einen Anruf“: laut Elon Musks Vater durfte Hamas Starlink nutzen",
+   "url": "https://www.msn.com/de-de/technik/technologieunternehmen/ich-erhielt-einen-anruf-laut-elon-musks-vater-durfte-hamas-starlink-nutzen/ar-AA2jbzYr",
+   "source": "Kölner Stadt-Anzeiger via MSN",
+   "topic": "spacex",
+   "published": "2026-12-09T03:05:22Z",
+   "fetchedAt": "2026-12-09T12:05:15Z",
+   "summary": "Errol Musk behauptet, seinen Sohn Elon dazu bewegt zu haben, der Hamas den Zugang zu Starlink für humanitäre Zwecke zu ermöglichen.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.y5WrW8c2Z1BWvHz5d0rWeg&pid=News"
   },
   {
    "id": "f9e6dac288fe771c",
@@ -723,6 +764,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/2082ca5bc910/w4074h2292x0y225/202602/43601.0.1734133556/die-kfw-mit-dem.webp"
+  },
+  {
+   "id": "efe16028881e761a",
+   "title": "S&P 500: Gewinnprognose 2027 – wie lange trägt die KI den Rekord?",
+   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/sp-500-gewinnprognose-2027-wie-lange-traegt-die-ki-den-rekord-20465316.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-08T14:23:00Z",
+   "fetchedAt": "2026-12-09T12:05:15Z",
+   "summary": "Der Konsens des Datenanbieters FactSet liegt für 2027 bei 427,7 Dollar je Aktie. Nach rund 367 Dollar im laufenden Jahr wäre das ein Plus von 16,5 Prozent und der höchste Jahresgewinn seit Beginn der ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.GKYh0jXFn6fxoNDKknrY2w&pid=News"
   },
   {
    "id": "4d554955fa9a61ea",
@@ -11316,60 +11372,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56274-midnight-season-3-tier-set-appearances-revealed-in-blizzard-video.jpg"
-  },
-  {
-   "id": "fe0a48b403d8840d",
-   "title": "Warren Buffett: Warum jetzt fast sein gesamtes Erbe in einen Top-ETF fließt",
-   "url": "https://www.boerse-online.de/nachrichten/fonds/warren-buffett-warum-jetzt-fast-sein-gesamtes-erbe-in-einen-top-etf-fliesst-20458764.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "aktien",
-   "published": "2026-12-01T18:00:00Z",
-   "fetchedAt": "2026-12-02T15:05:25Z",
-   "summary": "Investment-Legende Warren Buffett hat klare Anweisungen für die Zeit nach seinem Tod hinterlegt. Wie er sein Vermögen investiert haben will.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.RC1RNDRCX4QdgenXDhJF6g&pid=News"
-  },
-  {
-   "id": "82408d71eadef50c",
-   "title": "Afrikas reichster Mann bringt Mega-Raffinerie mit Rekordvolumen an die Börse",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/afrikas-reichster-mann-bringt-mega-raffinerie-mit-rekordvolumen-an-die-boerse-a-38f4e9c6-21d4-4bcb-ada9-0f398008c9fb#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-01T17:56:00Z",
-   "fetchedAt": "2026-12-01T18:05:17Z",
-   "summary": "Sie gehört zu den zehn größten Raffinerien der Welt: die Dangote-Raffinerie aus Nigeria. Ihr Gründer Aliko Dangote nahm bei dem bisher größten Börsengang des afrikanischen Kontinents ​umgerechnet knapp zwei Milliarden Euro ein.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/1b4a5ebf-2bab-4b15-812a-175693b1169b_w520_r2.08_fpx64_fpy49.99.jpg"
-  },
-  {
-   "id": "dbd03dbe9cd9fde3",
-   "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-   "url": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-01T17:19:37Z",
-   "fetchedAt": "2026-12-01T18:05:17Z",
-   "summary": "Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S78PQAHTYMQB8J5TA37HT3/hinew-us-government.png"
-  },
-  {
-   "id": "f42c4543ca030448",
-   "title": "Börse: Dax startet mit Plus in den Dezember, US-Techaktien legen zu, Siemens Energy gefragt",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-folgt-tech-erholungsrallye-in-den-usa-gerresheimer-nvidia-und-anthropic-im-fokus-a-bdedbf50-f84c-40af-bd6b-2c4eaaf930f4#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-01T17:17:00Z",
-   "fetchedAt": "2026-12-08T20:27:07Z",
-   "summary": "Gestützt durch positive Konjunktur- und Inflationsdaten aus der Eurozone und erholte Techwerte in den USA legt der Dax einen guten Start in den Dezember hin. Gefragt sind Aktien von Siemens Energy, Bayer und Gerresheimer.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   }
  ]
 }
