@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-09T08:05:17Z",
+ "generatedAt": "2026-12-09T09:05:15Z",
  "articles": [
+  {
+   "id": "5242ec73b0a92004",
+   "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+   "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-09T08:56:39Z",
+   "fetchedAt": "2026-12-09T09:05:15Z",
+   "summary": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg"
+  },
+  {
+   "id": "169fc5bff614ca3e",
+   "title": "Feature-packed 2026 Tesla Holiday Update with FSD v15 and Roadster Stunt Arena is here (Official Release Notes)",
+   "url": "https://www.teslaoracle.com/2026/12/09/feature-packed-2026-tesla-holiday-update-with-fsd-v15-is-here-official-release-notes/",
+   "source": "teslaoracle.com",
+   "topic": "tesla",
+   "published": "2026-12-09T08:40:56Z",
+   "fetchedAt": "2026-12-09T09:05:15Z",
+   "summary": "Tesla (TSLA) has finally announced the 2026 Holiday Update. The automaker shared details of the features and improvements packed into the mega holiday-season software update. As of this writing, this year’s Tesla Holiday Software Update hasn’t started going out to customer vehicl",
+   "via": "https://www.teslaoracle.com/feed/",
+   "matched": [],
+   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/2026-Tesla-Holiday-Update-1024x639.jpg"
+  },
+  {
+   "id": "8f6b477dd7389bbf",
+   "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-09T08:20:00Z",
+   "fetchedAt": "2026-12-09T09:05:15Z",
+   "summary": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5VG5FEK5DYH3VAXH3PE69X7/bitcoin-etf-7.jpg"
+  },
   {
    "id": "8bcc7d2d8bdf1bb7",
    "title": "Börse: Dax im Plus vor Zinserhöhung der US-Notenbank Fed",
@@ -133,6 +172,36 @@
    "image": "https://wow.zamimg.com/uploads/blog/images/56400-another-omnium-folio-fix-midnight-hotfixes-for-december-8th.jpg"
   },
   {
+   "id": "13e19eea48a6c981",
+   "title": "Börse: Dax im Plus vor Zinserhöhung der Fed, VW-Aktie im Plus trotz Gewinnwarnung",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/b%C3%B6rse-dax-im-plus-vor-zinserh%C3%B6hung-der-fed-vw-aktie-im-plus-trotz-gewinnwarnung/ar-AA2jaKqb",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-08T23:59:00Z",
+   "fetchedAt": "2026-12-09T09:05:15Z",
+   "summary": "Der Dax legt vor der Zinsentscheidung der US-Notenbank zu. Beobachter erwarten eine Zinserhöhung. Die Wall Street setzt zur Erholung an.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
+  },
+  {
+   "id": "30ec92ddc33269b0",
+   "title": "DAX-Check LIVE: Heidelberg Materials, Porsche SE, SAP, Schott Pharma, Singulus, TUI im Fokus",
+   "url": "https://www.deraktionaer.de/videos/dax-checklive/dax-check-live-heidelberg-materials-porsche-se-sap-schott-pharma-singulus-tui-im-fokus-20465416.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-08T23:44:00Z",
+   "fetchedAt": "2026-12-09T09:05:15Z",
+   "summary": "DAX steigt auf 25.759 Punkte, unterstützt von sinkenden Renditen. Volkswagen und TUI glänzen, während Infineon unter Druck bleibt. Fokus auf Fed-Entscheid.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.igk0oRHG9Gn0fbFP9_WrjQ&pid=News"
+  },
+  {
    "id": "8dd29e7039ab3821",
    "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
    "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -170,6 +239,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56396-datamined-class-changes-and-tier-set-tuning-for-patch-12-2-ptr.jpg"
+  },
+  {
+   "id": "190cbd3a6d27346e",
+   "title": "DAX vor Fed‑Zinsentscheid fester erwartet – BMW, Mercedes‑Benz, VW, TUI und Infineon im Blickpunkt",
+   "url": "https://www.deraktionaer.de/artikel/aktien/dax-vor-fed-zinsentscheid-fester-erwartet-bmw-mercedes-benz-vw-tui-und-infineon-im-blickpunkt-20465150.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-08T22:42:00Z",
+   "fetchedAt": "2026-12-09T09:05:15Z",
+   "summary": "DAX fiel nach schwachen Industriedaten um 0,2%. Fed-Zinserhöhung und Tui-Zahlen stehen bevor. Anleger beobachten US-Börsen und Asien folgt dem Abwärtstrend.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
   },
   {
    "id": "d67eaab815eeedfa",
@@ -11273,96 +11357,6 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pkonEnoamR8rVDNgm0DoLg&pid=News"
-  },
-  {
-   "id": "c755d80f2ab41dfc",
-   "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-   "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-01T16:17:59Z",
-   "fetchedAt": "2026-12-01T17:05:10Z",
-   "summary": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/13bb2e98aa4550691b1f57fcf2e438257d58cfe6-6000x3375.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "bb13508d32ec8d03",
-   "title": "SpaceX hat laut Oppenheimer kurzfristig die Möglichkeit, mit Starship Umsätze zu erzielen",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbmxiZzZKVkptQ1RleE16MTk5ZnoxWl9iOVdrVVJNckE2bVl5U3daUEpERHByaXM0UjNqT2QtY0NCSTZIN2hnZVBLaDhNZld5SGc0bGsycTZXU0lkaHFuOUlSVWRZc0tIMjJIRWtmNURxM29jYlhyQUUzUEYwMU9jSGg5eHFGWDh6WmlKTy1Ec1NoWXNlUUlaVzMtRTgwbmNhaVBTcmdnWWNDN1RpU1VYVlZHRTdBWG4tcmZza1ZJQWdZZ0w2THV5ZE1lMHRETHFTR3FLaWk0SlMtMmpXRk12RGJheFgyMXRLMF9SbA?oc=5",
-   "source": "MarketScreener Schweiz",
-   "topic": "spacex",
-   "published": "2026-12-01T16:14:13Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
-  },
-  {
-   "id": "e597272072823609",
-   "title": "WoW: Macht heute einen Tag Pause von Forever, denn Retail hat den „Hades-Patch“",
-   "url": "https://mein-mmo.de/wow-midnight-patch-1217-talebound-modus/",
-   "source": "Mein-MMO.de",
-   "topic": "wow",
-   "published": "2026-12-01T16:00:00Z",
-   "fetchedAt": "2026-12-02T05:05:25Z",
-   "summary": "Ein neuer Patch für das moderne World of Warcraft steht an. Das spannendste dürfte aber nicht die Story sein, sondern ein ganz neuer Spielmodus.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.2NdXfAtlZgWlCAtg2QvNGw&pid=News"
-  },
-  {
-   "id": "3fb79e44730e2f92",
-   "title": "DAX‑Prognose: Fest, Bitcoin tiefer – Salesforce, SAP, Nvidia, Tesla, Airbus, Siemens Energy im Fokus",
-   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-fest-bitcoin-tiefer-salesforce-sap-nvidia-tesla-airbus-siemens-energy-im-fokus-20459458.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-01T16:00:00Z",
-   "fetchedAt": "2026-12-03T06:05:18Z",
-   "summary": "Der DAX setzt Erholung fort. Salesforce enttäuscht mit Ausblick, SAP betroffen. Ölpreise stabil, Bitcoin unter Druck. Nvidia bleibt im Fokus.",
-   "via": "Suche: DAX",
-   "matched": [
-    "Bitcoin",
-    "DAX",
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.VzBFoG5WuF8RxHWhiS4YoA&pid=News"
-  },
-  {
-   "id": "f1613ef156d24732",
-   "title": "DAX‑Indexüberprüfung: Kommt jetzt ein Neuer in den DAX 40?",
-   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/dax-indexueberpruefung-kommt-jetzt-ein-neuer-in-den-dax-40-20459439.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-01T16:00:00Z",
-   "fetchedAt": "2026-12-03T07:05:27Z",
-   "summary": "Heute Abend nach 22 Uhr legt die Indextochter der Deutschen Börse fest, wie DAX, MDAX, SDAX und TecDAX ab dem 21. Dezember zusammengesetzt sind. Für den Leitindex liegt die Latte im Dezember besonders ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.4KZyNDaeXw7HoxgUyes02Q&pid=News"
-  },
-  {
-   "id": "0c3f6b46e68e17e0",
-   "title": "Rheinmetall‑Aktie an der DAX‑Spitze: Kommt jetzt das neue Kaufsignal?",
-   "url": "https://www.deraktionaer.de/artikel/aktien/rheinmetall-aktie-an-der-dax-spitze-kommt-jetzt-das-neue-kaufsignal-20461282.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-01T16:00:00Z",
-   "fetchedAt": "2026-12-04T14:05:22Z",
-   "summary": "Die Rheinmetall-Aktie hat ihre zuletzt ins Stocken geratene Erholung zum Wochenausklang fortgesetzt. Mit einem Plus von 3,5 Prozent übernahm das Papier von Deutschlands größtem Rüstungskonzern am Frei ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.vYya8NZs_PmgUu-V6N7W2A&pid=News"
   }
  ]
 }
