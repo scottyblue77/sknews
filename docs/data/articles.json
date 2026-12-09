@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-09T01:05:15Z",
+ "generatedAt": "2026-12-09T02:05:15Z",
  "articles": [
+  {
+   "id": "1c84e78dd10fa96d",
+   "title": "Anthropic restricts frontier AI models from code-breaking research",
+   "url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-09T01:27:31Z",
+   "fetchedAt": "2026-12-09T02:05:15Z",
+   "summary": "The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9C6HHYE90V166EYK9P56FD0/hi-how-to-use-ai-to-research.jpg"
+  },
+  {
+   "id": "7bdd8fa21b6677e3",
+   "title": "Another Omnium Folio Fix - Midnight Hotfixes for December 8th",
+   "url": "https://www.wowhead.com/news=384154/another-omnium-folio-fix-midnight-hotfixes-for-december-8th",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-09T01:21:13Z",
+   "fetchedAt": "2026-12-09T02:05:15Z",
+   "summary": "Blizzard has posted hotfixes for today, which includes another fix for the Omnium Folio. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56400-another-omnium-folio-fix-midnight-hotfixes-for-december-8th.jpg"
+  },
   {
    "id": "8dd29e7039ab3821",
    "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
@@ -531,6 +557,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AJ6YKDE5HA46PWQ5BM8NE6/hi-what-are-tokenized-debt-instruments.jpg"
+  },
+  {
+   "id": "bdd1e1ddc4a7a302",
+   "title": "Börse am Abend Dax schließt schwächer – Wall Street mit Gewinnen",
+   "url": "https://www.manager-magazin.de/thema/dax/",
+   "source": "manager magazin",
+   "topic": "aktien",
+   "published": "2026-12-08T10:13:00Z",
+   "fetchedAt": "2026-12-09T02:05:15Z",
+   "summary": "Der Dax sinkt auf den niedrigsten Stand seit Juli. VW und BMW verzeichnen nach einer Branchenstudie Gewinne, Infineon-Titel ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://cdn.prod.www.manager-magazin.de/public/mmo/images/logos/social_logo_default.png",
+   "imgTried": true
   },
   {
    "id": "0f2e39869fea933b",
@@ -11311,46 +11353,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/7f2c2f65f6697797154dcc85bbeca255e8b1f00b-998x641.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "3cc944da833fc7b3",
-   "title": "Sorge vor Flächenbrand: Peking greift in Aktienmärkte ein",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-01T12:52:04Z",
-   "fetchedAt": "2026-12-01T13:05:18Z",
-   "summary": "In China fallen die Aktienkurse schon seit fünf Monaten. Die Führung in Peking hat nun mit einer ungewöhnlichen Anordnung in den Markt eingegriffen. Weitere Eingriffe könnten folgen.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/551729e1-b9cb-4325-b4fc-e2e0ddbd5c90/AAABojEIfvA/AAABnSSvrFg/16x9-big/china-boerse-150.jpg?width=1920"
-  },
-  {
-   "id": "178d31007ecbc4b5",
-   "title": "Live updates: Bitcoin bounces after disastrous November",
-   "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-01T12:51:11Z",
-   "fetchedAt": "2026-12-01T13:05:18Z",
-   "summary": "The fud around AI-related cryptographic breakthroughs and forced selling of Strategy has passed for the moment, but focus now turns to the increasingly hawkish U.S. Federal Reserve.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "448d066f4564b916",
-   "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-   "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-01T12:47:02Z",
-   "fetchedAt": "2026-12-01T13:05:18Z",
-   "summary": "Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RPS2HQVFFQGMKQ7DDKGY7C/russia-bitcoin-1.jpg"
   }
  ]
 }
