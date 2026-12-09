@@ -1,9 +1,8 @@
 {
- "lastRun": "2026-12-09T05:05:16Z",
- "added": 41,
+ "lastRun": "2026-12-09T05:45:57Z",
+ "added": 39,
  "total": 800,
  "errors": {
-  "Feed https://www.teslarati.com/feed/": "The read operation timed out",
   "Feed https://www.coindesk.com/arc/outboundfeeds/rss/": "HTTP Error 429: Too Many Requests"
  },
  "videos": {
