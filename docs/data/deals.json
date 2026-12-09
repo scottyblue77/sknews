@@ -1,5 +1,5 @@
 {
- "updated": 1796784849,
+ "updated": 1796836617,
  "products": [
   {
    "id": "samsung-neo-g9-57-de",
@@ -18,7 +18,7 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "ALTERNATE GmbH",
-     "observed": 1796784849,
+     "observed": 1796836617,
      "cents": 144899,
      "available": 1,
      "url": "https://www.alternate.de/Samsung/Odyssey-Neo-G95NC-S57CG954NU-Gaming-Monitor/html/product/100012937",
@@ -29,8 +29,8 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "BECHTLE",
-     "observed": 1796784849,
-     "cents": 151700,
+     "observed": 1796836617,
+     "cents": 151500,
      "available": 1,
      "url": "https://www.bechtle.com/shop/samsung-odyssey-neo-g95nc-curved-monitor--4767885--p",
      "campaign": "",
@@ -62,7 +62,7 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "Easynotebooks",
-     "observed": 1796784849,
+     "observed": 1796836617,
      "cents": 154560,
      "available": 1,
      "url": "https://www.easynotebooks.de/Aktionen/Aktionen/397084/Samsung-Odyssey-Neo-G9-G95NC-LS57CG954NUXEN-Curved-Monitor-144.8cm-57-Dual-UHD-VA-1ms",
@@ -97,7 +97,7 @@
     "watch": "samsung-neo-g9-57-de",
     "source": "web",
     "merchant": "ALTERNATE GmbH",
-    "observed": 1796784849,
+    "observed": 1796836617,
     "cents": 144899,
     "available": 1,
     "url": "https://www.alternate.de/Samsung/Odyssey-Neo-G95NC-S57CG954NU-Gaming-Monitor/html/product/100012937",
@@ -278,6 +278,10 @@
      [
       1796784849,
       144899
+     ],
+     [
+      1796836617,
+      144899
      ]
     ],
     "BECHTLE": [
@@ -392,6 +396,10 @@
      [
       1796784849,
       151700
+     ],
+     [
+      1796836617,
+      151500
      ]
     ],
     "notebook.de": [
@@ -502,6 +510,10 @@
      [
       1796784849,
       154560
+     ],
+     [
+      1796836617,
+      154560
      ]
     ],
     "beamer-discount.de": [
@@ -553,7 +565,7 @@
    "source": "bing",
    "ok": true,
    "query": "8806094972313",
-   "hits": 0
+   "hits": 9
   },
   {
    "watch": "samsung-neo-g9-57-de",
@@ -567,7 +579,7 @@
    "source": "bing",
    "ok": true,
    "query": "LS57CG954NUXEN",
-   "hits": 0
+   "hits": 10
   },
   {
    "watch": "samsung-neo-g9-57-de",
@@ -588,7 +600,7 @@
    "source": "duckduckgo",
    "ok": true,
    "query": "LS57CG954NUXEN kaufen",
-   "hits": 34
+   "hits": 35
   },
   {
    "watch": "samsung-neo-g9-57-de",
@@ -610,15 +622,8 @@
    "source": "www.bechtle.com",
    "url": "https://www.bechtle.com/shop/samsung-odyssey-neo-g95nc-curved-monitor--4767885--p",
    "ok": true,
-   "found": 151700,
+   "found": 151500,
    "via": "web"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.jacob.de",
-   "url": "https://www.jacob.de/produkte/samsung-odyssey-neo-ls57cg954nuxen-artnr-9385597.html",
-   "ok": false,
-   "error": "keine Produktdaten (KI-Schlüssel fehlt)"
   },
   {
    "watch": "samsung-neo-g9-57-de",
@@ -641,6 +646,20 @@
    "url": "https://www.mindfactory.de/product_info.php/57Zoll--144-78cm--Samsung-Odyssey-Neo-G9-G95NC-schwarz-weiss-7680x2160-_1506309.html",
    "ok": false,
    "error": "HTTPError"
+  },
+  {
+   "watch": "samsung-neo-g9-57-de",
+   "source": "snogard.de",
+   "url": "https://snogard.de/1448cm-57-Samsung-Odyssey-Neo-G9-G95NC-VA-DUHD-240Hz-Gaming-Curved-Speditionsversand",
+   "ok": false,
+   "error": "HTTPError"
+  },
+  {
+   "watch": "samsung-neo-g9-57-de",
+   "source": "www.jacob.de",
+   "url": "https://www.jacob.de/produkt/samsung-odyssey-neo-g9-s57cg954nu-g95nc-series-qled-monitor-gaming-gebogen-144-cm-144-80cm-57-7680-x-2160-dual-uhd-at-240-hz-va-1000-cd-m2-2500-1-displayhdr-1-ms-3xhdmi-displayport-schwarz-weiss-energieklasse-g-ls57cg954nuxen-9385597/",
+   "ok": false,
+   "error": "keine Produktdaten (KI-Schlüssel fehlt)"
   },
   {
    "watch": "samsung-neo-g9-57-de",
