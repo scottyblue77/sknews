@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-09T17:05:16Z",
+ "generatedAt": "2026-12-09T18:05:17Z",
  "articles": [
+  {
+   "id": "a73b2fab4e73b508",
+   "title": "Tesla just got its biggest hint that Full Self-Driving will get its elusive EU approval",
+   "url": "https://www.teslarati.com/tesla-biggest-hint-full-self-driving-get-elusive-eu-approval/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-09T17:57:33Z",
+   "fetchedAt": "2026-12-09T18:05:17Z",
+   "summary": "Tesla just got its biggest hint from German Transport Minister Steffen Bilger that the company will receive its elusive bloc-wide approval for Full Self-Driving operation in the EU. Tesla has been getting individual approvals in various countries in Europe, but through the Dutch ",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "fb5dbfe478567aa9",
+   "title": "Aktienmärkte: Keine Angst mehr vor Künstlicher Intelligenz",
+   "url": "https://www.faz.net/aktuell/finanzen/boerse-neben-nvidia-und-ki-droht-eine-andere-gefahr-201759690.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-09T17:25:37Z",
+   "fetchedAt": "2026-12-09T18:05:17Z",
+   "summary": "Die Enthüllungen um Nvidia haben die Aktienmärkte kräftig durchgeschüttelt. Doch die größere Gefahr droht nun von einer anderen Seite.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/885f018cddf6/w5411h3044x510y587/202611/4e3516d8-e8de-4544-baa0-5fe2c651a4d7/nvidia-war-in-den-vergangenen.webp"
+  },
+  {
+   "id": "58435f07ec671e3e",
+   "title": "Wall Street already has the customers crypto wants",
+   "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-09T17:21:03Z",
+   "fetchedAt": "2026-12-09T18:05:17Z",
+   "summary": "A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain.jpg"
+  },
   {
    "id": "693c6f47782632a1",
    "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
@@ -236,6 +276,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D2SN9NCSFS27DMFJWHABPG/hi-what-is-insider-trading-cboe-1.jpg"
   },
   {
+   "id": "7220957aa9a08a97",
+   "title": "Märkte-Dax schließt 0,8 Prozent höher",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/m%C3%A4rkte-dax-schlie%C3%9Ft-0-8-prozent-h%C3%B6her/ar-AA2jd8eR",
+   "source": "Reuters via MSN",
+   "topic": "aktien",
+   "published": "2026-12-09T09:10:22Z",
+   "fetchedAt": "2026-12-09T18:05:17Z",
+   "summary": "Frankfurt, 09. Dez (Reuters) - Nachfolgend die Kurse ausgewählter Aktienindizes und Rohstoffe zum Xetra-Handelsschluss am Mittwoch: Deutsche Aktienindizes Stand zum Veränderung in Prozent Handelsschlu ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.fSeBQtIOlIgo9moyWCtA4g&pid=News"
+  },
+  {
    "id": "5242ec73b0a92004",
    "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
    "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -275,6 +330,22 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5VG5FEK5DYH3VAXH3PE69X7/bitcoin-etf-7.jpg"
   },
   {
+   "id": "a90b7255063d0526",
+   "title": "«Sie schickten Blümchen und wollten Starlink»",
+   "url": "https://www.blick.ch/ausland/errol-musk-ueber-starlink-anfrage-von-hamas/t8yr57x",
+   "source": "Blick",
+   "topic": "spacex",
+   "published": "2026-12-09T08:00:00Z",
+   "fetchedAt": "2026-12-09T18:05:17Z",
+   "summary": "Ein Anruf der Hamas aus Ägypten soll Errol Musk dazu gebracht haben, seinen Sohn Elon um Starlink-Zugang zu bitten. Dieser habe unter einer Bedingung zugestimmt, behauptet der Vater: Der Dienst müsse ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://images.blick.ch/1/RFmk9mAaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMtdHJhbnNmb3Jtcy8xL2p3SGt0a3RUVVJCWHk4d1ptVmlORFZrWkMwd1pURm1MVFJrTWpjdE9HVXhNaTFtT0Rkak9UZGhaV1ExTW1ZdWNHNW5rcE1NelFIN3pQMlZBejRBelFON3pRSDGQgaEwBw",
+   "imgTried": true
+  },
+  {
    "id": "8bcc7d2d8bdf1bb7",
    "title": "Börse: Dax im Plus vor Zinserhöhung der US-Notenbank Fed",
    "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-im-plus-vor-zinsentscheid-der-us-notenbank-fed-a-e64babf9-e52d-4e15-bd88-9bfa1cbf65d8#ref=rss",
@@ -288,6 +359,21 @@
     "DAX"
    ],
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
+   "id": "cc4e098be5c8c998",
+   "title": "Hat Elon Musk der Hamas Zugang zu Starlink gewährt?",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/hat-elon-musk-der-hamas-zugang-zu-starlink-gew%C3%A4hrt/ar-AA2jdjJD",
+   "source": "Blick via MSN",
+   "topic": "spacex",
+   "published": "2026-12-09T07:57:29Z",
+   "fetchedAt": "2026-12-09T18:05:17Z",
+   "summary": "Ein Anruf der Hamas aus Ägypten soll Errol Musk dazu gebracht haben, seinen Sohn Elon um Starlink-Zugang zu bitten. Dieser habe unter einer Bedingung zugestimmt, behauptet der Vater: Der Dienst müsse ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.xq3Xsbf8dgdBCGk-Y9WXJQ&pid=News"
   },
   {
    "id": "c6047e5e61691311",
@@ -11279,86 +11365,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ylchsjHnjKhiVc8EH4YEhA&pid=News"
-  },
-  {
-   "id": "e5663874d7a54329",
-   "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
-   "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-01T23:23:33Z",
-   "fetchedAt": "2026-12-02T00:05:22Z",
-   "summary": "Buffett was a titan of finance and was worth $144 billion when he retired earlier in the year, according to Forbes.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SY3M9X109BKKNTB24XM8S0/buffett2.jpg"
-  },
-  {
-   "id": "611fc7af921fa4e1",
-   "title": "Maintenance for Patch 12.1.7 on NA Servers Extended",
-   "url": "https://www.wowhead.com/news=384040/maintenance-for-patch-12-1-7-on-na-servers-extended",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-01T23:10:09Z",
-   "fetchedAt": "2026-12-02T00:05:22Z",
-   "summary": "Blizzard has announced that the maintenance for Patch 12.1.7 on NA servers has been extended. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56282-maintenance-for-patch-12-1-7-on-na-servers-extended.jpg"
-  },
-  {
-   "id": "eca0f22d79ebc4b0",
-   "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
-   "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-01T22:25:41Z",
-   "fetchedAt": "2026-12-01T23:05:26Z",
-   "summary": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SSJN3M09RG3S8SJ9YWDDNX/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-1.jpg"
-  },
-  {
-   "id": "60e30c92c4a6caf0",
-   "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-   "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-01T22:21:42Z",
-   "fetchedAt": "2026-12-01T23:05:26Z",
-   "summary": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/e6a479e8a6bf55e1ed95d1bcac3dfdd338fcd666-1159x805.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "a0756dbd06b2c304",
-   "title": "Binance admits delay in firing executive over suspicious transfers",
-   "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-01T22:13:01Z",
-   "fetchedAt": "2026-12-01T23:05:26Z",
-   "summary": "The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SQNJ93B8JX1N1EKHDJHYD2/hi-how-binance-plans-to-bring-tokenized-us-stocks-1.jpg"
-  },
-  {
-   "id": "7021c80ba44fe4d7",
-   "title": "Will die NASA die Starship-Mondfähre streichen?",
-   "url": "https://www.msn.com/de-de/nachrichten/other/will-die-nasa-die-starship-mondf%C3%A4hre-streichen/vi-AA2iG43R",
-   "source": "YouTube via MSN",
-   "topic": "spacex",
-   "published": "2026-12-01T22:00:00Z",
-   "fetchedAt": "2026-12-02T07:05:21Z",
-   "summary": "Manchmal schmeißt die Raumfahrt-Welt mit Gerüchten um sich, die uns alle auf Trab halten – und das Neueste? Die NASA könnte SpaceX’ Starship als Mondfähre für Artemis streichen! Shawn Duffy, interimis ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.RWMyDKHJmHg8tKQJ7mZaGA&pid=News"
   }
  ]
 }
