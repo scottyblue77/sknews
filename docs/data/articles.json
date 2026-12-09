@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-09T10:05:17Z",
+ "generatedAt": "2026-12-09T11:05:18Z",
  "articles": [
+  {
+   "id": "bb65f76206819f8b",
+   "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+   "url": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-09T10:51:03Z",
+   "fetchedAt": "2026-12-09T11:05:18Z",
+   "summary": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg"
+  },
+  {
+   "id": "0e5b245b7e584f97",
+   "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+   "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-09T10:01:29Z",
+   "fetchedAt": "2026-12-09T11:05:18Z",
+   "summary": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D2SN9NCSFS27DMFJWHABPG/hi-what-is-insider-trading-cboe-1.jpg"
+  },
   {
    "id": "5242ec73b0a92004",
    "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
@@ -50,7 +76,9 @@
    "fetchedAt": "2026-12-09T08:05:17Z",
    "summary": "Der Dax legt vor der Zinsentscheidung der US-Notenbank zu. Beobachter erwarten eine Zinserhöhung. Die Wall Street setzt zur Erholung an.",
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
+   "matched": [
+    "DAX"
+   ],
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   },
   {
@@ -144,6 +172,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CCZY3MF7DXSJK2G6JXAVA7/mwallet-1.jpg"
+  },
+  {
+   "id": "f9e6dac288fe771c",
+   "title": "Musks Vater: Hamas durfte Starlink nutzen",
+   "url": "https://www.t-online.de/finanzen/boerse/ticker/musks-vater-hamas-durfte-starlink-nutzen/0DBB12004197E205/",
+   "source": "t-online.de",
+   "topic": "spacex",
+   "published": "2026-12-09T02:43:00Z",
+   "fetchedAt": "2026-12-09T11:05:18Z",
+   "summary": "ROM (dpa-AFX) - Der Vater des Tech-Milliardärs Elon Musk, Errol Musk, ist nach eigenen Angaben als Vermittler zwischen seinem Sohn und der terroristischen Palästinenserorganisation Hamas im Gazastreif ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "1c84e78dd10fa96d",
@@ -485,6 +529,21 @@
    "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/astalorsChallengeMidnightDelves00.png"
   },
   {
+   "id": "0ef13ff74c1d3df7",
+   "title": "WoW Hotfix Cuts Hunter and Warlock Pet Damage 20% Before Raids",
+   "url": "https://happygamer.com/wow-hotfix-hunter-warlock-pet-damage-cut-before-raids-194026/",
+   "source": "HappyGamer",
+   "topic": "wow",
+   "published": "2026-12-08T17:58:00Z",
+   "fetchedAt": "2026-12-09T11:05:18Z",
+   "summary": "Hunter and Warlock pets lose 20% auto attack damage in a WoW hotfix, but gain 25% more health and stronger heals one day before raids open.",
+   "via": "Suche: WoW Hotfix",
+   "matched": [
+    "WoW Hotfix"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.92oNXqTVwWcSiK8b5a9P-w&pid=News"
+  },
+  {
    "id": "07dc3b029fd3b0e5",
    "title": "Verfassungswidrig: Karlsruhe kippt die Verlustverrechnung bei Aktien",
    "url": "https://www.faz.net/aktuell/finanzen/bundesverfassungsgericht-erklaert-verlustverrechnung-bei-aktien-fuer-verfassungswidrig-201755603.html",
@@ -708,6 +767,21 @@
    "image": "https://wow.zamimg.com/uploads/blog/images/56350-new-azerite-themed-outdoor-armor-sets-in-patch-12-2.jpg"
   },
   {
+   "id": "88a76deafc31b06d",
+   "title": "Bitcoin wagt nach Crash ersten Erholungsversuch",
+   "url": "https://www.watson.ch/wirtschaft/bitcoin/101941276-bitcoin-wagt-nach-crash-ersten-erholungsversuch",
+   "source": "watson",
+   "topic": "crypto",
+   "published": "2026-12-08T13:49:00Z",
+   "fetchedAt": "2026-12-09T11:05:18Z",
+   "summary": "Der Bitcoin-Kurs hat sich nach den herben Verlusten fangen können. Im Nachgang des grossen Ausverkaufs – getrieben von Sorgen um die Sicherheit des Bitcoin-Netzwerks durch KI- und ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.RZzqeCRRIXl6ayfPD6j_KA&pid=News"
+  },
+  {
    "id": "a8094a8fd39f591a",
    "title": "Zcash poll sees near-unanimous support for quantum security measures",
    "url": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -719,6 +793,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AXCEARKR4H5D454WMA9CD6/quantum-computer-background.png"
+  },
+  {
+   "id": "8a1c60281c0f2d5a",
+   "title": "Hamas durfte Starlink für humanitäre Zwecke nutzen",
+   "url": "https://www.krone.at/4406994",
+   "source": "Kronen Zeitung",
+   "topic": "spacex",
+   "published": "2026-12-08T13:41:00Z",
+   "fetchedAt": "2026-12-09T11:05:18Z",
+   "summary": "Der Vater des Tech-Milliardärs Elon Musk, Errol Musk, ist nach eigenen Angaben als Vermittler zwischen seinem Sohn und der terroristischen ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.cigZmO5OH2TzIShy60QxnA&pid=News"
   },
   {
    "id": "121867ffd7304337",
@@ -745,6 +834,21 @@
    "via": "https://www.teslaoracle.com/feed/",
    "matched": [],
    "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Tesla-FSD-v15.0.3-Los-Angeles-1024x576.jpg"
+  },
+  {
+   "id": "65ce0941e3e4d76d",
+   "title": "Starlink für die Hamas: Musks Vater will Zugang vermittelt haben",
+   "url": "https://www.20min.ch/story/starlink-fuer-die-hamas-musks-vater-will-zugang-vermittelt-haben-103682112",
+   "source": "20 Minuten",
+   "topic": "spacex",
+   "published": "2026-12-08T13:07:00Z",
+   "fetchedAt": "2026-12-09T11:05:18Z",
+   "summary": "Errol Musk sagt, er habe vermittelt: Die Hamas habe über Ägypten um Zugang gebeten. Elon Musk habe nur humanitäre Zwecke erlaubt, so der 80-Jährige im Podcast.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.RmL6oyHdZF1XsMKJI6udlw&pid=News"
   },
   {
    "id": "9b6b4168c9ef2ebe",
@@ -11266,99 +11370,6 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "c8f24de5ccfde33b",
-   "title": "World of Warcraft: Midnight Patch 12.2 \"Eclipse\" Overview",
-   "url": "https://www.mmo-champion.com/content/14735-World-of-Warcraft-Midnight-Patch-12-2-Eclipse-Overview",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-01T17:12:00Z",
-   "fetchedAt": "2026-12-01T18:05:17Z",
-   "summary": "World of Warcraft: Midnight Patch 12.2 \"Eclipse\" Overview Originally Posted by Blizzard ( Blue Tracker / Official Forums ) In Midnight: Eclipse, the Light-wielding forces of Azeroth will join its champions to confront Xal’atath deep within the Worldcore in a bid to stop her and h",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/woWEclipseOverview00.jpg"
-  },
-  {
-   "id": "b4a0a60f18cd7a46",
-   "title": "Patch 12.2 \"Eclipse\" Overview - Worldcore Raid, Legendary Weapon and Mythic+ Dungeons",
-   "url": "https://www.wowhead.com/news=384032/patch-12-2-eclipse-overview-worldcore-raid-legendary-weapon-and-mythic-dungeons",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-01T17:10:28Z",
-   "fetchedAt": "2026-12-01T18:05:17Z",
-   "summary": "Blizzard has released a blog previewing Patch 12.2, \"Eclipse\", which includes the Worldcore Raid, a new Legendary weapon, and new Mythic+ dungeons. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56272-patch-12-2-eclipse-overview-worldcore-raid-legendary-weapon-and-mythic-dungeons.jpg"
-  },
-  {
-   "id": "f685c5438649d51d",
-   "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-   "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-01T17:09:16Z",
-   "fetchedAt": "2026-12-01T18:05:17Z",
-   "summary": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S4E6PQ91MFC9QYB3Q6BPXP/oil-bitcoin-petrol-2-960x640-960x640-960x640.webp"
-  },
-  {
-   "id": "e32b613a93c7913b",
-   "title": "Reflecting on Midnight Season 2 Rewards and Upcoming Reward Changes",
-   "url": "https://www.mmo-champion.com/content/14734-Reflecting-on-Midnight-Season-2-Rewards-and-Upcoming-Reward-Changes",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-01T17:08:00Z",
-   "fetchedAt": "2026-12-01T18:05:17Z",
-   "summary": "Reflecting on Midnight Season 2 Rewards and Upcoming Reward Changes Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Join the World of Warcraft development team as they take you through their thoughts on rewards in Midnight and where we’re going next with our deve",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/midnightSeason3Rewards00.png"
-  },
-  {
-   "id": "b20fc8ff0624eb36",
-   "title": "Blizzard Introduces New \"Fabled\" Gear with Brand New Stats - Midnight Season 3 Gearing Changes",
-   "url": "https://www.wowhead.com/news=384031/blizzard-introduces-new-fabled-gear-with-brand-new-stats-midnight-season-3",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-01T17:04:19Z",
-   "fetchedAt": "2026-12-01T18:05:17Z",
-   "summary": "Blizzard has reflected on the gearing changes in Midnight Season 2 and announced updates for Season 3, including new \"Fabled Gear\" with brand-new stats such as Critical Overpower, Grit, and Spirit. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56271-blizzard-introduces-new-fabled-gear-with-brand-new-stats-midnight-season-3.png"
-  },
-  {
-   "id": "7aed14f825b86134",
-   "title": "SpaceX-Starts: Mexiko sucht Gespräche zum Luftraum",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOUlaWUh4QWpNTlFNTG96TDNXcTBwS0kwc0FSZUt3TW5YaVAySzYyRlpwVlh3Y2g2WFBCTWh3SmdHY1hUcmJSQTZROEhUNnplYi16SUh2NWVrYjhESEx2Q1RWQVlrV2p6R19ZTGpOYmF0dU5xWFJxZEJCbmcwVkdCYlVBUTNsZU94RjZBa0NkRDVLWWVqcWtNR2VPZzU?oc=5",
-   "source": "NeoTeo",
-   "topic": "spacex",
-   "published": "2026-12-01T17:03:56Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
-  },
-  {
-   "id": "354d67f653caf565",
-   "title": "Patch 12.1.7 Guide Compendium: Every Guide You’ll Need",
-   "url": "https://www.wowhead.com/news=384013/patch-12-1-7-guide-compendium-every-guide-you-ll-need",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-01T17:00:00Z",
-   "fetchedAt": "2026-12-01T17:05:10Z",
-   "summary": "With the arrival of Patch 12.1.7, Wowhead has updated guides for the new class changes, activities, and systems! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56258-patch-12-1-7-guide-compendium-every-guide-you-ll-need.jpg"
   }
  ]
 }
