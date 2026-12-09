@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-09T22:05:17Z",
+ "generatedAt": "2026-12-09T23:05:27Z",
  "articles": [
+  {
+   "id": "f7e8a22ac228d24f",
+   "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+   "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-09T22:23:37Z",
+   "fetchedAt": "2026-12-09T23:05:27Z",
+   "summary": "The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E7PNA6FY5295681V8XVCZ3/kevin-warsh-fed-governor.jpg"
+  },
   {
    "id": "031ffc0285797924",
    "title": "Cypherpunk moves to shore up share price with reverse stock split",
@@ -661,6 +674,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "16dd5869dd2e689d",
+   "title": "Unser Leben gehackt? Bitcoin-Crash und Quantencomputer",
+   "url": "https://www.swr.de/plusminus/unser-leben-gehackt-bitcoin-crash-und-quantencomputer-100.html",
+   "source": "Südwestrundfunk",
+   "topic": "crypto",
+   "published": "2026-12-09T02:01:00Z",
+   "fetchedAt": "2026-12-09T23:05:27Z",
+   "summary": "Die Finanzwelt diskutiert über eine neue Sicherheitsgefahr. Was ist dran an den Warnungen und was bedeutet das für unser Geld und unsere Daten?",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ZF0HIV9bSygO0EQ0R90CUw&pid=News"
   },
   {
    "id": "1c84e78dd10fa96d",
@@ -11326,32 +11354,6 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/505bf26b-0001-0004-0000-000000466631_w520_r2.08_fpx53_fpy39.jpg"
-  },
-  {
-   "id": "e3685e5f8e793176",
-   "title": "Death Knights Unable to Use Runeforge After Patch 12.1.7 - Blizzard Working on Fix",
-   "url": "https://www.wowhead.com/news=384045/death-knights-unable-to-use-runeforge-after-patch-12-1-7-blizzard-working-on-fix",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-02T03:30:11Z",
-   "fetchedAt": "2026-12-02T04:05:21Z",
-   "summary": "Blizzard has confirmed that they are aware of Runeforge not working and are working on a fix. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56291-death-knights-unable-to-use-runeforge-after-patch-12-1-7-blizzard-working-on-fix.jpg"
-  },
-  {
-   "id": "826785ca5a5b56a2",
-   "title": "Blizzard Looking Into Disconnecting Issues for Patch 12.1.7",
-   "url": "https://www.wowhead.com/news=384044/blizzard-looking-into-disconnecting-issues",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-02T03:05:12Z",
-   "fetchedAt": "2026-12-02T04:05:21Z",
-   "summary": "Players have identified disconnection issues after Patch 12.1.7 launched and Blizzard is looking into the issues! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56288-blizzard-looking-into-disconnecting-issues.jpg"
   }
  ]
 }
