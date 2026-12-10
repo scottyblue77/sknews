@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-10T06:05:17Z",
+ "generatedAt": "2026-12-10T07:05:16Z",
  "articles": [
+  {
+   "id": "dd1e0486e77edce5",
+   "title": "Beiträge Steigen: Private Krankenversicherung wird zur Armutsfalle im Alter",
+   "url": "https://www.faz.net/aktuell/finanzen/private-krankenversicherung-wenn-die-praemie-die-rente-auffrisst-accg-201752577.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-10T06:51:23Z",
+   "fetchedAt": "2026-12-10T07:05:16Z",
+   "summary": "Privat Krankenversicherte müssen vom kommenden Jahr an tiefer in die Tasche greifen und zum Teil Hunderte Euro mehr bezahlen. In einigen Fällen fressen diese einen Großteil der Rente auf.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/6a43955b35cb/w7000h3938x0y0/202604/43601.0.2010842378/private-krankenversicherer.webp"
+  },
+  {
+   "id": "150f1f86be0136c6",
+   "title": "Marktbericht: Leichte Missstimmung nach Fed-Zinsentscheid",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-10T06:29:24Z",
+   "fetchedAt": "2026-12-10T07:05:16Z",
+   "summary": "Die US-Notenbank hat wie erwartet den Leitzins angehoben. Während die Wall Street gelassen reagierte, dürfte der DAX zum Handelsstart nachgeben - trotz starker Zahlen des Chipherstellers Broadcom.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/2609e1b0-d1f0-4c7b-b37c-1557eb7b88f2/AAABn8telGg/AAABnSSvrFg/16x9-big/boerse-536.jpg?width=1920"
+  },
   {
    "id": "1868ca462a7e53b8",
    "title": "Finanzen in der Rente: Wer sein Geld im Alter hortet, verschenkt mehr als Rendite",
@@ -26,6 +52,19 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56422-talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-december-9.jpg"
+  },
+  {
+   "id": "27678c4a4d9ac8a3",
+   "title": "Ergänzung zum Bargeld: Digitaler Euro soll 2029 kommen",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-10T04:33:21Z",
+   "fetchedAt": "2026-12-10T07:05:16Z",
+   "summary": "Der digitale Euro rückt nach jahrelangen Vorbereitungen näher: EU-Parlament und Mitgliedstaaten haben sich nun auf einen Rechtsrahmen geeinigt. Damit soll Europa unabhängiger von US-Anbietern wie Visa oder PayPal werden.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/c9198075-5c73-478b-a443-3600e985221c/AAABn0aTGRk/AAABnSSvrFg/16x9-big/bargeldlos-122.jpg?width=1920"
   },
   {
    "id": "b992cf344c006053",
@@ -604,6 +643,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D2SN9NCSFS27DMFJWHABPG/hi-what-is-insider-trading-cboe-1.jpg"
+  },
+  {
+   "id": "64cb4f9fe4e02f33",
+   "title": "Der Börsen-TagDax zeigt sich vor Fed-Entscheid überraschend stark",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-zeigt-sich-vor-Fed-Entscheid-ueberraschend-stark-id31628992.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-09T09:56:00Z",
+   "fetchedAt": "2026-12-10T07:05:16Z",
+   "summary": "Für die 26.000-Punkte-Marke im Dax reicht es am Ende ganz knapp nicht, doch der deutsche Aktienmarkt kann zu Handelsschluss ein überraschend deutliches Plus verbuchen. Der Dax gewinnt 0,8 Prozent auf ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.SuAhq8rGxorhdTPBATENgg&pid=News"
   },
   {
    "id": "7220957aa9a08a97",
@@ -11297,64 +11351,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/6afa7aee3dd3e7c1e37e3929a4ac24b7cebaccdd-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "18b14561f85a4e76",
-   "title": "WoW: Der neue Spielmodus ist super, viele werden ihn dennoch hassen",
-   "url": "https://mein-mmo.de/wow-neuer-spielmodus-top-mit-etwas-hass/",
-   "source": "Mein-MMO.de",
-   "topic": "wow",
-   "published": "2026-12-02T07:00:00Z",
-   "fetchedAt": "2026-12-02T16:05:23Z",
-   "summary": "WoW-Dämon Cortyn hat sich in den neuen „Talebound“-Spielmodus von World of Warcraft geworfen. Der erste Eindruck: Blizzard hat ordentlich gekocht.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.bExVQxhagYEYbJrVLGvC0g&pid=News"
-  },
-  {
-   "id": "1527b0cb3389e8da",
-   "title": "Börse: Dax im Plus dank Chipaktien Erholung",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-im-plus-dank-chipaktien-erholung-a-c3c2310c-a6fb-44ea-9d2d-ef5baf345006#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-02T06:58:00Z",
-   "fetchedAt": "2026-12-02T07:05:21Z",
-   "summary": "Gestützt durch Gewinne bei US-Techwerten dürfte der Dax mit Gewinnen in den Handel starten. Asiens Börsen notieren freundlich.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "0bc6cfa1c3315f2a",
-   "title": "US-Investor Buffet ist tot: Bodenständig - und sehr, sehr reich",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-02T06:46:37Z",
-   "fetchedAt": "2026-12-02T08:05:20Z",
-   "summary": "Sein Spitzname \"Orakel von Omaha\" zeugte von seinem legendären Ruf: Warren Buffett ist mit 96 Jahren gestorben. Der US-Investor und -Wohltäter war reich wie sonst fast niemand - und lebte doch bescheiden. Von N. Barth.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/b873372a-d991-453a-8310-eb0c64fd6003/AAABojT_FPA/AAABnSSvrFg/16x9-big/buffett-140.jpg?width=1920"
-  },
-  {
-   "id": "6ceb59d63d305e4b",
-   "title": "Börsenausblick: Rückenwind für den DAX",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-02T06:41:12Z",
-   "fetchedAt": "2026-12-02T07:05:21Z",
-   "summary": "Dem deutschen Aktienmarkt winkt eine weitere Kurserholung. Sowohl in den USA als auch in Asien sind die Kurse wieder gestiegen. Für Schlagzeilen sorgt weiter KI-Vorreiter Nvidia.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://images.tagesschau.de/image/11478f9f-f5e4-4ebf-b73b-b442495b2c01/AAABnWu-JDE/AAABnSSvrFg/16x9-big/boerse-502.jpg?width=1920"
   }
  ]
 }
