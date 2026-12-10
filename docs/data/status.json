@@ -1,8 +1,9 @@
 {
- "lastRun": "2026-12-10T14:05:18Z",
- "added": 43,
+ "lastRun": "2026-12-10T15:05:17Z",
+ "added": 41,
  "total": 800,
  "errors": {
+  "Feed https://www.teslarati.com/feed/": "HTTP Error 502: Bad Gateway",
   "Feed https://www.coindesk.com/arc/outboundfeeds/rss/": "HTTP Error 429: Too Many Requests"
  },
  "videos": {
