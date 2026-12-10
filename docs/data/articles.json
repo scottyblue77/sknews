@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T00:05:16Z",
+ "generatedAt": "2026-12-10T01:05:16Z",
  "articles": [
   {
    "id": "1250957c2ecd7e23",
@@ -200,6 +200,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DQVJE8R9ED29X56TYMG5TM/article-covers-124380-bitcoin-hits-50k-first-time-since-dec-2021-960x640.webp"
   },
   {
+   "id": "f5d3c26233e401f3",
+   "title": "Die besten Reittiere seit Jahren in einem Patch: Alle neuen Mounts von Patch 12.2 von Midnight",
+   "url": "https://www.msn.com/de-de/nachrichten/other/die-besten-reittiere-seit-jahren-in-einem-patch-alle-neuen-mounts-von-patch-122-von-midnight/vi-AA2jdYFe",
+   "source": "YouTube via MSN",
+   "topic": "wow",
+   "published": "2026-12-09T16:25:02Z",
+   "fetchedAt": "2026-12-10T01:05:16Z",
+   "summary": "Wir schauen uns in diesem Video alle neuen Mounts aus Patch 12.2 von World of Warcraft: Midnight an. Mein neuer Partner - holy Energy! Der Energy-Drink ohne Zucker, zahlreiche künstliche Zusätze - und ...",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.VVsI3KAynrl9GAF0BZa6qw&pid=News"
+  },
+  {
    "id": "729328b809890b1a",
    "title": "New Auction House Filter in Patch 12.2 Makes for Easier Searches",
    "url": "https://www.wowhead.com/news=384151/new-auction-house-filter-in-patch-12-2-makes-for-easier-searches",
@@ -211,6 +226,22 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56395-new-auction-house-filter-in-patch-12-2-makes-for-easier-searches.jpg"
+  },
+  {
+   "id": "7c0950c8bf45afd4",
+   "title": "Bitcoin-Preis",
+   "url": "https://www.okx.com/de/price/bitcoin-btc",
+   "source": "okx",
+   "topic": "crypto",
+   "published": "2026-12-09T16:00:00Z",
+   "fetchedAt": "2026-12-10T01:05:16Z",
+   "summary": "Bitcoin ist eine Kryptowährung und ein Zahlungssystem und wurde zum ersten Mal im Jahr 2008 von einer anonymen Person oder ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "c58d86d7ae8509f1",
@@ -315,6 +346,21 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/3169631a-35d4-47d7-954b-0b92f9e5daeb/AAABolpKX4k/AAABnSSvrFg/16x9-big/fed-174.jpg?width=1920"
+  },
+  {
+   "id": "5211962062ad173a",
+   "title": "US-Börsenbericht: S&P 500 schließt nach Fed-Zinserhöhung unverändert",
+   "url": "https://www.msn.com/de-de/finanzen/top-aktien/us-b%C3%B6rsenbericht-s-p-500-schlie%C3%9Ft-nach-fed-zinserh%C3%B6hung-unver%C3%A4ndert/ar-AA2jefdb",
+   "source": "Deutsche Wirtschafts Nachrichten via MSN",
+   "topic": "aktien",
+   "published": "2026-12-09T13:14:31Z",
+   "fetchedAt": "2026-12-10T01:05:16Z",
+   "summary": "Wie die neuesten Beschlüsse der Notenbank die Märkte bewegen und was Anleger jetzt erwarten können.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.bSM-d7MgqkaBLM9MWORUDA&pid=News"
   },
   {
    "id": "f94717e3ffaf8af9",
@@ -10924,6 +10970,19 @@
    "imgTried": true
   },
   {
+   "id": "1e42e276a3e50714",
+   "title": "Warren Buffett gestorben: So denken Sie wie der Starinvestor",
+   "url": "https://www.manager-magazin.de/finanzen/artikel/erfolg-reichtum-glueck-denken-wie-warren-buffett-a-1057702.html#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-02T08:23:00Z",
+   "fetchedAt": "2026-12-10T01:05:16Z",
+   "summary": "Um mit Aktien reich zu werden, müssen Sie nicht alles über den Anlageguru Warren Buffett wissen. Es reicht aus, so zu denken wie er. Ein Leitfaden.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/505bf26b-0001-0004-0000-000000466631_w520_r2.08_fpx53_fpy39.jpg"
+  },
+  {
    "id": "ab01e9c9169703a2",
    "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
    "url": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
@@ -11297,63 +11356,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pdGLm4dluxknEbfT86ftow&pid=News"
-  },
-  {
-   "id": "7b587b3de91c98b9",
-   "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-   "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-02T04:39:13Z",
-   "fetchedAt": "2026-12-02T05:05:25Z",
-   "summary": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/b870a99b3666942b2ac0a5c20219248585e42b45-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "9ee45a89b4d27b1c",
-   "title": "Tackle Talebound Tetris With Community Puzzle Solver Website",
-   "url": "https://www.wowhead.com/news=384046/tackle-talebound-tetris-with-community-puzzle-solver-website",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-02T04:33:04Z",
-   "fetchedAt": "2026-12-02T05:05:25Z",
-   "summary": "Talebound is here, and players have immediately pinpointed Tetris as one of the frustrating points - there's a website to help you solve them fast! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56292-tackle-talebound-tetris-with-community-puzzle-solver-website.jpg"
-  },
-  {
-   "id": "a2f2bf1247fa6fb4",
-   "title": "Großbritannien will „Russlands Antwort“ auf das Starlink-Satellitensystem mit Sanktionen belegen",
-   "url": "https://www.msn.com/de-at/nachrichten/other/gro%C3%9Fbritannien-will-russlands-antwort-auf-das-starlink-satellitensystem-mit-sanktionen-belegen/ar-AA2iHI7B",
-   "source": "FOCUS Online via MSN",
-   "topic": "spacex",
-   "published": "2026-12-02T04:20:51Z",
-   "fetchedAt": "2026-12-02T14:05:27Z",
-   "summary": "Großbritannien verhängt neue Sanktionen gegen Russland. Das Maßnahmenpaket richtet sich unter anderem gegen fünf Unternehmen, die am Satellitennetzwerk Rasswet arbeiten. Das System soll Russlands mili ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.d_OrvFcFaG7SXZWGwX9XaQ&pid=News"
-  },
-  {
-   "id": "6f39e32b1746dbb7",
-   "title": "Bitcoin, Dogecoin, Ethereum & Co. am Mittag",
-   "url": "https://www.msn.com/de-de/finanzen/allgemein/bitcoin-dogecoin-ethereum-co-am-mittag/ar-AA2iHTLW",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-12-02T03:43:07Z",
-   "fetchedAt": "2026-12-02T13:05:28Z",
-   "summary": "So entwickeln sich Bitcoin & Co. am Mittwochmittag.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
