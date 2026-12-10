@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-10T21:05:17Z",
+ "generatedAt": "2026-12-10T22:05:19Z",
  "articles": [
+  {
+   "id": "f5bb7533ca2c8675",
+   "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+   "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-10T21:29:16Z",
+   "fetchedAt": "2026-12-10T22:05:19Z",
+   "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GPW490JE9G8CZKG0W3KFVE/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.png"
+  },
+  {
+   "id": "2d7fdebe923b83b3",
+   "title": "US regulators push ahead with crypto rules before Democrats take control",
+   "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-10T21:14:54Z",
+   "fetchedAt": "2026-12-10T22:05:19Z",
+   "summary": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GWWANH462W2XP478R2WN1V/hi-law-on-promotion-of-crypto-us2-2.jpg"
+  },
   {
    "id": "07914134a2aae50c",
    "title": "Ethereum considers consensus overhaul in race against quantum threats",
@@ -341,6 +367,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FNXWQCNNFSY16D8KQK0GJJ/16codemonitor-deepseek.jpg"
+  },
+  {
+   "id": "6c5c318806df2bfe",
+   "title": "Börse am Abend Zins- und KI-Sorgen belasten den Dax schwer",
+   "url": "https://www.manager-magazin.de/thema/boerse/",
+   "source": "manager magazin",
+   "topic": "aktien",
+   "published": "2026-12-10T10:09:00Z",
+   "fetchedAt": "2026-12-10T22:05:19Z",
+   "summary": "Der Dax sinkt auf den niedrigsten Stand seit Juli. VW und BMW verzeichnen nach einer Branchenstudie Gewinne, Infineon-Titel ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://cdn.prod.www.manager-magazin.de/public/mmo/images/logos/social_logo_default.png",
+   "imgTried": true
   },
   {
    "id": "eadf4d3e47efdeae",
@@ -2894,6 +2936,21 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.8kDg8IUrcqCfpe8nN8wUxA&pid=News"
+  },
+  {
+   "id": "dfdd797c7afa841c",
+   "title": "Geplatzter Musk-Deal: Tesla-Aktie erlebt \"größten Tagesverlust ihrer Geschichte\"",
+   "url": "https://www.n-tv.de/mediathek/videos/wirtschaft/Tesla-Aktie-erlebt-groessten-Tagesverlust-ihrer-Geschichte-id31622027.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-08T03:46:00Z",
+   "fetchedAt": "2026-12-10T22:05:19Z",
+   "summary": "Die geplante Mega-Fusion von Tesla und SpaceX ist geplatzt. Was hinter dem Scheitern steckt - und warum Anleger darauf so heftig reagiert haben, erklärt ntv-Börsenreporter Frank Meyer.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.hA1rUlPE70e7580J5iVDUw&pid=News"
   },
   {
    "id": "e2ecb03071cbce29",
@@ -11292,60 +11349,6 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.kw_Wh0RRCTU-tZiZqkupbg&pid=News"
-  },
-  {
-   "id": "dbae8e4fb05ddf9b",
-   "title": "NA WoW Token Price Skyrockets to New Highs",
-   "url": "https://www.wowhead.com/news=384048/na-wow-token-price-skyrockets-to-new-highs",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-02T15:38:00Z",
-   "fetchedAt": "2026-12-02T16:05:23Z",
-   "summary": "If you're looking for Gold on NA servers, the WoW Token has reached a new high this morning! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56293-na-wow-token-price-skyrockets-to-new-highs.jpg"
-  },
-  {
-   "id": "7a2e303ae7615fa8",
-   "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
-   "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-02T15:36:49Z",
-   "fetchedAt": "2026-12-02T16:05:23Z",
-   "summary": "The crypto trading firm secured New York approval seven months after receiving a MiCA license from Luxembourg to operate across the European Union.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/981f113099a5d95dd101524386439043bf2a255f-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "afdecbdc5d16cbd5",
-   "title": "Tesla startet Cybercab-Robotaxi in Miami: Aktie gerät unter Druck",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTWRtYTRUd1JoX3l1S0tTOTdYR1NWaXBBQ2ZaMDh4dW9CSVpySHVGd0huYi05eVNTaGpFeTBhcmk2TlJqLUdaZnM2Mkh1cFUwUTJmTXRwbGQzZ1hYZ016QVktc1doQ2ZscFlKUFAxa1BuUDZKOE5ManZ6UldNdFlNWjV4Ulh1S0JCaS1URF9wbmlidw?oc=5",
-   "source": "aktien.news",
-   "topic": "tesla",
-   "published": "2026-12-02T15:14:17Z",
-   "fetchedAt": "2026-12-07T12:05:13Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "aa3e121f87d565d1",
-   "title": "Elementarschäden: Wer zahlt für die nächste Flut-Katastrophe?",
-   "url": "https://www.faz.net/aktuell/finanzen/elementarschadenversicherung-gdv-kritisiert-plaene-der-bundesregierung-201737223.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-02T15:04:50Z",
-   "fetchedAt": "2026-12-02T16:05:23Z",
-   "summary": "Seit vielen Jahren wird über eine verpflichtende Elementarschadenversicherung gestritten. Jetzt liegen Vorschläge der Bundesregierung auf dem Tisch. Den Versicherern gefällt nicht alles.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/42cc74f5a224/w6072h3415x0y467/202609/43601.0.2531108922/starke-zerstoerungen-sind-an.webp"
   }
  ]
 }
