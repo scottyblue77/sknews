@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-10T18:05:16Z",
+ "generatedAt": "2026-12-10T19:05:24Z",
  "articles": [
+  {
+   "id": "70d962232b0c284d",
+   "title": "Patch 12.2 PTR Class Tuning for December 10th - Buffs to Balance Druids and Shadow Priests",
+   "url": "https://www.wowhead.com/news=384186/patch-12-2-ptr-class-tuning-for-december-10th-buffs-to-balance-druids-and-shadow",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-10T18:06:40Z",
+   "fetchedAt": "2026-12-10T19:05:24Z",
+   "summary": "Blizzard has announced class tuning for the Patch 12.2 PTR today, buffing Balance Druids and Shadow Priests! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56431-patch-12-2-ptr-class-tuning-for-december-10th-buffs-to-balance-druids-and-shadow.jpg"
+  },
   {
    "id": "672a0e5638788ede",
    "title": "Watch how Cybercab Unsupervised FSD avoids an accident, but a human driver fails",
@@ -13,6 +26,19 @@
    "via": "https://www.teslaoracle.com/feed/",
    "matched": [],
    "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Tesla-Cybercab-vs-Human-Driver-Green-Light-Video-1024x576.jpg"
+  },
+  {
+   "id": "02a721a5bc104c3d",
+   "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+   "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-10T17:56:41Z",
+   "fetchedAt": "2026-12-10T19:05:24Z",
+   "summary": "The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GFTTJ6M9FYG90MY5QXWYEZ/hi-crypto-goes-for-nasdaq.png"
   },
   {
    "id": "f6bb611ad2f35f29",
@@ -250,6 +276,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FDYQW802MQH62WSPXNV877/hi-crypto-goes-for-nasdaq-whos-next-and-why-only-mining-firms-go-public.jpg"
   },
   {
+   "id": "480c4164a0b25281",
+   "title": "Quantencomputer könnten Bitcoin-Schlüssel in 21 Sekunden knacken",
+   "url": "https://www.lessentiel.lu/de/story/digitale-sicherheit-quantencomputer-koennten-bitcoin-schluessel-in-21-sekunden-knacken-103683067",
+   "source": "L'essentiel",
+   "topic": "crypto",
+   "published": "2026-12-10T11:04:00Z",
+   "fetchedAt": "2026-12-10T19:05:24Z",
+   "summary": "Google-Forscher zeigen, wie Quantencomputer Bitcoin-Schlüssel in Rekordzeit entschlüsseln könnten. Die nötige Hardware fehlt jedoch noch.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.HPCF288mjPEq_jhS2cJGDA&pid=News"
+  },
+  {
    "id": "d8adebec362f6c98",
    "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
    "url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -287,6 +328,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M74SWF2QW66F7C324VAAGKYJ/hi-european-union-moves-to-regulate-crypto-asset-market2-1.jpg"
+  },
+  {
+   "id": "151c1e4e861c784d",
+   "title": "Börse: Zins- und KI-Sorgen belasten Dax, SAP und Siemens Energy unter Druck",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/b%C3%B6rse-zins-und-ki-sorgen-belasten-dax-sap-und-siemens-energy-unter-druck/ar-AA2jg1ac",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-10T09:31:49Z",
+   "fetchedAt": "2026-12-10T19:05:24Z",
+   "summary": "Der deutsche Leitindex verzeichnet einen Tagesverlust von 1,4 Prozent. Besonders unter Druck stehen die Aktien von SAP und Siemens Energy. Papiere von RTL sind dagegen gefragt. Die Inflationsrate in d ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
   },
   {
    "id": "dc657dbb5e81ad4a",
@@ -4366,6 +4422,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.kqQqc4qzXDqOrPafSGg0RA&pid=News"
+  },
+  {
+   "id": "d95a5e625ed29f76",
+   "title": "Bitcoin-Kurs bewegt sich nahe seines Drei-Jahres-Tief",
+   "url": "https://www.msn.com/de-de/nachrichten/other/bitcoin-kurs-bewegt-sich-nahe-seines-drei-jahres-tief/ar-AA2jgDRM",
+   "source": "Wirtschaftswoche via MSN",
+   "topic": "crypto",
+   "published": "2026-12-07T01:18:00Z",
+   "fetchedAt": "2026-12-10T19:05:24Z",
+   "summary": "Bitcoin-Kurs bewegt sich nahe seines Drei-Jahres-Tief ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.SDJYIWny5dtDKm9PFgKtgw&pid=News"
   },
   {
    "id": "566793159a9501b3",
@@ -11273,73 +11344,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/2472bf96bc7c/w6500h3656x0y310/202611/9dc9b622-ab0c-4b87-8268-875ec3d73e70/nur-wenig-haelt-unicredit-auf.webp"
-  },
-  {
-   "id": "7f0e732cddf9f777",
-   "title": "Why crypto companies are rushing to get national bank status",
-   "url": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-02T14:00:00Z",
-   "fetchedAt": "2026-12-02T14:05:27Z",
-   "summary": "Fifteen crypto firms are still vying for the nationwide status of U.S. bank charters just as stablecoin issuance, custody and regulation are being ironed out.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/7150e9147434709d0f26c49d26f21b2219558bef-2803x1577.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "5fe56eafddf1a198",
-   "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
-   "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-02T14:00:00Z",
-   "fetchedAt": "2026-12-02T14:05:27Z",
-   "summary": "The brokerage firm holds over $4 billion in shares backing tokenized equities. Now it can handle digital securities directly.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/03e06f94b8c80f1835d1347c34edababff4e7bb8-2790x1540.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "a6a98e5cd96649a4",
-   "title": "Tesla Cybercab Miami: geplante Ankunft am 10.12.2026",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRXhxVkhySjB2MGxGY3BwWEtaOGpiM1JKUENiRHFSa1cybW9OZjNLZnFkNDRXUHlqREphNm42NlZDVU16RUl0X1A2Y1FtbDhFa2doZ1BnYzdod21Ib1c2RUZCYm9yamZzUThkeGVzMDVtaDlMMmlfSFVoVC1WSDM0M1FKUUJaWnNxb3RR?oc=5",
-   "source": "NeoTeo",
-   "topic": "tesla",
-   "published": "2026-12-02T13:56:26Z",
-   "fetchedAt": "2026-12-07T12:05:13Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "167ec61a220c1c66",
-   "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
-   "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-02T13:45:23Z",
-   "fetchedAt": "2026-12-02T14:05:27Z",
-   "summary": "The frozen stablecoins moved to a Binance-labeled address through controls that bypass the wallet holder’s key.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/57f0cc380f70d0fb3e1df722e5f52be570f6d593-5000x3335.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "b92dc4a3671f9641",
-   "title": "Europe-wide Tesla FSD/Assisted Driving (TAD) approval expected in TCMV’s December meeting",
-   "url": "https://www.teslaoracle.com/2026/12/02/europe-wide-tesla-fsd-assisted-driving-tad-approval-expected-in-tcmvs-december-meeting/",
-   "source": "teslaoracle.com",
-   "topic": "tesla",
-   "published": "2026-12-02T13:30:19Z",
-   "fetchedAt": "2026-12-02T14:05:27Z",
-   "summary": "Tesla is accelerating its Full Self-Driving (FSD) and Cybercab autonomous ride-hailing development in Europe. As we previously reported, FSD/TAD is now approved in 12 European countries. The next European Union Technical Committee on Motor Vehicles (TCMV) meeting is expected on 1",
-   "via": "https://www.teslaoracle.com/feed/",
-   "matched": [],
-   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Tesla-FSD-EU-Commsion-Letter-Draft.webp"
   }
  ]
 }
