@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T09:05:17Z",
+ "generatedAt": "2026-12-10T09:37:51Z",
  "articles": [
   {
    "id": "dc657dbb5e81ad4a",
@@ -170,6 +170,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9EQABQPHS75CG8VQQPEW4CB/hi-ledger-and-monero-1.jpg"
+  },
+  {
+   "id": "19c40eefd76002a2",
+   "title": "Bitcoin, Ethereum, Ripple & Co.: Wie sich die Kryptokurse am Donnerstagvormittag entwickeln",
+   "url": "https://www.msn.com/de-de/nachrichten/other/bitcoin-ethereum-ripple-co-wie-sich-die-kryptokurse-am-donnerstagvormittag-entwickeln/ar-AA2jgbln",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-10T00:48:21Z",
+   "fetchedAt": "2026-12-10T09:37:51Z",
+   "summary": "So entwickeln sich Bitcoin & Co. am Donnerstagvormittag.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ZF-g_mDVYke7-PV6DjMrxg&pid=News"
   },
   {
    "id": "13fb0c0cd9ab455c",
@@ -4971,6 +4986,21 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1f36f4b6075554c7a225b5bdef6b7d0bb9142a62-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+  },
+  {
+   "id": "a67cda9b32677d4b",
+   "title": "Satelliten : Sonne, Mond und Starlink",
+   "url": "https://www.zeit.de/2026/52/satelliten-spacex-weltraum-nachthimmel-astronomie",
+   "source": "ZEIT ONLINE",
+   "topic": "spacex",
+   "published": "2026-12-05T12:59:00Z",
+   "fetchedAt": "2026-12-10T09:37:51Z",
+   "summary": "Millionen Satelliten im Erdorbit: Was Weltraumfirmen wie SpaceX planen, bedeutet das Ende des Nachthimmels, wie wir ihn kennen. Droht am Ende gar der Tod der Astronomie?",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.NsdpXh07ofgHl38OlfojkQ&pid=News"
   },
   {
    "id": "7325d7d6b02c5150",
@@ -11314,36 +11344,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.P1MKcuTQFszIvLoRmGu1WQ&pid=News"
-  },
-  {
-   "id": "77da430b37095791",
-   "title": "Hotfixes: 2. Dezember 2026 — World of Warcraft — Blizzard-Neuigkeiten",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TalNiNGd1dGlEUzhEN180ZE9qRVBlYk9qV25VVGVuMWN6Rnk3UDRyZWI2MmVzdzM5VEF6VWxFRUplSUJudDE5TmxrLXZXd2RpWTNnZi1UV25NNnlpUEVmczRTaHExaWhud3c2a0xWbllteDlMOFRSSkZ4Y1VKZw?oc=5",
-   "source": "Blizzard News",
-   "topic": "wow",
-   "published": "2026-12-02T08:00:00Z",
-   "fetchedAt": "2026-12-05T00:58:09Z",
-   "summary": "",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": ""
-  },
-  {
-   "id": "3af6a571f17a0fb0",
-   "title": "Tesla Aktie | US88160R1014 | ETR:TL0 | News & Aktienkurs | FRA:TL0",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83OENHWENrYTljVFMxSWw3dkxNZjFJanMxeFZDYmtBZzRXRTBka3BHdkRFQkRxckIxeVFoc214ZVVVN19RU01WNFl4UWJTZDRtQUt2N0diY284cWE5T29DcW05WklGRWk3SHJDZHNzMzFYcHM?oc=5",
-   "source": "LYNX Online Broker",
-   "topic": "aktien",
-   "published": "2026-12-02T08:00:00Z",
-   "fetchedAt": "2026-12-05T00:58:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
   }
  ]
 }
