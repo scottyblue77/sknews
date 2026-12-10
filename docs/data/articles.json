@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-10T01:05:16Z",
+ "generatedAt": "2026-12-10T02:05:17Z",
  "articles": [
+  {
+   "id": "c02d3299eaa88459",
+   "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+   "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+   "source": "spaceflightnow.com",
+   "topic": "spacex",
+   "published": "2026-12-10T02:03:43Z",
+   "fetchedAt": "2026-12-10T02:05:17Z",
+   "summary": "The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
+   "via": "https://spaceflightnow.com/feed/",
+   "matched": [],
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg"
+  },
+  {
+   "id": "0b256c1f11491faa",
+   "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+   "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-10T01:03:24Z",
+   "fetchedAt": "2026-12-10T02:05:17Z",
+   "summary": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9EQABQPHS75CG8VQQPEW4CB/hi-ledger-and-monero-1.jpg"
+  },
   {
    "id": "1250957c2ecd7e23",
    "title": "Broadridge pilots stock tokenization for employee shareholders",
@@ -11328,34 +11354,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RCTBM6ATW5K6885082AJQ4/kalshi.jpg"
-  },
-  {
-   "id": "2ea0ced30f18cb3f",
-   "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-   "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-02T04:49:30Z",
-   "fetchedAt": "2026-12-02T05:05:25Z",
-   "summary": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/d0bcf869b837ccf2ce4f7e52ad56475b891e395d-1508x848.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "bf2e4f6027555aa7",
-   "title": "Börse: Dax im Plus dank Kursrallye der Daimler Truck- und Airbus-Aktie",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/b%C3%B6rse-dax-im-plus-dank-kursrallye-der-daimler-truck-und-airbus-aktie/ar-AA2iGY0a",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-12-02T04:43:42Z",
-   "fetchedAt": "2026-12-02T14:05:27Z",
-   "summary": "Der Dax notiert klar im Plus. Vor allem die Titel von Airbus und Daimler Truck sind gefragt. Auch Asiens Börsen notieren freundlich.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.pdGLm4dluxknEbfT86ftow&pid=News"
   }
  ]
 }
