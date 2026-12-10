@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-10T08:05:16Z",
+ "generatedAt": "2026-12-10T09:05:17Z",
  "articles": [
+  {
+   "id": "dc657dbb5e81ad4a",
+   "title": "Interview mit dem Discover-Chef: „Die Flugpreise steigen um mehr als zehn Prozent“",
+   "url": "https://www.faz.net/aktuell/finanzen/flugpreise-steigen-um-mehr-als-zehn-prozent-discover-chef-ulrich-lindner-erklaert-warum-accg-201690883.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-10T08:39:20Z",
+   "fetchedAt": "2026-12-10T09:05:17Z",
+   "summary": "Discover ist der Ferienflieger der Lufthansa-Gruppe. Hier erzählt ihr Chef Ulrich Lindner, warum Fliegen noch teurer wird und was die Kunden fürs nächste Jahr buchen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/8e346684cb77/w7207h4054x0y408/79656160-971f-48d1-a623-559aa85e156c-201665676_ROE_Ulrich_Lindner_Discover_062.jpg/ulrich-lindner-ist-seit-einem.webp"
+  },
+  {
+   "id": "67b82c7bfbd19c7c",
+   "title": "Börse: Dax folgt schwachen US-Vorgaben, weitere Gewinne bleiben aus",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-folgt-schwachen-us-vorgaben-weitere-gewinne-bleiben-aus-a-94952f62-29a8-4392-90e4-cf99a5c9721b#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-10T08:32:00Z",
+   "fetchedAt": "2026-12-10T09:05:17Z",
+   "summary": "Der deutsche Leitindex tut sich mit weiteren Gewinnen schwer und folgt den schwachen Börsenvorgaben aus New York. Diverse Geschäftszahlen, unter anderem von Munich Re und Carl Zeiss Meditec, stehen im Fokus.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
   {
    "id": "ea4d942e1f5402bd",
    "title": "SpaceX just fired its harshest shot yet at AT&T",
@@ -40,6 +66,19 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/2609e1b0-d1f0-4c7b-b37c-1557eb7b88f2/AAABn8telGg/AAABnSSvrFg/16x9-big/boerse-536.jpg?width=1920"
+  },
+  {
+   "id": "3ab46cecac457326",
+   "title": "Kanzlei Baker McKenzie: „Junge Kollegen müssen so lernen, wie wir gelernt haben, damit sie sich entwickeln können“",
+   "url": "https://www.faz.net/aktuell/wirtschaft/baker-mckenzie-wie-ki-die-arbeit-von-anwaelten-veraendert-accg-201738955.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-10T05:25:09Z",
+   "fetchedAt": "2026-12-10T09:05:17Z",
+   "summary": "KI verändert, wie Anwälte arbeiten und abrechnen. Auf welche Kompetenzen die Mandanten heute achten, berichten Sunny Mann, globaler Chef von Baker McKenzie, und Deutschlandchefin Anahita Thoms.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/1fdc90fe16f6/w3464h1948x0y76/c3309069-b810-4db3-b679-24daef1b8577-BakerMcKenzie-1741263.jpg/neue-koepfe-an-der-spitze-seit.webp"
   },
   {
    "id": "1868ca462a7e53b8",
@@ -131,6 +170,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9EQABQPHS75CG8VQQPEW4CB/hi-ledger-and-monero-1.jpg"
+  },
+  {
+   "id": "13fb0c0cd9ab455c",
+   "title": "Tesla: Ältere Hardware wird zum Problem für FSD-Kunden",
+   "url": "https://ecomento.de/2026/12/10/tesla-aeltere-hardware-wird-zum-problem-fuer-fsd-kunden/",
+   "source": "ecomento.de",
+   "topic": "tesla",
+   "published": "2026-12-10T00:34:00Z",
+   "fetchedAt": "2026-12-10T09:05:17Z",
+   "summary": "Teslas Hardware 3 reicht für autonomes Fahren nicht aus. Eine Nachrüstung bleibt offen, während neue Assistenzfunktionen HW4 voraussetzen.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.mksq72FSeRHdNFIzSwd2bA&pid=News"
   },
   {
    "id": "1250957c2ecd7e23",
@@ -291,6 +345,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DW2QM7XH5YRERQDCZGFFHH/top-10-congresspeople-involved-in-crypto-cbdc-2.png"
+  },
+  {
+   "id": "413845ee4b3588e5",
+   "title": "Vitalik Buterin strebt letztes Ethereum-Hash-Upgrade 2027:2028 an",
+   "url": "https://de.finance.yahoo.com/nachrichten/vitalik-buterin-strebt-letztes-ethereum-065814901.html",
+   "source": "Yahoo Finanzen",
+   "topic": "crypto",
+   "published": "2026-12-09T17:58:00Z",
+   "fetchedAt": "2026-12-10T09:05:17Z",
+   "summary": "Vitalik Buterin schlägt eine letzte Ethereum-Hash-Umstellung auf SHA3-384 in 2027–2028 vor, danach soll eine Block- und State-Freeze erfolgen.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.8PvefGV1-4919tmAJanKbQ&pid=News"
   },
   {
    "id": "a73b2fab4e73b508",
@@ -590,6 +659,21 @@
    "via": "https://www.teslarati.com/feed/",
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-grok-bot-status.jpeg"
+  },
+  {
+   "id": "b6edf47977e15f6b",
+   "title": "Dax aktuell: Dax verliert nach US-Zinsentscheid leicht – bleibt an 26.000er-Marke",
+   "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-verliert-nach-us-zinsentscheid-leicht-bleibt-an-26.000er-marke/100276614.html",
+   "source": "Handelsblatt",
+   "topic": "aktien",
+   "published": "2026-12-09T11:14:00Z",
+   "fetchedAt": "2026-12-10T09:05:17Z",
+   "summary": "Nach dem Zinsentscheid der US-Notenbank startet der Index mit einem kleinen Minus in den Tag. Am Nachmittag beschäftigen die US-Inflationsdaten die Anleger.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.QPMpie854j-GSril9hoyqA&pid=News"
   },
   {
    "id": "f4520092851929e4",
@@ -11260,98 +11344,6 @@
     "Tesla Aktie"
    ],
    "image": ""
-  },
-  {
-   "id": "4385c671cdb86c4b",
-   "title": "Widerstandsfähig durch jede Herausforderung: Wie Elon Musk bei Tesla Prototypen entwickelte",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXVFdDREJRUzNzVGFYb21rMGoxeGFSc0N0UzFXQ25yUWVSTm5seHhManJKWnhtUEdLOVQtdVQ3Y2cxQmtzR1Z5OTl3ZjBpZHZHR0s5R0hZZnB3UjIwZUE?oc=5",
-   "source": "Best of HR - Berufebilder.de®",
-   "topic": "tesla",
-   "published": "2026-12-02T08:00:00Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "12d623b1fa2c329b",
-   "title": "Ethereum-Treasury-Unternehmen verkauft 97 % seiner Bestände nach nur 18 Monaten",
-   "url": "https://de.finance.yahoo.com/nachrichten/ethereum-treasury-unternehmen-verkauft-97-205821498.html",
-   "source": "Yahoo Finanzen",
-   "topic": "crypto",
-   "published": "2026-12-02T07:58:00Z",
-   "fetchedAt": "2026-12-03T02:05:18Z",
-   "summary": "GameSquare hat 97% seines Ethereum-Bestands für 19,3 Millionen USD verkauft, daher veräußern ETH-Treasury-Unternehmen weiterhin.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://s.yimg.com/lo/mysterio/api/2b53f8286b7b7d41a59760b39551690e1a6922b6377145b9380b7068f46bfec9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fde%2Fbeincrypto_de_565%2Fd4323961ca855322c8c9d5543a28c8da.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "a67cda9b32677d4b",
-   "title": "Satelliten : Sonne, Mond und Starlink",
-   "url": "https://www.zeit.de/2026/52/satelliten-spacex-weltraum-nachthimmel-astronomie",
-   "source": "ZEIT ONLINE",
-   "topic": "spacex",
-   "published": "2026-12-02T07:50:00Z",
-   "fetchedAt": "2026-12-02T16:05:23Z",
-   "summary": "Millionen Satelliten im Erdorbit: Was Weltraumfirmen wie SpaceX planen, bedeutet das Ende des Nachthimmels, wie wir ihn kennen. Droht am Ende gar der Tod der Astronomie?",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.NsdpXh07ofgHl38OlfojkQ&pid=News"
-  },
-  {
-   "id": "3e62b38be7992dd2",
-   "title": "Starlink hat sich gewandelt",
-   "url": "https://www.zeit.de/2026/52/satelliten-spacex-weltraum-nachthimmel-astronomie/seite-2",
-   "source": "ZEIT ONLINE",
-   "topic": "spacex",
-   "published": "2026-12-02T07:50:00Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Millionen Satelliten im Erdorbit: Was Weltraumfirmen wie SpaceX planen, bedeutet das Ende des Nachthimmels, wie wir ihn kennen. Droht am Ende gar der Tod der Astronomie?",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "14042f1a6446194e",
-   "title": "Tesla-Aktie: Mega-Fusion mit SpaceX – kommt jetzt der ganz große Wurf?",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTVBnQnQ2VXpxRFJ3VUNjN1F3UlIwNDNrMHZPcFdxRnBtcm13NmRtUnlxbjJieUJfQ1MxenFFVFZSR2JYTXFMWEdLTjBpSEI2VTZheVE1Unk1MGNpNE1MRG0ycjNHcFV1c2pnLXVCazFoRngwSjhPZS1HaHF6TEJzMUV6UDdrV3ZhdGZJeUs4WFhFUjU1cHpNNEtn?oc=5",
-   "source": "sharedeals.de",
-   "topic": "aktien",
-   "published": "2026-12-02T07:42:05Z",
-   "fetchedAt": "2026-12-05T00:58:09Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "f5409f6faa3a9130",
-   "title": "Raumfahrt: Starlink-Satellit soll am 4. Dezember in die Atmosphäre eintreten",
-   "url": "https://www.netz-trends.de/raumfahrt-starlink-wiedereintritt-dezember-2026/",
-   "source": "Netz-Trends",
-   "topic": "spacex",
-   "published": "2026-12-02T07:34:00Z",
-   "fetchedAt": "2026-12-03T00:05:19Z",
-   "summary": "Raumfahrt: Der Starlink-Satellit 40133 soll am 4. Dezember in die Atmosphäre eintreten. Seine derzeit berechnete Bahn führt südlich an Deutschland vorbei.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.FcT04MNpnxGhaz5aU_Kd3Q&pid=News"
   }
  ]
 }
