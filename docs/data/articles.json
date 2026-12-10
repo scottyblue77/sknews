@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-10T03:05:20Z",
+ "generatedAt": "2026-12-10T04:05:17Z",
  "articles": [
+  {
+   "id": "b992cf344c006053",
+   "title": "Zahlungsverkehr: EU macht Weg frei für digitalen Euro",
+   "url": "https://www.faz.net/aktuell/finanzen/eu-macht-weg-frei-fuer-digitalen-euro-accg-201761695.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-10T03:20:15Z",
+   "fetchedAt": "2026-12-10T04:05:17Z",
+   "summary": "Die EU hat sich auf den Rechtsrahmen für den digitalen Euro geeinigt. Händler müssen das neue Zahlungsmittel akzeptieren. Zahlen lässt sich sogar offline. Doch wer sein Handy verliert, ist womöglich auch sein Geld los.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/30fe11a5596d/w6048h3402x0y315/202612/7a70ce27-5428-4f3b-a835-d081e5b8eec1/geldstuecke-liegen-auf-einem.webp"
+  },
+  {
+   "id": "bdc0f7198413337d",
+   "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+   "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-10T03:03:46Z",
+   "fetchedAt": "2026-12-10T04:05:17Z",
+   "summary": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ETWPKJQ2FRZR8YE55J9WRH/hong-kong-bridge-2.jpg"
+  },
   {
    "id": "c02d3299eaa88459",
    "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
@@ -11326,34 +11352,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/254961a3adc7c5698b4ba47d0de96c8605400978-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "b3d09ca05371aaea",
-   "title": "World of Warcraft: Ion Hazzikostas wird executive producer, Holly Longdale übernimmt Legacy-Marken",
-   "url": "https://www.msn.com/de-at/gaming/blizzard-entertainment/world-of-warcraft-ion-hazzikostas-wird-executive-producer-holly-longdale-%C3%BCbernimmt-legacy-marken/ar-AA2iHZl4",
-   "source": "PixelCritics via MSN",
-   "topic": "wow",
-   "published": "2026-12-02T05:00:00Z",
-   "fetchedAt": "2026-12-02T14:05:27Z",
-   "summary": "Bei World of Warcraft steht nach dem erfolgreichen Start von Forever der nächste große Umbruch in der Chefetage an. Blizzard rotiert seine wichtigsten Köpfe durch und zieht die bisherige Executive Pro ...",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.4rvemMDmmhqxJ0JewgpyIQ&pid=News"
-  },
-  {
-   "id": "d96ef5f43ad19423",
-   "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
-   "url": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-02T04:57:34Z",
-   "fetchedAt": "2026-12-02T05:05:25Z",
-   "summary": "The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RCTBM6ATW5K6885082AJQ4/kalshi.jpg"
   }
  ]
 }
