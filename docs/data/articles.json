@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-10T04:05:17Z",
+ "generatedAt": "2026-12-10T05:05:18Z",
  "articles": [
+  {
+   "id": "03fa3151d03fec21",
+   "title": "Talebound Classes Buffed - World of Warcraft: Midnight Hotfixes in December 9",
+   "url": "https://www.wowhead.com/news=384173/talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-december-9",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-10T04:34:49Z",
+   "fetchedAt": "2026-12-10T05:05:18Z",
+   "summary": "Blizzard has buffed all classes in Talebound and reduced enemy health on Normal difficulty. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56422-talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-december-9.jpg"
+  },
   {
    "id": "b992cf344c006053",
    "title": "Zahlungsverkehr: EU macht Weg frei für digitalen Euro",
@@ -294,6 +307,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "0a66d74be5cd8227",
+   "title": "Tesla Holiday Update 2026 bringt Grok für Intel, aber kein FSD v15",
+   "url": "https://www.schmidtisblog.de/tesla-holiday-update-grok-fsd-1822623/",
+   "source": "schmidtisblog",
+   "topic": "tesla",
+   "published": "2026-12-09T16:00:00Z",
+   "fetchedAt": "2026-12-10T05:05:18Z",
+   "summary": "Tesla verteilt Full Self-Driving (Supervised) v15 seit Ende November 2026 an erste Tester in Nordamerika, während europäische ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ZEqc2fNBvpqNe4MZ7srmXw&pid=News"
   },
   {
    "id": "c58d86d7ae8509f1",
@@ -11324,34 +11352,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.c-e0NLYDn_rHOjGgzyvOPQ&pid=News"
-  },
-  {
-   "id": "f23720069c63adb7",
-   "title": "WoW: Fabled Items – die besten Spieler bekommen ein Verderbnis-2.0-System",
-   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Midnight-Fabled-Items-Saison-3-1561650/",
-   "source": "PC Games",
-   "topic": "wow",
-   "published": "2026-12-02T06:00:00Z",
-   "fetchedAt": "2026-12-02T14:05:27Z",
-   "summary": "In Saison 3 von WoW Midnight haben die besten Spieler die Chance, sich „Fabled Items“ zu erspielen, die an die Verderbnis-Effekte aus BfA erinnern.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.727NRQdJIeo1N7iuSFvozQ&pid=News"
-  },
-  {
-   "id": "974544ff96fb2d0b",
-   "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-   "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-02T05:16:57Z",
-   "fetchedAt": "2026-12-02T06:05:20Z",
-   "summary": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/254961a3adc7c5698b4ba47d0de96c8605400978-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
