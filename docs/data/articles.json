@@ -1,6 +1,71 @@
 {
- "generatedAt": "2026-12-10T12:05:17Z",
+ "generatedAt": "2026-12-10T13:05:16Z",
  "articles": [
+  {
+   "id": "ccde6073bf3041ce",
+   "title": "Marktbericht: Münchener Rück wird für 2027 etwas vorsichtiger",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-munichre-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-10T12:49:57Z",
+   "fetchedAt": "2026-12-10T13:05:16Z",
+   "summary": "In seiner Gewinnprognose für 2027 bleibt Münchener Rück zwar leicht unter dem laufenden Rekordjahr, aber weiter auf hohem Niveau. Der Rückversicherer zahlt so viel Dividende wie sonst kein DAX-Konzern.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/e0f7b75c-a20d-46ab-9e0c-883a5b8529a5/AAABol9YIEs/AAABnSSvrFg/16x9-big/munich-re-106.jpg?width=1920"
+  },
+  {
+   "id": "a5e0577bd60b272c",
+   "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
+   "url": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-10T12:49:50Z",
+   "fetchedAt": "2026-12-10T13:05:16Z",
+   "summary": "World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FS67C7VXXPFP0783B48TCB/hi-token-burning-explained-wlfi.jpg"
+  },
+  {
+   "id": "1043c683b4f585be",
+   "title": "Kriminelles Vermögen einziehen - warum ist es so schwer?",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/finanzkriminalitaet-vermoegen-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-10T12:17:54Z",
+   "fetchedAt": "2026-12-10T13:05:16Z",
+   "summary": "Kriminelle Clans sind trickreich bei der Geldwäsche. Der Staat scheitert oft am Nachweis, dass Vermögen aus Straftaten stammt. Das Land Berlin will die Beweislast umdrehen, der Bund setzt auf ein neues Zollgesetz. Was hilft? Von S. Kleine.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/6cb8040a-bd55-4e89-964f-3cfcd5d250ae/AAABolrW2Xw/AAABnSSvrFg/16x9-big/zoll-beamte-100.jpg?width=1920"
+  },
+  {
+   "id": "0512ac2b6686dc25",
+   "title": "US bill targets anonymous access to foreign AI hacking tools",
+   "url": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-10T12:06:40Z",
+   "fetchedAt": "2026-12-10T13:05:16Z",
+   "summary": "The bipartisan bill would require platforms such as GitHub and Hugging Face to identify users accessing certain AI tools developed by foreign adversaries.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FW5BGW2PBXQ0QP5WJD0RRR/hi-us-senate-infrastructure-bill-doom-and-gloom-for-crypto-2.jpg"
+  },
+  {
+   "id": "c08b5e28a7494ca0",
+   "title": "Hohe Renditen: Wie sicher sind US-Staatsanleihen wirklich?",
+   "url": "https://www.faz.net/aktuell/finanzen/us-staatsanleihen-wie-sicher-sind-sie-wirklich-201752256.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-10T12:04:09Z",
+   "fetchedAt": "2026-12-10T13:05:16Z",
+   "summary": "Anleger sorgen sich um einen Crash am Aktienmarkt. Vom Anleihemarkt spricht kaum jemand. Dabei gehen Finanzkrisen oft von ihm aus. Zeit, sich US-Staatsanleihen genauer anzuschauen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/c493c59d38c5/w6720h3780x0y350/202611/ae9f3174-f580-432e-9078-d6f891252af3/fuer-anleger-sind.webp"
+  },
   {
    "id": "dfc157a96f290a29",
    "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
@@ -172,6 +237,36 @@
    "image": "https://media0.faz.net/image/285450b150ae/w6720h3780x0y350/202605/43601.0.2161208078/erholung-im-ruhestand-setzt.webp"
   },
   {
+   "id": "464f33bef96f94c5",
+   "title": "Tesla Assisted Driving: Schweizer Zulassung rückt mit neuem Gesuch in den Fokus",
+   "url": "https://www.vybe.ch/tesla-assisted-driving-schweizer-zulassung-ruckt-mit-neuem-gesuch-in-den-fokus/",
+   "source": "vybe",
+   "topic": "tesla",
+   "published": "2026-12-10T04:48:00Z",
+   "fetchedAt": "2026-12-10T13:05:16Z",
+   "summary": "Tesla hat eine Schweizer Ausnahmebewilligung für Assisted Driving beantragt. Das ASTRA prüft das Gesuch und will sich bis Ende Jahr dazu äussern.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.OGVk06clN8ZLIbgySReHiw&pid=News"
+  },
+  {
+   "id": "c41f7fb42d163de9",
+   "title": "Ab 2027: Deutsche Bahn testet Satelliteninternet per Starlink in ICE-Zügen",
+   "url": "https://www.heise.de/news/Ab-2027-Deutsche-Bahn-testet-Satelliteninternet-per-Starlink-in-ICE-Zuegen-11556096.html",
+   "source": "heise online",
+   "topic": "spacex",
+   "published": "2026-12-10T04:43:00Z",
+   "fetchedAt": "2026-12-10T13:05:16Z",
+   "summary": "Die Deutsche Bahn will besseres Internet in ihren Fernzügen anbieten. Ab 2027 testet der Konzern dafür Satelliteninternet ergänzend zum Mobilfunk.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT._r9oD22rqk8jwilo8Hslag&pid=News"
+  },
+  {
    "id": "03fa3151d03fec21",
    "title": "Talebound Classes Buffed - World of Warcraft: Midnight Hotfixes in December 9",
    "url": "https://www.wowhead.com/news=384173/talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-december-9",
@@ -196,6 +291,51 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/c9198075-5c73-478b-a443-3600e985221c/AAABn0aTGRk/AAABnSSvrFg/16x9-big/bargeldlos-122.jpg?width=1920"
+  },
+  {
+   "id": "09c56962b1c6795d",
+   "title": "Börse: Dax baut Verluste aus, SAP und Infineon unter Druck, RTL gefragt",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/b%C3%B6rse-dax-baut-verluste-aus-sap-und-infineon-unter-druck-rtl-gefragt/ar-AA2jg1ac",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-10T04:23:57Z",
+   "fetchedAt": "2026-12-10T13:05:16Z",
+   "summary": "Dax-Anleger ziehen sich am Donnerstag weiter zurück. Besonders unter Druck stehen die Aktien von SAP und Infineon. Papiere von RTL sind dagegen gefragt, der Medienkonzern will sich aus Frankreich zurü ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
+  },
+  {
+   "id": "f67ca80c5e3d4432",
+   "title": "Ford BlueCruise 2 fordert Tesla FSD heraus",
+   "url": "https://www.elektroquatsch.de/artikel/ford-bluecruise-2-fathom-tesla-fsd-konkurrenz",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-10T04:23:00Z",
+   "fetchedAt": "2026-12-10T13:05:16Z",
+   "summary": "Ford entwickelt BlueCruise grundlegend weiter und macht den kommenden Elektro-Pickup Fathom zum ersten Modell mit der neuen Technik. Der für 2027 angekündigte Stromer soll in den USA ab 28.350 ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.-N6oeZ8Q3ayovN6yPW-06g&pid=News"
+  },
+  {
+   "id": "35bed24ed609b9a6",
+   "title": "Fast alles am neuen WoW-Patch schreit laut „Spiel mich nicht, ich bin Müll“",
+   "url": "https://mein-mmo.de/wow-patch-schreit-laut-spiel-mich-nicht/",
+   "source": "Mein-MMO.de",
+   "topic": "wow",
+   "published": "2026-12-10T04:00:00Z",
+   "fetchedAt": "2026-12-10T13:05:16Z",
+   "summary": "World of Warcraft Midnight ist eine Katastrophe. Auch Patch 12.1.7 ist da keine Ausnahme und brachte mehr Fehler als je zuvor.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.pPib50GUFB6iw88Cpg-XCg&pid=News"
   },
   {
    "id": "b992cf344c006053",
@@ -2075,6 +2215,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3BNHNN1HMXCX6AA83T10V84/bitcoin-etf-5.jpg"
+  },
+  {
+   "id": "4ad05718af2ac2fe",
+   "title": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Nachmittag",
+   "url": "https://www.msn.com/de-de/nachrichten/other/so-bewegen-sich-die-kurse-von-bitcoin-ripple-bitcoin-cash-und-ethereum-am-nachmittag/ar-AA2j7sO9",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-08T08:23:14Z",
+   "fetchedAt": "2026-12-10T13:05:16Z",
+   "summary": "So entwickeln sich Bitcoin & Co. am Nachmittag.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.-Y9k8lhB2LQ-8w2nPq26-w&pid=News"
   },
   {
    "id": "3cf995dd2903723d",
@@ -11185,162 +11340,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/0b0cf92f3233/w3968h2232x0y254/202612/aa93c905-f27e-447c-9e0d-a619b5a77323/war-fuer-seine-praegnanten.webp"
-  },
-  {
-   "id": "504d1164bebf1b16",
-   "title": "Quadoro Sustainable Europe: Der nächste Immobilienfonds macht dicht",
-   "url": "https://www.manager-magazin.de/finanzen/quadoro-sustainable-europe-der-naechste-immobilienfonds-macht-dicht-a-a0ed5c12-b26d-4569-9ea2-e8baef201812#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-02T11:23:00Z",
-   "fetchedAt": "2026-12-02T12:05:10Z",
-   "summary": "Immer mehr Anleger verlieren das Vertrauen in offene Immobilienfonds, die einst beliebte Assetklasse rutscht immer weiter in die Krise. Mit dem Quadoro Sustainable Europe gehen erneut einem Fonds die liquiden Mittel aus.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/7844da79-57fc-4f14-8863-60f57b9d6caf_w520_r2.08_fpx52.65_fpy54.98.jpg"
-  },
-  {
-   "id": "6bbb4e7837541142",
-   "title": "Immobilien-Fonds Quadoro Sustainable Europe macht dicht – Krise spitzt sich zu",
-   "url": "https://www.manager-magazin.de/finanzen/geldanlage/quadoro-sustainable-europe-der-naechste-immobilienfonds-macht-dicht-a-a0ed5c12-b26d-4569-9ea2-e8baef201812#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-02T11:23:00Z",
-   "fetchedAt": "2026-12-02T16:05:23Z",
-   "summary": "Immer mehr Anleger verlieren das Vertrauen in offene Immobilienfonds, die einst beliebte Assetklasse rutscht immer weiter in die Krise. Mit dem Quadoro Sustainable Europe gehen erneut einem Fonds die liquiden Mittel aus.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/7844da79-57fc-4f14-8863-60f57b9d6caf_w520_r2.08_fpx52.65_fpy54.98.jpg"
-  },
-  {
-   "id": "1aca830959f98805",
-   "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
-   "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-02T11:22:38Z",
-   "fetchedAt": "2026-12-02T12:05:10Z",
-   "summary": "Jeff Bezos touted Ergo’s speed on Amazon’s own chips as competition between open and closed AI models intensifies and frontier development consumes billions.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/83dfb9c33805128364cac2147e3f9d1df481deb6-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "037bf666d636f158",
-   "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
-   "url": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-02T11:05:55Z",
-   "fetchedAt": "2026-12-02T12:05:10Z",
-   "summary": "Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V37YN9PM76S641XK17PM3E/hi-what-is-segwit-explained2-960x640.webp"
-  },
-  {
-   "id": "513937de960f0142",
-   "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
-   "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-02T10:32:23Z",
-   "fetchedAt": "2026-12-02T10:53:21Z",
-   "summary": "The OCC plans to review Trump family-backed World Liberty Financial’s USD1 depeg as the company seeks to take over stablecoin issuance from BitGo.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TYXMZEPKM8C6KMMG8YBNJV/trump-and-stablecoin-coming-through.jpg"
-  },
-  {
-   "id": "6c5c318806df2bfe",
-   "title": "Börse am Abend Dax steigt mit starkem Dow Jones, Nvidia bremst Nasdaq",
-   "url": "https://www.manager-magazin.de/thema/boerse/",
-   "source": "manager magazin",
-   "topic": "aktien",
-   "published": "2026-12-02T10:04:00Z",
-   "fetchedAt": "2026-12-02T22:05:21Z",
-   "summary": "Der Dax sinkt auf den niedrigsten Stand seit Juli. VW und BMW verzeichnen nach einer Branchenstudie Gewinne, Infineon-Titel ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://cdn.prod.www.manager-magazin.de/public/mmo/images/logos/social_logo_default.png",
-   "imgTried": true
-  },
-  {
-   "id": "e338f91abee47678",
-   "title": "Ethereum-Analyse: Steht der finale Abverkauf noch bevor?",
-   "url": "https://www.msn.com/de-de/nachrichten/other/ethereum-analyse-steht-der-finale-abverkauf-noch-bevor/ar-AA2iJ9V4",
-   "source": "BTC-ECHO via MSN",
-   "topic": "crypto",
-   "published": "2026-12-02T10:00:00Z",
-   "fetchedAt": "2026-12-02T20:05:24Z",
-   "summary": "Die Kryptowährung Ethereum (ETH) versucht, einen Boden auszubilden. Welche Kursmarken für eine erfolgreiche Kurserholung überwunden werden müssten, verrät die neueste Ethereum-Kursanalyse ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.hot5bs_C_pfmLw5cSZ3g7A&pid=News"
-  },
-  {
-   "id": "bcbbb7776bcaf817",
-   "title": "Die Kryptowährung Ethereum (ETH) versucht, einen Boden auszubilden. Welche Kursmarken für eine erfolgreiche Kurserholung überwunden werden müssten, verrät die neueste ...",
-   "url": "https://www.btc-echo.de/kategorie/kryptowaehrungen/ethereum/",
-   "source": "BTC-ECHO",
-   "topic": "crypto",
-   "published": "2026-12-02T10:00:00Z",
-   "fetchedAt": "2026-12-04T11:05:23Z",
-   "summary": "Lies jetzt die wichtigsten und aktuellsten Ethereum Nachrichten bei BTC-ECHO und erfahre, was heute für die Kryptowährung ETH wichtig wird!",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.QzZ8IbKoF8fh3UbcLMX7hA&pid=News"
-  },
-  {
-   "id": "6a5f92e7140a3cde",
-   "title": "Tesla Assisted Driving: EU fordert Änderungen vor Votum",
-   "url": "https://www.notebookcheck.com/Tesla-Assisted-Driving-EU-fordert-AEnderungen-vor-Votum.1465691.0.html",
-   "source": "Notebookcheck",
-   "topic": "tesla",
-   "published": "2026-12-02T09:58:00Z",
-   "fetchedAt": "2026-12-02T18:05:33Z",
-   "summary": "Vor der entscheidenden Sitzung des Technischen Ausschusses Kraftfahrzeuge (TCMV) am 15. Dezember 2026 bestätigt die EU-Kommission weitere Auflagen für Tesla Assisted Driving (TAD). Das ehemals als FSD ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.notebookcheck.com/fileadmin/Notebooks/News/_nc5/ModelYPremium-3.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "43ebf1aea7aa9fa6",
-   "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-   "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-02T09:51:47Z",
-   "fetchedAt": "2026-12-02T10:05:21Z",
-   "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg"
-  },
-  {
-   "id": "b14e73f98e129488",
-   "title": "Tesla Aktie bei 390,99 Euro – 0,47 % gestiegen",
-   "url": "https://www.tixio.de/1380639-tesla-aktie-bei-39099-euro-047-gestiegen.html",
-   "source": "tixio",
-   "topic": "aktien",
-   "published": "2026-12-02T09:51:00Z",
-   "fetchedAt": "2026-12-02T20:05:24Z",
-   "summary": "Tesla Aktie bei 390,99 EUR: Der Kursstand vom 1. Dezember 2026 sowie die Emag-Anmeldung und die EU-Beratung zur Fahrassistenz.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.tixio.de/wp-content/uploads/2026/01/tesla-2.jpg",
-   "imgTried": true
   }
  ]
 }
