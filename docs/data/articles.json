@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-10T07:05:16Z",
+ "generatedAt": "2026-12-10T08:05:16Z",
  "articles": [
+  {
+   "id": "ea4d942e1f5402bd",
+   "title": "SpaceX just fired its harshest shot yet at AT&T",
+   "url": "https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-10T07:22:02Z",
+   "fetchedAt": "2026-12-10T08:05:16Z",
+   "summary": "SpaceX called AT&T's objection a laughable conspiracy theory and revealed 22 million Starlink Mobile customers. The post SpaceX just fired its harshest shot yet at AT&T appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/02/spacex-xai-merger-1000x600.jpg",
+   "imgTried": true
+  },
   {
    "id": "dd1e0486e77edce5",
    "title": "Beiträge Steigen: Private Krankenversicherung wird zur Armutsfalle im Alter",
@@ -10207,6 +10221,19 @@
    "imgTried": true
   },
   {
+   "id": "1527b0cb3389e8da",
+   "title": "Börse: Dax steigt mit starkem Dow Jones, Nvidia bremst Nasdaq,",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-im-plus-dank-chipaktien-erholung-a-c3c2310c-a6fb-44ea-9d2d-ef5baf345006#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-02T17:04:00Z",
+   "fetchedAt": "2026-12-10T08:05:16Z",
+   "summary": "Der Dax schließt klar im Plus. Titel von Airbus und Daimler Truck sind gefragt. In den USA notieren Dow und S&P 500 im Plus, Nvidia bremst die Technologiebörse Nasdaq. Die Ölpreise legen weiter zu.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
    "id": "b8626af231a7a90d",
    "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
    "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
@@ -11325,32 +11352,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.FcT04MNpnxGhaz5aU_Kd3Q&pid=News"
-  },
-  {
-   "id": "781b7ba5a9d5c0f3",
-   "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
-   "url": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-02T07:13:47Z",
-   "fetchedAt": "2026-12-02T08:05:20Z",
-   "summary": "A New York judge approved the restriction, which Kalshi offered while fighting the state's attempt to shut it down.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/4e50c9195dba15e6ee82b37a243ee05c82ea6b97-6960x4640.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "5cc2bdd6440d9cf1",
-   "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-   "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-02T07:03:17Z",
-   "fetchedAt": "2026-12-02T07:05:21Z",
-   "summary": "CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/6afa7aee3dd3e7c1e37e3929a4ac24b7cebaccdd-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
