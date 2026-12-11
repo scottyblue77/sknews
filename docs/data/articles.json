@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-11T07:05:20Z",
+ "generatedAt": "2026-12-11T08:05:18Z",
  "articles": [
+  {
+   "id": "196f35a57578add6",
+   "title": "Börse: Dax bleibt unter Druck, folgt Verlusten an den US-Börsen",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-bleibt-unter-druck-folgt-verlusten-an-den-us-boersen-a-64e53a4c-93c5-4c04-850b-a3a3a739450d#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-11T07:54:00Z",
+   "fetchedAt": "2026-12-11T08:05:18Z",
+   "summary": "Der deutsche Leitindex bleibt unter Druck und dürfte der Verkaufswelle an den US-Börsen mit weiteren Verlusten folgen. Kursbewegende Unternehmensnachrichten am deutschen Aktienmarkt sind zunächst rar.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
   {
    "id": "c00622d18697ad97",
    "title": "Marktbericht: US-Techbranche dürfte DAX tief ins Minus drücken",
@@ -130,6 +143,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg"
+  },
+  {
+   "id": "b5163181b32bb825",
+   "title": "„S&P 500 bei 10.000“ bis 2027? Warum ein massiver Crash und neue QE-Welle zugleich möglich sind",
+   "url": "https://www.ariva.de/news/s-p-500-bei-10-000-bis-2027-warum-ein-massiver-crash-und-12238148",
+   "source": "ARIVA.DE",
+   "topic": "aktien",
+   "published": "2026-12-11T00:01:00Z",
+   "fetchedAt": "2026-12-11T08:05:18Z",
+   "summary": "Die kommenden drei Jahre könnten von einem scharfen Bärenmarkt, anschließenden großvolumigen Anleihekäufen der Notenbank und einem anschließenden parabolischen Anstieg des S&P 500 bis in den Bereich v ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wEkIMPVclg-JT9K46pmh1g&pid=News"
   },
   {
    "id": "444280603f296568",
@@ -400,6 +428,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56409-new-trading-post-items-in-patch-12-2-flag-of-ownership-item-from-wow-tcg.jpg"
+  },
+  {
+   "id": "eb88b6503cb9104a",
+   "title": "Bitcoin: Ausgelöscht",
+   "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-ausgeloescht-20467939.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-10T13:59:00Z",
+   "fetchedAt": "2026-12-11T08:05:18Z",
+   "summary": "Die Achterbahnfahrt beim Bitcoin geht in die nächste Runde. Der Vortagesgewinn ist ausgelöscht. Solange straffe Notenbankzinsen die Liquidität verknappen und Zweifel an Technologie-Finanzierungen das ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Vz8O61zFqd0U4m0JIsiiIQ&pid=News"
   },
   {
    "id": "cea9b7282267fcd3",
@@ -3875,6 +3918,21 @@
    ],
    "image": "https://photo2.idnfinancials.com/fly/idn/adhy-2026/wallStreet-2-081226.jpg",
    "imgTried": true
+  },
+  {
+   "id": "2aee901b9bba0cb4",
+   "title": "Aktuell: Tesla-Fusion mit SpaceX gescheitert – schlecht für Musk, gut für Elektroauto-Fokus?",
+   "url": "https://teslamag.de/",
+   "source": "Teslamag.de",
+   "topic": "tesla",
+   "published": "2026-12-07T16:00:00Z",
+   "fetchedAt": "2026-12-11T08:05:18Z",
+   "summary": "Tesla-News & -Infos zu den Elektroautos Model 3, Model Y, Model S, Model X und Roadster. Weitere Themen wie Energie, Supercharger, Tesla Semi und vieles mehr!",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ab3Sm-oUBCMXCjrCHsLIOA&pid=News"
   },
   {
    "id": "67fc6c06964dfd36",
@@ -11288,59 +11346,6 @@
     "SpaceX Starship"
    ],
    "image": ""
-  },
-  {
-   "id": "0c5cf12a27956f70",
-   "title": "\"The Walker on the Ice\" - New Blizzard Video Highlighting December Trading Post",
-   "url": "https://www.wowhead.com/news=384050/the-walker-on-the-ice-new-blizzard-video-highlighting-december-trading-post",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-02T18:06:41Z",
-   "fetchedAt": "2026-12-02T19:05:24Z",
-   "summary": "Blizzard has released a new short video highlighting the Walker on the Ice and the December Trading Post! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56295-the-walker-on-the-ice-new-blizzard-video-highlighting-december-trading-post.jpg"
-  },
-  {
-   "id": "a0cb2b21ee5e8ca4",
-   "title": "Elon Musk says SpaceX will make another Starship process autonomous",
-   "url": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-02T18:03:57Z",
-   "fetchedAt": "2026-12-02T18:05:33Z",
-   "summary": "Elon Musk has stated that the stacking of Starship vehicles at Starbase will become fully automated and completed in under five minutes. Musk revealed the plans after responding to a time-lapse of Ship 42 being placed atop Booster 22. In current operations the main lift takes rou",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/04/space-starship-v3-static-fire-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "b8cfc0e601bab717",
-   "title": "Frozen USD1 from Binance hack returned to exchange",
-   "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-02T17:41:57Z",
-   "fetchedAt": "2026-12-02T18:05:33Z",
-   "summary": "Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ90NM5VMVPP2RS3Z5411X/paper-airplane-generic-tokens.png"
-  },
-  {
-   "id": "74518ea01dc189c6",
-   "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
-   "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-02T17:10:07Z",
-   "fetchedAt": "2026-12-02T18:05:33Z",
-   "summary": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ902DY3315HS8CC83CSN9/article-covers-153214-bitcoin-classic-uptober-bulls-defend-60k-btc-price-1280x853.webp"
   }
  ]
 }
