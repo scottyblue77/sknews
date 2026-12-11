@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T20:05:19Z",
+ "generatedAt": "2026-12-11T20:53:41Z",
  "articles": [
   {
    "id": "65684cc501b5cea9",
@@ -685,6 +685,21 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.wEkIMPVclg-JT9K46pmh1g&pid=News"
+  },
+  {
+   "id": "35431e6d9987133a",
+   "title": "Bitcoin in 21 Sekunden geknackt? Google sorgt für Aufsehen",
+   "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-in-21-sekunden-geknackt-google-sorgt-fuer-aufsehen-20468178.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-10T23:58:00Z",
+   "fetchedAt": "2026-12-11T20:53:41Z",
+   "summary": "Quantencomputer könnten Bitcoins innerhalb von Sekunden angreifen. Entwickler arbeiten an quantenresistenten Lösungen für 2027.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.d1LdhzLOrR6p7IjZIO-vKA&pid=News"
   },
   {
    "id": "444280603f296568",
@@ -11317,21 +11332,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.E-ir5wVzs5p73MgpI0nwOQ&pid=News"
-  },
-  {
-   "id": "001babfd235c7d5c",
-   "title": "Bitcoin fällt auf Zweijahrestief nach NSA-Warnung vor KI-Bedrohung der Kryptografie",
-   "url": "https://www.msn.com/de-at/technik/allgemein/bitcoin-f%C3%A4llt-auf-zweijahrestief-nach-nsa-warnung-vor-ki-bedrohung-der-kryptografie/ar-AA2iMcnk",
-   "source": "Euronews Deutsch via MSN",
-   "topic": "crypto",
-   "published": "2026-12-03T03:39:31Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Bitcoin und Ether brechen am Donnerstag ein, nachdem die NSA vor KI- und Quantenfortschritten warnt, die Verschlüsselung gefährden. Cloudflare-Chef rät Nutzern, davon auszugehen, dass zwei gängige Ver ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.nQ5_eox6QITOHkkgmRbgAA&pid=News"
   }
  ]
 }
