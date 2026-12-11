@@ -79,6 +79,7 @@ html.hud .menu-btn{background:rgb(56 225 255 / .06);border-color:rgb(56 225 255 
 /* Raster: Radar-Leiste | Lagezentrum + News | Gedanken und Lernen */
 .hud-grid{display:grid;grid-template-columns:236px minmax(0,1fr) 380px;gap:20px;align-items:start}
 .hud-rail,.hud-side{position:sticky;top:calc(var(--hdr-h) + 14px);max-height:calc(100vh - var(--hdr-h) - 28px);overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:14px;padding:2px 4px 18px 2px}
+.hud-rail>*,.hud-side>*{flex-shrink:0}  /* sonst drückt die Leiste die Info-Welt (overflow:hidden) auf 2 px zusammen */
 .hud-center{display:flex;flex-direction:column;gap:22px;min-width:0}
 @media (max-width:1380px){.hud-grid{grid-template-columns:220px minmax(0,1fr) 330px}}
 @media (max-width:1180px){
