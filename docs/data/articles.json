@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-11T09:05:18Z",
+ "generatedAt": "2026-12-11T10:05:31Z",
  "articles": [
+  {
+   "id": "b07983a52b83aa84",
+   "title": "Digitaler Euro: Notwendige Infrastruktur",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/digitaler-euro-sinnvolle-infrastruktur-mit-wichtigen-vorbehalten-201763544.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-11T09:43:14Z",
+   "fetchedAt": "2026-12-11T10:05:31Z",
+   "summary": "Der digitale Euro nimmt eine wichtige Hürde. Grundsätzlich ist es sinnvoll, eine solche Infrastruktur zu schaffen. Es gibt aber Punkte, bei denen man aufpassen sollte.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/5d024a95ae23/w7374h4148x0y384/202612/e7841ee1-801b-4592-b0dd-6fe95625809b/der-digitale-euro-soll-auf-dem.webp"
+  },
+  {
+   "id": "6715e7bab148a08d",
+   "title": "Washington state judge rules Coinbase staking is not a security",
+   "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-11T09:14:53Z",
+   "fetchedAt": "2026-12-11T10:05:31Z",
+   "summary": "A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J1JRZP0MSD8QX0DQSQTF5F/hi-the-action-against-coinbase-is-bad-news-2.jpg"
+  },
+  {
+   "id": "099482c5fe1a02e0",
+   "title": "World of Warcraft Coming to Secret Level Season 2",
+   "url": "https://www.mmo-champion.com/content/14779-World-of-Warcraft-Coming-to-Secret-Level-Season-2",
+   "source": "mmo-champion.com",
+   "topic": "wow",
+   "published": "2026-12-11T08:44:00Z",
+   "fetchedAt": "2026-12-11T10:05:31Z",
+   "summary": "World of Warcraft Coming to Secret Level Season 2 World of Warcraft is coming to Secret Level Season 2 on Prime Video in Summer 2027.",
+   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
+   "matched": [],
+   "image": "",
+   "imgTried": true
+  },
   {
    "id": "4240ca3f7abd6ae1",
    "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
@@ -130,6 +170,36 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261210_TerranR_Amazon_Hero_Render.png"
+  },
+  {
+   "id": "2241b3f2f2f60279",
+   "title": "Umfrage: Europäer uneins über autonomes Fahren bei Tesla",
+   "url": "https://www.msn.com/de-de/nachrichten/other/umfrage-europ%C3%A4er-uneins-%C3%BCber-autonomes-fahren-bei-tesla/ar-AA2jkwgT",
+   "source": "Reuters via MSN",
+   "topic": "tesla",
+   "published": "2026-12-11T01:25:30Z",
+   "fetchedAt": "2026-12-11T10:05:31Z",
+   "summary": "San Francisco, 11. Dez (Reuters) - Tesla stößt mit seiner Software für autonomes Fahren in Europa nicht nur auf Zustimmung. Vor einem Votum der EU-Mitgliedstaaten über die Zulassung des Tesla-Systems ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Skg3QUN5RZnhWr0RUsEPKw&pid=News"
+  },
+  {
+   "id": "c99f32fe33f76de1",
+   "title": "Ethereum muss auch den Konsens umbauen",
+   "url": "https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137-4.html",
+   "source": "Golem.de",
+   "topic": "crypto",
+   "published": "2026-12-11T01:00:00Z",
+   "fetchedAt": "2026-12-11T10:05:31Z",
+   "summary": "KI erleichtert Angriffe auf Kryptowährungen, Quantencomputer könnten deren kryptografische Grundlagen erschüttern. Doch es gibt Gegenmaßnahmen.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.eU5g-sfsdfnhIIokEh7EuQ&pid=News"
   },
   {
    "id": "246bec356ca540a0",
@@ -11271,79 +11341,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "ca88f844f4709749",
-   "title": "Blizzard Acknowledges UI Issues with Patch 12.1.7 - Working on a Fix",
-   "url": "https://www.wowhead.com/news=384052/blizzard-acknowledges-ui-issues-with-patch-12-1-7-working-on-a-fix",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-02T18:58:40Z",
-   "fetchedAt": "2026-12-02T19:05:24Z",
-   "summary": "Blizzard has acknowledged the UI issues with Patch 12.1.7 and has announced they are working on a fix. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56297-blizzard-acknowledges-ui-issues-with-patch-12-1-7-working-on-a-fix.jpg"
-  },
-  {
-   "id": "fe6132261350740b",
-   "title": "World of Warcraft: Alle 13 Klassen, Specs und Rollen",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObWNvN0l0b21qTmhQUkFvUnljUkhtVFptYVVmYlNuTkcwR3hTWDR0TGlHZnZndExoS21VX2k0UThSN2hyYmlkU1VpN2UtMlV1SDRpSEhXNDdJR3M3Zkp1Ni1SaUlZTTNudVJBWDNwOG50NVdGTm5LSkVocjZOMjZBVWxIb2VlYzNrV25qLWxrV3d3RGlkczFvM2J1Z0o?oc=5",
-   "source": "games.gg",
-   "topic": "wow",
-   "published": "2026-12-02T18:46:14Z",
-   "fetchedAt": "2026-12-05T00:58:09Z",
-   "summary": "",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": ""
-  },
-  {
-   "id": "fd4d26e1cf09b65a",
-   "title": "World of Warcraft: Reittier Ashes of Belo'ren entzogen",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVlo2aV9venRwdDdMdmE0TVhNMks2dnBxOFFQci1idTU3Ri1tMWRYTWRDdnZ6M29xU1UxWm1DbVQxcGJ3YXp1VzZnU2N4aVluUUFuVFk4Tk9vQUE2QmU3OFhkX0p0NDl0M25zWVRqbFNIZ2l5U3hWczl5UUJ3YWRsVGtpaldXcUN5bDdpT1lNeVVHWkZzVVZMVDJXSTdaVkE?oc=5",
-   "source": "games.gg",
-   "topic": "wow",
-   "published": "2026-12-02T18:38:12Z",
-   "fetchedAt": "2026-12-05T00:58:09Z",
-   "summary": "",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": ""
-  },
-  {
-   "id": "5a263fa1f5af951d",
-   "title": "SpaceX shifts away from Falcon 9: No Starlink launches for a month",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWjhscDdZNnY3cFJDSjFxNHRqaG1VMmNPMjJGVk9pSnpUVjNIcTRmUF9OQ1lVQV9vMnlrU0h4bGp4OUIyUFZXWldiaF9LLXV5cWN1c1F5QTgtQXZZcWRYQVF2elU2b25ManR1N3QtcDBVVzlmMkNJQ01fZlBkMHM4UjVaM3JTUjRRNVFQcnpyZ0g5VkZWZzFLSkxudDZtTi01OFA2NUZ1bzRyelky?oc=5",
-   "source": "heise online",
-   "topic": "spacex",
-   "published": "2026-12-02T18:34:00Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
-  },
-  {
-   "id": "60026575697f5d98",
-   "title": "World of Warcraft: Alle 26 spielbaren Völker in Midnight",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUldaVlR4T1daVDNwMmgyRHg0Q0xoa19EbEVra2Rfd20zaEUyb2c0QnhITVpWajJOYjU3cFhuTUZlYWc3N3Y2SzIzTWtIb1E4aXEzSHJESDJ0c1JjMzdRSS1QLUpCdk93ZTY4TkdwcV8xM3IyUzhTSWNtMTRCQnZPd25Db2ZjaV93UGxjZUFFdDlzT2lXS3NRMTFlaU9KN3g1aXhzT3FONFFyUQ?oc=5",
-   "source": "games.gg",
-   "topic": "wow",
-   "published": "2026-12-02T18:27:13Z",
-   "fetchedAt": "2026-12-05T00:58:09Z",
-   "summary": "",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": ""
   }
  ]
 }
