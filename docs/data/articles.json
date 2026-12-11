@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-11T13:05:20Z",
+ "generatedAt": "2026-12-11T14:05:19Z",
  "articles": [
+  {
+   "id": "18330edb028a8c19",
+   "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+   "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-11T13:15:00Z",
+   "fetchedAt": "2026-12-11T14:05:19Z",
+   "summary": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JK18APY356SYTBKM7A8VYG/robinhood-2.jpg"
+  },
   {
    "id": "10cba39197f2b877",
    "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
@@ -183,6 +196,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/429dd248e6dc/w5616h3159x0y293/202612/98cb9346-ad58-4518-bdc6-6e1d1f12cd46/im-oldtimer-unterwegs-ob-sich.webp"
+  },
+  {
+   "id": "0fb5576e25c17c7a",
+   "title": "Google knackt Bitcoin in 21 Sekunden – auf dem Papier",
+   "url": "https://www.heise.de/news/Google-knackt-Bitcoin-in-21-Sekunden-auf-dem-Papier-11557804.html",
+   "source": "heise online",
+   "topic": "crypto",
+   "published": "2026-12-11T05:39:00Z",
+   "fetchedAt": "2026-12-11T14:05:19Z",
+   "summary": "Vernetzte Quantencomputer könnten die Kryptografie hinter Bitcoin in 21 Sekunden knacken, so ein Forschungsmanuskript. Doch die nötige Hardware gibt es nicht.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.QRxRO2r2iQ2E-mxC92-htg&pid=News"
   },
   {
    "id": "cf3bca68e4f576ca",
@@ -596,6 +624,21 @@
    "image": "https://www.bing.com/th?id=ONUT.HWI87BcaydAughjWQon_tA&pid=News"
   },
   {
+   "id": "603320c02bb89962",
+   "title": "Rivians günstigerer FSD-Konkurrent glänzt in ersten Tests bei Stadt- und Autobahnfahrten",
+   "url": "https://www.notebookcheck.com/Rivians-guenstigerer-FSD-Konkurrent-glaenzt-in-ersten-Tests-bei-Stadt-und-Autobahnfahrten.1475020.0.html",
+   "source": "Notebookcheck",
+   "topic": "tesla",
+   "published": "2026-12-10T16:38:00Z",
+   "fetchedAt": "2026-12-11T14:05:19Z",
+   "summary": "Rivians Antwort auf Teslas FSD wird derzeit ausgerollt, und erste Demos zeigen sowohl Fahrten durch den Stadtverkehr als auch auf der Autobahn. Dabei ist Rivians System zum autonomen Fahren nur halb s ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.PjjOS1BaIRnoFLek2PEKww&pid=News"
+  },
+  {
    "id": "003b8c8e53715700",
    "title": "Aptos Labs names new CTO to lead post-quantum push",
    "url": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -680,6 +723,19 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56409-new-trading-post-items-in-patch-12-2-flag-of-ownership-item-from-wow-tcg.jpg"
+  },
+  {
+   "id": "43bc036e79119b22",
+   "title": "Reform-Rechner: So wenig Netto bleibt 2027",
+   "url": "https://www.faz.net/aktuell/finanzen/einkommensteuerreform-was-bleibt-ihnen-wirklich-netto-vom-brutto-201762369.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-10T14:35:37Z",
+   "fetchedAt": "2026-12-11T14:05:19Z",
+   "summary": "Die Regierung hat ihre Reformpläne geändert. Unser Rechner zeigt, was das für Ihren Geldbeutel heißt.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/f550a6a9b75d/w1865h1049x168y0/202608/b9dac208-625d-4dc9-a7c3-cd699219da2d/fi7eg6p-0ogt.webp"
   },
   {
    "id": "eb88b6503cb9104a",
@@ -11287,62 +11343,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8WGK9ZTC311ETKGTX3HQW70/bayc.jpg"
-  },
-  {
-   "id": "a4f151dc992f95e6",
-   "title": "DAX-Prognose: Fest, Bitcoin tiefer – Salesforce, SAP, Nvidia, Tesla, Airbus, Omterra, VW im Fokus",
-   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-fest-bitcoin-tiefer-salesforce-sap-nvidia-tesla-airbus-omterra-vw-im-fokus-20459458.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-02T22:57:00Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Der DAX setzt Erholung fort. Salesforce enttäuscht mit Ausblick, SAP betroffen. Ölpreise stabil, Bitcoin unter Druck. Nvidia bleibt im Fokus.",
-   "via": "Suche: DAX",
-   "matched": [
-    "Bitcoin",
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
-  },
-  {
-   "id": "520ee55b5bc105bc",
-   "title": "Midnight Season 3 Dungeon Testing - December 3",
-   "url": "https://www.mmo-champion.com/content/14740-Midnight-Season-3-Dungeon-Testing-December-3",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-02T22:48:00Z",
-   "fetchedAt": "2026-12-02T23:05:15Z",
-   "summary": "Midnight Season 3 Dungeon Testing - December 3 Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Greetings! Midnight Season 3 dungeon testing begins on Thursday, December 3rd. The following dungeons will be available for our first testing pool: Magisters’ Terrace S",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "3652be665f7f3679",
-   "title": "Season 3 Mythic+ Dungeon Testing Starts Tomorrow",
-   "url": "https://www.wowhead.com/news=384054/season-3-mythic-dungeon-testing-starts-tomorrow",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-02T22:26:22Z",
-   "fetchedAt": "2026-12-02T23:05:15Z",
-   "summary": "Blizzard has announced that Season 3 Mythic+ dungeon testing starts tomorrow with changes to returning dungeons!gi Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56300-season-3-mythic-dungeon-testing-starts-tomorrow.jpg"
-  },
-  {
-   "id": "2ac0d4cdc8949e31",
-   "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
-   "url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-02T22:04:48Z",
-   "fetchedAt": "2026-12-02T23:05:15Z",
-   "summary": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W8JBJVTSWG3SCYNATYSQGG/hi-bitcoin-copying-2022-almost-perfectly.png"
   }
  ]
 }
