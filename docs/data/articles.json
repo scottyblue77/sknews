@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T04:05:20Z",
+ "generatedAt": "2026-12-11T05:05:20Z",
  "articles": [
   {
    "id": "cf3bca68e4f576ca",
@@ -304,6 +304,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4SBPCTGPG3FDASX5ZEZCYYW/aptos.jpg"
+  },
+  {
+   "id": "c2f7a59dd6cea468",
+   "title": "Tesla Aktie: Lizenz von Matthews für Trockenbeschichtung",
+   "url": "https://www.finanztrends.de/news/tesla-aktie-lizenz-von-matthews-fuer-trockenbeschichtung/",
+   "source": "Finanztrends",
+   "topic": "aktien",
+   "published": "2026-12-10T16:00:00Z",
+   "fetchedAt": "2026-12-11T05:05:20Z",
+   "summary": "Die Vereinbarung regelt Teslas Nutzung von Matthews-Schutzrechten, Maschinenzahlungen und den Verzicht beider Seiten auf Rechtsansprüche.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.finanztrends.de/wp-content/uploads/2026/12/Tesla-2383522-2026-12-11-03-52-19.webp",
+   "imgTried": true
   },
   {
    "id": "a7f9f2f34370a9f7",
@@ -883,6 +899,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ETWPKJQ2FRZR8YE55J9WRH/hong-kong-bridge-2.jpg"
+  },
+  {
+   "id": "5b5731ca1787252d",
+   "title": "Tesla Aktie News: Tesla am Abend verlustreich",
+   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-13-10-2026-14752043",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-10T02:13:00Z",
+   "fetchedAt": "2026-12-11T05:05:20Z",
+   "summary": "Zu den Verlierern des Tages zählt am Freitagabend die Aktie von Tesla. Die Tesla-Aktie wies zuletzt Verluste aus. Im NASDAQ ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "c02d3299eaa88459",
@@ -11308,32 +11340,6 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/30710d47-0001-0004-0000-000001159287_w520_r2.08_fpx51_fpy34.jpg"
-  },
-  {
-   "id": "42ffffdbfcacda25",
-   "title": "Warren Buffett: Investor Hendrik Leber traf Buffett – was er von ihm gelernt hat",
-   "url": "https://www.manager-magazin.de/finanzen/geldanlage/warren-buffett-investor-hendrik-leber-traf-buffett-was-er-von-ihm-gelernt-hat-a-12df8f25-8478-4459-b683-60a786bc875a#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-02T16:48:00Z",
-   "fetchedAt": "2026-12-04T15:05:22Z",
-   "summary": "Für den bekannten Value-Investor und Acatis-Chef Hendrik Leber war Warren Buffett ein Jahrhundertinvestor, der immer der einfache Mann blieb und Ratschläge gab wie ein gutmütiger Schwiegervater. Eine persönliche Würdigung.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/30710d47-0001-0004-0000-000001159287_w520_r2.08_fpx51_fpy34.jpg"
-  },
-  {
-   "id": "b13a0c4c5bdf692e",
-   "title": "Logging Into Patch 12.1.7 Can Delete Your UI, Keybinds and Macros - Save a Back Up",
-   "url": "https://www.wowhead.com/news=384049/playing-talebound-can-delete-your-ui-keybinds-and-macros-in-patch-12-1-7-save-a",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-02T16:33:49Z",
-   "fetchedAt": "2026-12-02T17:05:23Z",
-   "summary": "Players have discovered that logging into Patch 12.1.7 can delete portions of your UI, including Edit Mode settings, keybinds, macros, and even scramble your character order. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56294-playing-talebound-can-delete-your-ui-keybinds-and-macros-in-patch-12-1-7-save-a.jpg"
   }
  ]
 }
