@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-11T14:05:19Z",
+ "generatedAt": "2026-12-11T15:05:19Z",
  "articles": [
+  {
+   "id": "88dc567f66149582",
+   "title": "Text to Speech Now Playing Through Dialogue Sound Channel in Patch 12.1.7",
+   "url": "https://www.wowhead.com/news=384195/text-to-speech-now-playing-through-dialogue-sound-channel-in-patch-12-1-7",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-11T14:48:43Z",
+   "fetchedAt": "2026-12-11T15:05:19Z",
+   "summary": "Text to Speech now plays through the Dialogue sound channel in Patch 12.1.7. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56441-text-to-speech-now-playing-through-dialogue-sound-channel-in-patch-12-1-7.png"
+  },
+  {
+   "id": "53cf27e47760599e",
+   "title": "Börsenwoche: Trump nennt die Fed-Politik „wahnsinnig“ – und die Märkte reagieren",
+   "url": "https://www.faz.net/aktuell/finanzen/boerse-trump-kritisiert-fed-chef-und-schlagzeilen-um-nvidia-201766293.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-11T14:29:41Z",
+   "fetchedAt": "2026-12-11T15:05:19Z",
+   "summary": "Donald Trump hatte den neuen Fed-Präsidenten Kevin Warsh ausgesucht, weil er sich von ihm Zinssenkungen versprach. Daraus wird erst mal nichts, aus einer Beruhigung bei Nvidia auch nicht.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/de74925f975d/w8202h4614x0y427/202612/d0ecdfcc-fa5c-4e0b-a76c-d07164760424/an-der-wall-street-ging-es.webp"
+  },
   {
    "id": "18330edb028a8c19",
    "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
@@ -157,6 +183,21 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
+   "id": "71b6e3c91d1dccf8",
+   "title": "Tesla bereitet Bau neuer Halle für Cybercabs vor",
+   "url": "https://www.welt.de/regionales/berlin/article6b1c0d0e496b28e5683f2622/tesla-bereitet-bau-neuer-halle-fuer-cybercabs-vor.html",
+   "source": "WELT",
+   "topic": "tesla",
+   "published": "2026-12-11T06:46:00Z",
+   "fetchedAt": "2026-12-11T15:05:19Z",
+   "summary": "Der US-Elektroautobauer Tesla will seine Produktion im deutschen Werk in Grünheide in Brandenburg ausbauen. Dafür laufen schon Vorbereitungen. Das Unternehmen hat dazu einen Antrag gestellt.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.GPbgXTOjMa_EXO5Wrf6G5A&pid=News"
   },
   {
    "id": "c00622d18697ad97",
@@ -11300,49 +11341,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pdGLm4dluxknEbfT86ftow&pid=News"
-  },
-  {
-   "id": "577d20ebe4867357",
-   "title": "SpaceX Is Building “Something Truly Extraordinary” in Louisiana. That’s Another Long-Dated Bill for SpaceX",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMlYwUDZCRkpTYVhlV0JWTVp6d0cyd1VPTWdqdFdaaHpUMldyZHhSclh5U0ZoUktxMlRsUVJVV1dSWU81TDU2czdyOUE1T0ZDMVh2OW5ISVo0TjUwRHgwM0FuaElCNTFfQ1VMbFJSLXllYXBaZlU1VElUQUsxVTBpbmxRUm1XNXJRajd4eTYySmVZSTZGRVFUa1lMTnBfeXM3eXhBZFMxMExqcWtHbjNrbDN5OS03ZDJYalI2NUFIZUVudUJkVDVadUc1czRsNl9HUTBTV0RzTlNHLThZ?oc=5",
-   "source": "TIKR.com",
-   "topic": "spacex",
-   "published": "2026-12-03T00:14:58Z",
-   "fetchedAt": "2026-12-07T00:05:12Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
-  },
-  {
-   "id": "c57e8691701bd6c5",
-   "title": "Bitcoin fällt auf 56.500 US-Dollar – Altcoins brechen ein",
-   "url": "https://www.btc-echo.de/news/bitcoin-faellt-auf-56-500-us-dollar-altcoins-brechen-ein-241953/",
-   "source": "BTC-ECHO",
-   "topic": "crypto",
-   "published": "2026-12-03T00:04:00Z",
-   "fetchedAt": "2026-12-03T09:05:18Z",
-   "summary": "Der Bitcoin-Kurs hat einen ordentlichen Rücksetzer gemacht. Auch bei den Altcoins kam es zu Einbrüchen. Was sind die Gründe für die schlechte Marktstimmung?",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.j98_INBdEHQ_wBz2cq9OrA&pid=News"
-  },
-  {
-   "id": "78ed98f785864a48",
-   "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
-   "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-02T23:19:29Z",
-   "fetchedAt": "2026-12-03T00:05:19Z",
-   "summary": "Yuga Labs has offered a 10% bounty on the stolen value to the attacker in exchange for the return of the funds.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8WGK9ZTC311ETKGTX3HQW70/bayc.jpg"
   }
  ]
 }
