@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-11T21:05:19Z",
+ "generatedAt": "2026-12-11T22:05:28Z",
  "articles": [
+  {
+   "id": "5613232662868b79",
+   "title": "US lawmaker moves to block CFTC’s prediction market framework",
+   "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-11T21:52:25Z",
+   "fetchedAt": "2026-12-11T22:05:28Z",
+   "summary": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KF71D7KJH7H7Z2Z1NBGBF4/hi-when-prediction-markets-go-wrong-who-decides-what-counts-as-the-truth.png"
+  },
+  {
+   "id": "b6021a82de3b24ee",
+   "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+   "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-11T21:32:38Z",
+   "fetchedAt": "2026-12-11T22:05:28Z",
+   "summary": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KB9W1N5ZVW7BBHE41Q4PY6/hi-mining-map-2.png"
+  },
   {
    "id": "65684cc501b5cea9",
    "title": "Ledger finds seven more apps affected by private key vulnerability",
@@ -2629,6 +2655,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/70f2d75aaf9c/w8192h4608x0y428/202611/154087fc-c521-464b-a0e3-473313737a08/wer-geld-spart-und-dieses.webp"
+  },
+  {
+   "id": "14307fc2ab27479b",
+   "title": "Musk-Vater als Vermittler? Hamas durfte offenbar Starlink nutzen",
+   "url": "https://kurier.at/politik/ausland/gaza-hamas-starlink-elon-musk/403211649",
+   "source": "Kurier",
+   "topic": "spacex",
+   "published": "2026-12-09T04:55:00Z",
+   "fetchedAt": "2026-12-11T22:05:28Z",
+   "summary": "Elon Musk soll einer Nutzung zugestimmt haben - allerdings „unter der Bedingung, dass sie es nur für humanitäre Zwecke nutzen“.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.hjp9gww_C7h-I_0dNPbs9g&pid=News"
   },
   {
    "id": "78701fdedf2d46bb",
@@ -11287,51 +11328,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.4yDN_VxIroLvIbLFTx47dQ&pid=News"
-  },
-  {
-   "id": "6e5934150661f0cb",
-   "title": "Projekt „Morgendämmerung“: Russland baut eigenes Satellitennetzwerk nach Starlink-Vorbild aus",
-   "url": "https://www.msn.com/de-de/nachrichten/other/projekt-morgend%C3%A4mmerung-russland-baut-eigenes-satellitennetzwerk-nach-starlink-vorbild-aus/ar-AA2iNc3M",
-   "source": "Der Tagesspiegel via MSN",
-   "topic": "spacex",
-   "published": "2026-12-03T03:54:59Z",
-   "fetchedAt": "2026-12-03T17:05:19Z",
-   "summary": "Russland hat nach eigenen Angaben eine dritte Gruppe Satelliten ins All geschickt. Das System kann unter anderem vom russischen Militär in der Ukraine eingesetzt werden.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ZQo32Jf5KbP6uypeId-QuQ&pid=News"
-  },
-  {
-   "id": "3fcb7005d5546735",
-   "title": "OpenAI, Anthropic und Co.: Bitcoin auf Zwei-Jahres-Tief nach Warnung wegen Sicherheitsbedenken",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/openai-anthropic-und-co-bitcoin-auf-zwei-jahres-tief-nach-warnung-wegen-sicherheitsbedenken/ar-AA2iMhzD",
-   "source": "manager magazin via MSN",
-   "topic": "crypto",
-   "published": "2026-12-03T03:53:00Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Zahlreiche US-Techkonzerne drängen auf neue Verschlüsselungsstandards angesichts der neuesten Fortschritte bei Künstlicher Intelligenz. Die Warnung von OpenAI, Anthropic und Co. schickt auch den Bitco ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Ssvr5J3RXbRWKksEywbXOA&pid=News"
-  },
-  {
-   "id": "9aaa6332d5bcdabf",
-   "title": "Tiefster Stand seit über zwei Jahren: Bitcoin fällt in Stunden um 10 Prozent",
-   "url": "https://www.heise.de/news/Unter-53-000-Dollar-Sorge-um-Verschluesselung-drueckt-Bitcoin-auf-Zweijahrestief-11547671.html",
-   "source": "heise online",
-   "topic": "crypto",
-   "published": "2026-12-03T03:50:00Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Nach einer NSA-Warnung und vagen Andeutungen im Netz ist der Bitcoin-Kurs am Donnerstag abgesackt. Aktuell steht er bei rund 53.000 US-Dollar.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.E-ir5wVzs5p73MgpI0nwOQ&pid=News"
   }
  ]
 }
