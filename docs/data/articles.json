@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-11T03:27:52Z",
+ "generatedAt": "2026-12-11T04:05:20Z",
  "articles": [
+  {
+   "id": "cf3bca68e4f576ca",
+   "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+   "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-11T03:51:23Z",
+   "fetchedAt": "2026-12-11T04:05:20Z",
+   "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2G1M9RG81KG7CSFP69XNX5A/hi-what-is-chaosgpt-an-ai-tool-that-wants-to-destroy-humanity.jpg"
+  },
+  {
+   "id": "1348b39880cbad82",
+   "title": "World of Warcraft Coming to Secret Level Season 2 on Prime Video",
+   "url": "https://www.wowhead.com/news=384193/world-of-warcraft-coming-to-secret-level-season-2-on-prime-video",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-11T03:50:58Z",
+   "fetchedAt": "2026-12-11T04:05:20Z",
+   "summary": "Announced at the Game Awards, World of Warcraft is coming to Season 2 of Secret Level on Prime Video! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56440-world-of-warcraft-coming-to-secret-level-season-2-on-prime-video.png"
+  },
   {
    "id": "ad515daafdcbd7c7",
    "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
@@ -11308,36 +11334,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56294-playing-talebound-can-delete-your-ui-keybinds-and-macros-in-patch-12-1-7-save-a.jpg"
-  },
-  {
-   "id": "9d081049d6e71417",
-   "title": "Tesla und SpaceX: Diese Mega-Fusion soll KI-Engpässe lösen",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1pCOHdLa1lLSWhNV2VBUkZxNTdzRldGZEl3WDRlbmFua0lyMjJER1A2Rm5uUjA2OXpHeDhWTTlhaXhleGkzcXNWald3ekxSVHNRQkx6UlhnNHF5d2o1Qk51Qk5yUFByemdrZElCeXlNanNHYlFCekhlZGxMQW9mUGFwcnV1SkNRQi0zaFZCekVaMWcwNzZ2YzR1R0k4WFRhQ1hCeE94VWV6dWV1SUc4?oc=5",
-   "source": "Business Insider Deutschland",
-   "topic": "tesla",
-   "published": "2026-12-02T16:27:49Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "83088aa479f6de5f",
-   "title": "Bitcoin-Kurs aktuell: BTC fällt weiter – Kurs crasht unter 52.000 Dollar",
-   "url": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-aktuell-btc-faellt-weiter-kurs-crasht-unter-52.000-dollar/27382428.html",
-   "source": "WirtschaftsWoche",
-   "topic": "crypto",
-   "published": "2026-12-02T16:10:00Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Lesen Sie die aktuellsten Bitcoin-Nachrichten von heute im Newsblog der WirtschaftsWoche und prüfen Sie den aktuellen Bitcoin-Kurs in Euro (€) und US-Dollar ($).",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.JhFgXg3S4rdlT0jiEug1Qg&pid=News"
   }
  ]
 }
