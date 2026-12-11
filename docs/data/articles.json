@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T03:05:20Z",
+ "generatedAt": "2026-12-11T03:27:52Z",
  "articles": [
   {
    "id": "ad515daafdcbd7c7",
@@ -156,6 +156,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg"
+  },
+  {
+   "id": "06139483f5256ea5",
+   "title": "Keine DAX-Aktie entwickelt sich 2026 schlechter als Rheinmetall",
+   "url": "https://www.msn.com/de-de/nachrichten/other/keine-dax-aktie-entwickelt-sich-2026-schlechter-als-rheinmetall/ar-AA2jjgBt",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-10T19:00:00Z",
+   "fetchedAt": "2026-12-11T03:27:52Z",
+   "summary": "Keine Dax-Aktie entwickelt sich 2026 schlechter als Rheinmetall ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.-6a-QVOV2C8ExfFr3P4JqA&pid=News"
   },
   {
    "id": "70d962232b0c284d",
@@ -586,6 +601,21 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/02/spacex-xai-merger-1000x600.jpg",
    "imgTried": true
+  },
+  {
+   "id": "0059cbdf3124afbf",
+   "title": "Karriere: „Im DAX-Bereich gilt: Man kennt sich jahrelang und bleibt unter sich“",
+   "url": "https://www.handelsblatt.com/karriere/karriere-im-dax-bereich-gilt-man-kennt-sich-jahrelang-und-bleibt-unter-sich/100147821.html",
+   "source": "Handelsblatt",
+   "topic": "aktien",
+   "published": "2026-12-10T07:08:00Z",
+   "fetchedAt": "2026-12-11T03:27:52Z",
+   "summary": "Aus dem Handelsblatt-Archiv: Warum Unternehmen häufig die gleichen Menschentypen befördern und die Belegschaft frustriert zurücklassen. Experten erklären die Mechanismen – und was sich ändern muss.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.v93Qmju1InxMH98Y7r7aiA&pid=News"
   },
   {
    "id": "dd1e0486e77edce5",
@@ -11308,34 +11338,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.JhFgXg3S4rdlT0jiEug1Qg&pid=News"
-  },
-  {
-   "id": "82ff764a58603011",
-   "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-   "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-02T16:00:00Z",
-   "fetchedAt": "2026-12-02T16:05:23Z",
-   "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three questions allocators should ask before backing stablecoin pay",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/0e543beef5d76c7d0708e846fd62b72d9c795954-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "9f4eecf5df562d3d",
-   "title": "Trading-Chance Ethereum: DAS sind unsere Handelsmarken",
-   "url": "https://www.onvista.de/news/2026/12-03-trading-chance-ethereum-das-sind-unsere-handelsmarken-41121103-44-26585232",
-   "source": "onvista",
-   "topic": "crypto",
-   "published": "2026-12-02T16:00:00Z",
-   "fetchedAt": "2026-12-03T04:05:17Z",
-   "summary": "In einigen Märkten sind unsere selbstentwickelten intermarket-basierten Forecasts unglaublich präzise und zeichnen den tatsächlichen Verlauf mit einer beängstigenden Genauigkeit vor. Dies trifft beson ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.DfFRWd73kPjZPRSz2NCuVA&pid=News"
   }
  ]
 }
