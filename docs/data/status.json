@@ -1,12 +1,12 @@
 {
- "lastRun": "2026-12-11T18:05:29Z",
+ "lastRun": "2026-12-11T19:05:19Z",
  "added": 35,
  "total": 800,
  "errors": {
   "Feed https://www.coindesk.com/arc/outboundfeeds/rss/": "HTTP Error 429: Too Many Requests"
  },
  "videos": {
-  "geminiKey": false,
+  "geminiKey": true,
   "analysed": 0,
   "waiting": {
    "gemini": 0,
