@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-11T06:05:20Z",
+ "generatedAt": "2026-12-11T07:05:20Z",
  "articles": [
+  {
+   "id": "c00622d18697ad97",
+   "title": "Marktbericht: US-Techbranche dürfte DAX tief ins Minus drücken",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-11T06:33:19Z",
+   "fetchedAt": "2026-12-11T07:05:20Z",
+   "summary": "In den USA bleibt die Inflation hoch, ein Nvidia-Partner stoppt den Bau eines Rechenzentrums: Die Wall Street geriet ins Straucheln. Das dürfte den DAX heute ebenfalls tief in die Verlustzone ziehen.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/91eaa593-0a72-4089-bf24-85e1a659578c/AAABocSN6bk/AAABnSSvrFg/16x9-big/boerse-570.jpg?width=1920"
+  },
+  {
+   "id": "7d1eeb2494981a52",
+   "title": "Samsung: Warum Südkoreas Chipgigant unterbewertet ist",
+   "url": "https://www.manager-magazin.de/finanzen/geldanlage/samsung-warum-suedkoreas-chipgigant-unterbewertet-ist-a-8c60e441-93fc-487a-94aa-bd14e08042ab#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-11T06:28:00Z",
+   "fetchedAt": "2026-12-11T07:05:20Z",
+   "summary": "Hoch geflogen, tief gestürzt – die Samsung-Aktie ist jetzt einen Blick wert. Es lockt der womöglich größte Aktienrückkauf aller Zeiten.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/7188459f-1432-4216-bb96-3e4870d1125f_w520_r2.08_fpx45.57_fpy55.01.jpg"
+  },
+  {
+   "id": "02cc20c9f3526cc9",
+   "title": "Investieren in Autos: Sind Oldtimer noch eine sinnvolle Geldanlage?",
+   "url": "https://www.faz.net/aktuell/finanzen/oldtimer-als-geldanlage-welche-klassiker-an-wert-verlieren-und-welche-zulegen-accg-201734307.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-11T06:24:01Z",
+   "fetchedAt": "2026-12-11T07:05:20Z",
+   "summary": "Der Kauf eines Oldtimers bringt nicht nur Fahrspaß, sondern galt eine Zeit lang auch als lukrative Vermögensanlage. Welche Klassiker an Wert verlieren und welche zugelegt haben.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/429dd248e6dc/w5616h3159x0y293/202612/98cb9346-ad58-4518-bdc6-6e1d1f12cd46/im-oldtimer-unterwegs-ob-sich.webp"
+  },
   {
    "id": "cf3bca68e4f576ca",
    "title": "Anthropic warns it may be unable to stop AI from deploying itself",
@@ -320,6 +359,21 @@
    ],
    "image": "https://www.finanztrends.de/wp-content/uploads/2026/12/Tesla-2383522-2026-12-11-03-52-19.webp",
    "imgTried": true
+  },
+  {
+   "id": "6199176260c7eab8",
+   "title": "Tesla FSD v15 läuft ohne Stoßfängerkamera",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-model-y-ohne-stossfaengerkamera",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-10T16:00:00Z",
+   "fetchedAt": "2026-12-11T07:05:20Z",
+   "summary": "Tesla bringt FSD v15 erstmals auf ausgewählte ältere Model Y mit Hardware 4, obwohl ihnen die zusätzliche Stoßfängerkamera fehlt.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.1lAnGjRF57__7gh2xpRJJg&pid=News"
   },
   {
    "id": "a7f9f2f34370a9f7",
@@ -11287,59 +11341,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ902DY3315HS8CC83CSN9/article-covers-153214-bitcoin-classic-uptober-bulls-defend-60k-btc-price-1280x853.webp"
-  },
-  {
-   "id": "b2524e1d023aa6b6",
-   "title": "Tesla Cybertruck gets a big upgrade ahead of its unfortunate ending",
-   "url": "https://www.teslarati.com/tesla-cybertruck-big-upgrade-ahead-unfortunate-ending/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-02T17:07:55Z",
-   "fetchedAt": "2026-12-02T18:05:33Z",
-   "summary": "Tesla Cybertruck is receiving one final significant upgrade even as production approaches its end. Tesla announced recently that even tighter turns are now rolling out to new vehicles, requiring software version 2026.44 or newer and applying only to model year 2027 trucks. This a",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/08/tesla-cybertruck-awd-1-1-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "1527b0cb3389e8da",
-   "title": "Börse: Dax steigt mit starkem Dow Jones, Nvidia bremst Nasdaq,",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-im-plus-dank-chipaktien-erholung-a-c3c2310c-a6fb-44ea-9d2d-ef5baf345006#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-02T17:04:00Z",
-   "fetchedAt": "2026-12-10T08:05:16Z",
-   "summary": "Der Dax schließt klar im Plus. Titel von Airbus und Daimler Truck sind gefragt. In den USA notieren Dow und S&P 500 im Plus, Nvidia bremst die Technologiebörse Nasdaq. Die Ölpreise legen weiter zu.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "b8626af231a7a90d",
-   "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-   "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-02T16:54:36Z",
-   "fetchedAt": "2026-12-02T17:05:23Z",
-   "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/ba7711718abff560f6bffba93947c12093554e65-4498x3000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "157cb67d50e35c12",
-   "title": "Warren Buffett: Nachruf von Hendrik Leber – Abschied vom erfolgreichsten Investor in der Geschichte",
-   "url": "https://www.manager-magazin.de/finanzen/geldanlage/warren-buffett-nachruf-von-hendrik-leber-abschied-vom-erfolgreichsten-investor-in-der-geschichte-a-12df8f25-8478-4459-b683-60a786bc875a#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-02T16:48:00Z",
-   "fetchedAt": "2026-12-02T18:05:33Z",
-   "summary": "Für den bekannten Value-Investor und Acatis-Chef Hendrik Leber war Warren Buffett ein Jahrhundertinvestor, der immer der einfache Mann blieb und Ratschläge gab wie ein gutmütiger Schwiegervater. Eine persönliche Würdigung.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/30710d47-0001-0004-0000-000001159287_w520_r2.08_fpx51_fpy34.jpg"
   }
  ]
 }
