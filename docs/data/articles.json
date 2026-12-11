@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-11T00:05:19Z",
+ "generatedAt": "2026-12-11T01:05:18Z",
  "articles": [
+  {
+   "id": "246bec356ca540a0",
+   "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+   "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-11T00:55:47Z",
+   "fetchedAt": "2026-12-11T01:05:18Z",
+   "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GB952CVVD6RRCX1M4BFTKT/hi-what-are-ether-futures-etfs-and-how-do-they-work.png"
+  },
+  {
+   "id": "a1670f3ba456f74c",
+   "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+   "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-11T00:11:47Z",
+   "fetchedAt": "2026-12-11T01:05:18Z",
+   "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg"
+  },
   {
    "id": "444280603f296568",
    "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
@@ -11318,35 +11344,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.d4vb_3awQP7-F0AGrx0gtg&pid=News"
-  },
-  {
-   "id": "fb70e45e737d1673",
-   "title": "Invesco S&P 500 UCITS ETF (Dist) Kurs - 1 Jahr",
-   "url": "https://www.finanzen.ch/etf/invesco-sp-500-etf-ie00byml9w36",
-   "source": "finanzen.ch",
-   "topic": "aktien",
-   "published": "2026-12-02T16:00:00Z",
-   "fetchedAt": "2026-12-08T07:42:32Z",
-   "summary": "INVESCO S&P 500 UCITS ETF (DIST) - (Valor:29885363/ ISIN: IE00BYML9W36 ) - Alle wichtigen Informationen, Kursdaten, Charts und News.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.qklqnqwzgq9aivlUkudsXg&pid=News"
-  },
-  {
-   "id": "49c7081f7760f7e7",
-   "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
-   "url": "https://www.teslarati.com/tesla-fsd-pick-your-parking-spot-this-weekend/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-02T15:59:14Z",
-   "fetchedAt": "2026-12-02T16:05:23Z",
-   "summary": "Tesla Full Self-Driving’s one shortcoming is that, while it will learn where you like to park generally, you still cannot choose a parking spot when the suite is operational. However, FSD may soon give drivers more precise control over where their cars park. On December 1, Tesla ",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-fsd-parking-spot-selection-1000x600.jpg",
-   "imgTried": true
   }
  ]
 }
