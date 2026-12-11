@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-11T11:05:22Z",
+ "generatedAt": "2026-12-11T12:05:19Z",
  "articles": [
+  {
+   "id": "addc3d8b02c41ee6",
+   "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+   "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-11T11:52:08Z",
+   "fetchedAt": "2026-12-11T12:05:19Z",
+   "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png"
+  },
+  {
+   "id": "80e598c9a0b48933",
+   "title": "THORChain proposal offers nodes a way to turn away illicit funds",
+   "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-11T11:08:00Z",
+   "fetchedAt": "2026-12-11T12:05:19Z",
+   "summary": "THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg"
+  },
   {
    "id": "b52af5c18ba86700",
    "title": "Andrij Pyschnyj: Ukrainischer Zentralbank-Chef tritt wegen Differenzen mit Selenskyj zurück",
@@ -241,6 +267,21 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.eU5g-sfsdfnhIIokEh7EuQ&pid=News"
+  },
+  {
+   "id": "d3d893fc1994e4f1",
+   "title": "Smart Contracts sind das näherliegende Ziel",
+   "url": "https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137-2.html",
+   "source": "Golem.de",
+   "topic": "crypto",
+   "published": "2026-12-11T01:00:00Z",
+   "fetchedAt": "2026-12-11T12:05:19Z",
+   "summary": "KI erleichtert Angriffe auf Kryptowährungen, Quantencomputer könnten deren kryptografische Grundlagen erschüttern. Doch es gibt Gegenmaßnahmen.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.aeVWfJvkcQd4MrFh8fLtvA&pid=News"
   },
   {
    "id": "246bec356ca540a0",
@@ -11300,45 +11341,6 @@
    "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
    "matched": [],
    "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/LunarNewYear2027Mount.jpg"
-  },
-  {
-   "id": "aaea152c6069b1d2",
-   "title": "Die Buffett-Strategie: Elf Millionen Prozent Rendite",
-   "url": "https://www.faz.net/aktuell/finanzen/buffett-wie-der-anti-boersen-zocker-11-millionen-prozent-rendite-schaffte-201736884.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-02T20:02:13Z",
-   "fetchedAt": "2026-12-02T21:05:24Z",
-   "summary": "Der Anti-Börsen-Zocker Warren Buffett lässt selbst die größten KI-Hype-Aktien blass aussehen. Dabei kam er ganz ohne Heuschrecken-Methoden aus. Anleger können auch heute davon lernen.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/f0005ba88917/w4205h2365x0y806/202612/f6e331c6-f032-4184-972a-490be3a35ca2/gleicher-jahrgang-wie-helmut.webp"
-  },
-  {
-   "id": "ddd0a9bd345bb290",
-   "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
-   "url": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-02T19:54:42Z",
-   "fetchedAt": "2026-12-02T20:05:24Z",
-   "summary": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W03WP8ZZ7T4N79CVDTM84R/hi-ipfs-explained-metaplanet.jpg"
-  },
-  {
-   "id": "80d0e160a698f637",
-   "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
-   "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-02T19:48:01Z",
-   "fetchedAt": "2026-12-02T20:05:24Z",
-   "summary": "The company is discussing its options with advisers, including whether to raise fresh capital before going public, according to a source.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/38aee79cab59a25bddb2ecd5cdc315881254baff-3024x2113.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
