@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-11T10:05:31Z",
+ "generatedAt": "2026-12-11T11:05:22Z",
  "articles": [
+  {
+   "id": "b52af5c18ba86700",
+   "title": "Andrij Pyschnyj: Ukrainischer Zentralbank-Chef tritt wegen Differenzen mit Selenskyj zurück",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/andrij-pyschnyj-tritt-zurueck-ukrainas-zentralbankchef-nennt-differenzen-mit-selenskyj-als-grund-accg-201766291.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-11T10:22:02Z",
+   "fetchedAt": "2026-12-11T11:05:22Z",
+   "summary": "Der Zentralbankchef der Ukraine hebt hervor, die Unabhängigkeit einer Notenbank sei von zentraler Bedeutung. Im Gespräch mit der F.A.Z. hatte er gerade seine Position in der Bekämpfung der hohen Inflation bekräftigt.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/bbdead8d46dc/w3464h1948x0y180/a019b383-9202-4bbc-a7b4-dcaaf904e940-AndrijPyschnyj-1750020.jpg/andrij-pyschnyj-im-f-a-z-tower.webp"
+  },
+  {
+   "id": "7fe71f519983d947",
+   "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+   "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-11T10:02:35Z",
+   "fetchedAt": "2026-12-11T11:05:22Z",
+   "summary": "Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6RFZC8EDJXT26642DWHC0EV/hi-the-crypto-act-explained-nigeria-1.jpg"
+  },
   {
    "id": "b07983a52b83aa84",
    "title": "Digitaler Euro: Notwendige Infrastruktur",
@@ -172,6 +198,21 @@
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261210_TerranR_Amazon_Hero_Render.png"
   },
   {
+   "id": "871c8741ff3135ab",
+   "title": "KI und Quantencomputer: Was Bitcoin und Ethereum wirklich gefährlich werden könnte",
+   "url": "https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137.html",
+   "source": "Golem.de",
+   "topic": "crypto",
+   "published": "2026-12-11T02:00:00Z",
+   "fetchedAt": "2026-12-11T11:05:22Z",
+   "summary": "KI erleichtert Angriffe auf Kryptowährungen, Quantencomputer könnten deren kryptografische Grundlagen erschüttern. Doch es gibt Gegenmaßnahmen.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.4mT-17peCZh3ZZJqYnVvfg&pid=News"
+  },
+  {
    "id": "2241b3f2f2f60279",
    "title": "Umfrage: Europäer uneins über autonomes Fahren bei Tesla",
    "url": "https://www.msn.com/de-de/nachrichten/other/umfrage-europ%C3%A4er-uneins-%C3%BCber-autonomes-fahren-bei-tesla/ar-AA2jkwgT",
@@ -213,6 +254,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GB952CVVD6RRCX1M4BFTKT/hi-what-are-ether-futures-etfs-and-how-do-they-work.png"
+  },
+  {
+   "id": "cc098be2471139b7",
+   "title": "Kursrutsch an der Börse: Dax bricht ein, Ausverkauf an den US-Börsen",
+   "url": "https://www.msn.com/de-ch/finanzen/wirtschaft/kursrutsch-an-der-b%C3%B6rse-dax-bricht-ein-ausverkauf-an-den-us-b%C3%B6rsen/ar-AA2jk6I5",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-11T00:24:00Z",
+   "fetchedAt": "2026-12-11T11:05:22Z",
+   "summary": "Der deutsche Leitindex verliert zum Start mehr als 500 Punkte und folgt damit der Verkaufswelle an den US-Börsen. Dort steigen nach Veröffentlichung neuer Inflationsdaten die Zinssorgen.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
   },
   {
    "id": "a1670f3ba456f74c",
@@ -539,6 +595,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/838abaf681a5/w9504h5346x0y562/202609/43601.0.2609803758/ohne-us-unternehmen-mit-dem.webp"
+  },
+  {
+   "id": "ca0b7ce5abfe89c8",
+   "title": "ATX schlägt DAX - auch 2027?",
+   "url": "https://www.deraktionaer.de/artikel/indizes/atx-schlaegt-dax-auch-2027-20468449.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-10T13:50:00Z",
+   "fetchedAt": "2026-12-11T11:05:22Z",
+   "summary": "Der österreichische Leitindex ATX lässt den deutschen DAX dieses Jahr klar hinter sich. Während der Frankfurter Index dieses Jahr lediglich im einstelligen Prozentbereich im Plus liegt, steht beim ATX ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.NQqmNFMy0qP3bp9gLSeT-Q&pid=News"
   },
   {
    "id": "d42f11c04f379007",
@@ -9930,6 +10001,21 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1bcd592f86f7d7dc8141a88b98e9022f6df8dc46-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "f4bff70945147085",
+   "title": "BlackRock hat ein neues Research-Paper zu Ethereum und Co. veröffentlicht. Warum führt mehr Nutzung nicht automatisch zu mehr Wert?",
+   "url": "https://www.btc-echo.de/news/ethereum-und-co-blackrock-veroeffentlicht-blockchain-paper-242004/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-03T11:30:00Z",
+   "fetchedAt": "2026-12-11T11:05:22Z",
+   "summary": "BlackRock hat ein neues Research-Paper zu Bitcoin, Ethereum und Co. veröffentlicht. Warum führt mehr Nutzung nicht automatisch zu mehr Wert?",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.bRxyfB4dc-UKlVlu1TvOfg&pid=News"
+  },
+  {
    "id": "186edf7b784f2201",
    "title": "Tesla Aktie News: Tesla am Donnerstagabend höher",
    "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-24-09-2026-14752043",
@@ -11253,94 +11339,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/38aee79cab59a25bddb2ecd5cdc315881254baff-3024x2113.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "833700e9f1592ca5",
-   "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
-   "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-02T19:41:58Z",
-   "fetchedAt": "2026-12-02T20:05:24Z",
-   "summary": "The U.S. prediction markets have been bracing against a storm of state suits as the firms have been ordered to shutter in several jurisdictions.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/86e4ab3a20491d0b4dc0d92bf9ae58fa82607a1b-5000x3333.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "9e9646aff8755bfc",
-   "title": "South Korean parliament passes bill delaying crypto tax until 2029",
-   "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-02T19:13:27Z",
-   "fetchedAt": "2026-12-02T20:05:24Z",
-   "summary": "The legislation marks the fourth postponement of South Korea’s planned 22% crypto tax and introduces a three-year loss carryforward provision for investors.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5WCFCMYFBV1HM5DA9T73R6P/hi-south-korea-virtual-currency-taxes-explained-basic-knowledge-for-beginners-including-calculation-methods-1.jpg"
-  },
-  {
-   "id": "51dac0fb8e0a524d",
-   "title": "Bitcoin nähert sich Jahrestief - Seit Ende 2025 deutlich im Minus",
-   "url": "https://www.finanzen.net/nachricht/devisen/ki-aktien-im-fokus-bitcoin-naehert-sich-jahrestief-seit-ende-2025-deutlich-im-minus-16099614",
-   "source": "finanzen.net",
-   "topic": "crypto",
-   "published": "2026-12-02T19:12:00Z",
-   "fetchedAt": "2026-12-03T08:05:19Z",
-   "summary": "Der Bitcoin ist am Donnerstag im frühen Handel massiv unter Druck geraten und nähert sich damit wieder dem Jahrestief von etwas mehr als 55.000 Dollar an.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.9iy28eov-yGaeDAFJHBArw&pid=News"
-  },
-  {
-   "id": "eb1a1bd38c497ad2",
-   "title": "BYD-Aktie im Fokus: Neue Elektroauto-Fabrik in Europa nimmt Kurs auf Produktionsstart - Konkurrenz für NASDAQ-Aktie Tesla?",
-   "url": "https://www.finanzen.net/nachricht/aktien/milliardenoffensive-byd-aktie-im-blick-mega-werk-in-europa-startet-2027-mit-produktion-konkurrenz-fuer-tesla-16100083",
-   "source": "finanzen.net",
-   "topic": "aktien",
-   "published": "2026-12-02T19:12:00Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Der chinesische Automobilhersteller BYD wird im kommenden Jahr in seinem Werk in Süd-Ungarn mit der Produktion von Elektroautos beginnen.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.-otK2HZyjCSD4mdfcJHKPg&pid=News"
-  },
-  {
-   "id": "31778fbc93819252",
-   "title": "Xtrackers S&P 500 Equal Weight ETF 1C",
-   "url": "https://www.finanzen.net/etf/xtrackers-sp-500-equal-weight-etf-1c-ie00blnmyc90",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-12-02T19:12:00Z",
-   "fetchedAt": "2026-12-05T09:04:31Z",
-   "summary": "So investiert der Xtrackers S&P 500 Equal Weight UCITS ETF 1C: Das Anlageziel besteht darin, die Wertentwicklung des S&P 500 (R ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "861ceb0528faefeb",
-   "title": "16:02 S&P 500-Titel Tesla-Aktie: So viel hätten Anleger mit einem Investment in Tesla von vor einem Jahr verloren",
-   "url": "https://www.finanzen.ch/etp/21shares-bitcoin-etp-ch0454664001",
-   "source": "finanzen.ch",
-   "topic": "aktien",
-   "published": "2026-12-02T19:12:00Z",
-   "fetchedAt": "2026-12-08T17:05:13Z",
-   "summary": "21SHARES BITCOIN ETP - (Valor:45466400/ ISIN: CH0454664001 ) - Alle wichtigen Informationen, Kursdaten, Charts und News.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
