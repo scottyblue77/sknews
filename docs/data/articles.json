@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T22:05:28Z",
+ "generatedAt": "2026-12-11T23:05:20Z",
  "articles": [
   {
    "id": "5613232662868b79",
@@ -26,6 +26,20 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KB9W1N5ZVW7BBHE41Q4PY6/hi-mining-map-2.png"
+  },
+  {
+   "id": "79ddfd4e43021972",
+   "title": "Adjustments to Consumables are Now Live - December 11",
+   "url": "https://www.mmo-champion.com/content/14780-Adjustments-to-Consumables-are-Now-Live-December-11",
+   "source": "mmo-champion.com",
+   "topic": "wow",
+   "published": "2026-12-11T21:22:00Z",
+   "fetchedAt": "2026-12-11T23:05:20Z",
+   "summary": "Consumable Cost Hotfix in WoW: Forever Game Designer Josh Greenfield ( Aggrend ) announced that a new hotfix is coming soon to significantly reduce the resource cost of many potions, elixirs and flasks, with more adjustments to raid difficulty, loot and crafting material availabi",
+   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
+   "matched": [],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "65684cc501b5cea9",
@@ -538,6 +552,22 @@
    "matched": [
     "Tesla Aktie",
     "Tesla Cybercab"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "d24f7bd5eec2f989",
+   "title": "Tesla Aktie News: Anleger greifen bei Tesla am Abend zu",
+   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-09-11-2026-14752043",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-11T03:12:00Z",
+   "fetchedAt": "2026-12-11T23:05:20Z",
+   "summary": "Die Aktie von Tesla gehört am Donnerstagabend zu den Verlustbringern des Tages. Die Tesla-Aktie notierte zuletzt im NASDAQ ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
    ],
    "image": "",
    "imgTried": true
@@ -11298,36 +11328,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ggF9uyIg-eVAZ82X5QILNg&pid=News"
-  },
-  {
-   "id": "f8a30626ae4756a9",
-   "title": "Cathie Wood: Auf diese Aktien setzt die Tech-Investorin in unruhigen Zeiten",
-   "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/cathie-wood-auf-diese-aktien-setzt-die-tech-investorin-in-unruhigen-zeiten/100274082.html",
-   "source": "Handelsblatt",
-   "topic": "aktien",
-   "published": "2026-12-03T04:02:00Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Die bekannte Tech-Investorin baut vor allem bei zwei Unternehmen ihre Positionen aus. Eines könnte bald auch den E-Auto-Bauer Tesla als größtes Investment ablösen.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.4v_nooP8r4WIAGzxEPnQYw&pid=News"
-  },
-  {
-   "id": "dfeb535b500f951b",
-   "title": "Starlink-Sperre trifft Russlands Seedrohnen – die Boote verlieren ihre wichtigste Satellitenverbindung, die Steuerung aus der Ferne wird schwerer",
-   "url": "https://www.msn.com/de-de/technik/allgemein/starlink-sperre-trifft-russlands-seedrohnen-die-boote-verlieren-ihre-wichtigste-satellitenverbindung-die-steuerung-aus-der-ferne-wird-schwerer/ar-AA2iMn7u",
-   "source": "FOCUS Online via MSN",
-   "topic": "spacex",
-   "published": "2026-12-03T03:55:51Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Russland setzt im Krieg gegen die Ukraine bislang deutlich weniger unbemannte Boote ein als erwartet. Schätzungen zufolge soll Moskau zwischen 300 und 600 solcher Boote vorbereitet haben. Als wichtige ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.4yDN_VxIroLvIbLFTx47dQ&pid=News"
   }
  ]
 }
