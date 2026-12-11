@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-11T12:05:19Z",
+ "generatedAt": "2026-12-11T13:05:20Z",
  "articles": [
+  {
+   "id": "10cba39197f2b877",
+   "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
+   "url": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-11T12:41:31Z",
+   "fetchedAt": "2026-12-11T13:05:20Z",
+   "summary": "Zcash is testing quantum-resistant signatures for transparent transactions and blocking new deposits into its older Sapling privacy pool.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QZ8PA38PE2N6K2QE0N13TT/hi-top-5-biggest-mining-farms-zcash-2.jpg"
+  },
+  {
+   "id": "33aba7e71c4025ad",
+   "title": "Marktbericht: Ist der KI-Boom noch zu bezahlen?",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-nvidia-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-11T12:12:34Z",
+   "fetchedAt": "2026-12-11T13:05:20Z",
+   "summary": "Das Platzen einer Finanzierung für ein US-Rechenzentrum weckt an den Börsen weltweit Ängste: Ist die KI-Blase noch bezahlbar? Platzhirsch Nvidia, das Gesicht des KI-Booms, muss kräftig Federn lassen. Von Robert Minde.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/bfc5fd78-2e28-4149-880f-c6510090dd28/AAABomR5G3w/AAABnSSvrFg/16x9-big/nyse-482.jpg?width=1920"
+  },
   {
    "id": "addc3d8b02c41ee6",
    "title": "Ledger says Bitcoin Taproot flaw was patched in November",
@@ -185,6 +211,21 @@
    "image": "https://wow.zamimg.com/uploads/blog/images/56440-world-of-warcraft-coming-to-secret-level-season-2-on-prime-video.png"
   },
   {
+   "id": "8abb30aa24d3f427",
+   "title": "Kursrutsch an der Börse: Dax setzt Talfahrt fort, US-Zinsängste belasten",
+   "url": "https://www.msn.com/de-at/finanzen/wirtschaft/kursrutsch-an-der-b%C3%B6rse-dax-setzt-talfahrt-fort-us-zins%C3%A4ngste-belasten/ar-AA2jkjL7",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-11T03:32:04Z",
+   "fetchedAt": "2026-12-11T13:05:20Z",
+   "summary": "Im Sog der US-Börsen setzt der Dax seine am Vortag begonnen Talfahrt fort, allerdings reduzieren sich die Verluste im Tagesverlauf etwas. In den USA wie auch hierzulande macht sich Zinsangst breit.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.9pHvH1QTiir-84dwtKa0SQ&pid=News"
+  },
+  {
    "id": "ad515daafdcbd7c7",
    "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
    "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -282,6 +323,21 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.aeVWfJvkcQd4MrFh8fLtvA&pid=News"
+  },
+  {
+   "id": "77c10de0da25fcc8",
+   "title": "Könnte Bitcoin durch einen Quantenangriff wertlos werden?",
+   "url": "https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137-5.html",
+   "source": "Golem.de",
+   "topic": "crypto",
+   "published": "2026-12-11T01:00:00Z",
+   "fetchedAt": "2026-12-11T13:05:20Z",
+   "summary": "KI erleichtert Angriffe auf Kryptowährungen, Quantencomputer könnten deren kryptografische Grundlagen erschüttern. Doch es gibt Gegenmaßnahmen.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.eU5g-sfsdfnhIIokEh7EuQ&pid=News"
   },
   {
    "id": "246bec356ca540a0",
@@ -584,6 +640,22 @@
    "image": "https://www.bing.com/th?id=ONUT.1lAnGjRF57__7gh2xpRJJg&pid=News"
   },
   {
+   "id": "b9525c120f9dd1c9",
+   "title": "iShares Core S&P 500 UCITS ETF USD (Acc)",
+   "url": "https://www.finanzen.at/etf/ishares-core-sp-500-etf-ie00b5bmr087",
+   "source": "finanzen",
+   "topic": "aktien",
+   "published": "2026-12-10T16:00:00Z",
+   "fetchedAt": "2026-12-11T13:05:20Z",
+   "summary": "So investiert der iShares Core S&P 500 UCITS ETF USD (Acc): Das Anlageziel des Fonds ist die Lieferung der Nettogesamtrendite ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
    "id": "a7f9f2f34370a9f7",
    "title": "Technische Analyse: Hoffnung auf bessere wirtschaftliche Jahre",
    "url": "https://www.faz.net/premium/meine-finanzen/ifo-geschaeftsklimaindex-bessere-wirtschaftsjahre-in-sicht-201763242.html",
@@ -853,6 +925,19 @@
    "image": "https://media0.faz.net/image/66528110cd20/w6144h3456x0y330/202612/dc395b28-fef0-40ca-8fa2-073ad5f29702/die-grundsteuer-in-hessen-hier.webp"
   },
   {
+   "id": "273b106d82867c17",
+   "title": "Bundesfinanzhof: Grundsteuer in Hessen und Hamburg verfassungskonform",
+   "url": "https://www.faz.net/aktuell/finanzen/warum-in-hessen-und-hamburg-der-grundstueckswert-keine-rolle-fuer-grundsteuer-spielt-accg-201759584.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-10T10:04:53Z",
+   "fetchedAt": "2026-12-11T13:05:20Z",
+   "summary": "In Hessen und Hamburg spielt der Wert des Grundstücks keine Rolle für die Berechnung der Grundsteuer. Der Bundesfinanzhof hat keine Einwände. Das Grundgesetz verlange kein bestimmtes Grundsteuermodell.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/e5d2411b0135/w5904h3321x0y533/202607/43601.0.2345178210/die-grundsteuer-in-hessen-hier.webp"
+  },
+  {
    "id": "64b65573515b64c3",
    "title": "EU Council and Parliament reach agreement on digital euro rules",
    "url": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -904,6 +989,19 @@
    "topic": "aktien",
    "published": "2026-12-10T08:39:20Z",
    "fetchedAt": "2026-12-10T09:05:17Z",
+   "summary": "Discover ist der Ferienflieger der Lufthansa-Gruppe. Hier erzählt ihr Chef Ulrich Lindner, warum Fliegen noch teurer wird und was die Kunden fürs nächste Jahr buchen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/8e346684cb77/w7207h4054x0y408/79656160-971f-48d1-a623-559aa85e156c-201665676_ROE_Ulrich_Lindner_Discover_062.jpg/ulrich-lindner-ist-seit-einem.webp"
+  },
+  {
+   "id": "1e7a7dd7c6ecbab1",
+   "title": "Discover-Chef: „Die Flugpreise steigen um mehr als zehn Prozent“",
+   "url": "https://www.faz.net/aktuell/finanzen/flugpreise-steigen-um-mehr-als-zehn-prozent-discover-chef-im-interview-accg-201690883.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-10T08:39:20Z",
+   "fetchedAt": "2026-12-11T13:05:20Z",
    "summary": "Discover ist der Ferienflieger der Lufthansa-Gruppe. Hier erzählt ihr Chef Ulrich Lindner, warum Fliegen noch teurer wird und was die Kunden fürs nächste Jahr buchen.",
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
@@ -11245,102 +11343,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W8JBJVTSWG3SCYNATYSQGG/hi-bitcoin-copying-2022-almost-perfectly.png"
-  },
-  {
-   "id": "362c36ec6f9d9e58",
-   "title": "Lunar New Year 2027 Mount and Pets Datamined",
-   "url": "https://www.wowhead.com/news=384053/lunar-new-year-2027-mount-and-pets-datamined",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-02T21:51:29Z",
-   "fetchedAt": "2026-12-02T22:05:21Z",
-   "summary": "The mount and pet for the 2027 Lunar New Year have been datamined and the summon animation for the mount includes a surprise. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56298-lunar-new-year-2027-mount-and-pets-datamined.jpg"
-  },
-  {
-   "id": "0969019d1cdb544d",
-   "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
-   "url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-02T21:46:10Z",
-   "fetchedAt": "2026-12-02T22:05:21Z",
-   "summary": "The NSA is calling for immediate security upgrades after AI companies made new discoveries that could put existing cryptographic systems at risk.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8WA9XQSG19QZDF2YMWXRE3N/hi-the-quantum-gap-why-bitcoin-and-ethereum-are-taking-opposite-paths-on-security.jpg"
-  },
-  {
-   "id": "79335d3456881135",
-   "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
-   "url": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-02T21:33:40Z",
-   "fetchedAt": "2026-12-02T22:05:21Z",
-   "summary": "Former Economy Minister Paulo Guedes advised OnilX, a crypto investment firm under federal investigation for suspected fraud and money laundering.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W189KV8Z6QKGD15QGXGM1M/hi-the-most-famous-financial-pyramids-in-the-crypto-world-1.png"
-  },
-  {
-   "id": "f4603ad01f43fc9c",
-   "title": "Starlink-Satellit stürzt ab: 2-Tonnen-Koloss nach Starship-Start von SpaceX außer Kontrolle",
-   "url": "https://www.msn.com/de-de/technik/weltraumforschung/starlink-satellit-st%C3%BCrzt-ab-2-tonnen-koloss-nach-starship-start-von-spacex-au%C3%9Fer-kontrolle/ar-AA2iL2YO",
-   "source": "Merkur.de via MSN",
-   "topic": "spacex",
-   "published": "2026-12-02T20:51:21Z",
-   "fetchedAt": "2026-12-03T06:05:18Z",
-   "summary": "Rückschlag für SpaceX: Ein zwei Tonnen schwerer Starlink-Satellit ist nach dem Starship-Start ausgefallen und stürzt nun unkontrolliert in die Atmosphäre.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship",
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.OicnS2vQ5_52pKLyGjVpaw&pid=News"
-  },
-  {
-   "id": "09b15dfdf9df36b3",
-   "title": ": Das Cybercab von Tesla, plötzlich fehlt das Lenkrad",
-   "url": "https://www.lr-online.de/nachrichten/brandenburg/gigafactory-in-gruenheide-das-cybercab-von-tesla-ploetzlich-fehlt-das-lenkrad-79807739.html",
-   "source": "Lausitzer Rundschau",
-   "topic": "tesla",
-   "published": "2026-12-02T20:20:00Z",
-   "fetchedAt": "2026-12-03T18:05:28Z",
-   "summary": "Wer zum ersten Mal Platz nimmt, sucht unwillkürlich nach etwas, das es nicht mehr gibt. Teslas autonomes Taxi wirkt wie eine Vision aus ferner Zukunft. Doch die beginnt früher als gedacht.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.3WyJTZrs_Ww9LDYrd3FYcA&pid=News"
-  },
-  {
-   "id": "3385de1901aec98b",
-   "title": "Why Coinbase took its stablecoin rewards case to the Fed",
-   "url": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-02T20:18:37Z",
-   "fetchedAt": "2026-12-02T21:05:24Z",
-   "summary": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VEPWQSVTX3SBTKGWZN8Y63/bank-building-hall-entrance-door-fed-1.jpg"
-  },
-  {
-   "id": "7157ad76b11c1fc4",
-   "title": "Lunar New Year 2027 Mount and Pet Rewards Preview",
-   "url": "https://www.mmo-champion.com/content/14739-Lunar-New-Year-2027-Mount-and-Pet-Rewards-Preview",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-02T20:18:00Z",
-   "fetchedAt": "2026-12-02T21:05:24Z",
-   "summary": "Lunar New Year 2027 Mount and Pet Rewards Preview The upcoming Lunar New Year 2027 mount and pet rewards have been decrypted on the live servers. Qi Yang, the Gallant Guide Kabonk Kabonk isn't the most coordinated critter, but this kid's a bright little spark full of pent-up ener",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/LunarNewYear2027Mount.jpg"
   }
  ]
 }
