@@ -6,10 +6,13 @@
 // POST mode:
 //   "vorschlag"  beim Tippen bis zu 6 kurze Vorschläge
 //   "verstehen"  beim Absenden: was will Sebastian wissen, sinnvolle Schlagworte (Wortgruppen),
-//                2 bis 3 vollständige News-Suchanfragen, Verbindungen, Themen-Ideen
+//                2 bis 3 vollständige News-Suchanfragen, Verbindungen, Themen-Ideen und bei der ersten Frage
+//                eine kurze Rückfrage mit 3 bis 4 Antwort-Chips (nachgefragt: true schaltet sie ab)
 //   "suchen"     holt für die Suchanfragen sofort aktuelle Artikel (Bing News, sonst Google News),
 //                ohne KI
-//   "antwort"    beantwortet den Gedanken aus den gefundenen Artikeln, mit Quellennummern
+//   "antwort"    liest die wichtigsten Artikel im Volltext und beantwortet den Gedanken als Analyse
+//                (Kern, Punkte mit Quellennummern, Einordnung, offene Fragen)
+//   "erkenntnisse"  wertet die Info-Welt aus (gespeicherte Gespräche und Likes): Muster, Entwicklungen, Lücken
 //   "lage"       Einordnung der aktuellen Artikel eines Themas
 //   "videos"     sucht passende YouTube-Videos, bewertet sie (Relevanz, Aufrufe, Alter, Länge,
 //                bekannte und gelikte Kanäle) und lässt die KI die besten 3 auswählen
@@ -24,9 +27,9 @@
 // Vorschläge beim Tippen kommen oft und müssen schnell sein: kleines Modell. Der Rest braucht
 // gutes Deutsch und Sorgfalt: großes Modell.
 const BIG = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
-const WORKERS_MODEL = { vorschlag: "@cf/meta/llama-3.1-8b-instruct-fast", verstehen: BIG, antwort: BIG, lage: BIG, videos: BIG, plan: BIG, recherche: BIG };
+const WORKERS_MODEL = { vorschlag: "@cf/meta/llama-3.1-8b-instruct-fast", verstehen: BIG, antwort: BIG, lage: BIG, videos: BIG, plan: BIG, recherche: BIG, erkenntnisse: BIG };
 const GEMINI_MODEL = "gemini-2.5-flash";
-const MAX_TOKENS = { vorschlag: 300, verstehen: 700, antwort: 1400, lage: 1300, videos: 500, plan: 400, recherche: 2000 };
+const MAX_TOKENS = { vorschlag: 300, verstehen: 900, antwort: 1800, lage: 1300, videos: 500, plan: 400, recherche: 2000, erkenntnisse: 1500 };
 const UA = "Mozilla/5.0 (compatible; SKNews/1.0)";
 
 const json = (data, status = 200) => new Response(JSON.stringify(data), {
@@ -38,7 +41,7 @@ const list = (a, n, len = 60) => (Array.isArray(a) ? a : a ? [a] : []).map(x => 
 const nums = (a, max) => (Array.isArray(a) ? a : []).map(Number).filter(n => Number.isInteger(n) && n > 0 && n <= max).slice(0, 6);
 
 function artikelListe(arts){
-  return arts.map((a, i) => `[${i + 1}] ${cut(a?.title, 200)} (${cut(a?.source, 40)}, ${cut(a?.date, 10)})${a?.summary ? ": " + cut(a.summary, 300) : ""}`).join("\n");
+  return arts.map((a, i) => `[${i + 1}] ${cut(a?.title, 200)} (${cut(a?.source, 40)}, ${cut(a?.date, 10)})${a?.text ? "\n   Volltext: " + cut(a.text, 2200) : a?.summary ? ": " + cut(a.summary, 300) : ""}`).join("\n");
 }
 
 function prompt(mode, b){
@@ -68,13 +71,16 @@ ${kontext}
 Sein Gedanke: "${cut(b.text, 2000)}"
 
 Antworte nur mit JSON in genau dieser Form:
-{"verstanden": "…", "thema": "…", "schlagworte": ["…"], "suchanfragen": ["…"], "verbindungen": [{"thema": "…", "grund": "…"}], "neue_themen": ["…"]}
+{"verstanden": "…", "thema": "…", "schlagworte": ["…"], "suchanfragen": ["…"], "verbindungen": [{"thema": "…", "grund": "…"}], "neue_themen": ["…"], "nachfrage": "…", "optionen": ["…"]}
 - verstanden: ein Satz, als Frage oder Interesse formuliert, was er wissen will (z. B. "Welche AR-Brille mit 6DoF-Tracking taugt aktuell als Beamer-Ersatz für 4K-Inhalte?")
 - thema: wohin das gehört: genau einer seiner Themennamen aus der Liste, wenn es passt, sonst ein neuer kurzer Themenname (1 bis 3 Wörter, z. B. "AR-Brillen")
 - schlagworte: 3 bis 6 aussagekräftige Begriffe oder Wortgruppen im Zusammenhang (z. B. "AR-Brille mit 6DoF", "Beamer-Ersatz", "4K-Bildqualität"), keine Füllwörter, keine allgemeinen Einzelwörter wie "Technik"
 - suchanfragen: 2 bis 3 präzise News-Suchanfragen mit 3 bis 7 Wörtern, die zusammen die Frage abdecken; für internationale Technik-Themen darf eine davon Englisch sein
 - verbindungen: bis zu 2 seiner anderen Themen, die wirklich damit zusammenhängen, mit kurzem Grund (höchstens 12 Wörter); leer, wenn keins passt
 - neue_themen: höchstens 2 Themenbereiche, die er noch nicht hat
+${b.nachgefragt ? `- nachfrage: leer lassen, er hat deine Rückfrage schon beantwortet; beziehe seine Antwort aus dem Gespräch in verstanden und suchanfragen ein
+- optionen: leer` : `- nachfrage: eine kurze, freundliche Rückfrage (höchstens 15 Wörter), was ihn daran genau interessiert, damit die Recherche wirklich passt (z. B. "Geht es dir eher um Zulassung und Zeitplan oder um Technik und Konkurrenz?"). Nur leer lassen, wenn die Frage schon ganz konkret ist.
+- optionen: 3 bis 4 kurze Antworten auf die Rückfrage (2 bis 6 Wörter), deutlich verschiedene Blickwinkel; leer, wenn keine Rückfrage`}
 Alles auf Deutsch außer Eigennamen und der optionalen englischen Suchanfrage.`;
   }
   if (mode === "antwort") {
@@ -85,15 +91,29 @@ ${kontext}
 Sein Gedanke: "${cut(b.text, 2000)}"
 So hast du ihn verstanden: "${cut(b.verstanden, 300)}"
 
-Gefundene aktuelle Artikel (Nummer, Titel, Quelle, Datum, Anriss):
+Gefundene aktuelle Artikel (Nummer, Titel, Quelle, Datum, Anriss; die wichtigsten mit Volltext):
 ${artikelListe(arts)}
 
-Beantworte seine Frage so gut es mit diesen Artikeln geht. Stütze dich nur auf die Artikel, erfinde keine Fakten, Produkte oder Zahlen, und nenne zu jeder Aussage die Artikelnummern. Wenn die Artikel die Frage nicht beantworten, sag das ehrlich und was fehlt.
+Beantworte seine Frage als kurze, gute Analyse, nicht als Aufzählung von Schlagzeilen. Stütze dich nur auf die Artikel, erfinde keine Fakten, Produkte oder Zahlen, und nenne zu jeder Aussage die Artikelnummern. Konkrete Zahlen, Daten, Namen und Termine aus den Volltexten sind wichtiger als allgemeine Sätze. Wenn die Artikel die Frage nicht beantworten, sag das ehrlich und was fehlt.
 Antworte nur mit JSON in genau dieser Form:
-{"kern": "2 bis 4 Sätze direkte Antwort", "punkte": [{"text": "konkrete Erkenntnis, Option oder Entwicklung in 1 bis 2 Sätzen", "quellen": [1, 3]}], "offen": ["was noch unklar ist oder worauf er achten sollte"], "weiter": ["sinnvolle nächste Frage oder Suche"]}
-- punkte: 2 bis 5, zusammengehörige Artikel bündeln
+{"kern": "2 bis 4 Sätze direkte Antwort", "punkte": [{"text": "konkrete Erkenntnis, Option oder Entwicklung in 1 bis 2 Sätzen", "quellen": [1, 3]}], "einordnung": "2 bis 3 Sätze: was ist belegt, was ist Ankündigung, Hype oder Meinung, wo widersprechen sich Quellen, was bedeutet das für ihn", "offen": ["was noch unklar ist oder worauf er achten sollte"], "weiter": ["sinnvolle nächste Frage oder Suche"]}
+- punkte: 3 bis 5, zusammengehörige Artikel bündeln, Dubletten zusammenfassen
 - offen: bis zu 3, weiter: bis zu 3
 Alles auf Deutsch.`;
+  }
+  if (mode === "erkenntnisse") {
+    const ein = (Array.isArray(b.eintraege) ? b.eintraege : []).slice(0, 40).map((e, i) =>
+      `[${i + 1}] ${cut(e?.datum, 10)} · ${cut(e?.thema, 40) || "ohne Thema"} · Frage: ${cut(e?.frage, 240)}${e?.kern ? `\n   Ergebnis: ${cut(e.kern, 400)}` : ""}${list(e?.likes, 8, 140).length ? `\n   Gelikt: ${list(e.likes, 8, 140).join(" | ")}` : ""}`).join("\n");
+    return `Du bist Sebastians persönlicher Analyst. Unten steht seine Info-Welt: alles, was er sein News-Dashboard gefragt und was er gelikt hat, neueste zuerst. Leite daraus echte Erkenntnisse ab, keine Wiederholung der Liste.
+Alle Themen des Nutzers: ${themen}
+
+Einträge (Nummer, Datum, Thema, Frage, Ergebnis, gelikte Artikel):
+${ein}
+
+Antworte nur mit JSON in genau dieser Form:
+{"bild": "2 bis 3 Sätze: wofür er sich wirklich interessiert und warum, über die Themennamen hinaus", "muster": [{"text": "wiederkehrendes Interesse oder Zusammenhang zwischen Themen, 1 bis 2 Sätze", "eintraege": [1, 4]}], "entwicklungen": [{"text": "was sich über die Zeit in seinen Themen getan hat (aus den Ergebnissen), 1 bis 2 Sätze", "eintraege": [2, 5]}], "luecken": ["was zu seinen Interessen passt, er aber noch nicht verfolgt"], "fragen": ["konkrete nächste Frage an das Dashboard, 5 bis 14 Wörter"]}
+- muster: 2 bis 4, entwicklungen: bis zu 4 (leer, wenn die Einträge dafür zu dünn sind), luecken: bis zu 3, fragen: 3
+Stütze dich nur auf die Einträge und nenne die Nummern. Alles auf Deutsch.`;
   }
   // lage
   const arts = (Array.isArray(b.articles) ? b.articles : []).slice(0, 25);
@@ -155,8 +175,14 @@ function aufraeumen(mode, d){
     verbindungen: (Array.isArray(d.verbindungen) ? d.verbindungen : []).slice(0, 2)
       .map(v => ({ thema: cut(v?.thema, 60), grund: cut(v?.grund, 120) })).filter(v => v.thema),
     neue_themen: list(d.neue_themen, 2, 40),
+    nachfrage: cut(d.nachfrage, 180),
+    optionen: cut(d.nachfrage, 10) ? list(d.optionen, 4, 60) : [],
   };
-  if (mode === "antwort") return { kern: cut(d.kern, 900), punkte: punkte(25), offen: list(d.offen, 3, 200), weiter: list(d.weiter, 3, 120) };
+  if (mode === "antwort") return { kern: cut(d.kern, 900), punkte: punkte(25), einordnung: cut(d.einordnung, 700), offen: list(d.offen, 3, 200), weiter: list(d.weiter, 3, 120) };
+  if (mode === "erkenntnisse") {
+    const refs = a => (Array.isArray(a) ? a : []).slice(0, 4).map(x => ({ text: cut(x?.text, 400), eintraege: nums(x?.eintraege, 40) })).filter(x => x.text);
+    return { bild: cut(d.bild, 600), muster: refs(d.muster), entwicklungen: refs(d.entwicklungen), luecken: list(d.luecken, 3, 200), fragen: list(d.fragen, 3, 140) };
+  }
   return { kern: cut(d.kern, 600), punkte: punkte(25), fuer_dich: cut(d.fuer_dich, 300), offen: list(d.offen, 3, 200) };
 }
 
@@ -351,6 +377,16 @@ async function artikelText(url){
   return cut(teile.join(" "), 2200);
 }
 
+// Die ersten (wichtigsten) lesbaren Artikel im Volltext holen, parallel, höchstens ~9 Sekunden.
+// Schreibt a.text und gibt zurück, wie viele gelesen wurden.
+async function volltexte(arts, n = 5){
+  const lesbar = arts.filter(a => /^https?:\/\//.test(a?.url || "") && !a.url.includes("news.google") && !/youtube\.com|youtu\.be/.test(a.url)).slice(0, n);
+  const res = await Promise.allSettled(lesbar.map(a => artikelText(a.url)));
+  let k = 0;
+  lesbar.forEach((a, i) => { if (res[i].status === "fulfilled" && res[i].value.length > 200) { a.text = res[i].value; k++; } });
+  return k;
+}
+
 async function frageKI(env, p, mode){
   let fehler = "";
   for (const frage of kiListe(env)) {
@@ -461,7 +497,7 @@ export async function onRequestPost({ request, env }){
 
   let b;
   try { b = await request.json(); } catch { return json({ error: "kein JSON" }, 400); }
-  const mode = ["vorschlag", "verstehen", "suchen", "antwort", "lage", "videos", "recherche"].includes(b?.mode) ? b.mode : "verstehen";
+  const mode = ["vorschlag", "verstehen", "suchen", "antwort", "lage", "videos", "recherche", "erkenntnisse"].includes(b?.mode) ? b.mode : "verstehen";
 
   if (mode === "suchen") {
     const queries = list(b.queries, 3, 90).filter(q => q.length >= 3);
@@ -479,17 +515,29 @@ export async function onRequestPost({ request, env }){
     try { return json(await recherche(b, env)); }
     catch (e) { return json({ error: String(e?.message || e).slice(0, 200) }, 502); }
   }
-  const needsArticles = mode === "lage";
-  if (needsArticles ? !(Array.isArray(b?.articles) && b.articles.length) : cut(b?.text, 10).length < 3) return json({ error: "zu wenig Text" }, 400);
+  if (mode === "erkenntnisse") {
+    if (!(Array.isArray(b.eintraege) && b.eintraege.length >= 2)) return json({ error: "zu wenig Einträge" }, 400);
+  } else {
+    const needsArticles = mode === "lage";
+    if (needsArticles ? !(Array.isArray(b?.articles) && b.articles.length) : cut(b?.text, 10).length < 3) return json({ error: "zu wenig Text" }, 400);
+  }
 
   const fragen = kiListe(env);
   if (!fragen.length) return json({ error: "keine KI eingerichtet" }, 503);
+  let gelesen = 0;
+  if (mode === "antwort") {
+    b.articles = (Array.isArray(b.articles) ? b.articles : []).slice(0, 25).map(a => ({ ...a, text: "" }));
+    gelesen = await volltexte(b.articles);
+  }
   const p = prompt(mode, b);
   let fehler = "";
   for (const frage of fragen) {
     try {
       const { data, by } = await frage(env, p, mode);
-      return json({ ...aufraeumen(mode, data || {}), by });
+      const out = { ...aufraeumen(mode, data || {}), by };
+      if (mode === "verstehen" && b.nachgefragt) { out.nachfrage = ""; out.optionen = []; }
+      if (mode === "antwort") out.gelesen = gelesen;
+      return json(out);
     } catch (e) {
       fehler = String(e?.message || e).slice(0, 200);
     }
