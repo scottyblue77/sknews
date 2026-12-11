@@ -1,6 +1,59 @@
 {
- "generatedAt": "2026-12-11T15:05:19Z",
+ "generatedAt": "2026-12-11T16:05:20Z",
  "articles": [
+  {
+   "id": "a4af542c57d65d7d",
+   "title": "New Reusable Augment in Patch 12.2 Costs 100k Gold",
+   "url": "https://www.wowhead.com/news=384162/new-reusable-augment-in-patch-12-2-costs-100k-gold",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-11T16:00:00Z",
+   "fetchedAt": "2026-12-11T16:05:20Z",
+   "summary": "On the Patch 12.2 PTR, a new reusable augment rune is available at Renown 15 with the new faction and costs 100k gold. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56410-new-reusable-augment-in-patch-12-2-costs-100k-gold.jpg"
+  },
+  {
+   "id": "4f3c8fe48c5aec05",
+   "title": "Gesundheitswesen: Solide Geschäfte mit Blutwerten",
+   "url": "https://www.faz.net/aktuell/finanzen/diagnostyka-solides-laborgeschaeft-in-polen-mit-margenproblemen-201757390.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-11T15:58:44Z",
+   "fetchedAt": "2026-12-11T16:05:20Z",
+   "summary": "Der Warschauer Laborbetreiber Diagnostyka gewinnt durch Zukäufe an Volumen. An der Börse zählt jedoch zunehmend, was davon als Ertrag hängen bleibt.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/40b988b90070/w3907h2198x0y272/202612/abe5683f-7f51-49dc-8cf4-bd9f8596f246/mit-bluttests-wird-geld.webp"
+  },
+  {
+   "id": "0a64827b992e1a41",
+   "title": "Watch Tesla FSD v15 dodge a T-bone crash from a red light runner",
+   "url": "https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-11T15:51:45Z",
+   "fetchedAt": "2026-12-11T16:05:20Z",
+   "summary": "Tesla highlights FSD v15 braking to a stop as an SUV ran a red light. The post Watch Tesla FSD v15 dodge a T-bone crash from a red light runner appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-fsd-parking-spot-selection-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "423abe41e3057e45",
+   "title": "Förderbanken: Brandenburg wird alleiniger Bankeneigentümer",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/ilb-brandenburg-kauft-von-nrw-bank-201760944.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-11T15:34:19Z",
+   "fetchedAt": "2026-12-11T16:05:20Z",
+   "summary": "Auch Mecklenburg-Vorpommern will wie zuvor schon Sachsen-Anhalt eine eigene Förderbank. Wachsen da wie zuvor die Landesbanken wieder Staatsbanken ohne echtes Geschäftsmodell heran?",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/ecdc253e9d21/w4800h2700x0y394/202607/43601.0.2354702020/die-landesregierung-will-den.webp"
+  },
   {
    "id": "88dc567f66149582",
    "title": "Text to Speech Now Playing Through Dialogue Sound Channel in Patch 12.1.7",
@@ -293,6 +346,23 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.9pHvH1QTiir-84dwtKa0SQ&pid=News"
+  },
+  {
+   "id": "41de580705f56078",
+   "title": "Tesla bereitet in Grünheide Bau neuer Halle für Cybercabs vor",
+   "url": "https://www.finanzen.net/nachricht/aktien/tesla-bereitet-in-gruenheide-bau-neuer-halle-fuer-cybercabs-vor-16114083",
+   "source": "finanzen.net",
+   "topic": "tesla",
+   "published": "2026-12-11T03:12:00Z",
+   "fetchedAt": "2026-12-11T16:05:20Z",
+   "summary": "Kaufen und verkaufen direkt aus News, Analysen und Kurslisten. Alle Handelsfunktionen von Finanzen invest sind bei Finanzen.net integriert.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Aktie",
+    "Tesla Cybercab"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "ad515daafdcbd7c7",
@@ -11272,75 +11342,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.2ECw6_Y0m38bc2MKKrh2sw&pid=News"
-  },
-  {
-   "id": "f8af18c0487b892d",
-   "title": "Philantrophie: Warren Buffett und die Kunst des Gebens",
-   "url": "https://www.faz.net/aktuell/finanzen/warren-buffett-wie-der-investor-milliarden-fuer-das-wohl-der-welt-spendete-accg-201739335.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-03T01:46:08Z",
-   "fetchedAt": "2026-12-03T02:05:18Z",
-   "summary": "Der verstorbene Investor wollte mit seinen Spenden die Welt verändern und andere Milliardäre dazu bewegen, es ihm gleichzutun.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/7cf1ce61f736/w5465h3074x0y284/202612/815c1749-3ca4-4b31-9066-97c046521fdf/ein-portrait-bild-und-eine.webp"
-  },
-  {
-   "id": "dfac8cc2bcf0e1c7",
-   "title": "California becomes 14th state to sue Kalshi over sports contracts",
-   "url": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-03T01:41:54Z",
-   "fetchedAt": "2026-12-03T02:05:18Z",
-   "summary": "California is seeking to block Kalshi’s sports contracts statewide, adding to at least 13 other states that have already brought civil cases against the company.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg"
-  },
-  {
-   "id": "7d8598898bc8c771",
-   "title": "Omnium Folio Reportedly Pulling Mobs Out of Combat with Patch 12.1.7",
-   "url": "https://www.wowhead.com/news=384057/omnium-folio-reportedly-pulling-mobs-out-of-combat-with-patch-12-1-7",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-03T01:34:07Z",
-   "fetchedAt": "2026-12-03T02:05:18Z",
-   "summary": "According to multiple reports, the Omnium Folio is once again pulling mobs out of combat. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56303-omnium-folio-reportedly-pulling-mobs-out-of-combat-with-patch-12-1-7.jpg"
-  },
-  {
-   "id": "c9d8490e71606f5e",
-   "title": "Bitcoin-Kurs erreicht Niveau der letzten drei Bärenmärkte: Steht eine 128-%-Rallye bevor?",
-   "url": "https://de.finance.yahoo.com/nachrichten/bitcoin-kurs-erreicht-niveau-letzten-133015607.html",
-   "source": "Yahoo Finanzen",
-   "topic": "crypto",
-   "published": "2026-12-03T00:30:00Z",
-   "fetchedAt": "2026-12-03T18:05:28Z",
-   "summary": "Der Bitcoin-Kurs erreichte 60 Wochen nach seinem Hoch ein Tief, fast am Punkt, an dem die letzten drei Bärenmärkte endeten. Folgt eine Rallye?",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.nQdfnqcZ2xPrICSUfbwqPg&pid=News"
-  },
-  {
-   "id": "ac987f9f31b0ace9",
-   "title": "Börse: Dax startet im Plus, Anleger richten Blick auf Nvidia",
-   "url": "https://www.msn.com/de-ch/finanzen/top-aktien/b%C3%B6rse-dax-startet-im-plus-anleger-richten-blick-auf-nvidia/ar-AA2iL6N7",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-12-03T00:28:36Z",
-   "fetchedAt": "2026-12-03T09:05:18Z",
-   "summary": "Der Dax ist am Donnerstag positiv in den Handel gestartet. Die ⁠Anleger blicken vor allem ⁠auf die Entwicklungen beim KI-Chipriesen Nvidia. Am deutschen Aktienmarkt stehen die Papiere von Jenoptik, SA ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.pdGLm4dluxknEbfT86ftow&pid=News"
   }
  ]
 }
