@@ -1,6 +1,33 @@
 {
- "generatedAt": "2026-12-11T19:05:19Z",
+ "generatedAt": "2026-12-11T20:05:19Z",
  "articles": [
+  {
+   "id": "65684cc501b5cea9",
+   "title": "Ledger finds seven more apps affected by private key vulnerability",
+   "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-11T19:59:39Z",
+   "fetchedAt": "2026-12-11T20:05:19Z",
+   "summary": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png"
+  },
+  {
+   "id": "6d37b8efbb477626",
+   "title": "Tesla Cybercab deliveries are nearing, here’s what the fine print says",
+   "url": "https://www.teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-11T19:57:15Z",
+   "fetchedAt": "2026-12-11T20:05:19Z",
+   "summary": "Tesla is gearing up for the first deliveries of the Cybercab, and now that some owners are getting VINs and receiving paperwork, some of the fine print is revealing some of the things owners are going to put up with in order to have possession of the two-seat, ride-hailing vehicl",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/04/tesla-cybercab-production-line-gigafactory-1000x600.jpg",
+   "imgTried": true
+  },
   {
    "id": "53997be37358d90a",
    "title": "WoW: Forever Raids, Forever Podcast, Midnight Season 3 Delves - WoW Weekly",
@@ -11305,34 +11332,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.nQ5_eox6QITOHkkgmRbgAA&pid=News"
-  },
-  {
-   "id": "459310c759d50bd1",
-   "title": "Cash is getting tight again and the Dollar Index is rallying",
-   "url": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-03T03:30:30Z",
-   "fetchedAt": "2026-12-03T04:05:17Z",
-   "summary": "Cash is getting harder to borrow in U.S. money markets, pushing short-term funding costs higher and lifting the dollar.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/0469313dfda8d51565fcec0eeb87746d4b45ae47-2400x1350.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "35aca5498ed9dd48",
-   "title": "SpaceX: Der große Starlink-Absturz – Darum lässt Musk 1000 Satelliten verglühen",
-   "url": "https://www.welt.de/wirtschaft/plus6b11378b5dd56e60f2c8b218/spacex-der-grosse-starlink-absturz-darum-laesst-musk-1000-satelliten-vergluehen.html",
-   "source": "WELT",
-   "topic": "spacex",
-   "published": "2026-12-03T03:20:00Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Es ist die größte Aufräumaktion in der Geschichte des Weltalls: SpaceX sortiert gut neun Prozent seiner Satelliten aus, obwohl sie noch funktionieren. Damit verglühen mehr von Musks Satelliten, als di ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.1Po-s9Z6wopdvl3fZpOWEg&pid=News"
   }
  ]
 }
