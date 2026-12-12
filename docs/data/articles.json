@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-12T07:05:20Z",
+ "generatedAt": "2026-12-12T08:05:23Z",
  "articles": [
+  {
+   "id": "edf188675f1caaea",
+   "title": "Talebound Hotfixes - December 11, 2026",
+   "url": "https://www.mmo-champion.com/content/14781-Talebound-Hotfixes-December-11-2026",
+   "source": "mmo-champion.com",
+   "topic": "wow",
+   "published": "2026-12-12T07:05:00Z",
+   "fetchedAt": "2026-12-12T08:05:23Z",
+   "summary": "Talebound Hotfixes - December 11, 2026 Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Talebound Powers Glass Cannon now reduces your maximum Barrier by 50% (was by a flat 30). Darkhaven Fixed an issue where Witch’s Coven ability could sometimes reset the Alexand",
+   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
+   "matched": [],
+   "image": "",
+   "imgTried": true
+  },
   {
    "id": "305f1e9a0b55ea68",
    "title": "Was der digitale Euro bringen soll",
@@ -2337,6 +2351,22 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56373-knowledge-point-patron-orders-have-all-materials-provided-in-patch-12-2.png"
+  },
+  {
+   "id": "373a0c8db8a03aea",
+   "title": "iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc)",
+   "url": "https://www.finanzen.at/etf/ishares-sp-500-information-technology-sector-etf-ie00b3wjkg14",
+   "source": "finanzen",
+   "topic": "aktien",
+   "published": "2026-12-09T13:58:00Z",
+   "fetchedAt": "2026-12-12T08:05:23Z",
+   "summary": "So investiert der iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc): Der Fonds bildet möglichst genau die ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "55978d0696c356f3",
@@ -11296,37 +11326,6 @@
     "Tesla Aktie"
    ],
    "image": ""
-  },
-  {
-   "id": "16a38ec90fbfe19c",
-   "title": "Opening Bell: Bitcoin, S&P 500, Strategy, Palo Alto, IonQ, Arqit Quantum, Disney, SharkNinja",
-   "url": "https://www.deraktionaer.de/videos/boersen-maerkte/opening-bell-bitcoin-sp-500-strategy-palo-alto-ionq-arqit-quantum-disney-sharkninja-20460180.html",
-   "source": "DER AKTIONÄR",
-   "topic": "crypto",
-   "published": "2026-12-03T05:35:00Z",
-   "fetchedAt": "2026-12-03T16:05:10Z",
-   "summary": "Der Bitcoin fällt um 13 % unter sein Tief. Quantencomputer belasten den Kryptosektor, während Cybersecurity-Werte und Disney ansteigen. SharkNinja erzielt 136 % Gewinn.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin",
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.1Wm6LBIwpjH0HJs19FEZWA&pid=News"
-  },
-  {
-   "id": "a245f82d8a088003",
-   "title": "Neues Update für WoW Midnight ist live",
-   "url": "https://www.hardwareluxx.de/index.php/news/software/spiele/71175-echos-des-weltenkerns-neues-update-fuer-wow-midnight-ist-live.html",
-   "source": "Hardwareluxx",
-   "topic": "wow",
-   "published": "2026-12-03T05:24:00Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Im Mittelpunkt des Updates steht eine neue Storykampagne, in der Spieler gemeinsam mit Arator, Brinthe, Dagran und Brann den beschädigten Kernweg durchqueren. Dabei handelt es sich um den letzten ...",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.c4hi9Ye3A-MI5WuSUg4g0g&pid=News"
   }
  ]
 }
