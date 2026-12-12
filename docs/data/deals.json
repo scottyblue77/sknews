@@ -1,5 +1,5 @@
 {
- "updated": 1797003721,
+ "updated": 1797063859,
  "products": [
   {
    "id": "samsung-neo-g9-57-de",
@@ -18,8 +18,8 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "ALTERNATE GmbH",
-     "observed": 1797003721,
-     "cents": 144899,
+     "observed": 1797063859,
+     "cents": 147899,
      "available": 1,
      "url": "https://www.alternate.de/Samsung/Odyssey-Neo-G95NC-S57CG954NU-Gaming-Monitor/html/product/100012937",
      "campaign": "",
@@ -29,8 +29,8 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "BECHTLE",
-     "observed": 1797003721,
-     "cents": 151300,
+     "observed": 1797063859,
+     "cents": 151200,
      "available": 1,
      "url": "https://www.bechtle.com/shop/samsung-odyssey-neo-g95nc-curved-monitor--4767885--p",
      "campaign": "",
@@ -51,7 +51,7 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "cls-computer.de",
-     "observed": 1796949373,
+     "observed": 1797063859,
      "cents": 138097,
      "available": 1,
      "url": "https://cls-computer.de/cls-hardware/samsung-odyssey-neo-g9-s57cg954nu-gaming-monitor-145cm-57-pcs8467413",
@@ -62,8 +62,8 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "Easynotebooks",
-     "observed": 1796949373,
-     "cents": 154560,
+     "observed": 1797063859,
+     "cents": 156046,
      "available": 1,
      "url": "https://www.easynotebooks.de/Aktionen/Aktionen/397084/Samsung-Odyssey-Neo-G9-G95NC-LS57CG954NUXEN-Curved-Monitor-144.8cm-57-Dual-UHD-VA-1ms",
      "campaign": "",
@@ -101,19 +101,30 @@
      "url": "https://www.office-partner.de/samsung-odyssey-neo-g9-s57cg954nu-gaming-monitor-145-cm-57-27866122",
      "campaign": "",
      "shipping_known": 1
+    },
+    {
+     "watch": "samsung-neo-g9-57-de",
+     "source": "ki",
+     "merchant": "Future-X",
+     "observed": 1797063859,
+     "cents": 177829,
+     "available": 1,
+     "url": "https://www.future-x.de/Samsung-Odyssey-Neo-G9-S57CG954NU-G95NC-Series-QLED-Monitor-gebogen-144-cm-57-HDR-VA-Schwarz-weiss/999729176",
+     "campaign": "",
+     "shipping_known": 0
     }
    ],
    "shops": [],
    "current": {
     "watch": "samsung-neo-g9-57-de",
     "source": "web",
-    "merchant": "ALTERNATE GmbH",
-    "observed": 1797003721,
-    "cents": 144899,
+    "merchant": "cls-computer.de",
+    "observed": 1797063859,
+    "cents": 138097,
     "available": 1,
-    "url": "https://www.alternate.de/Samsung/Odyssey-Neo-G95NC-S57CG954NU-Gaming-Monitor/html/product/100012937",
+    "url": "https://cls-computer.de/cls-hardware/samsung-odyssey-neo-g9-s57cg954nu-gaming-monitor-145cm-57-pcs8467413",
     "campaign": "",
-    "shipping_known": 1
+    "shipping_known": 0
    },
    "history": [
     {
@@ -175,10 +186,14 @@
     {
      "day": 1796947200,
      "cents": 138097
+    },
+    {
+     "day": 1797033600,
+     "cents": 138097
     }
    ],
-   "history_days": 15,
-   "baseline_days": 14,
+   "history_days": 16,
+   "baseline_days": 15,
    "median30": null,
    "drop_percent_actual": null,
    "prior_low": 138097,
@@ -313,6 +328,10 @@
      [
       1797003721,
       144899
+     ],
+     [
+      1797063859,
+      147899
      ]
     ],
     "BECHTLE": [
@@ -443,6 +462,10 @@
      [
       1797003721,
       151300
+     ],
+     [
+      1797063859,
+      151200
      ]
     ],
     "notebook.de": [
@@ -511,6 +534,10 @@
      [
       1796949373,
       138097
+     ],
+     [
+      1797063859,
+      138097
      ]
     ],
     "Easynotebooks": [
@@ -569,6 +596,10 @@
      [
       1796949373,
       154560
+     ],
+     [
+      1797063859,
+      156046
      ]
     ],
     "beamer-discount.de": [
@@ -624,6 +655,12 @@
       1796886341,
       142900
      ]
+    ],
+    "Future-X": [
+     [
+      1797063859,
+      177829
+     ]
     ]
    }
   }
@@ -641,7 +678,7 @@
    "source": "duckduckgo",
    "ok": true,
    "query": "8806094972313",
-   "hits": 34
+   "hits": 36
   },
   {
    "watch": "samsung-neo-g9-57-de",
@@ -655,28 +692,28 @@
    "source": "duckduckgo",
    "ok": true,
    "query": "LS57CG954NUXEN",
-   "hits": 36
+   "hits": 40
   },
   {
    "watch": "samsung-neo-g9-57-de",
    "source": "bing",
    "ok": true,
    "query": "LS57CG954NUXEN kaufen",
-   "hits": 10
+   "hits": 0
   },
   {
    "watch": "samsung-neo-g9-57-de",
    "source": "duckduckgo",
    "ok": true,
    "query": "LS57CG954NUXEN kaufen",
-   "hits": 37
+   "hits": 36
   },
   {
    "watch": "samsung-neo-g9-57-de",
    "source": "www.alternate.de",
    "url": "https://www.alternate.de/Samsung/Odyssey-Neo-G95NC-S57CG954NU-Gaming-Monitor/html/product/100012937",
    "ok": true,
-   "found": 139900,
+   "found": 142900,
    "via": "web"
   },
   {
@@ -691,37 +728,46 @@
    "source": "www.bechtle.com",
    "url": "https://www.bechtle.com/shop/samsung-odyssey-neo-g95nc-curved-monitor--4767885--p",
    "ok": true,
-   "found": 151300,
+   "found": 151200,
    "via": "web"
   },
   {
    "watch": "samsung-neo-g9-57-de",
-   "source": "images.samsung.com",
-   "url": "https://images.samsung.com/is/content/samsung/assets/de/display/pdf/Datenblatt_Gaming-Monitor_LS57CG954NUXEN.pdf",
-   "ok": false,
-   "error": "keine Produktdaten (KI-Schlüssel fehlt)"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.mindfactory.de",
-   "url": "https://www.mindfactory.de/product_info.php/57Zoll--144-78cm--Samsung-Odyssey-Neo-G9-G95NC-schwarz-weiss-7680x2160-_1506309.html",
-   "ok": false,
-   "error": "HTTPError"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.electronis.de",
-   "url": "https://www.electronis.de/index.php?page=article&ID=595662&aid=124",
+   "source": "www.easynotebooks.de",
+   "url": "https://www.easynotebooks.de/Aktionen/Aktionen/397084/Samsung-Odyssey-Neo-G9-G95NC-LS57CG954NUXEN-Curved-Monitor-144.8cm-57-Dual-UHD-VA-1ms",
    "ok": true,
-   "found": 150698,
+   "found": 156046,
    "via": "web"
   },
   {
    "watch": "samsung-neo-g9-57-de",
-   "source": "www.ieris.com",
-   "url": "https://www.ieris.com/de/8806094972313.html",
+   "source": "snogard.de",
+   "url": "https://snogard.de/1448cm-57-Samsung-Odyssey-Neo-G9-G95NC-VA-DUHD-240Hz-Gaming-Curved-Speditionsversand",
    "ok": false,
    "error": "HTTPError"
+  },
+  {
+   "watch": "samsung-neo-g9-57-de",
+   "source": "cls-computer.de",
+   "url": "https://cls-computer.de/cls-hardware/samsung-odyssey-neo-g9-s57cg954nu-gaming-monitor-145cm-57-pcs8467413",
+   "ok": true,
+   "found": 138097,
+   "via": "web"
+  },
+  {
+   "watch": "samsung-neo-g9-57-de",
+   "source": "www.future-x.de",
+   "url": "https://www.future-x.de/Samsung-Odyssey-Neo-G9-S57CG954NU-G95NC-Series-QLED-Monitor-gebogen-144-cm-57-HDR-VA-Schwarz-weiss/999729176",
+   "ok": true,
+   "found": 177829,
+   "via": "ki"
+  },
+  {
+   "watch": "samsung-neo-g9-57-de",
+   "source": "www.samsung.com",
+   "url": "https://www.samsung.com/de/monitors/gaming/odyssey-neo-g9-g95nc-57-inch-240hz-curved-dual-uhd-ls57cg954nuxen/",
+   "ok": false,
+   "error": "KI: kein passendes Angebot"
   },
   {
    "watch": "samsung-neo-g9-57-de",
@@ -732,10 +778,10 @@
   },
   {
    "watch": "samsung-neo-g9-57-de",
-   "source": "www.amazon.de",
-   "url": "https://www.amazon.de/-/en/Samsung-Odyssey-Monitor-Freesync-Response/dp/B0CDTVRYG5",
+   "source": "www.euronics.de",
+   "url": "https://www.euronics.de/computer-und-buero/monitore/monitore-32-zoll/odyssey-neo-g9-ls57cg954nu-144-cm-57-mini-led-gaming-monitor-weiss-schwarz-g-4065327752021",
    "ok": false,
-   "error": "robots.txt erlaubt den Abruf nicht"
+   "error": "HTTPError"
   },
   {
    "watch": "samsung-neo-g9-57-de",
@@ -743,7 +789,14 @@
    "url": "https://www.cyberport.de/pc-und-zubehoer/monitore/gaming-monitore/samsung/pdp/6110-4el/samsung-odyssey-neo-g95nc-ls57cg954nuxen-57-zoll-8k-quantum-dot-panel-32-9-240-hz-curved-gaming-monitor.html",
    "ok": false,
    "error": "HTTPError"
+  },
+  {
+   "watch": "samsung-neo-g9-57-de",
+   "source": "www.amazon.de",
+   "url": "https://www.amazon.de/-/en/Samsung-Odyssey-Monitor-Freesync-Response/dp/B0CDTVRYG5",
+   "ok": false,
+   "error": "robots.txt erlaubt den Abruf nicht"
   }
  ],
- "method": "Suche + Händlerseiten"
+ "method": "Suche + Händlerseiten + KI"
 }
