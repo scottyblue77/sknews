@@ -1,6 +1,60 @@
 {
- "generatedAt": "2026-12-12T06:05:20Z",
+ "generatedAt": "2026-12-12T07:05:20Z",
  "articles": [
+  {
+   "id": "305f1e9a0b55ea68",
+   "title": "Was der digitale Euro bringen soll",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-12T06:48:12Z",
+   "fetchedAt": "2026-12-12T07:05:20Z",
+   "summary": "Die EU hat beschlossen, den digitalen Euro im Jahr 2029 einzuführen. Für die Umsetzung ist die EZB zuständig, die schon in den Startlöchern sitzt. Doch am Erfolg des Projektes gibt es auch Zweifel. Von Klaus-Rainer Jackisch.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/2af8e763-9b78-4b4d-98d0-4adf968a7245/AAABmhWmX2w/AAABnSSvrFg/16x9-big/bargeldlos-108.jpg?width=1920"
+  },
+  {
+   "id": "7bc675cadcadc5f2",
+   "title": "Geldanlage: KI-Aktien sind gar nicht so gefährlich",
+   "url": "https://www.faz.net/aktuell/finanzen/ki-blase-an-der-boerse-ist-die-angst-vor-ki-aktien-uebertrieben-201764622.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-12T06:47:05Z",
+   "fetchedAt": "2026-12-12T07:05:20Z",
+   "summary": "Kaum eine Gefahr wird so oft beschworen wie die KI-Blase. Doch wird die Angst selbst zur Blase?",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/f435729c2970/w6144h3456x0y320/202607/43601.0.2357057865/in-einem-rechenzentrum-in.webp"
+  },
+  {
+   "id": "764b05416e3ca9eb",
+   "title": "Kryptografie: Wie berechtigt ist die Angst um unser Geld?",
+   "url": "https://www.faz.net/aktuell/finanzen/bitcoin-passwoerter-co-wie-berechtigt-ist-die-angst-um-unser-geld-accg-201766896.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-12T06:46:30Z",
+   "fetchedAt": "2026-12-12T07:05:20Z",
+   "summary": "Es gibt immer neue Gerüchte über Bedrohungen für Passwörter, Konten und den Bitcoin durch Künstliche Intelligenz. Da ist etwas dran – aber anders, als man denkt.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://media0.faz.net/image/2dc91ba391c7/w4500h2531x0y249/202606/43601.0.2248830039/es-wird-geraetselt-wie-sicher.webp"
+  },
+  {
+   "id": "b47d1f623142b495",
+   "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+   "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-12T06:44:00Z",
+   "fetchedAt": "2026-12-12T07:05:20Z",
+   "summary": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MFR9GHPC6KJ8BKNK83SWC2/hi-digitized-europe-the-shift-to-a-cashless-world-2.jpg"
+  },
   {
    "id": "75dfd25d6578bf13",
    "title": "More Talebound Nerfs on Normal Difficulty - Patch 12.1.7 Hotfixes for December 11th",
@@ -328,6 +382,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/689dfa22de09/w2560h1440x0y480/202612/4d10e8bd-bce2-4eab-870f-b7aed94755f6/die-ucla-professorin-michela.webp"
+  },
+  {
+   "id": "bc94bc1d2a297a1a",
+   "title": "Tesla Model Y Performance: Test",
+   "url": "https://www.autobild.de/artikel/tesla-model-y-performance-test-76c4f79-28910201.html",
+   "source": "Auto Bild",
+   "topic": "tesla",
+   "published": "2026-12-11T09:17:00Z",
+   "fetchedAt": "2026-12-12T07:05:20Z",
+   "summary": "460 PS und bis zu 250 km/h schnell: Als Performance wird der Tesla Model Y zum echten Sportler. AUTO BILD macht den Test.",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.KXfEDncFTymaNxnUKdHe_Q&pid=News"
   },
   {
    "id": "6715e7bab148a08d",
@@ -11258,77 +11327,6 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.c4hi9Ye3A-MI5WuSUg4g0g&pid=News"
-  },
-  {
-   "id": "373a0c8db8a03aea",
-   "title": "iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc)",
-   "url": "https://www.finanzen.at/etf/ishares-sp-500-information-technology-sector-etf-ie00b3wjkg14",
-   "source": "finanzen",
-   "topic": "aktien",
-   "published": "2026-12-03T05:15:00Z",
-   "fetchedAt": "2026-12-05T10:05:24Z",
-   "summary": "So investiert der iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc): Der Fonds bildet möglichst genau die ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "b12a2556194a270d",
-   "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-   "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-03T05:14:43Z",
-   "fetchedAt": "2026-12-03T06:05:18Z",
-   "summary": "Blockchain.com can sell or lend the coins without asking Trump Media, which would have an unsecured claim for their return if the lender failed.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/65bd684b67415bb4f57438bede69bae09f26621d-5031x3354.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "0b5395e68bcec23f",
-   "title": "Rentenpunkte sichern: Wie Sie alles aus Ihrer Rente herausholen",
-   "url": "https://www.faz.net/aktuell/finanzen/rente-optimieren-erziehungszeiten-studium-und-mehr-richtig-nutzen-accg-201710498.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-03T04:42:28Z",
-   "fetchedAt": "2026-12-03T05:05:17Z",
-   "summary": "Erziehungszeiten, Elternzeiten, Anrechnungszeiten, Studium: Wer dem Staat nichts schenken will, muss selbst handeln. Wir zeigen Ihnen, wie Sie dabei vorgehen.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/328f04328497/w6576h3699x0y391/202604/43601.0.2025996422/eigeninitiative-gefordert-wer.webp"
-  },
-  {
-   "id": "e8bd2bc931a78965",
-   "title": "Bitcoin-Kurs bricht wegen Sorge um Verschlüsselungssysteme ein",
-   "url": "https://www.deutschlandfunk.de/bitcoin-kurs-bricht-wegen-sorge-um-verschluesselungssysteme-ein-100.html",
-   "source": "Deutschlandfunk",
-   "topic": "crypto",
-   "published": "2026-12-03T04:41:00Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Der Kurs der wichtigsten Kryptowährung Bitcoin ist nach Berichten über eine mögliche Gefährdung für die Sicherheit von Verschlüsselungssystemen eingebrochen.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.NU_xfGDS7H9fgCneYFbnxQ&pid=News"
-  },
-  {
-   "id": "840f9d54d7d16f6a",
-   "title": "WoW Hotfixes - December 2, 2026",
-   "url": "https://www.mmo-champion.com/content/14741-WoW-Hotfixes-December-2-2026",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-03T04:39:00Z",
-   "fetchedAt": "2026-12-03T05:05:17Z",
-   "summary": "WoW Hotfixes - December 2, 2026 Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Classes Fixed an issue where players were not gaining Parry or Dodge from their stats. Death Knight Fixed an issue that prevented Death Knights from being able to Runeforge. Lorewalki",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
