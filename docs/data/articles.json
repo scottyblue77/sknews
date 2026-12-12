@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T11:06:05Z",
+ "generatedAt": "2026-12-12T12:05:23Z",
  "articles": [
   {
    "id": "ab75ab2e0e69ded1",
@@ -10601,6 +10601,19 @@
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/422bf0c58d3c5d984b8ee7f8a379b85250db7bc2-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   },
   {
+   "id": "0f44fb94f26b7d13",
+   "title": "Börse: Daimler-Truck-Aktie und Siemens gefragt, Bitcoin im Minus",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-kaum-veraendert-erwartet-nvidia-und-indexueberpruefung-im-fokus-a-266cef6d-000d-4dda-b16d-4998f7c045bd#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-03T16:57:00Z",
+   "fetchedAt": "2026-12-12T12:05:23Z",
+   "summary": "Der Dax rettet sich knapp ins Plus, während Bitcoin einbricht. Anleger fürchten, dass KI die Blockchain aushebeln könnte. Aktien des SAP-Konkurrenten Salesforce verlieren zweistellig.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
    "id": "dfffdcd307ad5268",
    "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
    "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11323,21 +11336,6 @@
    "matched": [],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "10f930a0e02b9012",
-   "title": "Warum SpaceX jetzt 1.000 Satelliten aus dem Orbit holt",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeV9raTJrTnhRbjJUUUlOZUEwMEhFczNjUkF2bkw3cHdmb1RaamdkS3NYdzk5Zm9zMkViZXJRbGd0RWFrTk1MVDZGLUdhRm9VN1JwMzhfYUNnWmFlM3NvRnJlX1JnVi03dUtnYjItOVhrUmNWUldZNXoyYUNwaEN2eV9PYWJyd1RXQWpsRnZOTFRmdWVrWWJXbVVaVFEtNUhEMmVqYXF2ZG1CZU9zSkNzSG5sXy1HNUpR0gG4AUFVX3lxTE95X2tpMmtOeFFuMlRRSU5lQTAwSEVzM2NSQXZuTDdwd2ZvVFpqZ2RLc1h3OTlmb3MyRWJlclFsZ3RFYWtOTUxUNkYtR2FGb1U3UnAzOF9hQ2daYWUzc29GcmVfUmdWLTd1S2diMi05WGtSY1ZSV1k1ejJhQ3BoQ3Z5X09hYnJ3VFdBamxGdk5MVGZ1ZWtZYldtVVpUUS01SEQyZWphcXZkbUJlT3NKQ3NIbmxfLUc1SlE?oc=5",
-   "source": "Futurezone",
-   "topic": "spacex",
-   "published": "2026-12-03T09:53:00Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
   }
  ]
 }
