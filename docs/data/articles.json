@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T05:05:21Z",
+ "generatedAt": "2026-12-12T06:05:20Z",
  "articles": [
   {
    "id": "75dfd25d6578bf13",
@@ -5067,6 +5067,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Sk-clPlApuGv0XYu1I3yMQ&pid=News"
+  },
+  {
+   "id": "f897550c39aad517",
+   "title": "Starlink: Neuigkeiten zum Satelliten-Internetdienst von SpaceX",
+   "url": "https://winfuture.de/special/starlink/",
+   "source": "WinFuture.de",
+   "topic": "spacex",
+   "published": "2026-12-07T09:30:00Z",
+   "fetchedAt": "2026-12-12T06:05:20Z",
+   "summary": "Starlink ist ein Satelliteninternetdienst, der von SpaceX entwickelt wurde. Das Ziel von Starlink ist es, weltweit schnelles Internet bereitzustellen, insbesondere in abgelegenen oder schlecht angebun ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.L_5dssT3WSY4Bd83o_IDwg&pid=News"
   },
   {
    "id": "e35dd811bdb541b0",
@@ -11314,19 +11329,6 @@
    "matched": [],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "f0b79af3f9e52e39",
-   "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
-   "url": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-03T04:32:15Z",
-   "fetchedAt": "2026-12-03T05:05:17Z",
-   "summary": "Tim Teter's closed-door testimony clashed with the CEO's on Megaspeed and a woman accused of being a Chinese intelligence asset, lawmakers said.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/ade19978cc441c7713e77ac5772f01d8d72b30e0-1200x675.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
