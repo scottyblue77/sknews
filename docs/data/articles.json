@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-12T10:05:31Z",
+ "generatedAt": "2026-12-12T11:05:21Z",
  "articles": [
+  {
+   "id": "ab75ab2e0e69ded1",
+   "title": "„Finanzieller Nihilismus“: Zocken für den Hauskauf",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzieller-nihilismus-wenn-nur-noch-mit-zocken-der-hauskauf-gelingt-accg-201741388.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-12T10:57:36Z",
+   "fetchedAt": "2026-12-12T11:05:21Z",
+   "summary": "Junge Menschen sehen kaum noch eine Chance, eine eigene Immobilie zu bekommen. Sie gehen voll ins Risiko.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/2fcd13fe0084/w3000h1687x0y221/202607/43601.0.2387008442/zunehmend-unerreichbar-bau.webp"
+  },
   {
    "id": "9354a4292646da49",
    "title": "Cybercab is 10 times more profitable than the Cybertruck, Elon Musk at the 2026 Tesla Shareholder Meeting",
@@ -777,6 +790,22 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Skg3QUN5RZnhWr0RUsEPKw&pid=News"
+  },
+  {
+   "id": "5aeb30207f6d001d",
+   "title": "Tesla Aktie: Cybercab startet in Miami für 5 Dollar pro Fahrt",
+   "url": "https://goldesel.de/aktien/news/tesla-aktie-cybercab-startet-in-miami-fur-5-dollar-pro-fahrt",
+   "source": "goldesel",
+   "topic": "aktien",
+   "published": "2026-12-11T01:08:00Z",
+   "fetchedAt": "2026-12-12T11:05:21Z",
+   "summary": "Tesla hat am 10. Dezember Cybercab-Fahrten in Miami gestartet; jede Fahrt kostet derzeit 5 US-Dollar. Miami ist nach Austin und Dallas der",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://goldesel.azureedge.net/stock-imgs/tesla-showroom-bei-dammerung.png",
+   "imgTried": true
   },
   {
    "id": "c99f32fe33f76de1",
@@ -11298,35 +11327,6 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.nvoyA975tIGv9KRxqBiqQA&pid=News"
-  },
-  {
-   "id": "2a5439bbd916dd42",
-   "title": "Tesla firebomber pleads guilty as US Justice Dept. publishes full details",
-   "url": "https://www.teslarati.com/tesla-firebomber-guilty-us-justice/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-03T05:48:47Z",
-   "fetchedAt": "2026-12-03T06:05:18Z",
-   "summary": "Salem man pleads guilty to firebombing Tesla dealership with Molotov cocktails, causing over $500,000 damage. The post Tesla firebomber pleads guilty as US Justice Dept. publishes full details appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-crash-vandal-molatov-bomb-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "b5de7ba10fa7a9dc",
-   "title": "EU-Kommission verlangt vor dem 15. Dezember Änderungen an Tesla TAD",
-   "url": "https://www.schmidtisblog.de/tesla-assisted-driving-eu-aenderungen-dezember-1822148/",
-   "source": "Schmidtis Blog",
-   "topic": "tesla",
-   "published": "2026-12-03T05:48:00Z",
-   "fetchedAt": "2026-12-03T16:05:10Z",
-   "summary": "Vor dem möglichen EU-Votum am 15. Dezember 2026 verlangt die EU-Kommission technische Änderungen an Tesla Assisted Driving (TAD) trotz 10-Prozent-Limit.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ZEqc2fNBvpqNe4MZ7srmXw&pid=News"
   }
  ]
 }
