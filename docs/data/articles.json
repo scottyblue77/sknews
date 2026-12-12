@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T20:05:30Z",
+ "generatedAt": "2026-12-12T21:05:20Z",
  "articles": [
   {
    "id": "1e6cd885e8d9d9c2",
@@ -931,6 +931,22 @@
    "via": "Suche: Tesla Aktie",
    "matched": [
     "Tesla Aktie"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "1babde3be72c3981",
+   "title": "19:47 Finanzen.net Tops & Flops KW 50 am Kryptomarkt: So haben Bitcoin, Ether & Co. in der vergangenen Woche performt",
+   "url": "https://www.finanzen.net/nachrichten/devisen/bitcoin-euro-kurs",
+   "source": "Finanzen",
+   "topic": "crypto",
+   "published": "2026-12-11T03:12:00Z",
+   "fetchedAt": "2026-12-12T21:05:20Z",
+   "summary": "11.12.26 Finanzen.net Krypto-Marktbericht Bitcoin, Ether & Co: So schlagen sich die Kryptowährungen am Freitagvormittag ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
    ],
    "image": "",
    "imgTried": true
@@ -11327,19 +11343,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/82a3c14cc0a6/w5602h3151x0y291/202612/4f9551b1-ce69-438b-9e72-c5ae460962ac/verliert-zusehends-an-ansehen.webp"
-  },
-  {
-   "id": "87a10698a5f49b54",
-   "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
-   "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-03T12:38:49Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Your day-ahead look for Dec. 3, 2026",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/91d56b43354a2042a72ae4de335bb59b7b109544-1392x896.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
