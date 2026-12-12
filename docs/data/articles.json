@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-12T12:05:23Z",
+ "generatedAt": "2026-12-12T13:05:20Z",
  "articles": [
+  {
+   "id": "6af57fedd4fbb015",
+   "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+   "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-12T12:02:00Z",
+   "fetchedAt": "2026-12-12T13:05:20Z",
+   "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg"
+  },
   {
    "id": "ab75ab2e0e69ded1",
    "title": "„Finanzieller Nihilismus“: Zocken für den Hauskauf",
@@ -11322,20 +11335,6 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.BiPYv64HhDx774GrboGfuQ&pid=News"
-  },
-  {
-   "id": "9457a574b7dda307",
-   "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
-   "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-03T10:00:49Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
