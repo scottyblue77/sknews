@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T19:05:23Z",
+ "generatedAt": "2026-12-12T20:05:30Z",
  "articles": [
   {
    "id": "1e6cd885e8d9d9c2",
@@ -80,6 +80,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg"
+  },
+  {
+   "id": "abe9cd3fe8b2d701",
+   "title": "Tesla FSD v15 soll allein heimfahren und einparken",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-allein-heimfahren-einparken",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-12T11:08:00Z",
+   "fetchedAt": "2026-12-12T20:05:30Z",
+   "summary": "Tesla FSD v15 soll ein Fahrzeug künftig ohne Insassen nach Hause schicken und dort einparken können. Aktiviert ist die Funktion noch nicht, zudem bleibt offen, wann Tesla sie freigibt und in welchen ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.bQ0DFWR7QEiiOWkqVCoxTg&pid=News"
   },
   {
    "id": "ab75ab2e0e69ded1",
@@ -1065,6 +1080,22 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GB952CVVD6RRCX1M4BFTKT/hi-what-are-ether-futures-etfs-and-how-do-they-work.png"
   },
   {
+   "id": "a56c93e552b71443",
+   "title": "Aktien Frankfurt Schluss: Dax bremst die Talfahrt - Miese Wochenbilanz",
+   "url": "https://www.onvista.de/news/2026/12-11-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-0-10-26590932",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-11T00:49:00Z",
+   "fetchedAt": "2026-12-12T20:05:30Z",
+   "summary": "FRANKFURT (dpa-AFX) - Der Dax hat seine tags zuvor begonnene Talfahrt am Freitag fortgesetzt. Der deutsche Leitindex büßte 1,13 Prozent auf 25.315,60 Punkte ein. So konnte er sich aber nicht zuletzt ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.onvista.de/og/onvista.png?v=2",
+   "imgTried": true
+  },
+  {
    "id": "cc098be2471139b7",
    "title": "Kursrutsch an der Börse: Dax bricht ein, Ausverkauf an den US-Börsen",
    "url": "https://www.msn.com/de-ch/finanzen/wirtschaft/kursrutsch-an-der-b%C3%B6rse-dax-bricht-ein-ausverkauf-an-den-us-b%C3%B6rsen/ar-AA2jk6I5",
@@ -1177,6 +1208,22 @@
    "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
    "matched": [],
    "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/Taldramir.webp"
+  },
+  {
+   "id": "8316dba617ad7338",
+   "title": "WOCHENAUSBLICK: Dax-Erholung droht nach Kursrutsch endgültig zu versanden",
+   "url": "https://www.onvista.de/news/2026/12-11-wochenausblick-dax-erholung-droht-nach-kursrutsch-endgueltig-zu-versanden-0-10-26590841",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-10T22:35:00Z",
+   "fetchedAt": "2026-12-12T20:05:30Z",
+   "summary": "FRANKFURT (dpa-AFX) - Die jüngste Erholung des Dax könnte in Kürze schon wieder Geschichte sein. \"Die Jahresendrally ist abgesagt\", konstatieren die Autoren im \"Bernecker Daily\". Die US-Notenbank ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://images.onvista.com/onvista-media/image/upload/w_1200,f_webp/v1/article/zpwthlnghlumxw96fazo",
+   "imgTried": true
   },
   {
    "id": "f5bb7533ca2c8675",
@@ -9771,6 +9818,21 @@
    "image": "https://www.bing.com/th?id=ONUT.dcJ2TPGMRSpYxU4bXzvmBw&pid=News"
   },
   {
+   "id": "2aecd3e79c6e16c6",
+   "title": "Tesla FSD: EU sieht Sicherheitsbedenken - Musk hofft trotzdem auf Dezember-Freigabe",
+   "url": "https://www.notebookcheck.com/Tesla-FSD-EU-sieht-Sicherheitsbedenken-Musk-hofft-trotzdem-auf-Dezember-Freigabe.1467894.0.html",
+   "source": "Notebookcheck",
+   "topic": "tesla",
+   "published": "2026-12-04T02:11:00Z",
+   "fetchedAt": "2026-12-12T20:05:30Z",
+   "summary": "Elon Musk hofft noch im Dezember auf eine Freigabe für Tesla FSD in der gesamten EU und in China. Doch die EU-Kommission verlangt wegen Sicherheitsbedenken weiterhin Änderungen am System. Gleichzeitig ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.iASJb4vsaZF5XABGVeRcvA&pid=News"
+  },
+  {
    "id": "d9b7f1cdf3730de7",
    "title": "Tesla FSD V15: Elon Musk kündigt nächste Software-Generation an",
    "url": "https://www.msn.com/de-at/nachrichten/other/tesla-fsd-v15-elon-musk-k%C3%BCndigt-n%C3%A4chste-software-generation-an/vi-AA2iQwDx",
@@ -11278,60 +11340,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/91d56b43354a2042a72ae4de335bb59b7b109544-1392x896.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "3e2fff2cf8316299",
-   "title": "Milliardäre: Zahl steigt weltweit auf Rekordhoch – Deutschland legt stärker zu",
-   "url": "https://www.manager-magazin.de/finanzen/geldanlage/milliardaere-zahl-steigt-weltweit-auf-rekordhoch-deutschland-legt-staerker-zu-a-acdd90b0-27b0-44d5-8c8d-9a12713fc449#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-03T12:26:00Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "3302 Menschen auf der Erde besitzen Vermögenswerte von einer Milliarde US-Dollar oder mehr. Ihre Anzahl ist laut einer UBS-Studie in diesem Jahr um 13 Prozent gestiegen. Die der Milliardäre in Deutschland sogar noch stärker.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/723b5540-8149-43b9-b369-b668857e56e4_w520_r2.08_fpx68.49_fpy54.98.jpg"
-  },
-  {
-   "id": "a7817bede873928d",
-   "title": "Echos des Weltenkerns: Neues Update für WoW Midnight ist live",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQk4tRVVUUzNNclZBTGlWbjVsS0JGZjhsdk9fVWlpc1VYSzVzNmJYNVRnbUFnNnAxV00xX090aC12MHowdFhQQWJkaTNmU0tCbUFVTXpVaE53cllaUWdsYVVFSUx4em00QTRPY3llOGdCTTFpUWE5YmEtZllPcDFkeGQ4LURwNHhvZXBiRDRaN1VmOFp6Z1RoRmRyZ05OWGxib0hMT00tQVJ4Qmd5RGZiUG56YWx4SVZ5WFlWNzdaanczR1FpU21jcVlfYw?oc=5",
-   "source": "Hardwareluxx",
-   "topic": "wow",
-   "published": "2026-12-03T12:24:54Z",
-   "fetchedAt": "2026-12-05T00:58:09Z",
-   "summary": "",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": ""
-  },
-  {
-   "id": "185b7e35055a7149",
-   "title": "Sparkassen-Fondsgesellschaft: Deka stellt Weichen für Chefwechsel",
-   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/deka-birgit-dietl-benzin-wird-2028-vorstandschefin-accg-201738008.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-03T12:16:19Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Der Vertrag von Vorstandschef Georg Stocker wird im Wertpapierhaus der Sparkassen noch einmal verlängert, aber nicht für lange. Der Verwaltungsrat sendete am Donnerstag ein klares Signal, wer ihm von August 2028 an nachfolgen soll.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/d5a937166e14/w1536h864x0y0/202612/7d620083-b834-42df-876d-db1ae9b95a1a/birgit-dietl-benzin-wechselte.webp"
-  },
-  {
-   "id": "4ffc2d7030c90a0f",
-   "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
-   "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-03T12:10:56Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Zcash developers say their new quantum-resistant signature system can approve transactions on a hardware wallet in just 24 seconds, compared with nearly 11 minutes for an existing alternative. They aim to bring it to the network within weeks, as U.S. officials urge faster prepara",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/4194d43220448d79587beee0fb55642b52881a6b-2352x1200.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
