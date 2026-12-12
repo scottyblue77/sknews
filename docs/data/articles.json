@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-12T16:05:27Z",
+ "generatedAt": "2026-12-12T17:05:26Z",
  "articles": [
+  {
+   "id": "4c6833e71e14983e",
+   "title": "Elon Musk debunks Tesla-SpaceX merger rumors: ‘Fake news’",
+   "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-12T15:50:15Z",
+   "fetchedAt": "2026-12-12T17:05:26Z",
+   "summary": "Elon Musk took to X to debunk rumors regarding the now-terminated Tesla-SpaceX merger. The CEO spelled out simply that the report, which claimed Musk was more explicitly involved in the talks, was “Fake news.” The response came from a column written by Charles Gasparino and publi",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2024/06/20_05_2022_Conectividade_e_Proteção_da_Amazônia_com_Elon_Musk_52090110249-1000x600.png",
+   "imgTried": true
+  },
   {
    "id": "6a73fa00e95776c9",
    "title": "Lackluster Gameplay Implications: Survival Patch 12.2 Tier Set Review",
@@ -79,6 +93,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg"
+  },
+  {
+   "id": "2b877821f96e8b5d",
+   "title": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Samstagnachmittag",
+   "url": "https://www.msn.com/de-de/nachrichten/other/so-bewegen-sich-die-kurse-von-bitcoin-ripple-bitcoin-cash-und-ethereum-am-samstagnachmittag/ar-AA2jqkcw",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-12T08:23:15Z",
+   "fetchedAt": "2026-12-12T17:05:26Z",
+   "summary": "Bitcoin, Dogecoin, Ethereum & Co. am Samstagnachmittag.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.06Ebins2zJSB9wU5Q4eZCQ&pid=News"
   },
   {
    "id": "edf188675f1caaea",
@@ -11305,34 +11334,6 @@
    "matched": [],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "1c31f175617d6af3",
-   "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-03T11:48:26Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securing crypto grow.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/1bcd592f86f7d7dc8141a88b98e9022f6df8dc46-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "f4bff70945147085",
-   "title": "BlackRock hat ein neues Research-Paper zu Ethereum und Co. veröffentlicht. Warum führt mehr Nutzung nicht automatisch zu mehr Wert?",
-   "url": "https://www.btc-echo.de/news/ethereum-und-co-blackrock-veroeffentlicht-blockchain-paper-242004/",
-   "source": "BTC-ECHO",
-   "topic": "crypto",
-   "published": "2026-12-03T11:30:00Z",
-   "fetchedAt": "2026-12-11T11:05:22Z",
-   "summary": "BlackRock hat ein neues Research-Paper zu Bitcoin, Ethereum und Co. veröffentlicht. Warum führt mehr Nutzung nicht automatisch zu mehr Wert?",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.bRxyfB4dc-UKlVlu1TvOfg&pid=News"
   }
  ]
 }
