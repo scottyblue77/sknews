@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T22:05:29Z",
+ "generatedAt": "2026-12-12T23:05:22Z",
  "articles": [
   {
    "id": "1e6cd885e8d9d9c2",
@@ -1942,6 +1942,22 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
+   "id": "b7780e2bc73d31de",
+   "title": "Der Börsen-TagWie hoch geht der Dax 2027?",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Wie-hoch-geht-der-Dax-2027-id31632461.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-10T08:29:00Z",
+   "fetchedAt": "2026-12-12T23:05:22Z",
+   "summary": "Die Deutsche Asset Management (DAM, ehemals DWS) blickt zuversichtlich auf das kommende Jahr. Dieses werde zwar Wende- und Höhepunkte bei mehreren außergewöhnlichen Entwicklungen mit sich bringen, etw ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.n-tv.de/img/31518306/1794328591/Img_16_9/1200/image.jpg",
+   "imgTried": true
   },
   {
    "id": "ea4d942e1f5402bd",
@@ -11330,19 +11346,6 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.fQ7ghgMdzyAXkIvNOtL9QA&pid=News"
-  },
-  {
-   "id": "3d69673da841d592",
-   "title": "Zwei-jahres-tief: Sorge um Verschlüsselung setzt Bitcoin zu",
-   "url": "https://www.faz.net/aktuell/finanzen/verschluesselung-unsicher-bitcoin-kurs-faellt-auf-tief-accg-201741178.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-03T12:48:35Z",
-   "fetchedAt": "2026-12-03T13:25:37Z",
-   "summary": "Verschlüsselung ist die Grundlage der Kryptowährungen. Zweifel an der Zuverlässigkeit machen Anleger nervös.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/82a3c14cc0a6/w5602h3151x0y291/202612/4f9551b1-ce69-438b-9e72-c5ae460962ac/verliert-zusehends-an-ansehen.webp"
   }
  ]
 }
