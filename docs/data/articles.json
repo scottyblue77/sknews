@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-13T07:05:28Z",
+ "generatedAt": "2026-12-13T08:05:27Z",
  "articles": [
+  {
+   "id": "699380bba8dcd2a9",
+   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+   "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-13T07:07:00Z",
+   "fetchedAt": "2026-12-13T08:05:27Z",
+   "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg"
+  },
   {
    "id": "76205126b4672abd",
    "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
@@ -2912,6 +2925,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "87f9b8948989b382",
+   "title": "SpaceX Charts Twin 2027 Build-Out: 13 Gigawatts of AI Compute and a Weekly Starship Cadence",
+   "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/spacex-charts-twin-2027-build-out-13-gigawatts-of-ai-compute-and-a-weekly-starship-cadence/70661318",
+   "source": "AD HOC NEWS",
+   "topic": "spacex",
+   "published": "2026-12-09T13:44:00Z",
+   "fetchedAt": "2026-12-13T08:05:27Z",
+   "summary": "SpaceX CFO Bret Johnsen outlines plans for 13 GW of AI computing and several Starship flights weekly by end-2027; BNP Paribas Exane is skeptical.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.b5eJw4pbHj91MniFzu8Alg&pid=News"
   },
   {
    "id": "55978d0696c356f3",
@@ -11330,32 +11358,6 @@
    "matched": [],
    "image": "https://www.faz.net/faz-share-logo.jpg",
    "imgTried": true
-  },
-  {
-   "id": "b368c665d93e94cd",
-   "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-   "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-03T14:32:11Z",
-   "fetchedAt": "2026-12-03T16:05:10Z",
-   "summary": "The company’s $4.5 billion cash reserve can cover the potential payout, but a weak share price could make early repayment more attractive to bondholders.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/dd98498dbda09f933fbeac48aac3591d14c0deee-3018x1697.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "e740523609152dd3",
-   "title": "Sky co-founder resigns as foundation director after liquidity crunch",
-   "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-03T14:19:39Z",
-   "fetchedAt": "2026-12-03T16:05:10Z",
-   "summary": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg"
   }
  ]
 }
