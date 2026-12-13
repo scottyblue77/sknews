@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T16:05:22Z",
+ "generatedAt": "2026-12-13T17:05:24Z",
  "articles": [
   {
    "id": "afb52cd31e9525ef",
@@ -499,6 +499,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56454-more-talebound-nerfs-on-normal-difficulty-patch-12-1-7-hotfixes-for-december.jpg"
+  },
+  {
+   "id": "bcbbb7776bcaf817",
+   "title": "Die Kryptowährung Ethereum (ETH) versucht, einen Boden auszubilden. Welche Kursmarken für eine erfolgreiche Kurserholung überwunden werden müssten, verrät die neueste ...",
+   "url": "https://www.btc-echo.de/kategorie/kryptowaehrungen/ethereum/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-12T01:19:00Z",
+   "fetchedAt": "2026-12-13T17:05:24Z",
+   "summary": "Lies jetzt die wichtigsten und aktuellsten Ethereum Nachrichten bei BTC-ECHO und erfahre, was heute für die Kryptowährung ETH wichtig wird!",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.5roGVVaHFo_TzKhOoz38hA&pid=News"
   },
   {
    "id": "b720e1333cc063e8",
@@ -11362,19 +11377,6 @@
    "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
    "matched": [],
    "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/midnightEclipsePtrNotes00.jpg"
-  },
-  {
-   "id": "f3a1f348e146fae5",
-   "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-   "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-03T18:27:37Z",
-   "fetchedAt": "2026-12-03T19:05:21Z",
-   "summary": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/5b447737cbb37b580c1293c8d94722780d032652-4928x2772.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
