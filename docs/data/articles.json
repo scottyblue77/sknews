@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T06:05:21Z",
+ "generatedAt": "2026-12-13T07:05:28Z",
  "articles": [
   {
    "id": "76205126b4672abd",
@@ -14,6 +14,21 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-downtown-miami-1000x600.jpg",
    "imgTried": true
+  },
+  {
+   "id": "a952f8de463658d1",
+   "title": "Das erste Starship, das nicht explodiert ist - Spektakuläre Flug 13 Analyse",
+   "url": "https://www.msn.com/de-de/wissenschaft/allgemein/das-erste-starship-das-nicht-explodiert-ist-spektakul%C3%A4re-flug-13-analyse/vi-AA2jrqSp",
+   "source": "YouTube via MSN",
+   "topic": "spacex",
+   "published": "2026-12-12T22:00:00Z",
+   "fetchedAt": "2026-12-13T07:05:28Z",
+   "summary": "Zum ersten Mal in der Geschichte hat ein Starship einen kompletten Flug überstanden und ist heil im Ozean gelandet. Es ist nicht explodiert, es hat nicht einmal aufgehört zu senden. Flug 13 lieferte d ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ntQ-H_Vnu-D_AnVKI8FAyA&pid=News"
   },
   {
    "id": "1e6cd885e8d9d9c2",
@@ -43,6 +58,22 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "a5afbc4e46b451a1",
+   "title": "Tesla-Woche 50/26: Antrag für Grünheide, AfD lockt Musk, Winter-Reichweiten, Rivian R2-D2",
+   "url": "https://teslamag.de/news/tesla-50-26-gruenheide-antrag-afd-lockt-musk-winter-reichweiten-rivian-r2-d2-67975",
+   "source": "Teslamag.de",
+   "topic": "tesla",
+   "published": "2026-12-12T16:00:00Z",
+   "fetchedAt": "2026-12-13T07:05:28Z",
+   "summary": "Tesla stellt ersten Antrag für deutsche Cybercabs, AfD wirbt bei Musk um Investitionen, Elektroautos im Winter, Rivian Robotaxi R2-D2 ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla Cybercab",
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.MQHEBd_pJ-g80c8DnWvX9g&pid=News"
   },
   {
    "id": "4c6833e71e14983e",
@@ -11325,34 +11356,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg"
-  },
-  {
-   "id": "2a6a3d852ad46603",
-   "title": "Sequoia backs new crypto trading tech platform Twilight",
-   "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-03T14:00:00Z",
-   "fetchedAt": "2026-12-03T16:05:10Z",
-   "summary": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/e8f3a7be9c2d460a42743a741a671ec19b8ac9fa-1600x1067.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "0e8faba5cf0aceea",
-   "title": ": Ein Cybercab steht schon vor der Fabrik, fährt es auch?",
-   "url": "https://www.moz.de/lokales/erkner/tesla-gruenheide-ein-cybercab-steht-schon-vor-der-fabrik-faehrt-es-auch-79817027.html",
-   "source": "Märkische Onlinezeitung",
-   "topic": "tesla",
-   "published": "2026-12-03T14:00:00Z",
-   "fetchedAt": "2026-12-04T11:05:23Z",
-   "summary": "Tesla will in Grünheide neben dem Model Y künftig auch das autonomfahrende Cybercab bauen lassen. Vor der Gigafactory steht bereits ein goldenes Robotaxi. Kommt es auch auf die Straße?",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.J4ULb_Zh5ReUmyp2r0LBng&pid=News"
   }
  ]
 }
