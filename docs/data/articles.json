@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T01:05:21Z",
+ "generatedAt": "2026-12-13T02:05:21Z",
  "articles": [
   {
    "id": "1e6cd885e8d9d9c2",
@@ -3412,6 +3412,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "fb70e45e737d1673",
+   "title": "Invesco S&P 500 UCITS ETF (Dist) Kurs - 1 Jahr",
+   "url": "https://www.finanzen.ch/etf/invesco-sp-500-etf-ie00byml9w36",
+   "source": "finanzen.ch",
+   "topic": "aktien",
+   "published": "2026-12-09T01:12:00Z",
+   "fetchedAt": "2026-12-13T02:05:21Z",
+   "summary": "INVESCO S&P 500 UCITS ETF (DIST) - (Valor:29885363/ ISIN: IE00BYML9W36 ) - Alle wichtigen Informationen, Kursdaten, Charts und News.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.qklqnqwzgq9aivlUkudsXg&pid=News"
   },
   {
    "id": "f9e3543fc060f1d5",
@@ -11335,19 +11350,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/17a22400ba8564ddb87b37a6804dbab225691183-4139x2759.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "506d55eb423aa53c",
-   "title": "Tech-Konzerne warnen vor Risiken bei Verschlüsselung",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-03T13:37:36Z",
-   "fetchedAt": "2026-12-03T16:05:10Z",
-   "summary": "Wegen der Gefahren durch KI haben US-Technologiekonzerne gemeinsam zu einer weltweiten Einführung strengerer Verschlüsselungsstandards aufgerufen. Der Bitcoin fällt angesichts der Sicherheitsbedenken auf ein Zwei-Jahres-Tief.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/83605876-6a7f-4210-9d59-51afa1125c1a/AAABojunBy8/AAABnSSvrFg/16x9-big/cisa-100.jpg?width=1920"
   }
  ]
 }
