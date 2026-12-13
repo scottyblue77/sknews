@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-13T10:05:23Z",
+ "generatedAt": "2026-12-13T11:05:21Z",
  "articles": [
+  {
+   "id": "934a4540a8beef65",
+   "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+   "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-13T10:11:00Z",
+   "fetchedAt": "2026-12-13T11:05:21Z",
+   "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg"
+  },
   {
    "id": "7eaf80cd4d7e0da0",
    "title": "Im Todesfall: So sichern Sie Ihren Partner optimal ab",
@@ -40,6 +53,21 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-downtown-miami-1000x600.jpg",
    "imgTried": true
+  },
+  {
+   "id": "6827b1405fcae499",
+   "title": "Tesla FSD v15.1 wächst über das Model Y hinaus",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-1-model-3-cybertruck-test",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-13T02:18:00Z",
+   "fetchedAt": "2026-12-13T11:05:21Z",
+   "summary": "Tesla erprobt FSD v15.1 offenbar erstmals im Model 3 und Cybertruck. Mitarbeiter-Builds verbinden die neue Fahrsoftware mit dem Holiday Update ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.2jLundp_22n_Q2UBYxf8JA&pid=News"
   },
   {
    "id": "a952f8de463658d1",
@@ -11332,34 +11360,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.2BXkXloJNMBbEYmEOjbwUQ&pid=News"
-  },
-  {
-   "id": "5b8c6e6f365500c4",
-   "title": "Kurz vor Übernahme: UniCredit will Misstrauensvotum gegen ganzen Vorstand der Commerzbank",
-   "url": "https://www.faz.net/aktuell/finanzen/unicredit-will-misstrauensvotum-gegen-ganzen-vorstand-der-commerzbank-201742411.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-03T15:45:35Z",
-   "fetchedAt": "2026-12-03T16:05:10Z",
-   "summary": "Die italienische Großbank ist bei der Commerzbank fast am Ziel. Nun erhöht sie nochmals den Druck auf das Frankfurter Geldhaus.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/e73b8f94ee72/w3732h2099x0y225/202607/43601.0.2321669661/andrea-orcel-ist-chef-der.webp"
-  },
-  {
-   "id": "4f9b601b96b953c2",
-   "title": "Cathie Wood mit krasser Prognose zu Nvidia-Aktie",
-   "url": "https://www.boerse-online.de/nachrichten/aktien/cathie-wood-mit-krasser-prognose-zu-nvidia-aktie-20461305.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "aktien",
-   "published": "2026-12-03T15:30:00Z",
-   "fetchedAt": "2026-12-04T13:05:23Z",
-   "summary": "Die ARK-Gründerin Cathie Wood hat eine Einschätzung über die Marktposition des Chip-Riesen Nvidia abgegeben – und die dürfte Anleger aufhorchen lassen ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.GvCgfbtWmBuVeAKOlwuo-g&pid=News"
   }
  ]
 }
