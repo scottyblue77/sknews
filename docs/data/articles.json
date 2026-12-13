@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-13T12:05:21Z",
+ "generatedAt": "2026-12-13T13:05:22Z",
  "articles": [
+  {
+   "id": "0feedbed57bbe76b",
+   "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+   "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+   "source": "spaceflightnow.com",
+   "topic": "spacex",
+   "published": "2026-12-13T12:59:40Z",
+   "fetchedAt": "2026-12-13T13:05:22Z",
+   "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
+   "via": "https://spaceflightnow.com/feed/",
+   "matched": [],
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Superheavy.png"
+  },
+  {
+   "id": "aaab1274f7bea4b3",
+   "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+   "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-13T12:15:00Z",
+   "fetchedAt": "2026-12-13T13:05:22Z",
+   "summary": "“For the average citizen, online sports betting is inescapable,” the report said.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg"
+  },
   {
    "id": "226d2839c4e6c142",
    "title": "Tesla (TSLA) launches Cybercab robotaxi in Miami with a $5 flat fare and a 300-car fleet",
@@ -5526,7 +5552,8 @@
    "summary": "Tesla hat Gespräche über einen rekordträchtigen Zusammenschluss mit SpaceX vorerst beendet. Die Fusion hätte ein Unternehmen im Wert von rund 3,5 Billionen ⁠Dollar geschaffen. Die Aktie von Tesla gab ...",
    "via": "Suche: SpaceX Starship",
    "matched": [
-    "SpaceX Starship"
+    "SpaceX Starship",
+    "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.OZR34pIQhUOsu2GiPFG0xA&pid=News"
   },
@@ -11322,39 +11349,6 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.uZ2fKxjOwDdvOYQAH6pvNQ&pid=News"
-  },
-  {
-   "id": "b2fc5318e2fccbc7",
-   "title": "Bitcoin unter Druck: Warum Sicherheitsängste jetzt Anleger beunruhigen",
-   "url": "https://t3n.de/news/bitcoin-unter-druck-warum-sicherheitsaengste-jetzt-anleger-beunruhigen-1776987/",
-   "source": "t3n",
-   "topic": "crypto",
-   "published": "2026-12-03T16:00:00Z",
-   "fetchedAt": "2026-12-04T14:05:22Z",
-   "summary": "Warnungen vor Sicherheitslücken führten zum Ausverkauf bei Kryptowährungen. Dabei kämpft Bitcoin bereits mit Kapitalabflüssen, steigenden Zinsängsten und einem massiven Vertrauensverlust.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://cdn.t3n.de/news/wp-content/uploads/2023/10/shutterstock_1897558246.jpg?class=og",
-   "imgTried": true
-  },
-  {
-   "id": "752b0d185cb68012",
-   "title": "Tesla-Woche 49/26: Fehler in HW3, Frankreich will TAD, Roadster-Preis, E-Pickup von Ford",
-   "url": "https://teslamag.de/category/news",
-   "source": "Teslamag.de",
-   "topic": "tesla",
-   "published": "2026-12-03T16:00:00Z",
-   "fetchedAt": "2026-12-06T16:05:24Z",
-   "summary": "Die Zukunft von Tesla liegt nicht in Elektroautos, ließ CEO Elon Musk bei der Hauptversammlung des Unternehmens am Donnerstag ein weiteres Mal wissen. Stattdessen werde Tesla wohl 80 Prozent seines ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla Cybercab",
-    "Tesla FSD",
-    "Tesla Roadster"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.t65fsqzmAPygf4hTOQV0ag&pid=News"
   }
  ]
 }
