@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-13T05:05:28Z",
+ "generatedAt": "2026-12-13T06:05:21Z",
  "articles": [
+  {
+   "id": "76205126b4672abd",
+   "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
+   "url": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-13T05:15:40Z",
+   "fetchedAt": "2026-12-13T06:05:21Z",
+   "summary": "Elon Musk responds after a cat refuses to move from a Tesla Cybercab in Miami. The post Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-downtown-miami-1000x600.jpg",
+   "imgTried": true
+  },
   {
    "id": "1e6cd885e8d9d9c2",
    "title": "Interesting, but Bugged: Unholy Death Knight Patch 12.2 Tier Set Review",
@@ -83,6 +97,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/4b640fe8e195/w5300h2981x0y551/f7b35657-2b52-4870-b4d3-c6245d3a6e0f-01_20261113_600.0.572484419_Immobilien_LUBA.jpg/blick-auf-wohnhaeuser-im.webp"
+  },
+  {
+   "id": "5e60a681655d2afa",
+   "title": "Deutsche Telekom Buyback Passes 66.8 Million Shares as Goldman Cuts Rating on Starlink Fears",
+   "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/deutsche-telekom-buyback-passes-66-8-million-shares-as-goldman-cuts-rating-on-starlink-fears/70668543",
+   "source": "AD HOC NEWS",
+   "topic": "spacex",
+   "published": "2026-12-12T13:11:00Z",
+   "fetchedAt": "2026-12-13T06:05:21Z",
+   "summary": "Deutsche Telekom repurchased 3.31 million shares in its latest weekly tranche, while Goldman Sachs cut the stock to Neutral on Starlink competition risks.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.r2rZCmSkjZwJYx4HjkGsSw&pid=News"
   },
   {
    "id": "6af57fedd4fbb015",
@@ -11324,32 +11353,6 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.J4ULb_Zh5ReUmyp2r0LBng&pid=News"
-  },
-  {
-   "id": "015f6ea4f498a25e",
-   "title": "Crypto teams set timelines for quantum defenses after NSA warning",
-   "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-03T13:46:01Z",
-   "fetchedAt": "2026-12-03T16:05:10Z",
-   "summary": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y0NATHN2VH7CAS7VR9H3P8/hi-if-quantum-computing-breaks-crypto-what-actually-fails-first-and-why.jpg"
-  },
-  {
-   "id": "5b42448dbc35024a",
-   "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
-   "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-03T13:45:02Z",
-   "fetchedAt": "2026-12-03T16:05:10Z",
-   "summary": "CEO Marc Boiron says Polygon Labs can earn revenue on transfers and currency conversions regardless of the underlying blockchain.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/17a22400ba8564ddb87b37a6804dbab225691183-4139x2759.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
