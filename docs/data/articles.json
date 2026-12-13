@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T17:43:03Z",
+ "generatedAt": "2026-12-13T18:05:15Z",
  "articles": [
   {
    "id": "afb52cd31e9525ef",
@@ -892,6 +892,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6RFZC8EDJXT26642DWHC0EV/hi-the-crypto-act-explained-nigeria-1.jpg"
+  },
+  {
+   "id": "39a2756e4038adc9",
+   "title": "Börse aktuell: Dax verliert fast drei Prozent – Ölpreis stürzt ab",
+   "url": "https://www.capital.de/geld-versicherungen/boerse-aktuell--dax-verliert-fast-drei-prozent---oelpreis-stuerzt-ab-38686200.html",
+   "source": "Capital",
+   "topic": "aktien",
+   "published": "2026-12-11T10:01:00Z",
+   "fetchedAt": "2026-12-13T18:05:15Z",
+   "summary": "Die Angst vor weiter steigenden Zinsen und die Zweifel am KI-Boom setzen die Börsen unter Druck. Der Dax gibt deutlich nach ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.SCtlUmH9jYswv3MitKVjBw&pid=News"
   },
   {
    "id": "b07983a52b83aa84",
@@ -6237,6 +6252,21 @@
    "image": "https://www.bing.com/th?id=ONUT.TL-DvLxH0t6J5I2dzY4Itg&pid=News"
   },
   {
+   "id": "2242939f37673f52",
+   "title": "Der Börsen-TagSchwierige Gemengelage hält Dax in Schach",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Schwierige-Gemengelage-haelt-Dax-in-Schach-id31619513.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-07T09:37:00Z",
+   "fetchedAt": "2026-12-13T18:05:15Z",
+   "summary": "Sorgen um den KI-Chipriesen Nvidia haben den deutschen Aktienmarkt erneut belastet. Der geringe Anteil an Technologiewerten im Dax begrenzte jedoch die Verluste. \"Zwei Gewinnwochen in Folge sind ein H ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.iYGq4zVzpNZ7hd51OOY6LQ&pid=News"
+  },
+  {
    "id": "2508c92b0e879554",
    "title": "Musk: Starlink-V4-Satelliten könnten Unterseekabel ersetzen",
    "url": "https://winfuture.de/news,163168.html",
@@ -11351,32 +11381,6 @@
    "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
    "matched": [],
    "image": "https://icons.wowdb.com/ptr/large/inv_11ea_earthen_special_diggingmachine01.3311f70a73a873b2d7adf0068bedf25b.jpg?71269"
-  },
-  {
-   "id": "68973d96e1e70083",
-   "title": "Blizzard Nerfing Healers in Patch 12.2 Instead of Buffing Health (Again)",
-   "url": "https://www.wowhead.com/news=384073/blizzard-nerfing-healers-in-patch-12-2-instead-of-buffing-health-again",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-03T18:41:43Z",
-   "fetchedAt": "2026-12-03T19:05:21Z",
-   "summary": "In today's PTR development notes, Blizzard has announced that they are nerfing healers in Season 3, rather than buffing health. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56317-blizzard-nerfing-healers-in-patch-12-2-instead-of-buffing-health-again.jpg"
-  },
-  {
-   "id": "b669f20a95655570",
-   "title": "Midnight: Eclipse PTR Development Notes",
-   "url": "https://www.mmo-champion.com/content/14748-Midnight-Eclipse-PTR-Development-Notes",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-03T18:28:00Z",
-   "fetchedAt": "2026-12-03T19:05:21Z",
-   "summary": "Midnight: Eclipse PTR Development Notes Originally Posted by Blizzard ( Blue Tracker / Official Forums ) In Midnight: Eclipse, the Light-wielding forces of Azeroth will join its champions to confront Xal’atath deep within the Worldcore in a bid to stop her and her Devouring Host ",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/midnightEclipsePtrNotes00.jpg"
   }
  ]
 }
