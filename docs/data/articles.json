@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T21:05:14Z",
+ "generatedAt": "2026-12-13T22:05:14Z",
  "articles": [
   {
    "id": "db5a562299519a9b",
@@ -132,6 +132,22 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/96234f084b77/w8132h4574x0y762/202604/43601.0.2010461271/besser-nicht-verdraengen-einer.webp"
+  },
+  {
+   "id": "4c1e007d62953438",
+   "title": "SpaceX-Aktie: Größtes IPO-Risiko im Fokus, erster Starship-Booster von Elon Musk erreicht Florida",
+   "url": "https://de.finance.yahoo.com/nachrichten/spacex-aktie-gr%C3%B6%C3%9Ftes-ipo-risiko-203048741.html",
+   "source": "Yahoo Finanzen",
+   "topic": "spacex",
+   "published": "2026-12-13T07:30:00Z",
+   "fetchedAt": "2026-12-13T22:05:14Z",
+   "summary": "SpaceX' erster Starship-Booster aus Florida ist im Kennedy Space Center angekommen, doch die IPO-Anmeldung stuft Starship als größtes Risiko ein.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://s.yimg.com/lo/mysterio/api/10c11a5db4deacc6aa5a485ae4ca918963122a0393f5259f609c19cda4dd53de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fde%2Fbeincrypto_de_565%2Fde68f454924cd939d20c48272af71bc3.jpg",
+   "imgTried": true
   },
   {
    "id": "699380bba8dcd2a9",
@@ -11370,19 +11386,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56323-all-new-paladin-racial-mounts-in-patch-12-2.jpg"
-  },
-  {
-   "id": "d5d46f5cd0a476c6",
-   "title": "Mythic Raid Mount Datamined for Patch 12.2",
-   "url": "https://www.wowhead.com/news=384075/mythic-raid-mount-datamined-for-patch-12-2",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-03T18:53:07Z",
-   "fetchedAt": "2026-12-03T19:05:21Z",
-   "summary": "The Patch 12.2 PTR is now live, and we've datamined the Mythic raid mount! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56319-mythic-raid-mount-datamined-for-patch-12-2.jpg"
   }
  ]
 }
