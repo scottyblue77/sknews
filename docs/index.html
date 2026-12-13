@@ -373,6 +373,24 @@ textarea{font:15px/1.45 var(--f-body);color:var(--ink);background:var(--bg);bord
 .welt .liked{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:3px;font-size:13px}
 .welt .liked a{color:inherit}
 .welt .chip.del{cursor:pointer;color:var(--bad)}
+.bubble.frage{border-color:rgb(255 193 99 / .45);background:radial-gradient(100% 120% at 0 0,rgb(255 193 99 / .12),transparent 60%),var(--jv-bg)}
+.rueck{margin:0;display:flex;align-items:center;gap:12px;font:600 17px/1.35 var(--f-display);color:#fff}
+.rueck .jv-core{--jv-cyan:var(--jv-amber)}
+.chat .opts{gap:8px}
+.chat .opts .chip{font-size:14px;padding:9px 14px;border-color:rgb(255 193 99 / .5);background:rgb(255 193 99 / .08);animation:jv-pop .3s backwards;animation-delay:calc(var(--i,0) * 70ms + .15s);transition:transform .15s,box-shadow .2s}
+.chat .opts .chip:hover{transform:translateY(-2px);border-color:var(--jv-amber);box-shadow:0 0 18px -3px rgb(255 193 99 / .8)}
+.chat .opts .chip.go{background:linear-gradient(135deg,#7ff0ff,#2bb8ff);color:#02121f;font-weight:700;border-color:transparent}
+.bubble .einordnung,.erk-out .einordnung{margin:0;padding:8px 12px;border-left:2px solid var(--jv-amber);background:rgb(255 193 99 / .06);border-radius:0 8px 8px 0;font-size:14px}
+.einordnung span{display:block;font:600 10px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--jv-amber);margin-bottom:2px}
+.erk #erk{display:flex;flex-direction:column;gap:10px}
+.erk-out{display:flex;flex-direction:column;gap:6px}
+.erk-out h5{margin:6px 0 0;font:600 10px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--jv-cyan)}
+.erk-out .kern{margin:0;font-size:15px;color:var(--jv-ink)}
+.erk-out .punkte{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px;font-size:13.5px}
+.erk-out .q{display:inline-grid;place-items:center;min-width:16px;height:16px;margin-left:3px;border-radius:4px;font:600 10px var(--f-mono);color:#02121f;background:var(--jv-cyan);cursor:help}
+.erk-out .by{align-self:flex-end;font:10px var(--f-mono);color:var(--jv-dim)}
+.erk .chip.take{cursor:pointer;border-style:dashed}
+.erk .warn{color:var(--jv-amber)}
 @media (max-width:640px){.bubble{padding:11px 12px}.work-feed div span{width:6.5em}.like{width:44px;height:44px}}
 @media (prefers-reduced-motion:reduce){.bubble,.news-row,.bubble .punkte li,.work-feed div,.askbar.typing::after,.bubble.ki.working::before,.like.pop{animation:none!important}}
 
@@ -544,6 +562,10 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
         <div class="cloud" id="cloud"></div>
         <p class="hint">Groß ist, was du oft fragst, likest oder mit + bewertest. Antippen sucht danach.</p>
       </div>
+      <div class="tcard erk" style="--c:var(--accent)">
+        <h4>Erkenntnisse aus deiner Historie</h4>
+        <div id="erk" aria-live="polite"></div>
+      </div>
       <div class="tcard" style="--c:var(--t3)">
         <h4>Gespräche und Likes</h4>
         <ol class="notes welt" id="gedList"></ol>
@@ -587,7 +609,7 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
     <div class="empty"><strong>Lade News …</strong></div>
   </main>
   <!-- Version: bei jeder Code-Änderung hochzählen, gleich wie der Git-Tag (README „Versionen“) -->
-  <p class="sub" style="text-align:center;margin:28px 0 8px">SK News v1.1.0</p>
+  <p class="sub" style="text-align:center;margin:28px 0 8px">SK News v1.2.0</p>
 </div>
 
 <dialog id="reDlg" class="re-dlg jv" aria-labelledby="reTitle">
@@ -625,6 +647,7 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
   <form method="dialog" id="settingsForm">
     <h4>Mit GitHub synchronisieren</h4>
     <p class="hint">Mit einem Token speichert das Dashboard neue Begriffe, Quellen und Bewertungen direkt in deinem Repo und startet sofort einen neuen Abruf. Ohne Token bleibt alles nur in diesem Browser.</p>
+    <p class="hint"><b>Einfacher:</b> Denselben Token einmal bei Cloudflare als Secret <code>SKNEWS_TOKEN</code> eintragen (Workers &amp; Pages → sknews → Einstellungen → Variablen und Geheimnisse). Dann speichert jedes angemeldete Gerät automatisch, hier muss nichts eingetragen werden. Oben steht dann „Server-Sync“.</p>
     <p class="hint">Token anlegen: GitHub → Settings → Developer settings → Fine-grained tokens. Nur dieses Repo, Rechte <code>Contents: Read and write</code> und <code>Actions: Read and write</code>.</p>
     <label>Repository (owner/name)<input id="repoInput" placeholder="scottyblue77/sknews" autocomplete="off"></label>
     <label>Token<input id="tokenInput" type="password" placeholder="github_pat_…" autocomplete="off"></label>
@@ -702,14 +725,22 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
   };
 
   // ---------- GitHub-Sync ----------
+  // Mit eigenem Token direkt zu GitHub, sonst über den Server (/api/github, Token liegt bei Cloudflare, nur angemeldet).
   const gh = {
+    server: false,
     get token(){ return store.get(LS.tok, ""); },
     get repo(){ return store.get(LS.repo, "") || guessRepo(); },
-    get on(){ return !!(this.token && this.repo); },
+    get direct(){ return !!(this.token && this.repo); },
+    get on(){ return this.direct || this.server; },
+    async check(){
+      try { const d = await (await fetch("/api/github", { cache: "no-store" })).json(); this.server = !!d.ok; } catch { this.server = false; }
+      return this.server;
+    },
     async req(path, opts = {}){
-      const r = await fetch(`https://api.github.com/repos/${this.repo}${path}`, {
+      const r = this.direct ? await fetch(`https://api.github.com/repos/${this.repo}${path}`, {
         ...opts, cache: "no-store", headers: { "Authorization": `Bearer ${this.token}`, "Accept": "application/vnd.github+json", ...(opts.body ? {"Content-Type":"application/json"} : {}) },
-      });
+      }) : await fetch("/api/github", { method: "POST", cache: "no-store", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ path, method: opts.method || "GET", body: opts.body ? JSON.parse(opts.body) : undefined }) });
       if (!r.ok) throw new Error(`GitHub ${r.status}: ${(await r.json().catch(() => ({}))).message || r.statusText}`);
       return r.status === 204 ? null : r.json();
     },
@@ -1108,14 +1139,14 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
     if (e.submitter?.value !== "save") return;
     store.set(LS.repo, $("repoInput").value.trim());
     store.set(LS.tok, $("tokenInput").value.trim());
-    badge(gh.on ? "GitHub verbunden" : "nur lokal", gh.on);
+    badge(gh.direct ? "GitHub verbunden" : gh.server ? "Server-Sync" : "nur lokal", gh.on);
     if (gh.on){
       if (store.get(LS.int, null)) await saveInterests("lokale Änderungen übernommen");
       if (Object.keys(state.feedback).length) syncFeedback();
     }
   });
   $("runNow").addEventListener("click", async () => {
-    if (!$("tokenInput").value.trim()){ $("settingsMsg").textContent = "Dafür braucht es einen Token."; return; }
+    if (!$("tokenInput").value.trim() && !gh.server){ $("settingsMsg").textContent = "Dafür braucht es einen Token (oder SKNEWS_TOKEN bei Cloudflare)."; return; }
     store.set(LS.repo, $("repoInput").value.trim()); store.set(LS.tok, $("tokenInput").value.trim());
     try { await gh.dispatch(); $("settingsMsg").textContent = "Abruf gestartet. Neue Artikel erscheinen nach ein bis drei Minuten, wenn du die Seite neu lädst."; }
     catch (err) { $("settingsMsg").textContent = err.message; }
@@ -1649,6 +1680,7 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
       const src = n => { const x = q[n - 1]; return x ? `<a class="q" href="${esc(webUrl(x.url))}" target="_blank" rel="noopener noreferrer" title="${esc(x.title)}">${n}</a>` : ""; };
       return (a?.kern ? `<p class="kern">${esc(a.kern)}</p>` : "")
         + ((a?.punkte || []).length ? `<ul class="punkte">${a.punkte.map((p, i) => `<li style="--i:${i}">${esc(p.text)} ${(p.quellen || []).map(src).join("")}</li>`).join("")}</ul>` : "")
+        + (a?.einordnung ? `<p class="einordnung"><span>Einordnung</span>${esc(a.einordnung)}</p>` : "")
         + ((a?.offen || []).length ? `<p class="offen">Offen: ${a.offen.map(esc).join(" · ")}</p>` : "");
     }
     function newsHtml(t){
@@ -1664,7 +1696,19 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
       if (!(t.suchanfragen || []).length) return "";
       return `<div class="agree"><span class="hint">Ab jetzt stündlich mitsuchen</span><div class="chips">${t.suchanfragen.map(s => { const on = !c.searchesOff.has(s); return `<button type="button" class="chip take${on ? " done" : ""}" data-chat-search="${esc(s)}" aria-pressed="${on}">${on ? "✓" : "+"} ${esc(s)}</button>`; }).join("")}</div></div>`;
     }
+    // Rückfrage der KI: Antwort-Chips mit einem Klick, eigenes Tippen geht auch, "Leg los" überspringt.
+    function frageHtml(t, isLast){
+      const live = isLast && !ged.busy;
+      return `<div class="bubble ki frage${t.fresh ? " fresh" : ""}">
+        ${t.verstanden ? `<p class="verstanden"><span>Verstanden</span>„${esc(t.verstanden)}“</p>` : ""}
+        <p class="rueck"><span class="jv-core" aria-hidden="true"></span><b>${esc(t.nachfrage)}</b></p>
+        ${live ? `<div class="chips opts">${(t.optionen || []).map((o, i) => `<button type="button" class="chip take opt" style="--i:${i}" data-chat-opt="${esc(o)}">${esc(o)}</button>`).join("")}<button type="button" class="chip take go" style="--i:${(t.optionen || []).length}" data-chat-skip>Egal, leg los ➜</button></div>
+        <p class="hint">Antippen oder oben selbst antworten.</p>
+        ${topicRow(t)}` : ""}
+      </div>`;
+    }
     function kiTurn(t, isLast){
+      if (t.phase === "frage") return frageHtml(t, isLast);
       if (t.phase !== "fertig") return `<div class="bubble ki working"><div class="work-head"><span class="jv-core fast" aria-hidden="true"></span><b>${esc(t.status || "")}</b></div>${t.verstanden ? `<p class="verstanden">„${esc(t.verstanden)}“</p>` : ""}${steps(t)}${feed(t)}</div>`;
       return `<div class="bubble ki done${t.fresh ? " fresh" : ""}">
         ${t.verstanden ? `<p class="verstanden"><span>Verstanden</span>„${esc(t.verstanden)}“</p>` : ""}
@@ -1686,7 +1730,7 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
       c.msgs.forEach((m, i) => { if (m.rolle === "du") parts.push(`<div class="bubble du">${esc(m.text)}</div>`); else { const t = c.turns[m.turn]; parts.push(kiTurn(t, m.turn === c.turns.length - 1)); } });
       // Nur geänderte Blasen austauschen. Eine Blase, die nur aktualisiert wird (gleiche Phase),
       // bekommt "seen", damit ihre Einblend-Animation nicht bei jedem Schritt neu startet.
-      const keys = c.msgs.map((m, i) => m.rolle === "du" ? `u${i}` : `k${m.turn}-${c.turns[m.turn].phase === "fertig" ? "f" : "w"}`);
+      const keys = c.msgs.map((m, i) => m.rolle === "du" ? `u${i}` : `k${m.turn}-${{ fertig: "f", frage: "q" }[c.turns[m.turn].phase] || "w"}`);
       const old = el._parts || [];
       while (el.children.length > parts.length) el.lastElementChild.remove();
       parts.forEach((h, i) => {
@@ -1700,24 +1744,27 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
     }
     function upd(t, patch){ Object.assign(t, patch); render(); }
 
-    async function ask(text){
+    // opts.v: schon verstanden (nach "Egal, leg los"), dann ohne erneutes Verstehen weiter
+    async function ask(text, opts = {}){
       if (!state.interests) return;
       if (!c){
         c = { id: uid(), msgs: [], turns: [], topicId: null, newName: "", likes: new Map(), searchesOff: new Set(), committed: false };
         const g = guessTopic(text); if (g) c.topicId = g.id;
       }
+      const nachgefragt = c.turns.some(x => x.phase === "frage");
       ged.busy = true; $("gedSave").disabled = true; $("gedCore").classList.add("fast");
-      c.msgs.push({ rolle: "du", text, at: new Date().toISOString() });
+      if (last()?.phase === "frage") render();   // Chips der Rückfrage ausblenden
+      c.msgs.push({ rolle: "du", text, at: new Date().toISOString(), ...(opts.v ? { skip: true } : {}) });
       const t = { phase: "verstehen", status: "Ich versuche zu verstehen, was du wissen willst …", feed: [] };
       const km = { rolle: "ki", turn: c.turns.length, text: "", at: "" };
       c.turns.push(t); c.msgs.push(km);
       render();
       box().lastElementChild?.scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "nearest" });
-      const userText = c.msgs.filter(m => m.rolle === "du").map(m => m.text).join(" / ");
+      const userText = c.msgs.filter(m => m.rolle === "du" && !m.skip).map(m => m.text).join(" / ");
       // 1. verstehen
-      let v = null;
-      if (ki.ok !== false){
-        try { v = await ki.ask({ mode: "verstehen", text, ...ki.context(topic()), verlauf: verlauf().slice(0, -1) }); }
+      let v = opts.v || null;
+      if (!v && ki.ok !== false){
+        try { v = await ki.ask({ mode: "verstehen", text: nachgefragt ? userText : text, nachgefragt, ...ki.context(topic()), verlauf: verlauf().slice(0, -1) }); }
         catch (e) { t.err = e.message; }
       }
       if (!v){
@@ -1731,6 +1778,18 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
         else { c.newName = v.thema; if (c.turns.length === 1) c.topicId = null; }
       }
       if (!c.topicId && !c.newName) c.newName = (v.schlagworte || [])[0] || text.split(/\s+/).slice(0, 2).join(" ");
+      // 1b. kurz nachfragen (nur bei der ersten Frage eines Gesprächs)
+      if (!nachgefragt && !opts.v && c.turns.length === 1 && v.nachfrage && (v.optionen || []).length){
+        Object.assign(t, { phase: "frage", verstanden: v.verstanden, nachfrage: v.nachfrage, optionen: v.optionen, thema: v.thema, v, fresh: true });
+        km.text = v.nachfrage; km.at = new Date().toISOString();
+        ged.busy = false; $("gedSave").disabled = false; $("gedCore").classList.remove("fast");
+        render();
+        setTimeout(() => { t.fresh = false; }, 1500);
+        $("gedText").placeholder = "Antworte auf die Rückfrage oder tipp eine Option an …";
+        if (!matchMedia("(pointer:coarse)").matches) $("gedText").focus({ preventScroll: true });
+        box().lastElementChild?.scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "nearest" });
+        return;
+      }
       upd(t, { verstanden: v.verstanden, schlagworte: v.schlagworte, suchanfragen: v.suchanfragen, thema: v.thema, verbindungen: v.verbindungen, neue_themen: v.neue_themen,
         phase: "suchen", status: `Suche live: ${(v.suchanfragen || []).map(q => `„${q}“`).join(", ")}` });
       // 2. live suchen (Videos laufen parallel und werden erst am Ende gebraucht)
@@ -1752,12 +1811,13 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
         render(); await sleep(70);
       }
       // 4. antworten
-      upd(t, { phase: "antworten", status: quellen.length ? "Schreibe die Antwort mit Quellen …" : "Nichts Passendes gefunden …", quellen });
+      upd(t, { phase: "antworten", status: quellen.length ? "Lese die wichtigsten Artikel ganz und schreibe die Analyse …" : "Nichts Passendes gefunden …", quellen });
       if (quellen.length && ki.ok !== false){
         try {
           const a = await ki.ask({ mode: "antwort", text: userText, verstanden: v.verstanden, ...ki.context(topic()), verlauf: verlauf().slice(0, -1), articles: quellen.slice(0, 20) }, 60000);
           const arr = x => (Array.isArray(x) ? x : x ? [x] : []).filter(y => typeof y === "string" && y.trim());
-          t.antwort = { kern: String(a.kern || ""), punkte: (Array.isArray(a.punkte) ? a.punkte : []).filter(p => p && p.text), offen: arr(a.offen) }; t.weiter = arr(a.weiter); t.by = a.by;
+          t.antwort = { kern: String(a.kern || ""), punkte: (Array.isArray(a.punkte) ? a.punkte : []).filter(p => p && p.text), einordnung: String(a.einordnung || ""), offen: arr(a.offen) }; t.weiter = arr(a.weiter);
+          t.by = [a.by, a.gelesen ? `${a.gelesen} Artikel ganz gelesen` : ""].filter(Boolean).join(" · ");
         } catch (e) { t.err = (t.err ? t.err + " " : "") + e.message; }
       }
       if (!quellen.length) t.antwort = { kern: "Dazu habe ich gerade keine aktuellen Artikel gefunden. Formulier es anders oder etwas allgemeiner." };
@@ -1782,7 +1842,7 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
     function persist(){
       const t = topic(); if (!t) return;
       const turns = c.turns.filter(x => x.phase === "fertig"), lt = turns[turns.length - 1] || {};
-      const userText = c.msgs.filter(m => m.rolle === "du").map(m => m.text).join(" / ");
+      const userText = c.msgs.filter(m => m.rolle === "du" && !m.skip).map(m => m.text).join(" / ");
       const terms = [...new Set(turns.flatMap(x => x.schlagworte || []))].slice(0, 8);
       const searches = [...new Set(turns.flatMap(x => x.suchanfragen || []))].filter(s => !c.searchesOff.has(s)).slice(0, 4);
       // aus anderen Themen entfernen, falls das Thema umgestellt wurde
@@ -1830,6 +1890,8 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
       if (b.dataset.chatCommit !== undefined){ commit(); return true; }
       if (b.dataset.chatClose !== undefined){ reset(); $("gedText").focus(); return true; }
       if (b.dataset.chatAsk){ if (!ged.busy) ask(b.dataset.chatAsk); return true; }
+      if (b.dataset.chatOpt){ if (!ged.busy) ask(b.dataset.chatOpt); return true; }
+      if (b.dataset.chatSkip !== undefined){ const t = last(); if (!ged.busy && t?.phase === "frage") ask("Egal, leg einfach los.", { v: t.v }); return true; }
       return false;
     }
     return { ask, render, reset, onClick, topic, verlauf, get open(){ return !!c; } };
@@ -1887,11 +1949,47 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
       </details></li>`;
     }).join("") : `<li class="hint" style="border:0">Noch leer. Frag die KI etwas und like, was dich interessiert.</li>`);
   }
-  function renderGedanken(model){ renderCloud(model); renderWelt(); }
+  function renderGedanken(model){ renderCloud(model); renderWelt(); renderErk(); }
+
+  // ---------- Erkenntnisse: die KI liest die ganze Info-Welt und sagt, was sich daraus ergibt ----------
+  const ERK_KEY = "sknews.erkenntnisse", erk = { busy: false, err: "" };
+  function erkEintraege(){
+    return wissen.list().slice(0, 40).map(e => ({ datum: String(e.at || e.updated || "").slice(0, 10), thema: topicById(e.topic)?.name || "",
+      frage: e.verstanden || e.verlauf?.find(m => m.rolle === "du")?.text || "", kern: e.antwort?.kern || "", likes: (e.likes || []).map(l => l.title).slice(0, 8) }))
+      .filter(e => e.frage);
+  }
+  function renderErk(){
+    const el = $("erk"); if (!el) return;
+    const n = erkEintraege().length, r = store.get(ERK_KEY, null);
+    if (n < 2 && !r){ setHtml(el, `<p class="hint">Ab zwei gespeicherten Gesprächen leitet die KI hier ab, was dich wirklich interessiert, was sich in deinen Themen getan hat und was dir noch fehlt. Bisher: ${n}.</p>`); return; }
+    const ref = nrs => (nrs || []).map(k => r.refs?.[k - 1] ? `<span class="q" title="${esc(r.refs[k - 1])}">${k}</span>` : "").join("");
+    const d = r?.data;
+    setHtml(el, (erk.busy ? `<div class="work-head"><span class="jv-core fast" aria-hidden="true"></span><b>Lese deine ${n} Gespräche und Likes …</b></div>` : "")
+      + (d ? `<div class="erk-out">
+        ${d.bild ? `<p class="kern">${esc(d.bild)}</p>` : ""}
+        ${(d.muster || []).length ? `<h5>Muster</h5><ul class="punkte">${d.muster.map((x, i) => `<li style="--i:${i}">${esc(x.text)} ${ref(x.eintraege)}</li>`).join("")}</ul>` : ""}
+        ${(d.entwicklungen || []).length ? `<h5>Entwicklungen</h5><ul class="punkte">${d.entwicklungen.map((x, i) => `<li style="--i:${i}">${esc(x.text)} ${ref(x.eintraege)}</li>`).join("")}</ul>` : ""}
+        ${(d.luecken || []).length ? `<h5>Noch nicht im Blick</h5><ul class="punkte">${d.luecken.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+        ${(d.fragen || []).length ? `<div class="chips follow">${d.fragen.map(f => `<button type="button" class="chip take" data-erk-ask="${esc(f)}">↳ ${esc(f)}</button>`).join("")}</div>` : ""}
+        <small class="by">${esc(ago(r.at))} · aus ${r.n} Gesprächen${r.by ? " · " + esc(r.by) : ""}</small></div>` : "")
+      + (erk.err ? `<p class="hint warn">${esc(erk.err)}</p>` : "")
+      + `<div class="chat-actions"><button type="button" class="btn${d ? " ghost" : ""}" data-erk-run ${erk.busy || n < 2 ? "disabled" : ""}>${d ? "Neu ableiten" : "Erkenntnisse ableiten"}</button>${d && n > r.n ? `<span class="hint">${n - r.n} neue Gespräche seitdem</span>` : ""}</div>`);
+  }
+  async function runErk(){
+    const ein = erkEintraege(); if (erk.busy || ein.length < 2) return;
+    erk.busy = true; erk.err = ""; renderErk();
+    try {
+      const d = await ki.ask({ mode: "erkenntnisse", eintraege: ein, topics: topics().map(x => x.name) }, 60000);
+      store.set(ERK_KEY, { at: new Date().toISOString(), n: ein.length, refs: ein.map(e => e.frage.slice(0, 120)), by: d.by || "", data: d });
+    } catch (e) { erk.err = e.message; }
+    erk.busy = false; renderErk();
+  }
 
   document.addEventListener("click", e => {
     const b = e.target.closest("button"); if (!b) return;
     if (chat.onClick(b)) return;
+    if (b.dataset.erkRun !== undefined){ runErk(); return; }
+    if (b.dataset.erkAsk){ if (ged.busy) return; if (chat.open) chat.reset(); chat.ask(b.dataset.erkAsk); $("frag").scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "start" }); return; }
     if (b.dataset.cloud){ $("q").value = b.dataset.cloud; state.q = b.dataset.cloud; renderMain(); $("main").scrollIntoView({ behavior: "smooth" }); return; }
     if (b.dataset.delwissen){
       const w = wissen.get(b.dataset.delwissen); if (!w || !confirm("Dieses Gespräch und seine Likes löschen?")) return;
@@ -2187,8 +2285,10 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
   setInterval(() => { if (!document.hidden) nachladen(); }, 15 * 60 * 1000);
   setInterval(() => { if (!document.hidden) renderStatus(); }, 60 * 1000);
   (async () => {
-    badge(gh.on ? "GitHub verbunden" : "nur lokal", gh.on);
     ki.status();
+    if (!gh.direct) await Promise.race([gh.check(), new Promise(r => setTimeout(r, 4000))]);
+    badge(gh.direct ? "GitHub verbunden" : gh.server ? "Server-Sync" : "nur lokal", gh.on);
+    if (gh.server && wissen.data.eintraege.length) setTimeout(() => wissen.sync(), 3000);   // was bisher nur im Browser lag, einmal hochladen
     const [served, arts, status, fbRemote, wRemote] = await Promise.all([
       getJSON("data/interests.json"), getJSON("data/articles.json"), getJSON("data/status.json"), getJSON("data/feedback.json"), getJSON("data/wissen.json"),
     ]);
