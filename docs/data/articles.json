@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-14T00:05:15Z",
+ "generatedAt": "2026-12-14T01:05:15Z",
  "articles": [
+  {
+   "id": "da12c284c6d7d142",
+   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-14T00:02:43Z",
+   "fetchedAt": "2026-12-14T01:05:15Z",
+   "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RS9Y0FQVP5B4T3PRP2V3CE/hi-btc-price-recovery-is-slower-than-expected.jpg"
+  },
   {
    "id": "4c79cc6fefca5478",
    "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
@@ -91,6 +104,21 @@
    "via": "https://www.teslaoracle.com/feed/",
    "matched": [],
    "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Tesla-Cybercab-D5-Miami-App-769x1024.webp"
+  },
+  {
+   "id": "bdc5c4d82476ee6f",
+   "title": "SpaceX Aktie: Drei Hürden für 2027",
+   "url": "https://trading-treff.de/trading/spacex-aktie-drei-huerden-fuer-2027",
+   "source": "trading-treff",
+   "topic": "spacex",
+   "published": "2026-12-13T11:53:00Z",
+   "fetchedAt": "2026-12-14T01:05:15Z",
+   "summary": "Hohe KI-Umsätze treffen auf Kundenkonzentration, steigenden Kapitalbedarf und offene Fragen zu Starship und Bewertung.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.w0fiStOnZuT_GPA7ISBT7A&pid=News"
   },
   {
    "id": "e33cd2da9d107024",
@@ -11358,34 +11386,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56324-top-1-mount-for-midnight-season-2-revealed-as-primeval-venomwing.png"
-  },
-  {
-   "id": "cfcaa98c620178eb",
-   "title": "[SPOILERS] Models and Animations Datamined for Midnight's Final Boss",
-   "url": "https://www.wowhead.com/news=384078/spoilers-models-and-animations-datamined-for-midnights-final-boss",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-03T19:22:34Z",
-   "fetchedAt": "2026-12-03T20:05:23Z",
-   "summary": "We've datamined Xal'atath encounter models from the Patch 12.2 PTR! Spoilers ahead. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56322-spoilers-models-and-animations-datamined-for-midnights-final-boss.jpg"
-  },
-  {
-   "id": "7f8ac61180d87c02",
-   "title": "Autonomes Taxi: Cybercab-Start und Musks Wette mit MKBHD",
-   "url": "https://www.golem.de/news/autonomes-taxi-cybercab-start-und-musks-wette-mit-mkbhd-2612-216025.html",
-   "source": "Golem.de",
-   "topic": "tesla",
-   "published": "2026-12-03T19:17:00Z",
-   "fetchedAt": "2026-12-04T17:05:24Z",
-   "summary": "Die ersten Cybercab-Verkäufe sollen auch eine Wette mit einem Youtuber entscheiden. Fragen zu Versicherung und Flottenbetrieb lässt Elon Musk offen.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.dpN6mcR_0m7VUxWRzJWV2w&pid=News"
   }
  ]
 }
