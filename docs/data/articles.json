@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-14T16:05:15Z",
+ "generatedAt": "2026-12-14T17:05:16Z",
  "articles": [
+  {
+   "id": "052e39c0d7f7a307",
+   "title": "Banknoten: Vögel zieren künftig neue Euro-Geldscheine",
+   "url": "https://www.faz.net/aktuell/finanzen/ezb-praesidentin-christine-lagarde-praesentiert-neue-banknoten-voegel-zieren-kuenftig-neue-euro-geldscheine-201775712.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-14T16:52:06Z",
+   "fetchedAt": "2026-12-14T17:05:16Z",
+   "summary": "Die Euro-Banknoten bekommen ein neues Design: Bald findet sich die bunte Vogelwelt auf den Geldscheinen. Welche Arten zu sehen sind - und wann die Scheine in Umlauf kommen sollen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/87b895d6eec8/w8096h4554x0y422/202612/3da24349-92fa-4919-b679-8d2e37c8edf5/christine-lagarde-bei-der.webp"
+  },
   {
    "id": "926970676a4f0a76",
    "title": "Duplicates for Days: Augmentation Evoker Patch 12.2 Tier Set Review",
@@ -145,6 +158,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SPW0BH4VEQKEHM4MMDRJRS/hi-china-bitcoins-1280x853.webp"
+  },
+  {
+   "id": "f6a2d62869a41ac1",
+   "title": "Hot Stocks heute: DAX hält sich stabil: 90 % Rendite in 3 Monaten? Zwei Discount-Calls im Check!",
+   "url": "https://www.msn.com/de-de/nachrichten/other/hot-stocks-heute-dax-h%C3%A4lt-sich-stabil-90-rendite-in-3-monaten-zwei-discount-calls-im-check/ar-AA2jvtge",
+   "source": "finanzen.net via MSN",
+   "topic": "aktien",
+   "published": "2026-12-14T08:09:00Z",
+   "fetchedAt": "2026-12-14T17:05:16Z",
+   "summary": "Oracle und Micron stehen vor wichtigen Zahlen: Kann Oracle die skeptischen Investoren überzeugen und den hohen Kapitalbedarf für KI-Rechenzentren rechtfertigen? Und liefert Micron tatsächlich einen ne ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ORMS.bf1b6fdb7f64b753016268f8fee1e0b7&pid=News"
   },
   {
    "id": "b30856adfbfabf49",
@@ -11337,36 +11365,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56332-players-should-now-be-able-to-safely-log-into-patch-12-1-7-without-losing-ui.jpg"
-  },
-  {
-   "id": "cb87a10101d6d487",
-   "title": "Bitcoin-Crash nach KI-Warnung der Tech-Riesen: Ist digitales Geld noch sicher?",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/bitcoin-crash-nach-ki-warnung-der-tech-riesen-ist-digitales-geld-noch-sicher/ar-AA2iMqcf",
-   "source": "Westdeutsche Allgemeine Zeitung via MSN",
-   "topic": "crypto",
-   "published": "2026-12-04T00:45:11Z",
-   "fetchedAt": "2026-12-04T09:05:22Z",
-   "summary": "Google und Co. sehen die Verschlüsselung in akuter Gefahr. Kurz danach stürzt die Krypto-Währung ein. 200 Milliarden Dollar verpuffen.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.9eWpMEuCDJI9kn_meOwNwQ&pid=News"
-  },
-  {
-   "id": "bf99cfd096fcbddc",
-   "title": "Starlink-Satellit steht nach Starship-Start vor dem Absturz – aktuelle Prognose",
-   "url": "https://www.msn.com/de-de/nachrichten/other/starlink-satellit-steht-nach-starship-start-vor-dem-absturz-aktuelle-prognose/ar-AA2iL2YO",
-   "source": "Merkur.de via MSN",
-   "topic": "spacex",
-   "published": "2026-12-04T00:44:33Z",
-   "fetchedAt": "2026-12-04T10:05:22Z",
-   "summary": "Rückschlag für SpaceX: Ein zwei Tonnen schwerer Starlink-Satellit ist nach dem Starship-Start ausgefallen und stürzt nun unkontrolliert in die Atmosphäre.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.dFmPGFZz8C_2UtVlUbWIww&pid=News"
   }
  ]
 }
