@@ -1,5 +1,5 @@
 {
- "updated": 1797225441,
+ "updated": 1797290207,
  "products": [
   {
    "id": "samsung-neo-g9-57-de",
@@ -18,7 +18,7 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "ALTERNATE GmbH",
-     "observed": 1797225441,
+     "observed": 1797290207,
      "cents": 147899,
      "available": 1,
      "url": "https://www.alternate.de/Samsung/Odyssey-Neo-G95NC-S57CG954NU-Gaming-Monitor/html/product/100012937",
@@ -29,7 +29,7 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "BECHTLE",
-     "observed": 1797225441,
+     "observed": 1797290207,
      "cents": 152100,
      "available": 1,
      "url": "https://www.bechtle.com/shop/samsung-odyssey-neo-g95nc-curved-monitor--4767885--p",
@@ -62,7 +62,7 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "Easynotebooks",
-     "observed": 1797225441,
+     "observed": 1797290207,
      "cents": 154560,
      "available": 1,
      "url": "https://www.easynotebooks.de/Aktionen/Aktionen/397084/Samsung-Odyssey-Neo-G9-G95NC-LS57CG954NUXEN-Curved-Monitor-144.8cm-57-Dual-UHD-VA-1ms",
@@ -95,7 +95,7 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "office-partner.de",
-     "observed": 1797225441,
+     "observed": 1797290207,
      "cents": 142900,
      "available": 1,
      "url": "https://www.office-partner.de/samsung-odyssey-neo-g9-s57cg954nu-gaming-monitor-145-cm-57-27866122",
@@ -119,7 +119,7 @@
     "watch": "samsung-neo-g9-57-de",
     "source": "web",
     "merchant": "office-partner.de",
-    "observed": 1797225441,
+    "observed": 1797290207,
     "cents": 142900,
     "available": 1,
     "url": "https://www.office-partner.de/samsung-odyssey-neo-g9-s57cg954nu-gaming-monitor-145-cm-57-27866122",
@@ -348,6 +348,10 @@
      [
       1797225441,
       147899
+     ],
+     [
+      1797290207,
+      147899
      ]
     ],
     "BECHTLE": [
@@ -489,6 +493,10 @@
      ],
      [
       1797225441,
+      152100
+     ],
+     [
+      1797290207,
       152100
      ]
     ],
@@ -632,6 +640,10 @@
      [
       1797225441,
       154560
+     ],
+     [
+      1797290207,
+      154560
      ]
     ],
     "beamer-discount.de": [
@@ -698,6 +710,10 @@
      [
       1797225441,
       142900
+     ],
+     [
+      1797290207,
+      142900
      ]
     ],
     "Future-X": [
@@ -722,7 +738,7 @@
    "source": "duckduckgo",
    "ok": true,
    "query": "8806094972313",
-   "hits": 38
+   "hits": 36
   },
   {
    "watch": "samsung-neo-g9-57-de",
@@ -743,22 +759,14 @@
    "source": "bing",
    "ok": true,
    "query": "LS57CG954NUXEN kaufen",
-   "hits": 10
+   "hits": 0
   },
   {
    "watch": "samsung-neo-g9-57-de",
    "source": "duckduckgo",
    "ok": true,
    "query": "LS57CG954NUXEN kaufen",
-   "hits": 35
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.alternate.de",
-   "url": "https://www.alternate.de/Samsung/Odyssey-Neo-G95NC-S57CG954NU-Gaming-Monitor/html/product/100012937",
-   "ok": true,
-   "found": 142900,
-   "via": "web"
+   "hits": 34
   },
   {
    "watch": "samsung-neo-g9-57-de",
@@ -769,8 +777,8 @@
   },
   {
    "watch": "samsung-neo-g9-57-de",
-   "source": "www.office-partner.de",
-   "url": "https://www.office-partner.de/samsung-odyssey-neo-g9-s57cg954nu-gaming-monitor-145-cm-57-27866122",
+   "source": "www.alternate.de",
+   "url": "https://www.alternate.de/Samsung/Odyssey-Neo-G95NC-S57CG954NU-Gaming-Monitor/html/product/100012937",
    "ok": true,
    "found": 142900,
    "via": "web"
@@ -792,6 +800,14 @@
   },
   {
    "watch": "samsung-neo-g9-57-de",
+   "source": "www.office-partner.de",
+   "url": "https://www.office-partner.de/samsung-odyssey-neo-g9-s57cg954nu-gaming-monitor-145-cm-57-27866122",
+   "ok": true,
+   "found": 142900,
+   "via": "web"
+  },
+  {
+   "watch": "samsung-neo-g9-57-de",
    "source": "www.easynotebooks.de",
    "url": "https://www.easynotebooks.de/Aktionen/Aktionen/397084/Samsung-Odyssey-Neo-G9-G95NC-LS57CG954NUXEN-Curved-Monitor-144.8cm-57-Dual-UHD-VA-1ms",
    "ok": true,
@@ -800,16 +816,8 @@
   },
   {
    "watch": "samsung-neo-g9-57-de",
-   "source": "www.beamer-discount.de",
-   "url": "https://www.beamer-discount.de/en/products/samsung-57-gaming-odyssey-neo-g95nc-monitor",
-   "ok": true,
-   "found": 208180,
-   "via": "web"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.technikdirekt.de",
-   "url": "https://www.technikdirekt.de/samsung-odyssey-neo-s57cg954nu-127369",
+   "source": "www.ieris.com",
+   "url": "https://www.ieris.com/de/8806094972313.html",
    "ok": false,
    "error": "HTTPError"
   },
