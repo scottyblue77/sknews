@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-14T22:05:24Z",
+ "generatedAt": "2026-12-14T23:05:17Z",
  "articles": [
+  {
+   "id": "d8f3bffbe322442e",
+   "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+   "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-14T22:29:25Z",
+   "fetchedAt": "2026-12-14T23:05:17Z",
+   "summary": "The ruling comes as prediction markets face growing scrutiny over consumer protections, including their ability to offer sports contracts to users under 21.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg"
+  },
   {
    "id": "3ef840b7903638ff",
    "title": "US regulator kicks off stablecoin licensing under new federal rules",
@@ -1365,6 +1378,22 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.2MHZVAfMeyBHFHBlZjLljw&pid=News"
+  },
+  {
+   "id": "e5d9cb95f4ec6b84",
+   "title": "Über Whatsapp teilen Über Facebook teilen Über Twitter teilen",
+   "url": "https://www.n-tv.de/broker-vergleich/kursprognosen/indizes/sp-500/",
+   "source": "n-tv Nachrichten",
+   "topic": "aktien",
+   "published": "2026-12-12T03:00:00Z",
+   "fetchedAt": "2026-12-14T23:05:17Z",
+   "summary": "Unsere S&P 500 Prognose fällt kurzfristig neutral bis leicht negativ und mittelfristig vorsichtig optimistisch aus. Der erneute ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.n-tv.de/broker-vergleich/wp-content/uploads/sites/3/2025/03/sP-500.jpg.webp",
+   "imgTried": true
   },
   {
    "id": "75dfd25d6578bf13",
@@ -11317,34 +11346,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg"
-  },
-  {
-   "id": "807d201ace2f7634",
-   "title": "Autonomos Taxi ohne Lenkrad und Pedale? So sitzt es sich im Tesla Cybercab",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORW5wS1lFclJLZjVERi00N1dzRy1vc05JUVJUTDYwRkY0N3NPQ1E4QjhHdklUaGh1bE9ZUXdodUptQ0RrUjV4MVhsVm12dTZjcjE0N0dNUmtZNlJmc1hlR3RSRE5Ud0JvR0NERk5yWFpkaXo4b05OQ2p2QmdOUi1nTW9nMnJib01IaGNnbkRpMXhiUlhEN0toRHB3?oc=5",
-   "source": "Autobild.de",
-   "topic": "tesla",
-   "published": "2026-12-04T04:21:00Z",
-   "fetchedAt": "2026-12-07T12:05:13Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "4d652a164b3b3a0b",
-   "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-   "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-04T04:16:22Z",
-   "fetchedAt": "2026-12-04T05:05:22Z",
-   "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-term bitcoin ambition.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/ca2bce4dae5116a25566d49125e6287a980ee2e8-1900x1268.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
