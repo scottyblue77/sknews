@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T15:05:15Z",
+ "generatedAt": "2026-12-14T16:05:15Z",
  "articles": [
   {
    "id": "926970676a4f0a76",
@@ -229,6 +229,21 @@
    "imgTried": true
   },
   {
+   "id": "3dde078db975eb7e",
+   "title": "Börse: Dax stabilisiert sich, Bayer mit Kurssprung, Puma-Aktie bricht ein",
+   "url": "https://www.msn.com/de-de/finanzen/top-aktien/b%C3%B6rse-dax-stabilisiert-sich-bayer-mit-kurssprung-puma-aktie-bricht-ein/ar-AA2jvwLc",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-14T05:49:12Z",
+   "fetchedAt": "2026-12-14T16:05:15Z",
+   "summary": "Nachdem der Dax zum Wochenausklang kurz unter die 25.000-Punkte-Marke gerutscht war, stabilisiert er sich weiter. Die Puma-Papiere brechen ein, der Sportartikelhersteller verfehlt seine Ziele und erwa ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.kqQqc4qzXDqOrPafSGg0RA&pid=News"
+  },
+  {
    "id": "df7e281dd37148f8",
    "title": "Frühstartrente: Wie aus 50 Euro im Monat eine Million wird",
    "url": "https://www.faz.net/aktuell/finanzen/fruehstartrente-wie-aus-50-euro-im-monat-eine-million-wird-accg-201766230.html",
@@ -372,6 +387,21 @@
    "image": "https://www.bing.com/th?id=ONUT.XBObXULARF1Rgbh0hi3Qdw&pid=News"
   },
   {
+   "id": "eea46c84f9a04547",
+   "title": "Cathie Wood schlägt wieder zu: Diese Aktien stehen auf ihrer Kaufliste",
+   "url": "https://www.boerse-online.de/nachrichten/aktien/cathie-wood-schlaegt-wieder-zu-diese-aktien-stehen-auf-ihrer-kaufliste-20469698.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "crypto",
+   "published": "2026-12-14T01:00:00Z",
+   "fetchedAt": "2026-12-14T16:05:15Z",
+   "summary": "Cathie Wood hat in der ersten Dezemberwoche 2026 vor allem in Chipwerte und Biotech investiert, während sie sich von Software- und Krypto-Assets trennte.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.GvCgfbtWmBuVeAKOlwuo-g&pid=News"
+  },
+  {
    "id": "86d302a8b90f5b2b",
    "title": "Tesla bereitet Cybercab-Fertigung in Grünheide vor",
    "url": "https://www.electrive.net/2026/12/14/tesla-bereitet-cybercab-fertigung-in-gruenheide-vor/",
@@ -441,6 +471,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.mGjSWp7oSeL3qxVtEuUkhA&pid=News"
+  },
+  {
+   "id": "55b369d9482e7c73",
+   "title": "Warum steigt die Tesla Aktie heute um 5,6 Prozent? Ein China-Signal für das Fahrassistenz-Abo, das EU-Votum am Dienstag und eine Kaufstudie der DZ Bank",
+   "url": "https://www.aktiencheck.de/artikel/warum-steigt-die-tesla-aktie-heute-china-fsd-abo-eu-votum-dz-bank",
+   "source": "aktiencheck.de",
+   "topic": "aktien",
+   "published": "2026-12-13T20:00:00Z",
+   "fetchedAt": "2026-12-14T16:05:15Z",
+   "summary": "Die Tesla Aktie springt zum US-Handelsstart um 5,6 Prozent auf knapp 369 Dollar. Dahinter stehen gleich mehrere Meldungen zum Fahrassistenten FSD und eine ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dNElUoZqKpXl_hN_FVYdQw&pid=News"
   },
   {
    "id": "db5a562299519a9b",
@@ -11322,50 +11367,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.dFmPGFZz8C_2UtVlUbWIww&pid=News"
-  },
-  {
-   "id": "f9fab0416b559071",
-   "title": "Rückschlag für Elon Musk: Zwei-Tonnen-Starlink stürzt unkontrolliert ab – aktuelle Absturzprognose",
-   "url": "https://www.msn.com/de-de/nachrichten/other/r%C3%BCckschlag-f%C3%BCr-elon-musk-zwei-tonnen-starlink-st%C3%BCrzt-unkontrolliert-ab-aktuelle-absturzprognose/ar-AA2iIugd",
-   "source": "Frankfurter Rundschau via MSN",
-   "topic": "spacex",
-   "published": "2026-12-04T00:41:01Z",
-   "fetchedAt": "2026-12-04T09:05:22Z",
-   "summary": "Nach einem Starship-Start soll ein zwei Tonnen schwerer Starlink-Satellit von SpaceX abstürzen. Wann der Satellit abstürzt, wird immer deutlicher.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "SpaceX Starship",
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.SqSKs-IzwVtBLq-ZEy38HA&pid=News"
-  },
-  {
-   "id": "e64d76c842088bdd",
-   "title": "Trump signs law making data centers pay their own grid costs",
-   "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-04T00:37:19Z",
-   "fetchedAt": "2026-12-04T01:05:28Z",
-   "summary": "The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Z7NP3F525QB4R398KEN2EA/mining-outlook.jpg"
-  },
-  {
-   "id": "20faea306e472723",
-   "title": "Aktien»Nachrichten»SPACEX AKTIE»SpaceX-Aktie: Tesla-Deal könnte Altaktionäre auf 48% drücken!",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70303258-spacex-aktie-tesla-deal-koennte-altaktionaere-auf-48-druecken-486.htm",
-   "source": "FinanzNachrichten.de",
-   "topic": "aktien",
-   "published": "2026-12-04T00:34:00Z",
-   "fetchedAt": "2026-12-04T08:37:41Z",
-   "summary": "Teslas Verwaltungsratschefin Robyn Denholm spricht von Fortschritten bei den Gesprächen über eine Fusion mit SpaceX. Eine Einigung gebe es jedoch nicht. Für SpaceX-Aktionäre steckt die entscheidende F",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.7XzC4mDtJ4mK1E-xPS0lhA&pid=News"
   }
  ]
 }
