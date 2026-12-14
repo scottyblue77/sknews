@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-14T11:05:15Z",
+ "generatedAt": "2026-12-14T12:05:15Z",
  "articles": [
+  {
+   "id": "41b37ae101e847e8",
+   "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
+   "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-14T11:49:54Z",
+   "fetchedAt": "2026-12-14T12:05:15Z",
+   "summary": "Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than banks.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T3PQVVXBW1R2DCVTM6Z7R1/vitalik-portrait-crypto-002.jpg"
+  },
   {
    "id": "6721fa9e0b9475f5",
    "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
@@ -159,6 +172,21 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pWX-62WrnkBcUY8OatwPRA&pid=News"
+  },
+  {
+   "id": "b170107300fc205d",
+   "title": "Starship Flug 16: Eine Sekunde soll den Booster retten",
+   "url": "https://www.msn.com/de-de/nachrichten/other/starship-flug-16-eine-sekunde-soll-den-booster-retten/vi-AA2jvDAt",
+   "source": "YouTube via MSN",
+   "topic": "spacex",
+   "published": "2026-12-14T02:02:17Z",
+   "fetchedAt": "2026-12-14T12:05:15Z",
+   "summary": "🚀 Unser Start-Cockpit zu Flug 16: Missionsuhr, Flug-Timeline, Flugbahn-Globus, Startwetter und alle bisherigen Flüge mit unserer Einordnung, dein zweiter Bildschirm neben dem Stream. Einmal 9,60 Euro ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.GAuPQE2Pwkg70vMzu1pt6w&pid=News"
   },
   {
    "id": "46e3a76aa1fbd6bd",
@@ -1522,6 +1550,22 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.QRxRO2r2iQ2E-mxC92-htg&pid=News"
+  },
+  {
+   "id": "ff274c19bf2dae4a",
+   "title": "S&P 500 Chart",
+   "url": "https://www.onvista.de/index/chart/S-P-500-Index-4359526",
+   "source": "OnVista",
+   "topic": "aktien",
+   "published": "2026-12-11T05:39:00Z",
+   "fetchedAt": "2026-12-14T12:05:15Z",
+   "summary": "Hinweis: Im Durchschnitt erleiden 7 von 10 Kleinanlegern Verluste beim Handel mit Turbo-Zertifikaten. Turbo-Zertifikate sind hoch ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.onvista.de/api/og/US78378X1072.png",
+   "imgTried": true
   },
   {
    "id": "cf3bca68e4f576ca",
@@ -11326,48 +11370,6 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.JQGoF9Pyw1dVDubA79BiKw&pid=News"
-  },
-  {
-   "id": "7bdb6eede510347d",
-   "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-   "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-03T21:58:24Z",
-   "fetchedAt": "2026-12-03T23:05:22Z",
-   "summary": "Starknet targets a Q1 2027 mainnet launch as crypto industry leaders seek access to undisclosed findings on cryptographic vulnerabilities.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YT6VMM97TM8ZFBSC9ZNZSJ/hi-cryptocurrency-vs-quantum-computing.png"
-  },
-  {
-   "id": "9a33cc487fbd2a55",
-   "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-03T21:42:27Z",
-   "fetchedAt": "2026-12-03T22:05:22Z",
-   "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "6b63ab41e2216e92",
-   "title": "WDHLG-Lufthansa scheitert am Dax-Aufstieg - Befesa für Suss im MDax",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/wdhlg-lufthansa-scheitert-am-dax-aufstieg-befesa-f%C3%BCr-suss-im-mdax/ar-AA2iQ03E",
-   "source": "Reuters via MSN",
-   "topic": "aktien",
-   "published": "2026-12-03T21:21:57Z",
-   "fetchedAt": "2026-12-04T08:05:22Z",
-   "summary": "* Lufthansa zwei Plätze hinter den Aufstiegsrängen * Im neuen Jahr könnten die Chancen besser sein * Zumindest Qiagen dürfte 2027 aus dem Dax ausscheiden (Wiederholung vom Vorabend) München, 03. Dez ( ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.g8j6OoHs-pNqzpsWcXso4g&pid=News"
   }
  ]
 }
