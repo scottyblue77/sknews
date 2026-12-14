@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-14T04:05:14Z",
+ "generatedAt": "2026-12-14T05:05:16Z",
  "articles": [
+  {
+   "id": "df7e281dd37148f8",
+   "title": "Frühstartrente: Wie aus 50 Euro im Monat eine Million wird",
+   "url": "https://www.faz.net/aktuell/finanzen/fruehstartrente-wie-aus-50-euro-im-monat-eine-million-wird-accg-201766230.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-14T04:32:53Z",
+   "fetchedAt": "2026-12-14T05:05:16Z",
+   "summary": "Die Frühstartrente kommt in drei Wochen. Die meisten Kinder hat die Bundesregierung entgegen dem Koalitionsvertrag aus Kostengründen von der Förderung ausgeschlossen. Warum ein Kinderdepot dennoch sehr lohnt.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/40e5e0ddd6b7/w5788h3256x0y298/202610/43601.0.2730600457/wer-mit-der-geburt-des-kindes.webp"
+  },
   {
    "id": "b10caa51767f20dc",
    "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
@@ -78,6 +91,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56461-fun-but-needs-tweaks-holy-paladin-patch-12-2-tier-set-review.jpg"
+  },
+  {
+   "id": "4cefb9df0dd5a4fd",
+   "title": "Grünheide: Tesla beantragt Flächenrodung für Erweiterung",
+   "url": "https://www.elektroauto-news.net/news/gruenheide-tesla-antrag-erweiterung",
+   "source": "Elektroauto-News.net",
+   "topic": "tesla",
+   "published": "2026-12-13T16:00:00Z",
+   "fetchedAt": "2026-12-14T05:05:16Z",
+   "summary": "Tesla strebt in Grünheide bei Berlin den Baubeginn für eine Erweiterung des Werks an, das die Produktion im Januar 2029 aufnehmen soll.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ZEk6xQATcVUujZCNa_Bu8A&pid=News"
   },
   {
    "id": "afb52cd31e9525ef",
@@ -11353,34 +11381,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "9a3092ef901f7ba8",
-   "title": "Season 3 Keystone Master and Keystone Legend Mounts Datamined",
-   "url": "https://www.wowhead.com/news=384081/season-3-keystone-master-and-keystone-legend-mounts-datamined",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-03T20:00:30Z",
-   "fetchedAt": "2026-12-03T21:05:22Z",
-   "summary": "We've datamined the Keystone Master and Keystone Legend mounts for Midnight Season 3! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56326-season-3-keystone-master-and-keystone-legend-mounts-datamined.png"
-  },
-  {
-   "id": "43df11e59c3febac",
-   "title": "Musk: Tesla sollen 2027 überall autonom fahren können",
-   "url": "https://www.msn.com/de-at/autos/selbstfahrende-autos/musk-tesla-sollen-2027-%C3%BCberall-autonom-fahren-k%C3%B6nnen/ar-AA2iPv5t",
-   "source": "Schwäbische via MSN",
-   "topic": "tesla",
-   "published": "2026-12-03T19:50:19Z",
-   "fetchedAt": "2026-12-04T04:05:24Z",
-   "summary": "Elon Musk sagt schon lange, dass Tesla die klare Nummer eins beim autonomen Fahren sein werde. Jetzt verkündet er ein ambitioniertes Ziel für kommendes Jahr.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.G4_Uuyo_caGbTCExqbpxgw&pid=News"
   }
  ]
 }
