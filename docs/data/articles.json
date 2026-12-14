@@ -1,6 +1,33 @@
 {
- "generatedAt": "2026-12-14T20:05:16Z",
+ "generatedAt": "2026-12-14T21:05:16Z",
  "articles": [
+  {
+   "id": "6c702d41cc09cdd4",
+   "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+   "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-14T20:08:57Z",
+   "fetchedAt": "2026-12-14T21:05:16Z",
+   "summary": "The Ethereum blockchain explorer is applying security patches and rotating credentials as it investigates whether user data was compromised.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TX9FYYN64P6AMBG3Y7JB3Q/hi-top-hacks-so-far.png"
+  },
+  {
+   "id": "967620298d6963d3",
+   "title": "Tesla rolls out 2026 Holiday Update: new FSD features, Christmas theming, Roadster game",
+   "url": "https://www.teslarati.com/tesla-rolls-out-2026-holiday-update-new-fsd-features-christmas-theming-roadster-game/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-14T20:07:17Z",
+   "fetchedAt": "2026-12-14T21:05:16Z",
+   "summary": "Tesla is rolling out its 2026 Holiday Update as we speak, and it features a variety of new things including Full Self-Driving features, plenty of awesome Christmas theming, and even a new Roadster game that pairs with your phone as a game controller. The 2026 Holiday Update also ",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-holiday-update-1000x600.jpg",
+   "imgTried": true
+  },
   {
    "id": "1f041fdb1dce6812",
    "title": "Merkur Privatbank: Vom Segen zum Fluch",
@@ -664,6 +691,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.kqQqc4qzXDqOrPafSGg0RA&pid=News"
+  },
+  {
+   "id": "52478d1c079fb72c",
+   "title": "WoW Midnight: Patch 12.2 „Finsternis“ kommt erst Mitte Februar",
+   "url": "https://www.gameforest.de/game-news/wow-midnight-patch-12-2-finsternis-verschoben/",
+   "source": "Gameforest",
+   "topic": "wow",
+   "published": "2026-12-13T23:33:00Z",
+   "fetchedAt": "2026-12-14T21:05:16Z",
+   "summary": "Der Acht-Wochen-Takt war nie zugesagt, sagt Ion Hazzikostas. Einen neuen festen Abstand legt Blizzard für die Zeit nach „Finsternis“ nicht fest.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.iqGCmmp_WZEkN86Gl_cuyA&pid=News"
   },
   {
    "id": "4c79cc6fefca5478",
@@ -11307,51 +11349,6 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.iy57dqrW_l5gTKj65ck3XQ&pid=News"
-  },
-  {
-   "id": "2f6a5ff21bbf0a4b",
-   "title": "Dax-Konzern - Bayer rechnet mit Befreiung von US-Zöllen",
-   "url": "https://www.sueddeutsche.de/wirtschaft/dax-konzern-bayer-rechnet-mit-befreiung-von-us-zoellen-dpa.urn-newsml-dpa-com-20090101-261205-930-99327",
-   "source": "Süddeutsche Zeitung",
-   "topic": "aktien",
-   "published": "2026-12-04T03:00:00Z",
-   "fetchedAt": "2026-12-05T00:58:09Z",
-   "summary": "Die Leverkusener wollen in großem Maßstab im US-Staat Ohio investieren. Im Gegenzug könnte ihnen eine Sorge genommen werden.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.DHHQUw1jQ1O8APamv06K_Q&pid=News"
-  },
-  {
-   "id": "35bcfc7c3b7b7ed3",
-   "title": "Ripples Stablecoin läuft vor allem auf Ethereum: Was bedeutet das für XRP?",
-   "url": "https://www.btc-echo.de/news/ripples-stablecoin-auf-ethereum-was-bedeutet-das-fuer-xrp-241965/",
-   "source": "BTC-ECHO",
-   "topic": "crypto",
-   "published": "2026-12-04T03:00:00Z",
-   "fetchedAt": "2026-12-05T21:05:24Z",
-   "summary": "Ripples Stablecoin RLUSD läuft zu knapp drei Vierteln auf Ethereum. Warum das für XRP vor allem das Sentiment trifft und was helfen könnte.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.4Kj6avBMke3TIuwSgIUNIg&pid=News"
-  },
-  {
-   "id": "a58090bf073088ab",
-   "title": "Einschlafen und am Ziel aufwachen: Musks nächstes Autonomie-Versprechen",
-   "url": "https://www.heise.de/news/Tesla-Hauptversammlung-Musk-kuendigt-unbeaufsichtigtes-FSD-weltweit-fuer-2027-an-11549114.html",
-   "source": "heise online",
-   "topic": "tesla",
-   "published": "2026-12-04T02:34:00Z",
-   "fetchedAt": "2026-12-14T20:05:16Z",
-   "summary": "Tesla-Chef Elon Musk erwartet, dass unbeaufsichtigtes FSD im kommenden Jahr weltweit funktioniert. Die Behörden sehen das System bislang als Fahrerassistenz.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.9TNjq3_-wRSGJR4WzNaWYw&pid=News"
   }
  ]
 }
