@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-14T07:54:04Z",
+ "generatedAt": "2026-12-14T08:05:17Z",
  "articles": [
+  {
+   "id": "cd9bbfaec375b584",
+   "title": "Börse: Dax mit leichtem Plus erwartet – Puma-Aktien brechen ein",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-mit-leichtem-plus-erwartet-puma-aktien-brechen-ein-a-89920f78-4bb0-408b-980f-99bb760d774d#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-14T07:54:00Z",
+   "fetchedAt": "2026-12-14T08:05:17Z",
+   "summary": "Nachdem der Dax zum Wochenausklang kurz unter die 25.000-Punkte-Marke gerutscht war, stabilisiert er sich weiter. Die Puma-Papiere brechen ein, der Sportartikelhersteller verfehlt seine Ziele und erwartet höhere Verluste.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
   {
    "id": "d1bb6ac6e14346e4",
    "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
@@ -1484,6 +1497,22 @@
    "via": "Suche: Bitcoin",
    "matched": [
     "Bitcoin"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "87dd10a4aad357e8",
+   "title": "Fidelity S&P 500 Index Fund P Fonds",
+   "url": "https://www.finanzen.net/fonds/fidelity-sp-500-index-fund-p-ie00byx5mx67",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-11T03:12:00Z",
+   "fetchedAt": "2026-12-14T08:05:17Z",
+   "summary": "So investiert der Fidelity S&P 500 Index Fund EUR P Acc Fonds: Ziel des Fonds ist es, den Anlegern eine Gesamtrendite unter ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
    ],
    "image": "",
    "imgTried": true
@@ -11345,34 +11374,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png"
-  },
-  {
-   "id": "b1af25d85a8cae79",
-   "title": "Soulfire Pegasus - Mount Reward from Mythic Xal'atath",
-   "url": "https://www.mmo-champion.com/content/14751-Soulfire-Pegasus-Mount-Reward-from-Mythic-Xal-atath",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-03T20:17:00Z",
-   "fetchedAt": "2026-12-03T21:05:22Z",
-   "summary": "Soulfire Pegasus - Mount Reward from Mythic Xal'atath Soulfire Pegasus has been revealed as the mount reward for defeating Mythic Xal'atath!",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/SoulfirePegasus.jpg"
-  },
-  {
-   "id": "8b5b8aadaf8b0585",
-   "title": "Bitcoin: Darum crasht die wichtigste Kryptowährung",
-   "url": "https://www.spiegel.de/wirtschaft/service/das-ende-des-bitcoins-darum-crasht-die-wichtigste-kryptowaehrung-a-2d992a38-9bdf-47dd-ae99-bb171277d193",
-   "source": "DER SPIEGEL",
-   "topic": "crypto",
-   "published": "2026-12-03T20:17:00Z",
-   "fetchedAt": "2026-12-04T21:05:25Z",
-   "summary": "Vor einem Jahr war ein Bitcoin rund 126.000 Dollar wert. Nun ist der Kurs zeitweise unter 51.000 Dollar gefallen. Hinter dem Absturz steckt offenbar die Angst, dass Guthaben geknackt werden könnten. W ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.mbf-3F_OWnltBWBvJ1QN6w&pid=News"
   }
  ]
 }
