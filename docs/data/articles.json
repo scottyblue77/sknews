@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-14T03:05:14Z",
+ "generatedAt": "2026-12-14T04:05:14Z",
  "articles": [
+  {
+   "id": "b10caa51767f20dc",
+   "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+   "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+   "source": "spaceflightnow.com",
+   "topic": "spacex",
+   "published": "2026-12-14T03:15:41Z",
+   "fetchedAt": "2026-12-14T04:05:14Z",
+   "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+   "via": "https://spaceflightnow.com/feed/",
+   "matched": [],
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213-DSC_2885_20261213-Booster-Offload_JOHN-PISANI-2026-John-Pisani.jpg"
+  },
   {
    "id": "7c9e635c4d01465f",
    "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
@@ -11368,21 +11381,6 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.G4_Uuyo_caGbTCExqbpxgw&pid=News"
-  },
-  {
-   "id": "cd257c4ab3c39a0b",
-   "title": "Bitcoin: Wie sicher ist die Kryptowährung wirklich?",
-   "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
-   "source": "Handelsblatt",
-   "topic": "crypto",
-   "published": "2026-12-03T19:49:00Z",
-   "fetchedAt": "2026-12-04T17:05:24Z",
-   "summary": "Die Verunsicherung am Kryptomarkt ist so groß wie lange nicht mehr. Eines der wichtigsten Verkaufsargumente des Bitcoins steht infrage – zu Recht?",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.hVs1xSvY0xmyNe8-DjR4OQ&pid=News"
   }
  ]
 }
