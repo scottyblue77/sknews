@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-14T12:05:15Z",
+ "generatedAt": "2026-12-14T13:05:20Z",
  "articles": [
+  {
+   "id": "d9ad8711d576dfc4",
+   "title": "Marktbericht: Puma-Aktie bricht ein",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-puma-einbruch-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-14T12:43:22Z",
+   "fetchedAt": "2026-12-14T13:05:20Z",
+   "summary": "Die Aktionäre von Puma müssen am Montag einen weiteren Rückschlag verkraften. Die Aktie des Sportartikelherstellers verliert nach Bekanntwerden einer millionenschweren Abschreibung über 13 Prozent.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/6847a12b-5712-440b-9e86-61a6ce0300d1/AAABonQOQIs/AAABnSSvrFg/16x9-big/puma-126.jpg?width=1920"
+  },
   {
    "id": "41b37ae101e847e8",
    "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
@@ -133,6 +146,36 @@
    "image": "https://media0.faz.net/image/40e5e0ddd6b7/w5788h3256x0y298/202610/43601.0.2730600457/wer-mit-der-geburt-des-kindes.webp"
   },
   {
+   "id": "20ba14b08a1691f4",
+   "title": "Bitcoin, Ethereum, Ripple & Co.: Wie sich die Kryptokurse am Mittag entwickeln",
+   "url": "https://www.msn.com/de-de/nachrichten/other/bitcoin-ethereum-ripple-co-wie-sich-die-kryptokurse-am-mittag-entwickeln/ar-AA2jvEpw",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-14T03:43:06Z",
+   "fetchedAt": "2026-12-14T13:05:20Z",
+   "summary": "Digitalwährungen im Fokus: So bewegen sich Bitcoin & Co. am Mittag.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7rLf95M0vxjPQ-N8Vw8qCA&pid=News"
+  },
+  {
+   "id": "c1db3086f331d78d",
+   "title": "Söllner: \"2027 wird gut!\" Meta, Singulus 1.200 %, Secunet. Bitcoin 1 Mio.?! D-Wave, Nvidia, SpaceX",
+   "url": "https://www.deraktionaer.de/videos/hotstockreport/soellner-2027-wird-gut-meta-singulus-1200-secunet-bitcoin-1-mio-d-wave-nvidia-spacex-20470049.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-14T03:26:00Z",
+   "fetchedAt": "2026-12-14T13:05:20Z",
+   "summary": "Meta AI überzeugt mit hoher Nutzerbindung, während Broadcom von KI-Chip-Nachfrage profitiert. Chancen in Biotech und Reisen stehen 2027 im Fokus.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.mHPHsMqWbdBfNnDGovIE_g&pid=News"
+  },
+  {
    "id": "b10caa51767f20dc",
    "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
    "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
@@ -187,6 +230,22 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.GAuPQE2Pwkg70vMzu1pt6w&pid=News"
+  },
+  {
+   "id": "e1dbec27ec71f154",
+   "title": "Bitcoin eher der Kaviar: Wie Investmentpunk Gerald Hörhan sein Vermögen aufbaut",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/bitcoin-eher-der-kaviar-wie-investmentpunk-gerald-h%C3%B6rhan-sein-verm%C3%B6gen-aufbaut/ar-AA2jvtt4",
+   "source": "BTC-ECHO via MSN",
+   "topic": "crypto",
+   "published": "2026-12-14T02:00:00Z",
+   "fetchedAt": "2026-12-14T13:05:20Z",
+   "summary": "Bitcoin ist für ihn eine Ergänzung, das Fundament seines Vermögens sind Immobilien. Im exklusiven Interview mit BTC-ECHO erklärt Investmentpunk Gerald Hörhan, warum er Bitcoin trotz Überzeugung nicht ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "46e3a76aa1fbd6bd",
@@ -1213,6 +1272,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png"
+  },
+  {
+   "id": "e93ed58798dac607",
+   "title": "Isar Aerospace: So sieht Europas Antwort auf SpaceX aus",
+   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/isar-aerospace-so-sieht-europas-antwort-auf-spacex-aus-201732068.html",
+   "source": "FAZ.NET",
+   "topic": "spacex",
+   "published": "2026-12-11T11:28:00Z",
+   "fetchedAt": "2026-12-14T13:05:20Z",
+   "summary": "Daniel Metzler hat mit seinem Unternehmen Isar Aerospace die erste privat gebaute Rakete aus Europa in den Orbit befördert. Das soll erst der Anfang sein.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.jLIw4gZpTcYCctATSP1Pig&pid=News"
   },
   {
    "id": "80e598c9a0b48933",
@@ -11298,78 +11372,6 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2025/04/tesla-cybertruck-cybercab-logo-1000x600.jpeg",
    "imgTried": true
-  },
-  {
-   "id": "fe5641a87a4fca4d",
-   "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-   "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-03T22:27:13Z",
-   "fetchedAt": "2026-12-03T23:05:22Z",
-   "summary": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg"
-  },
-  {
-   "id": "54d0b15212aaf160",
-   "title": "Bitcoin-Kurs aktuell: BTC weiter unter Druck – Kurs gibt auch am Freitag nach",
-   "url": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-aktuell-btc-weiter-unter-druck-kurs-gibt-auch-am-freitag-nach/27382428.html",
-   "source": "WirtschaftsWoche",
-   "topic": "crypto",
-   "published": "2026-12-03T22:21:00Z",
-   "fetchedAt": "2026-12-04T07:05:23Z",
-   "summary": "Lesen Sie die aktuellsten Bitcoin-Nachrichten von heute im Newsblog der WirtschaftsWoche und prüfen Sie den aktuellen Bitcoin-Kurs in Euro (€) und US-Dollar ($).",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.JhFgXg3S4rdlT0jiEug1Qg&pid=News"
-  },
-  {
-   "id": "f2432e83d2ec07e5",
-   "title": "SpaceX-Aktie: Tesla-Deal könnte Altaktionäre auf 48% drücken!",
-   "url": "https://www.sharedeals.de/spacex-aktie-tesla-deal-koennte-altaktionaere-auf-48-druecken/",
-   "source": "sharedeals.de",
-   "topic": "spacex",
-   "published": "2026-12-03T22:19:00Z",
-   "fetchedAt": "2026-12-04T08:05:22Z",
-   "summary": "Teslas Verwaltungsratschefin Robyn Denholm spricht von Fortschritten bei den Gesprächen über eine Fusion mit SpaceX. Eine Einigung gebe es jedoch nicht. Für SpaceX-Aktionäre steckt die entscheidende F ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship",
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.QHE26B62UncHSbTJ_QMuNQ&pid=News"
-  },
-  {
-   "id": "de0296dabe6aa896",
-   "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
-   "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-03T22:10:02Z",
-   "fetchedAt": "2026-12-03T23:05:22Z",
-   "summary": "Dunamu’s Kim Hyung-nyon cited excessive regulation and delays in the company’s planned merger as reasons for submitting his resignation.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png"
-  },
-  {
-   "id": "39cd40764fa96b70",
-   "title": "Ethereum-Kurs aktuell",
-   "url": "https://www.btc-echo.de/kurs/ethereum/",
-   "source": "BTC-ECHO",
-   "topic": "crypto",
-   "published": "2026-12-03T22:10:00Z",
-   "fetchedAt": "2026-12-04T07:05:23Z",
-   "summary": "Der aktuelle Ethereum-Kurs liegt bei 1.414,13 € (1.530,08 $). ETH-Kursverlauf, Live-Chart und aktuelle News jetzt live verfolgen!",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.JQGoF9Pyw1dVDubA79BiKw&pid=News"
   }
  ]
 }
