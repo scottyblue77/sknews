@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-14T02:05:14Z",
+ "generatedAt": "2026-12-14T03:05:14Z",
  "articles": [
+  {
+   "id": "7c9e635c4d01465f",
+   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-14T02:25:13Z",
+   "fetchedAt": "2026-12-14T03:05:14Z",
+   "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration.jpg"
+  },
   {
    "id": "46e3a76aa1fbd6bd",
    "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
@@ -11370,22 +11383,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.hVs1xSvY0xmyNe8-DjR4OQ&pid=News"
-  },
-  {
-   "id": "a9b38c374963ef96",
-   "title": "Aktien Frankfurt Schluss: Dax trotzt KI-Sorgen - Zinsängste schwinden",
-   "url": "https://www.t-online.de/finanzen/boerse/ticker/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsaengste-schwinden/0DBB080049917A72/",
-   "source": "T-Online",
-   "topic": "aktien",
-   "published": "2026-12-03T19:46:00Z",
-   "fetchedAt": "2026-12-04T17:05:24Z",
-   "summary": "FRANKFURT (dpa-AFX) - Nach der Verschnaufpause am Vortag hat der Dax zum Wochenschluss an seine jüngste Erholung vom Kursrutsch ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
