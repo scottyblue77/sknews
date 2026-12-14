@@ -1,6 +1,33 @@
 {
- "generatedAt": "2026-12-14T06:05:16Z",
+ "generatedAt": "2026-12-14T07:05:24Z",
  "articles": [
+  {
+   "id": "8d95285433e7c3ff",
+   "title": "Every Tesla owner with AI4 just got big Robotaxi news from Elon Musk",
+   "url": "https://www.teslarati.com/every-tesla-owner-with-ai4-just-got-big-robotaxi-news-from-elon-musk/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-14T06:38:17Z",
+   "fetchedAt": "2026-12-14T07:05:24Z",
+   "summary": "Elon Musk says every Tesla built with AI4 can be a Robotaxi, not just Cybercab. The post Every Tesla owner with AI4 just got big Robotaxi news from Elon Musk appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2025/06/tesla-robotaxi-630x600.jpeg",
+   "imgTried": true
+  },
+  {
+   "id": "c16a96c65a9dc0c5",
+   "title": "Marktbericht: Anleger lassen zum Wochenstart Vorsicht walten",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-14T06:27:18Z",
+   "fetchedAt": "2026-12-14T07:05:24Z",
+   "summary": "Zum Start in die neue Börsenwoche dürften die Anleger vorsichtig bleiben. Der EZB-Zinsentscheid steht an und die Sorgen um den KI-Boom reißen nicht ab. Von einer Jahresendrally spricht derzeit kaum jemand.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/d9d4ee9e-7741-471b-9ff8-7482d6779b3e/AAABoasB5dg/AAABnSSvrFg/16x9-big/dax-284.jpg?width=1920"
+  },
   {
    "id": "df7e281dd37148f8",
    "title": "Frühstartrente: Wie aus 50 Euro im Monat eine Million wird",
@@ -106,6 +133,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ZEk6xQATcVUujZCNa_Bu8A&pid=News"
+  },
+  {
+   "id": "8e65e5f080d926eb",
+   "title": "Cybercab in Miami: Tesla lockt mit 5-Dollar-Fahrten",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-cybercab-miami-5-dollar-fahrten",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-13T16:00:00Z",
+   "fetchedAt": "2026-12-14T07:05:24Z",
+   "summary": "Tesla bietet öffentliche Cybercab-Fahrten in Miami aktuell zum Pauschalpreis von 5 US-Dollar an. Das günstige Angebot trifft auf längere Wartezeiten, während Tesla sein fahrerloses Netzwerk in Florida ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.H7Lbtn7xblnmYvjwFlzyIQ&pid=News"
   },
   {
    "id": "afb52cd31e9525ef",
@@ -11334,53 +11376,6 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.p8s1m4Vn5Cx-befVp-2Q0w&pid=News"
-  },
-  {
-   "id": "6e66639cf8134488",
-   "title": "Bitcoin-Kurs fällt unter 50.000 US-Dollar: Anthropic-Forschung zu Verschlüsselung verunsichert Anleger",
-   "url": "https://www.finanzen.net/nachricht/devisen/ki-panik-uebertrieben-bitcoin-kurs-rutscht-erstmals-seit-2024-unter-50-000-dollar-marke-das-steckt-dahinter-00-16102563",
-   "source": "finanzen.net",
-   "topic": "crypto",
-   "published": "2026-12-03T20:12:00Z",
-   "fetchedAt": "2026-12-04T22:05:22Z",
-   "summary": "KI und Quantencomputer als Bitcoin-Killer? Die Kryptowährung fällt auf ein Mehrjahrestief, Anleger bangen um ihre Coins. Experten halten jedoch dagegen.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.lvqwE07Za-sXTshYMIh8bA&pid=News"
-  },
-  {
-   "id": "8dad401fbf8dc656",
-   "title": "iShares S&P 500 Information Technology Sector ETF",
-   "url": "https://www.finanzen.net/etf/ishares-sp-500-information-technology-sector-etf-ie00b3wjkg14",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-12-03T20:12:00Z",
-   "fetchedAt": "2026-12-08T06:05:14Z",
-   "summary": "iShares S&P 500 Information Technology Sector ETF in Rot Die Abwärtsbewegung des iShares S&P 500 Information Technology Sector ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "87dd10a4aad357e8",
-   "title": "Fidelity S&P 500 Index Fund P Fonds",
-   "url": "https://www.finanzen.net/fonds/fidelity-sp-500-index-fund-p-ie00byx5mx67",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-12-03T20:12:00Z",
-   "fetchedAt": "2026-12-08T08:05:14Z",
-   "summary": "So investiert der Fidelity S&P 500 Index Fund EUR P Acc Fonds: Ziel des Fonds ist es, den Anlegern eine Gesamtrendite unter ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
