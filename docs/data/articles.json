@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-15T05:07:55Z",
+ "generatedAt": "2026-12-15T06:05:27Z",
  "articles": [
+  {
+   "id": "8b747be2964c162b",
+   "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+   "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-15T05:38:11Z",
+   "fetchedAt": "2026-12-15T06:05:27Z",
+   "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W2E36HMTCP0ZWHJ8PK72HW/hi-crypto-needs-to-self-regulate-before-regulators-crack-down.jpg"
+  },
   {
    "id": "07a93b9b4f1ca231",
    "title": "US states sue to block CFTC’s new prediction market rule",
@@ -77,6 +90,7 @@
    "summary": "Hier finden Sie Informationen zu dem Thema „Assistiertes Fahren“. Lesen Sie jetzt „Auto ohne Fahrer: Tesla sieht autonomes Fahren als Zukunft“.",
    "via": "Suche: Tesla Roadster",
    "matched": [
+    "Tesla FSD",
     "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.9Y0I7B-LD94_BHBdulXP8A&pid=News"
@@ -521,6 +535,22 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.wDARceEqAzdcBu_gQSLSOw&pid=News"
+  },
+  {
+   "id": "8cb70f4a8cfdb6fa",
+   "title": "Tesla sieht autonomes Fahren als Zukunft",
+   "url": "https://www.cash.ch/news/tesla-sieht-autonomes-fahren-als-zukunft-992886",
+   "source": "cash",
+   "topic": "tesla",
+   "published": "2026-12-14T08:30:00Z",
+   "fetchedAt": "2026-12-15T06:05:27Z",
+   "summary": "Der US-Elektroautobauer Tesla setzt verstärkt auf das Fahren ohne Fahrer. «Wir sehen ganz klar die Zukunft im autonomen Fahren», sagte der Werksleiter der Tesla-Fabrik in Grünheide bei Berlin, André T ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla Cybercab",
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.TL-DvLxH0t6J5I2dzY4Itg&pid=News"
   },
   {
    "id": "75a8327e07e453d9",
@@ -11335,32 +11365,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.iSzYE2Jnhx7j3709qDQKhQ&pid=News"
-  },
-  {
-   "id": "31b05ae9585b77ca",
-   "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-   "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-04T06:48:07Z",
-   "fetchedAt": "2026-12-04T07:05:23Z",
-   "summary": "Bitcoin’s volatility premium over gold has surged to its widest level since April 2025 as traders price in an unproven quantum risk.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/791b6442838fa5ca5b92c6faaf69857fb6be9b1b-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "8fbb088233bd5dbb",
-   "title": "Edelmetall-Studie: Wie die Anlage in Gold gelingt",
-   "url": "https://www.faz.net/aktuell/finanzen/universitaet-zuerich-und-degussa-was-anleger-beim-investment-in-edelmetalle-wie-gold-beachten-sollten-accg-201714328.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-04T06:40:32Z",
-   "fetchedAt": "2026-12-04T07:05:23Z",
-   "summary": "Eine Studie der Universität Zürich zeigt: Gold kann im Vermögensaufbau eine wichtige Rolle spielen. Allerdings müssen Anleger einiges beachten.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/9435ac327082/w4000h2250x0y44/202601/43601.0.1695341039/das-kerngeschaeft-der-degussa.webp"
   }
  ]
 }
