@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-15T19:05:08Z",
+ "generatedAt": "2026-12-15T20:05:10Z",
  "articles": [
+  {
+   "id": "c529723a25b5abdb",
+   "title": "New Season 3 Dungeon Testing Starts Today in 12.2 PTR",
+   "url": "https://www.wowhead.com/news=384245/new-season-3-dungeon-dungeon-testing-starts-today-in-12-2-ptr",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-15T19:10:59Z",
+   "fetchedAt": "2026-12-15T20:05:10Z",
+   "summary": "Blizzard has announced testing for the new dungeon coming in Patch 12.2, Thraegar's Stand! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56488-new-season-3-dungeon-dungeon-testing-starts-today-in-12-2-ptr.jpg"
+  },
+  {
+   "id": "36e4370004a4141b",
+   "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+   "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-15T19:10:43Z",
+   "fetchedAt": "2026-12-15T20:05:10Z",
+   "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XBHTBG27V5J82PSB79CA0S/hi-ethereums-fusaka-upgrade-set-for-november-what-you-need-to-know.jpg"
+  },
   {
    "id": "79945f9cb079bf17",
    "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
@@ -290,6 +316,36 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VG4E2GN0K5ZT4VMK1FTD52/sweating-coin-character.png"
   },
   {
+   "id": "bb0bd06fa4099c36",
+   "title": "Tesla Aktie: EU-Länder öffnen die Tür für das Abo",
+   "url": "https://www.finanztrends.de/news/tesla-aktie-eu-laender-oeffnen-tuer-fuer-abo/",
+   "source": "Finanztrends",
+   "topic": "aktien",
+   "published": "2026-12-15T11:11:00Z",
+   "fetchedAt": "2026-12-15T20:05:10Z",
+   "summary": "Nach dem Votum der Mitgliedstaaten steht die formelle EU-Entscheidung noch aus; Tesla nennt keinen Termin für den Verkaufsstart.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.hmYlM2TR0xux-cGmgtk6BQ&pid=News"
+  },
+  {
+   "id": "fa7dada4d447547a",
+   "title": "Tesla: EU gibt grünes Licht für Selbstfahr-System in Europa",
+   "url": "https://winfuture.de/news,163348.html",
+   "source": "WinFuture.de",
+   "topic": "tesla",
+   "published": "2026-12-15T11:05:00Z",
+   "fetchedAt": "2026-12-15T20:05:10Z",
+   "summary": "Teslas \"FSD\" kann jetzt offenbar in allen 27 EU-Staaten eingeführt werden, nachdem die Mitgliedsländer heute ihre Freigabe für die Einführung erteilt haben. Tesla hatte zwar schon im April eine vorläu ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.YBpbvDj34Ll1aziioOKzAg&pid=News"
+  },
+  {
    "id": "a783941355c0dc1e",
    "title": "EU regulator urges crypto users to avoid unauthorized providers",
    "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -342,6 +398,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.W0mWByicrRzWt7pLSho5sQ&pid=News"
+  },
+  {
+   "id": "6426215fb65e1d81",
+   "title": "Dax schließt nach schwachen Konjunkturdaten im Minus",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/dax-schlie%C3%9Ft-nach-schwachen-konjunkturdaten-im-minus/ar-AA2jzZAG",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-15T09:13:00Z",
+   "fetchedAt": "2026-12-15T20:05:10Z",
+   "summary": "Dax schließt nach schwachen Konjunkturdaten im Minus ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wDARceEqAzdcBu_gQSLSOw&pid=News"
   },
   {
    "id": "bc99cd5596b14fbd",
@@ -904,6 +975,21 @@
    "image": "https://www.bing.com/th?id=ONUT.ahFePsPPPsz5i7AcX4fY6w&pid=News"
   },
   {
+   "id": "0178e028792feaa6",
+   "title": ": Warum ist der Bitcoin wieder gefallen? - Das steckt dahinter",
+   "url": "https://www.stuttgarter-nachrichten.de/wirtschaft/warum-ist-der-bitcoin-wieder-gefallen-das-steckt-dahinter-79858741.html",
+   "source": "Stuttgarter Nachrichten",
+   "topic": "crypto",
+   "published": "2026-12-15T02:25:00Z",
+   "fetchedAt": "2026-12-15T20:05:10Z",
+   "summary": "Zinssorgen, ETF-Abflüsse und massive Zwangsverkäufe belasten den Kryptomarkt. Die Hintergründe des aktuellen Kurssturzes.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.MqWZIVb7yCQnUPCWbBc0Lw&pid=News"
+  },
+  {
    "id": "ad91863b28b0aa07",
    "title": "Dax leicht im Minus – KI-Sorgen belasten",
    "url": "https://www.msn.com/de-de/nachrichten/other/dax-leicht-im-minus-ki-sorgen-belasten/ar-AA2jzZAG",
@@ -1050,6 +1136,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "c111acaa7fce1a8e",
+   "title": "Krypto-Währung im Blick: Darum rutscht Bitcoin-Kurs erneut deutlich ab",
+   "url": "https://www.msn.com/de-de/nachrichten/other/krypto-w%C3%A4hrung-im-blick-darum-rutscht-bitcoin-kurs-erneut-deutlich-ab/ar-AA2jA16m",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-14T22:55:36Z",
+   "fetchedAt": "2026-12-15T20:05:10Z",
+   "summary": "Zinssorgen und Nervosität am Kryptomarkt treiben Anleger aus der ältesten Digitalwährung – die Erholung vom Vortag war offenbar nur von kurzer Dauer.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.5D1NeGLKoAU8AEsW_p4sIw&pid=News"
   },
   {
    "id": "d8f3bffbe322442e",
@@ -7238,6 +7339,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AFBT5PZP462XJZHNG33383/smaller-pink-suitcase.png"
   },
   {
+   "id": "82d977fabdf8c33c",
+   "title": "Der Börsen-TagDax bleibt vor Fed-Entscheid in Deckung",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-bleibt-vor-Fed-Entscheid-in-Deckung-id31624207.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-08T09:37:00Z",
+   "fetchedAt": "2026-12-15T20:05:10Z",
+   "summary": "Der Dax war kurzzeitig auf dem Weg in Richtung 26.000 Stellen und stieg bis auf 25.985 Zähler. Danach kam der deutsche Leitindex aber wieder zurück. Den Handel verließ der Dax 0,2 Prozent tiefer mit ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.RC6U319iLNHz1_M9Mgo71A&pid=News"
+  },
+  {
    "id": "436649355106a84b",
    "title": "Ökonom Volker Wieland: „De Cos wird zeigen müssen, dass er unabhängig ist“",
    "url": "https://www.faz.net/aktuell/finanzen/ezb-unter-druck-volker-wieland-ueber-den-neuen-kurs-der-notenbank-accg-201744832.html",
@@ -11303,118 +11419,6 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.XJKAtMEaF8Nxlq7ogo9Xnw&pid=News"
-  },
-  {
-   "id": "98cebf6451ce49eb",
-   "title": "Patch 12.2 Dungeon Journal for The Worldcore Raid & The Gearhold Lair",
-   "url": "https://www.wowhead.com/news=384106/patch-12-2-dungeon-journal-for-the-worldcore-raid-and-the-gearhold-lair",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-05T01:40:12Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "We've datamined the Patch 12.2 dungeon journal for the upcoming Worldcore raid and Gearhold lair! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56348-patch-12-2-dungeon-journal-for-the-worldcore-raid-and-the-gearhold-lair.jpg"
-  },
-  {
-   "id": "6d7a5fcb84a20a98",
-   "title": "WoW Midnight: Eclipse – neuer Raid, neues Gebiet und PvP-Überarbeitung auf dem PTR",
-   "url": "https://www.fragster.de/wow-midnight-eclipse-neuer-raid-neues-gebiet-und-pvp-ueberarbeitung-auf-dem-ptr/",
-   "source": "fragster",
-   "topic": "wow",
-   "published": "2026-12-05T01:34:00Z",
-   "fetchedAt": "2026-12-05T15:05:22Z",
-   "summary": "Blizzard hat die öffentliche Testphase für das kommende World-of-Warcraft-Update Eclipse eröffnet. Spieler können erstmals zusätzliche Gebiete erkunden, neue PvE-Inhalte ausprobieren und sich mit eine ...",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.M0t5r2dd3LH5hc9DYDw00Q&pid=News"
-  },
-  {
-   "id": "6a24049d0009e9be",
-   "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-   "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-05T01:33:03Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/aba72e0cd7bb2ff2891420a299173a62128c9a2c-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "2cf702edf5505bd5",
-   "title": "Tesla Motors-Aktie: Elektroautohersteller plant neue Modelle - Aktienanalyse",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSDdwN3VBWG9Rc3I2S25rdDNQeTFUQnZ4WTJFS19NWXVTcXpTR3ZvQ24zWVVRdTZIZzdYaldmWmdiWHhacFJjSFVyZUwwVHhQUElldjEzT0JaMkMydTR0RnhaVDhiNkY2Z04xWDkxbVMyZ2xqRUlueHo4TllJMDFVUnppaktseHF2TmtXdGhUZE9CV3dDaDU1WVJIREVyQVE3cXcyRUhmX2FmMUFXa1dEVldxcTF5RF8tYlUteXdn?oc=5",
-   "source": "AktienCheck.de",
-   "topic": "tesla",
-   "published": "2026-12-05T00:19:26Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "7dc8d9a5fad1b36d",
-   "title": "Tesla Cybercab: 1.000.000 Autos gegen 1.500 EU-Plätze",
-   "url": "https://hh-autos.com/tesla-cybercab-gruenheide-eu-zulassung/",
-   "source": "hh-autos",
-   "topic": "tesla",
-   "published": "2026-12-05T00:02:00Z",
-   "fetchedAt": "2026-12-05T09:04:31Z",
-   "summary": "Tesla investiert 3 Milliarden Euro in Grünheide für 1.000.000 Cybercabs, doch die EU erlaubt aktuell nur 1.500 autonome Zulassungen ohne Lenkrad.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.D6KsROJV_u3FSbi8BQSPkQ&pid=News"
-  },
-  {
-   "id": "ac60dc43b6255358",
-   "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-   "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-04T23:59:34Z",
-   "fetchedAt": "2026-12-05T00:05:25Z",
-   "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/6f58b6261551554863203082a7ca8c1c163f58cd-5680x3787.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "8cc0b00c69a2d5ad",
-   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-   "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-04T23:51:40Z",
-   "fetchedAt": "2026-12-05T00:05:25Z",
-   "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/bdc3e99d8e18ce0244ef24e5c52d4f58eb05f3cc-5242x3496.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "ea82db13f3adc588",
-   "title": "Tesla bleibt auf Kurs! - Aktienanalyse",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWF1SWJpQlN5bFhlV2hxUVN6QlJHNUlDaW0xYUdiRlZuUTdSN05YcW1PeDM4UE9kUnNKb2tIb1dfdVhMS2Nva1JfZTJOQUZMOFZTSDIzbzlmVXlkMVlGZ0N4YjEtU3prZFVacDNHeU1pQ2Z5MXRZclRkQTBaOWdmNkdJdG1lT3dLSS0w?oc=5",
-   "source": "AktienCheck.de",
-   "topic": "tesla",
-   "published": "2026-12-04T23:48:01Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
   }
  ]
 }
