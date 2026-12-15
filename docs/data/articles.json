@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T04:05:30Z",
+ "generatedAt": "2026-12-15T05:05:27Z",
  "articles": [
   {
    "id": "07a93b9b4f1ca231",
@@ -65,6 +65,52 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V2D95A1XHZEEPNNJPMX02J/hi-china-exit-scam-1.png"
+  },
+  {
+   "id": "80fa1a94ca8774a6",
+   "title": "Assistiertes Fahren: Auto ohne Fahrer: Tesla sieht autonomes Fahren als Zukunft",
+   "url": "https://www.zeit.de/news/2026-12/15/auto-ohne-fahrer-tesla-sieht-autonomes-fahren-als-zukunft",
+   "source": "ZEIT ONLINE",
+   "topic": "tesla",
+   "published": "2026-12-14T21:00:00Z",
+   "fetchedAt": "2026-12-15T05:05:27Z",
+   "summary": "Hier finden Sie Informationen zu dem Thema „Assistiertes Fahren“. Lesen Sie jetzt „Auto ohne Fahrer: Tesla sieht autonomes Fahren als Zukunft“.",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.9Y0I7B-LD94_BHBdulXP8A&pid=News"
+  },
+  {
+   "id": "09270510f1b1dcc1",
+   "title": "Auto ohne Fahrer: Tesla sieht autonomes Fahren als Zukunft",
+   "url": "https://www.msn.com/de-de/nachrichten/other/auto-ohne-fahrer-tesla-sieht-autonomes-fahren-als-zukunft/ar-AA2jyUFM",
+   "source": "Schwäbische via MSN",
+   "topic": "tesla",
+   "published": "2026-12-14T21:00:00Z",
+   "fetchedAt": "2026-12-15T05:05:27Z",
+   "summary": "Auf EU-Ebene wird über die Zulassung von Teslas fortgeschrittenem Fahrassistenten entschieden. Der Werksleiter der Tesla-Autofabrik in Deutschland spricht schon vom nächsten Schritt.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla Cybercab",
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.MZvZvj6zUSWiRM7N8IYUtw&pid=News"
+  },
+  {
+   "id": "a7ed8d3db51763da",
+   "title": "Tesla Cybercab in Miami: Katze blockiert die Weiterfahrt im Video",
+   "url": "https://www.20min.ch/video/elon-musk-reagiert-katze-haelt-mich-als-geisel-tesla-cybercab-kommt-nicht-weiter-103685621",
+   "source": "20 Minuten",
+   "topic": "tesla",
+   "published": "2026-12-14T20:54:00Z",
+   "fetchedAt": "2026-12-15T05:05:27Z",
+   "summary": "Eine Katze blockierte in Miami die Weiterfahrt eines Tesla Cybercabs, ein Fahrgast filmte die Szene. Elon Musk reagierte amüsiert auf das Video.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Bfo01la0mPsgi7PzA-ejDw&pid=News"
   },
   {
    "id": "6c702d41cc09cdd4",
@@ -268,6 +314,36 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.QyMFYmcr480p-5cJqcQV-A&pid=News"
+  },
+  {
+   "id": "122898bdd9b34185",
+   "title": "WoW verschiebt neuen Patch, will es endlich besser machen",
+   "url": "https://mein-mmo.de/wow-verschiebt-patch-will-es-besser-machen/",
+   "source": "Mein-MMO.de",
+   "topic": "wow",
+   "published": "2026-12-14T16:00:00Z",
+   "fetchedAt": "2026-12-15T05:05:27Z",
+   "summary": "Der nächste Patch für World of Warcraft Midnight wird verschoben. Der Grund: Die Qualität soll stimmen, denn das tat sie oft nicht.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ptIjlHJDSNhZQS6OABuN4Q&pid=News"
+  },
+  {
+   "id": "ff0221f05aa532b0",
+   "title": "SpaceX Aktie: Super Heavy zündet für Flug Nummer 16",
+   "url": "https://www.finanztrends.de/news/spacex-aktie-super-heavy-zuendet-fuer-flug-nummer-16/",
+   "source": "Finanztrends",
+   "topic": "spacex",
+   "published": "2026-12-14T16:00:00Z",
+   "fetchedAt": "2026-12-15T05:05:27Z",
+   "summary": "Ein US-Gericht bündelt Verfahren zu Grok; Wells Fargo reduziert das Kursziel, während SpaceX weitere Campus-Genehmigungen benötigt.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.WzCb3Lhjmz3bW-3tX1Vqyw&pid=News"
   },
   {
    "id": "926970676a4f0a76",
@@ -11285,75 +11361,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/9435ac327082/w4000h2250x0y44/202601/43601.0.1695341039/das-kerngeschaeft-der-degussa.webp"
-  },
-  {
-   "id": "b00f70ed44eafd1e",
-   "title": "Konflikt um Vorstände: Bundesbank kritisiert UniCredit nach Commerzbank-Eskalation",
-   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/bundesbank-in-sorge-um-commerzbank-wegen-unicredit-accg-201742722.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-04T06:34:55Z",
-   "fetchedAt": "2026-12-04T07:05:23Z",
-   "summary": "UniCredit-Chef Andrea Orcel „verhält sich wie ein Elefant im Porzellanladen“, kritisiert ein ranghoher Bundesbanker. Der Aufsichtsrat der Commerzbank führe bereits Gespräche über Aufhebungsverträge mit dem Vorstand.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/49e248a4c042/w4184h2353x109y196/202612/28e85c5c-f7da-4c95-92d7-9af2e06747d7/ein-ranghoher-bundesbanker.webp"
-  },
-  {
-   "id": "5078fccfd641feb8",
-   "title": "Tesla Cybercab: Musk plant erste Verkäufe im Dezember",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS1ZWQzZzbHhIcDdyRXNnM2tZQTZmb2VWWXUydnl6MW1CMGhZTWJtQnNtNkxfSWpSQjNpQ0dKcHZ5VjBJZW5IM05NRk9WTFgxRm5CV0duNGdPZE9sdl9kRmx0OWdPQWE4enBOUkh3MWNQSEo3VkVwU0x2eFZfMnU0VkQ3TFhMTGdfWWFFOC1QYw?oc=5",
-   "source": "NeoTeo",
-   "topic": "tesla",
-   "published": "2026-12-04T06:34:25Z",
-   "fetchedAt": "2026-12-07T12:05:13Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "e2352289fab7a4d1",
-   "title": "Marktbericht: Anleger warten auf US-Jobdaten",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-04T06:29:50Z",
-   "fetchedAt": "2026-12-04T07:05:23Z",
-   "summary": "Vor dem monatlichen US-Arbeitsmarktbericht dürften sich die Anleger zurückhalten. Er hat große Bedeutung für die Geldpolitik der US-Notenbank. Ist der Jobmarkt zu stark, könnte das den Aktienmarkt belasten.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/61ca22c3-28a1-4cca-93b6-77f4ec9d533e/AAABocSNXBk/AAABnSSvrFg/16x9-big/boerse-568.jpg?width=1920"
-  },
-  {
-   "id": "62d82962be242c85",
-   "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-   "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-04T06:05:43Z",
-   "fetchedAt": "2026-12-04T07:05:23Z",
-   "summary": "CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough in cryptography could put those holdings at risk without anyone stealing a password or accessing a wallet.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/50b7af90e499c5bbc3291d9e29b21fad2166871b-6001x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "f9d200a32ff270c9",
-   "title": "Bitcoin-Kurs bricht um 11,5 Prozent ein wegen KI und Quantencomputern",
-   "url": "https://www.msn.com/de-de/technik/kryptow%C3%A4hrungen/bitcoin-kurs-bricht-um-11-5-prozent-ein-wegen-ki-und-quantencomputern/ar-AA2iSaDV",
-   "source": "Frankfurter Rundschau via MSN",
-   "topic": "crypto",
-   "published": "2026-12-04T05:53:05Z",
-   "fetchedAt": "2026-12-04T19:05:23Z",
-   "summary": "Die Angst vor angreifbarer Verschlüsselung hat den Bitcoin-Kurs auf den tiefsten Stand seit Mai 2024 gedrückt. Ein Informatiker erklärt, warum auch die als sicher geltenden Alternativen wackeln.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.OKWkjiN2p1yW9EiJLZn0mg&pid=News"
   }
  ]
 }
