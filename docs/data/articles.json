@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-15T01:05:17Z",
+ "generatedAt": "2026-12-15T02:05:16Z",
  "articles": [
+  {
+   "id": "07a93b9b4f1ca231",
+   "title": "US states sue to block CFTC’s new prediction market rule",
+   "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-15T01:43:07Z",
+   "fetchedAt": "2026-12-15T02:05:16Z",
+   "summary": "A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VK41M6S3GMACCMAJDYMCQW/hi-5-key-highlights-of-the-secs-lawsuit-against-2.jpg"
+  },
   {
    "id": "ebc8335df670f0b9",
    "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
@@ -11336,21 +11349,6 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2021/06/autopilot-1000x600.jpeg",
    "imgTried": true
-  },
-  {
-   "id": "a317d4b46ded0cc0",
-   "title": "Bitcoin stürzt ab: Jetzt droht der Fall unter 50.000 Dollar",
-   "url": "https://www.msn.com/de-de/finanzen/allgemein/bitcoin-st%C3%BCrzt-ab-jetzt-droht-der-fall-unter-50-000-dollar/ar-AA2iREhE",
-   "source": "COMPUTER BILD via MSN",
-   "topic": "crypto",
-   "published": "2026-12-04T05:27:00Z",
-   "fetchedAt": "2026-12-04T17:58:19Z",
-   "summary": "Der Bitcoin steht massiv unter Druck und nähert sich einer wichtigen Kursmarke. Neue Sicherheitsbedenken rund um Künstliche Intelligenz und Verschlüsselungstechnologien verschärfen die Unsicherheit am ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.hpUWP2OruRBg6_FZHRl7BQ&pid=News"
   }
  ]
 }
