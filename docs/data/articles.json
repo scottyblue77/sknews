@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-14T23:05:17Z",
+ "generatedAt": "2026-12-15T00:05:16Z",
  "articles": [
+  {
+   "id": "ebc8335df670f0b9",
+   "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+   "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-14T23:39:02Z",
+   "fetchedAt": "2026-12-15T00:05:16Z",
+   "summary": "Trezor warned users to watch out for phishing by phone, text, email and post, as well as “potential risks to physical security.”",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VD0F1CG1S0RK4669YZPJMR/hi-how-blockchain-technology-is-used-in-supply-chain-management.jpg"
+  },
   {
    "id": "d8f3bffbe322442e",
    "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
@@ -11333,19 +11346,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/e967c0a6b3495d0572d5a7ca83e35490a1e10f74-2048x1365.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "14d4eb9a102c3e6f",
-   "title": "Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’",
-   "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-04T04:52:59Z",
-   "fetchedAt": "2026-12-04T05:05:22Z",
-   "summary": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg"
   }
  ]
 }
