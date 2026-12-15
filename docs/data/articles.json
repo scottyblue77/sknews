@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-15T17:05:09Z",
+ "generatedAt": "2026-12-15T18:05:08Z",
  "articles": [
+  {
+   "id": "ee5d51633512c612",
+   "title": "Omnium Folio Damage and Healing Massively Buffed with Weekly Reset",
+   "url": "https://www.wowhead.com/news=384240/omnium-folio-damage-and-healing-massively-buffed-with-weekly-reset",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-15T17:53:47Z",
+   "fetchedAt": "2026-12-15T18:05:08Z",
+   "summary": "The Omnium Folio's damage and healing effects have been massively buffed with the weekly reset. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56483-omnium-folio-damage-and-healing-massively-buffed-with-weekly-reset.jpg"
+  },
+  {
+   "id": "9c28f3c1bb9c32cd",
+   "title": "Google Cloud shuts down blockchain node services amid institutional push",
+   "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-15T17:38:26Z",
+   "fetchedAt": "2026-12-15T18:05:08Z",
+   "summary": "The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X9WDN2FSV4A3A8EFB1X4B4/google-cloud.jpg"
+  },
+  {
+   "id": "52714ad9f5f5ef8d",
+   "title": "New Mount, New Pet, and Transmogs for Winter Veil 2026",
+   "url": "https://www.wowhead.com/news=384224/new-mount-new-pet-and-transmogs-for-winter-veil-2026",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-15T17:04:59Z",
+   "fetchedAt": "2026-12-15T18:05:08Z",
+   "summary": "Winter Veil starts today with a new mount, pet, decor and transmogs for the 2026 season! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56468-new-mount-new-pet-and-transmogs-for-winter-veil-2026.jpg"
+  },
   {
    "id": "e560eef85294df19",
    "title": "Elon Musk says Tesla ownership is optional, and the board already planned for it",
@@ -264,6 +303,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg"
   },
   {
+   "id": "252a5a498a07fe24",
+   "title": "Bitcoin Suisse sieht 2027 Erholung des Bitcoin über 100'000 Dollar",
+   "url": "https://www.bluewin.ch/de/news/wirtschaft/bitcoin-suisse-sieht-2027-erholung-des-bitcoin-ueber-100-000-dollar-li.3712756",
+   "source": "bluewin",
+   "topic": "crypto",
+   "published": "2026-12-15T09:06:00Z",
+   "fetchedAt": "2026-12-15T18:05:08Z",
+   "summary": "Trotz der derzeitigen Mehrjahres-Tiefwerte des Bitcoin bleibt der Kryptoanbieter Bitcoin Suisse optimistisch. Im kommenden Jahr werde der Bitcoin-Kurs wieder über die Marke von 100'000 Dollar steigen.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.apIb-7qPlSKR_gNDSOAPQQ&pid=News"
+  },
+  {
    "id": "7bba3bb2d425b737",
    "title": "Feast of Winter Veil 2026 Holiday Updates",
    "url": "https://www.mmo-champion.com/content/14786-Feast-of-Winter-Veil-2026-Holiday-Updates",
@@ -275,6 +329,21 @@
    "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
    "matched": [],
    "image": "https://media.mmo-champion.com/images/news/2026/october/thumb/148727.jpg"
+  },
+  {
+   "id": "4f8812fbbd3ab4b8",
+   "title": "Dax schließt nach schwachen Konjunkturdaten im Minus – Ölpreis sinkt",
+   "url": "https://www.msn.com/de-de/finanzen/top-aktien/dax-schlie%C3%9Ft-nach-schwachen-konjunkturdaten-im-minus-%C3%B6lpreis-sinkt/ar-AA2jzZAG",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-15T08:50:38Z",
+   "fetchedAt": "2026-12-15T18:05:08Z",
+   "summary": "Dax schließt nach schwachen Konjunkturdaten im Minus – Ölpreis sinkt ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wDARceEqAzdcBu_gQSLSOw&pid=News"
   },
   {
    "id": "6d41ded663dbcf60",
@@ -11336,75 +11405,6 @@
    "source": "AktienCheck.de",
    "topic": "tesla",
    "published": "2026-12-04T22:15:15Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "6ed0c408e3aac4aa",
-   "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
-   "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
-   "source": "spaceflightnow.com",
-   "topic": "spacex",
-   "published": "2026-12-04T21:48:47Z",
-   "fetchedAt": "2026-12-04T22:05:22Z",
-   "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC), before tilting into a northeasterly trajectory and accelerating to more than 20 times the speed of sound, powering its payloads to their destination orbit",
-   "via": "https://spaceflightnow.com/feed/",
-   "matched": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus-678x381.jpg"
-  },
-  {
-   "id": "a25c18dba22af605",
-   "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-   "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-04T21:48:33Z",
-   "fetchedAt": "2026-12-04T22:05:22Z",
-   "summary": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png"
-  },
-  {
-   "id": "718c1e5e4577566b",
-   "title": "Tesla: Die Karten werden neu gemischt - Aktienanalyse",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOVhETVJnQmZ5bzJEX0o5T19MMWRuV2lpOUdyNGhTeTY0STlLdm4yaWlJZDRXY2hENERQRzN6Xzd2MXg5UjgySnd5TzNDWDF3dk9KVW9mU29JS1JpV0pZVHhuaE9ZV3NvbEJOaXNiS2dsZWd6UDBjbHM0YUxrU0c2TVVrcnp4SGlyS3hsMTkyWnFKVUZJaVhLaFp2dw?oc=5",
-   "source": "AktienCheck.de",
-   "topic": "tesla",
-   "published": "2026-12-04T21:26:23Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "c40adbec8101067c",
-   "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
-   "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-04T21:18:52Z",
-   "fetchedAt": "2026-12-04T22:05:22Z",
-   "summary": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9198BB2H4D59K9J9C0MA3H7/hacking-access-attack-exploit-chrome.png"
-  },
-  {
-   "id": "42d16ce2dcdcac36",
-   "title": "Tesla: Noch keine Entwarnung, aber... - Aktienanalyse",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeF9rM3dnVE1KSVdjWG1UQ3Zsb0JpNWdZTmc1dl9JNFkyUmU4enVjcWlwbjhSNDNQdFJzZWpscHFlZU1RUndhanNMVkJUcFVzYjJ4aUJ4cW1CVXRWMUNrbWVmWlg3b3ZWTlA4a19sWUN0UHg2WFdMcm5CaWVlZXRTY0pPNDFnSGJSTlk2UUZzWTRiNU9UZkdxanJ6bw?oc=5",
-   "source": "AktienCheck.de",
-   "topic": "tesla",
-   "published": "2026-12-04T21:09:45Z",
    "fetchedAt": "2026-12-05T02:05:22Z",
    "summary": "",
    "via": "Suche: Tesla Roadster",
