@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-15T11:05:27Z",
+ "generatedAt": "2026-12-15T12:05:09Z",
  "articles": [
+  {
+   "id": "7d72547c2ad8b055",
+   "title": "Tesla Holiday Update 2026.44.25 goes wide release for legacy HW3 and non-FSD HW4 cars globally",
+   "url": "https://www.teslaoracle.com/2026/12/15/tesla-holiday-update-2026-44-25-goes-wide-release-for-legacy-hw3-and-non-fsd-hw4-cars-globally/",
+   "source": "teslaoracle.com",
+   "topic": "tesla",
+   "published": "2026-12-15T11:44:24Z",
+   "fetchedAt": "2026-12-15T12:05:09Z",
+   "summary": "The wait is over for Tesla EV owners for this year’s Holiday Season software update. Tesla has started the wide release of the 2026 Holiday Update to its global fleet of customer cars. The general firmware version of the 2026 Holiday Update is 2026.44.25. This point-release build",
+   "via": "https://www.teslaoracle.com/feed/",
+   "matched": [],
+   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/2026-Tesla-Holiday-Update-HW3-1024x625.jpg"
+  },
+  {
+   "id": "e185cbe0d96856c2",
+   "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+   "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-15T11:39:06Z",
+   "fetchedAt": "2026-12-15T12:05:09Z",
+   "summary": "France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M31SZBB8Q9BGS5MAPPJDRVD8/hi-the-digital-token-how-it-will-impact-the-current-financial-system-ecb-2.jpg"
+  },
+  {
+   "id": "f2c55a59863ea079",
+   "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+   "url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-15T11:30:00Z",
+   "fetchedAt": "2026-12-15T12:05:09Z",
+   "summary": "The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VG4E2GN0K5ZT4VMK1FTD52/sweating-coin-character.png"
+  },
   {
    "id": "a783941355c0dc1e",
    "title": "EU regulator urges crypto users to avoid unauthorized providers",
@@ -175,6 +214,53 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W2E36HMTCP0ZWHJ8PK72HW/hi-crypto-needs-to-self-regulate-before-regulators-crack-down.jpg"
   },
   {
+   "id": "4b14a99ac6aea68c",
+   "title": "Autonom fahrende Autos: Tesla will in der EU jetzt Fakten schaffen",
+   "url": "https://www.derwesten.de/service/tesla-auto-autonom-eu-plaene-id302217593.html",
+   "source": "DerWesten.de",
+   "topic": "tesla",
+   "published": "2026-12-15T04:00:00Z",
+   "fetchedAt": "2026-12-15T12:05:09Z",
+   "summary": "Der US-Autobauer Tesla setzt massiv auf autonome Fahrzeuge und plant Milliardeninvestitionen für sogenannte Robotaxis.",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Cybercab",
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Tg_t1P7qoOV-h3hD_jPbqg&pid=News"
+  },
+  {
+   "id": "3f92aa5cb2753942",
+   "title": "Tesla Assisted Driving: EU-Ausschuss stimmt Zulassung zu",
+   "url": "https://www.tagesanzeiger.ch/tesla-assisted-driving-eu-ausschuss-stimmt-zulassung-zu-772682726946",
+   "source": "Tages-Anzeiger",
+   "topic": "tesla",
+   "published": "2026-12-15T03:30:00Z",
+   "fetchedAt": "2026-12-15T12:05:09Z",
+   "summary": "Das System steht vor der EU-Zulassung. Kritiker zweifeln, ob Teslas Kameras bei schlechter Sicht zuverlässig arbeiten.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla Cybercab",
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.OMFaxNd3wFBxwxJ35hbq6A&pid=News"
+  },
+  {
+   "id": "78e51da0a7b89ec6",
+   "title": "Aktuell: Assistenz-System TAD laut Tesla von EU-Mehrheit genehmigt, Software schon bereit",
+   "url": "https://teslamag.de/news/tesla-assistenz-system-tad-eu-mehrheit-genehmigt-software-bereit-67986",
+   "source": "Teslamag.de",
+   "topic": "tesla",
+   "published": "2026-12-15T03:16:00Z",
+   "fetchedAt": "2026-12-15T12:05:09Z",
+   "summary": "Eine Mehrheit der Mitgliedsländer hat nach Tesla-Angaben für die EU-Zulassung des Systems Assisted Driving gestimmt. Die Software ist bereit ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.gCH35m2L4fhbpSJqf_gJuA&pid=News"
+  },
+  {
    "id": "5420bbe2dc6ae04d",
    "title": "Tesla Cybercab: Grünheide-Ausbau wird konkret",
    "url": "https://www.elektroquatsch.de/artikel/tesla-cybercab-gruenheide-ausbau-bauantrag",
@@ -188,6 +274,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.XNT2Gxltpy3SxioNw3nt2Q&pid=News"
+  },
+  {
+   "id": "ebffe17c599077a0",
+   "title": "EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
+   "url": "https://www.msn.com/de-de/auto/allgemein/eu-gibt-gr%C3%BCnes-licht-f%C3%BCr-teslas-neues-fahrassistenzsystem/ar-AA2jAI0f",
+   "source": "News in Five via MSN",
+   "topic": "tesla",
+   "published": "2026-12-15T02:56:48Z",
+   "fetchedAt": "2026-12-15T12:05:09Z",
+   "summary": "US-Elektroautobauer Tesla setzt verstärkt auf das Fahren ohne Fahrer. Eine Vorstufe davon nähert sich der Zulassung unter anderem in Deutschland. Folgen Sie uns schon? Klicken Sie einfach auf das „+ F ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ahFePsPPPsz5i7AcX4fY6w&pid=News"
   },
   {
    "id": "ad91863b28b0aa07",
@@ -700,6 +801,22 @@
    "image": "https://wow.zamimg.com/uploads/blog/images/56462-duplicates-for-days-augmentation-evoker-patch-12-2-tier-set-review.jpg"
   },
   {
+   "id": "040eefeb15a23fa6",
+   "title": "Tesla Aktie: EU-Staaten billigen FSD Start wartet auf Brüssel",
+   "url": "https://aktiencheck.de/artikel/tesla-aktie-fsd-eu-zulassung",
+   "source": "aktiencheck.de",
+   "topic": "tesla",
+   "published": "2026-12-14T14:43:00Z",
+   "fetchedAt": "2026-12-15T12:05:09Z",
+   "summary": "Tesla FSD in der EU: Die Mitgliedstaaten billigen Tesla Assisted Driving für die ganze Union. Was das für Fahrer und die Tesla Aktie bedeutet und was noch fehlt.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla Aktie",
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Iae75nC1TkE-zKjJ1qXKyA&pid=News"
+  },
+  {
    "id": "074bc87a6443bfa6",
    "title": "Elon Musk says when Tesla Full Self-Driving v15.1 will release wide",
    "url": "https://www.teslarati.com/elon-musk-says-when-tesla-full-self-driving-v15-1-will-release-wide/",
@@ -714,6 +831,21 @@
    "imgTried": true
   },
   {
+   "id": "26d9c18cf5d3d8bf",
+   "title": "BörseDax-Aufsichtsräte verdienen mehr - VW und Deutsche Bank vorn",
+   "url": "https://www.sueddeutsche.de/wirtschaft/boerse-dax-aufsichtsraete-verdienen-mehr-vw-und-deutsche-bank-vorn-dpa.urn-newsml-dpa-com-20090101-261215-930-151058",
+   "source": "Süddeutsche Zeitung",
+   "topic": "aktien",
+   "published": "2026-12-14T14:22:00Z",
+   "fetchedAt": "2026-12-15T12:05:09Z",
+   "summary": "Spitzenreiter unter den Aufsichtsratschefs war erneut Alexander Wynaendt von der Deutschen Bank mit 950.000 Euro. Es folgen Michael Diekmann von der Allianz mit 758.000 Euro. Auf Platz drei liegt Hans ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.WbeAjjY0-yDQEdPosM6EIA&pid=News"
+  },
+  {
    "id": "428af026a2e21058",
    "title": "Tesla opens two Robotaxi-only Superchargers in Austin totaling 120 stalls",
    "url": "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
@@ -726,6 +858,36 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/07/tesla-v4-supercharger-5-1000x600.jpg",
    "imgTried": true
+  },
+  {
+   "id": "f78f18224474a5dd",
+   "title": "World of Warcraft: Blizzard will künftig mehr Wert auf die Qualität der Updates legen",
+   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Updates-Finsternis-Patch-Midnight-Titan-Termin-1562573/",
+   "source": "PC Games",
+   "topic": "wow",
+   "published": "2026-12-14T14:15:00Z",
+   "fetchedAt": "2026-12-15T12:05:09Z",
+   "summary": "Mehr Qualität, weniger Quantität: Blizzard ist mit der bisherigen Update-Strategie unzufrieden. Nun kündigen die Entwickler Änderungen an.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.edEW0sWgrVdndJW0Vo2yew&pid=News"
+  },
+  {
+   "id": "0c5366eaa2efc53e",
+   "title": "Tesla: EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
+   "url": "https://www.wiwo.de/unternehmen/auto/assistiertes-fahren-eu-gibt-gruenes-licht-fuer-teslas-neues-fahrassistenzsystem/100277946.html",
+   "source": "WirtschaftsWoche",
+   "topic": "tesla",
+   "published": "2026-12-14T14:08:00Z",
+   "fetchedAt": "2026-12-15T12:05:09Z",
+   "summary": "US-Elektroautobauer Tesla setzt verstärkt auf das Fahren ohne Fahrer. Eine Vorstufe davon nähert sich der Zulassung unter anderem in Deutschland.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.W3hnySf-94uJx54UdHeZpA&pid=News"
   },
   {
    "id": "3e3ddae1638a1432",
@@ -11218,159 +11380,6 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2025/06/robotaxi-austin-launch-1000x600.jpeg",
    "imgTried": true
-  },
-  {
-   "id": "462e4087ac966930",
-   "title": "Midnight's Edge - Caster Legendary Model Datamined",
-   "url": "https://www.mmo-champion.com/content/14753-Midnight-s-Edge-Caster-Legendary-Model-Datamined",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-04T13:04:00Z",
-   "fetchedAt": "2026-12-04T13:05:23Z",
-   "summary": "Midnight's Edge - Caster Legendary Model Datamined We have datamined the model of Midnight's Edge , which is now available in our modelviewer. The dagger appears to have received a small change, its smoke effects are now black instead of the dark blue seen in the initial preview.",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/MidnightsEdge.webp"
-  },
-  {
-   "id": "c52eaf8e5fec4bbb",
-   "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-   "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-04T13:01:00Z",
-   "fetchedAt": "2026-12-04T14:05:22Z",
-   "summary": "BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90HAMRVDEBXBK20HPQB1SEW/hi-blackrock-ethereum.jpg"
-  },
-  {
-   "id": "2b83ef5e6a3bf45e",
-   "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-   "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-04T12:38:40Z",
-   "fetchedAt": "2026-12-04T13:05:23Z",
-   "summary": "Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to sign transactions.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss.jpg"
-  },
-  {
-   "id": "a25ca22370692968",
-   "title": "Video: Tesla Cybercab: autonom fahrendes Taxi",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVm5iSm00dVVsaWxMRkZUR0JwZXdEa2I1amphRHQ5Ym5aZXI4dXpOQW1MYlp4bHRBWnB5SGlJY0tEWUVJempvS2ZNbDFMMTZhdjQ4OGNsS0pJY0E2LWdhcF8tdVJPRWtGVE5Gak1jeU9VYUhqQ1JEbloteUZVVFpMaTRtWHoyQ0JqTkE?oc=5",
-   "source": "Autobild.de",
-   "topic": "tesla",
-   "published": "2026-12-04T12:27:00Z",
-   "fetchedAt": "2026-12-07T12:05:13Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "0c7cef50011e0052",
-   "title": "Bitcoin fällt unter 50.000 Dollar – erstmals seit Anfang 2024",
-   "url": "https://www.lessentiel.lu/de/story/kryptowaehrung-bitcoin-rutscht-erstmals-seit-2024-unter-50000-dollar-103679255",
-   "source": "L'essentiel",
-   "topic": "crypto",
-   "published": "2026-12-04T12:23:00Z",
-   "fetchedAt": "2026-12-04T21:05:25Z",
-   "summary": "Erstmals seit über zwei Jahren ist der Bitcoin unter die wichtige Marke von 50.000 US-Dollar gefallen. Der Grund ist die wachsende Sorge um Sicherheitslücken.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.R5X4iVMuc6RWoGWEtHvptg&pid=News"
-  },
-  {
-   "id": "36a4f8096ce828cc",
-   "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-   "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-04T12:17:26Z",
-   "fetchedAt": "2026-12-04T13:05:23Z",
-   "summary": "Your day-ahead look for Dec. 4, 2026",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/65939466cf81d95b9eac594e0324f0b0b9b6c957-1440x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "f245485d836c3dc5",
-   "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-04T11:55:07Z",
-   "fetchedAt": "2026-12-04T12:05:22Z",
-   "summary": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/36ee743ef95991d373291bcde1ffd918aaf8cb10-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "5f57458839a4aa77",
-   "title": "Bitcoin Kurssturz unter 50.000 Dollar: Kryptowährung durch KI existenziell bedroht",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/bitcoin-kurssturz-unter-50-000-dollar-kryptow%C3%A4hrung-durch-ki-existenziell-bedroht/ar-AA2iQATR",
-   "source": "manager magazin via MSN",
-   "topic": "crypto",
-   "published": "2026-12-04T11:50:00Z",
-   "fetchedAt": "2026-12-04T21:05:25Z",
-   "summary": "Bitcoin basiert auf einem dezentralen Open-Source-Netzwerk. In Zeiten von KI wird dieses Merkmal zu einem Sicherheitsproblem, das im Extremfall die Existenz der Währung gefährdet. Die Kryptowährung st ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.5QccPwW0bQO37V5MGqdwzA&pid=News"
-  },
-  {
-   "id": "9df4216624dd51c7",
-   "title": "Wie Starship die Raumfahrt günstiger machen soll",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZzRLZE9FZVVrbTY1ay1jaVBXb0JlRUZHYzRvbVlTbERsQjFGUzM2aTJqRU5CVk1tUXZRRHRKRlN2TXJyekFHRmdIOGJIUVpRU3RxaV93OENaV05WdjB5YzJ6V210YjlrazBoTWZlOXdIZHJqTjM5c2ZfYVZ0a3JBd1c3bDJoT2trRVlvTXBxZGc0WnIzRTI2Z2RR?oc=5",
-   "source": "DW.com",
-   "topic": "spacex",
-   "published": "2026-12-04T11:48:41Z",
-   "fetchedAt": "2026-12-05T02:05:22Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
-  },
-  {
-   "id": "99e9a5ae31dddc85",
-   "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-   "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-04T11:20:46Z",
-   "fetchedAt": "2026-12-04T12:05:22Z",
-   "summary": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/dbdb1e8ceeb2441705d995c2b24bacd5c72c0738-3840x2160.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "fb0d34996f9b8b0a",
-   "title": "Bitcoin fällt aus Sorge um Verschlüsselung auf Zwei-Jahres-Tief",
-   "url": "https://www.br.de/nachrichten/meldung/bitcoin-faellt-aus-sorge-um-verschluesselung-auf-zwei-jahres-tief,30082ed21",
-   "source": "Bayerischer Rundfunk",
-   "topic": "crypto",
-   "published": "2026-12-04T11:14:00Z",
-   "fetchedAt": "2026-12-05T08:05:23Z",
-   "summary": "Bitcoin fällt auf Zwei-Jahres-Tief: Damit lag die Kryptowährung heute nur noch knapp über der Marke von 50.000 US-Dollar. Anleger ... Mehr bei BR24 ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.7OaTrsVI_vA20n4MiXjYWA&pid=News"
   }
  ]
 }
