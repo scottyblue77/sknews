@@ -1,6 +1,71 @@
 {
- "generatedAt": "2026-12-15T13:05:08Z",
+ "generatedAt": "2026-12-15T14:05:08Z",
  "articles": [
+  {
+   "id": "12fa72a87617026f",
+   "title": "The Shadow Priest Tier Set is in a Great Spot for Patch 12.2",
+   "url": "https://www.wowhead.com/news=384233/the-shadow-priest-tier-set-is-in-a-great-spot-for-patch-12-2",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-15T14:00:00Z",
+   "fetchedAt": "2026-12-15T14:05:08Z",
+   "summary": "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Shadow Priest expert, Ellipsis, dives into the details about the design and implementation of the Wings of Dawn. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56478-the-shadow-priest-tier-set-is-in-a-great-spot-for-patch-12-2.jpg"
+  },
+  {
+   "id": "3960866a7393c09a",
+   "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+   "url": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-15T13:30:00Z",
+   "fetchedAt": "2026-12-15T14:05:08Z",
+   "summary": "Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto’s slump, but AI agents could also create new demand for cryptocurrency payments.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SZ3E7WTPKQXD7DT6A8DATR/ben-zhou-bybit.png"
+  },
+  {
+   "id": "ac4785694bba4a4c",
+   "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+   "url": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-15T13:17:47Z",
+   "fetchedAt": "2026-12-15T14:05:08Z",
+   "summary": "Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9WVNVSCCY2ACP4VPD2PVWXY/coin-with-cbdc.png"
+  },
+  {
+   "id": "fcd1592b4d63d5f1",
+   "title": "Finanzstabilitätsrat: Der Kreditmarkt wird immer komplizierter",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-fsb-schattenbanken-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-15T13:14:03Z",
+   "fetchedAt": "2026-12-15T14:05:08Z",
+   "summary": "Der neue Bericht des Finanzstabilitätsrats lässt aufhorchen. Immer mehr Kredite kommen von Nichtbanken. Das macht die Finanzwelt in Zeiten hoher Kapitalnachfrage noch komplexer. Von Detlev Landmesser.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/b47a768e-3dd2-498b-bdb8-6e0434004543/AAABonlB8eI/AAABnSSvrFg/16x9-big/banken-164.jpg?width=1920"
+  },
+  {
+   "id": "7e2ed478f2b98060",
+   "title": "Gestutzter Ausblick: Die Puma-Aktie kommt nicht in den Tritt",
+   "url": "https://www.faz.net/aktuell/finanzen/puma-erwartet-nach-gewinnwarnung-noch-hoehere-verluste-accg-201777147.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-15T13:13:44Z",
+   "fetchedAt": "2026-12-15T14:05:08Z",
+   "summary": "Der Sportartikelhersteller aus Herzogenaurach verschreckt Anleger mit einer abermaligen Kürzung seiner Jahresprognose. Aber auch der Lokalrivale Adidas kann nur bedingt glänzen, Nike kämpft ebenfalls mit Problemen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/518352ea77bf/w2699h1518x164y56/202309/43600.0.2070189400/wie-laeuft-s-schuhe-des.webp"
+  },
   {
    "id": "6ea5baf7d696d4c7",
    "title": "Versicherungen: Der nächste Schritt für Trade Republic",
@@ -13,6 +78,19 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/81910839432d/w7195h4047x0y750/202610/43601.0.2631433167/ploetzlich-wird-die-rente-zum.webp"
+  },
+  {
+   "id": "6b20503a1fe67650",
+   "title": "Ledger traces private key vulnerability to operating system bug",
+   "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-15T12:49:58Z",
+   "fetchedAt": "2026-12-15T14:05:08Z",
+   "summary": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4GRGXKMAHZKV9E9CX9KV3TA/cover-42a2e0df9fac2bb5.jpg"
   },
   {
    "id": "b431240026eb7d86",
@@ -214,6 +292,21 @@
    "image": "https://images.tagesschau.de/image/ab0cc99f-d57a-49ec-98b4-d751e751f9fd/AAABocSGZAk/AAABnSSvrFg/16x9-big/boerse-560.jpg?width=1920"
   },
   {
+   "id": "1bb0310b172b3209",
+   "title": "Tesla Aktie: Robotaxi-Geschäft neu bewertet – Stifel senkt Kursziel auf 426 Dollar",
+   "url": "https://www.aktiencheck.de/artikel/tesla-aktie-robotaxi-geschaeft-neu-bewertet-stifel-senkt-kursziel-auf-426-dollar",
+   "source": "aktiencheck.de",
+   "topic": "aktien",
+   "published": "2026-12-15T06:02:00Z",
+   "fetchedAt": "2026-12-15T14:05:08Z",
+   "summary": "Stifel kürzt das Tesla-Kursziel um 65 USD, hält aber angesichts der Chancen beim autonomen Fahren und im Robotaxi-Geschäft an seiner Kaufempfehlung fest.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.aVSaBK_yVOXnwVCuBqT4NA&pid=News"
+  },
+  {
    "id": "55fdc6b165d8d9f1",
    "title": "Altersvorsorgedepot: Trade Republic will den Versicherungsmarkt aufmischen",
    "url": "https://www.faz.net/aktuell/finanzen/altersvorsorgedepot-trade-republic-wird-versicherer-accg-201775619.html",
@@ -283,6 +376,36 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ORMS.3f855fbd7d04a46c0a4ec6d5e07967e6&pid=News"
+  },
+  {
+   "id": "9d9416c3cd919ec5",
+   "title": "Dax-Aufsichtsräte verdienen mehr - VW und Deutsche Bank vorn",
+   "url": "https://www.t-online.de/finanzen/boersen-news/id_101577814/dax-aufsichtsraete-verdienen-mehr-vw-und-deutsche-bank-vorn.html",
+   "source": "t-online.de",
+   "topic": "aktien",
+   "published": "2026-12-15T04:22:00Z",
+   "fetchedAt": "2026-12-15T14:05:08Z",
+   "summary": "Das Gehalt der Kontrolleure im Leitindex steigt. Die Millionenmarke für ein einzelnes Mitglied könnte 2026 erstmals seit Jahren überschritten werden.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.9oMcNPLjvkOfs0mo-5Thnw&pid=News"
+  },
+  {
+   "id": "6c5f730c2ed06084",
+   "title": "KI-Sorgen drücken Dax ins Minus – Ölpreis sinkt",
+   "url": "https://www.msn.com/de-de/finanzen/top-aktien/ki-sorgen-dr%C3%BCcken-dax-ins-minus-%C3%B6lpreis-sinkt/ar-AA2jzZAG",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-15T04:13:00Z",
+   "fetchedAt": "2026-12-15T14:05:08Z",
+   "summary": "KI-Sorgen drücken Dax ins Minus – Ölpreis sinkt ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wDARceEqAzdcBu_gQSLSOw&pid=News"
   },
   {
    "id": "6c68a177451d7926",
@@ -641,6 +764,22 @@
    "image": "https://www.bing.com/th?id=ONUT.Bfo01la0mPsgi7PzA-ejDw&pid=News"
   },
   {
+   "id": "5c97dde3cd9ada3a",
+   "title": "EU-Staaten geben grünes Licht für Tesla-Fahrassistenzsystem",
+   "url": "https://www.br.de/nachrichten/deutschland-welt/eu-staaten-geben-gruenes-licht-fuer-tesla-fahrassistenzsystem,Vdruved",
+   "source": "Bayerischer Rundfunk",
+   "topic": "tesla",
+   "published": "2026-12-14T20:31:00Z",
+   "fetchedAt": "2026-12-15T14:05:08Z",
+   "summary": "US-Elektroautobauer Tesla setzt auf das Fahren ohne Fahrer. Eine Vorstufe davon, das assistierte Fahren, nähert sich nun der Zulassung auch in Deutschland: Die EU-Mitgliedsstaaten stimmten dafür, das ...",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla FSD",
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.FnO0q_8Eu3pN2AJrVlfEYQ&pid=News"
+  },
+  {
    "id": "6c702d41cc09cdd4",
    "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
    "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -814,6 +953,21 @@
    "image": "https://media0.faz.net/image/87b895d6eec8/w8096h4554x0y422/202612/3da24349-92fa-4919-b679-8d2e37c8edf5/christine-lagarde-bei-der.webp"
   },
   {
+   "id": "614a4cc9e64055a9",
+   "title": "Vorstufe für selbstfahrende Autos: EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
+   "url": "https://taz.de/EU-gibt-gruenes-Licht-fuer-Teslas-neues-Fahrassistenzsystem/!6238786/",
+   "source": "taz",
+   "topic": "tesla",
+   "published": "2026-12-14T16:29:00Z",
+   "fetchedAt": "2026-12-15T14:05:08Z",
+   "summary": "US-Elektroautobauer Tesla setzt verstärkt auf das Fahren ohne Fahrer. Eine Vorstufe davon nähert sich der Zulassung unter anderem in Deutschland.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.CJz1tNvNTohaCM8oMo6AVQ&pid=News"
+  },
+  {
    "id": "1e8c44a73bd02dd9",
    "title": "Letzte chance! Nur noch jetzt gibt es in WoW: Midnight 30% mehr EP, 500 gratis-Devisen und mehr!",
    "url": "https://www.msn.com/de-de/unterhaltung/allgemein/letzte-chance-nur-noch-jetzt-gibt-es-in-wow-midnight-30-mehr-ep-500-gratis-devisen-und-mehr/vi-AA2jyjZI",
@@ -842,6 +996,36 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.QyMFYmcr480p-5cJqcQV-A&pid=News"
+  },
+  {
+   "id": "83835f57a2adedbe",
+   "title": "Tesla: Neue Fusionsfantasie 2027?",
+   "url": "https://www.deraktionaer.de/artikel/aktien/tesla-neue-fusionsfantasie-2027-20471043.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-14T16:25:00Z",
+   "fetchedAt": "2026-12-15T14:05:08Z",
+   "summary": "Tesla-Aktien fielen nach gescheiterten Fusionsgesprächen mit SpaceX. Analysten empfehlen den Kauf, erwarten jedoch einen Deal frühestens 2027.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.3nAiQ1KHyr90ltfK54m-Ew&pid=News"
+  },
+  {
+   "id": "c42480d98ba55b3e",
+   "title": "TAD: Teslas Fahrassistent bekommt EU-Typengenehmigung",
+   "url": "https://www.golem.de/news/tad-teslas-fahrassistent-bekommt-eu-typengenehmigung-2612-216401.html",
+   "source": "Golem.de",
+   "topic": "tesla",
+   "published": "2026-12-14T16:11:00Z",
+   "fetchedAt": "2026-12-15T14:05:08Z",
+   "summary": "Teslas verbessertes Fahrassistenzsystem TAD (Tesla Assisted Driving) steht Jahre nach dem US-Start vor der Zulassung in der gesamten EU – und damit auch in Deutschland. Ein Fachausschuss der ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.o64PBXgxe_q3eT5xWlCF7g&pid=News"
   },
   {
    "id": "122898bdd9b34185",
@@ -899,6 +1083,7 @@
    "summary": "Ein EU-Fachausschuss hat Teslas Fahrassistenzsystem TAD zugestimmt. Nach der formellen Freigabe dürfen Fahrer die Hände vom Lenkrad nehmen.",
    "via": "Suche: Tesla Roadster",
    "matched": [
+    "Tesla FSD",
     "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.OdPkyuFn00tSmtk9C9QNsA&pid=News"
@@ -11202,189 +11387,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90WCQNY4FP03NA18BA0DV80/us-unemployment-index-us-jobs.jpg"
-  },
-  {
-   "id": "abdfb17b9dc19a46",
-   "title": "Tesla Assisted Driving gets partial approval in China, but it’s still hands-on",
-   "url": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-04T17:13:34Z",
-   "fetchedAt": "2026-12-04T17:58:19Z",
-   "summary": "Tesla Assisted Driving, which is known as Full Self-Driving in the United States, received partial approval for operation in China, but there are some distinct differences between the two while the company waits for full approval. Tesla Assisted Driving is now available as a one-",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2025/11/fsd_supervised-interior-1-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "6400ebcb9332280e",
-   "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-   "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-04T17:11:04Z",
-   "fetchedAt": "2026-12-04T17:58:19Z",
-   "summary": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/4fa4a2a8d5048a9e3deb5174673798ba2a1f3b71-4486x2523.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "de73e3d12a67f359",
-   "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-   "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-04T17:02:57Z",
-   "fetchedAt": "2026-12-04T17:58:19Z",
-   "summary": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp"
-  },
-  {
-   "id": "54821a9541b8a50b",
-   "title": "Starmind Could Help SPCX Stock Double In Value, Says Bernstein – Firm Sees SpaceX Revenue At $792B In 2031",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQSy1iWkk3WENUY1ZfX1k4TjdNaGpJSXB5T1YzcWx6Y3hvTktndlVlNzlLbTJ0V3p1bXNfSFRFOHp0NTE0Q0xyX3E3enlweUFZZ2l0eWxzc2tnOUZVc2RIdmJqaHB3ZFhwdmFLeG9WQnJFeG9YOTl2MktOdWZTTUxXcXJ4REVFci1IdnBrbUlWaXpHR1BKdlppRGxma0ltWGtxWmN2UF9KVko5UVdrNVdUQ3N2T1hDQnJmY2JQWXRlaTJPcC1Sc005bWFIaFFydm50VjFnRTdrekRnLVY5VElIUTlOUEJucndKVmZ0a1VGZWhsQXFETV9rcVEtVV96ZzNlZGFXcWhlTEtVLXlBTXc?oc=5",
-   "source": "TradingView",
-   "topic": "spacex",
-   "published": "2026-12-04T16:52:04Z",
-   "fetchedAt": "2026-12-07T00:05:12Z",
-   "summary": "",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": ""
-  },
-  {
-   "id": "5614f070de634ebd",
-   "title": "Nvidia Aktie mit Kursrutsch, Dax im Plus nach schwachen US-Jobdaten",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-faellt-infineon-und-siemens-energy-unter-druck-a-d2bc02ad-aeaf-4e74-aa1d-f2d35755ce38#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-04T16:48:00Z",
-   "fetchedAt": "2026-12-15T09:05:28Z",
-   "summary": "Der Dax verbucht die zweite Gewinnwoche in Folge, auch da der US-Jobbericht in den USA sehr schwach ausfällt. Dies stärkt die Erwartung, dass die Fed auf eine Zinserhöhung verzichtet. Am Nasdaq taucht die Aktie von Schwergewicht Nvidia erneut ab.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "ad94a6853adb55ad",
-   "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
-   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-04T16:40:07Z",
-   "fetchedAt": "2026-12-04T19:05:23Z",
-   "summary": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "4a2e006cb9723468",
-   "title": "Das sind die neuen T-Sets aller 13 Klassen aus Patch 12.2 von World of Warcraft: Midnight!",
-   "url": "https://www.msn.com/de-at/gaming/mmo/das-sind-die-neuen-t-sets-aller-13-klassen-aus-patch-12-2-von-world-of-warcraft-midnight/vi-AA2iTfA0",
-   "source": "YouTube via MSN",
-   "topic": "wow",
-   "published": "2026-12-04T16:40:02Z",
-   "fetchedAt": "2026-12-05T03:05:25Z",
-   "summary": "Vier Bosse, viel Trash und eine Reihe cooler Mechaniken. Das ist die nekrotische Schneise, ein neuer Dungeon im Gebiet Bastion. Alles, was ihr über die Bosse wissen müsst, erfahrt ihr im Video. Abo ...",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.paPbGSStG_ZaM4LpJ2KiVQ&pid=News"
-  },
-  {
-   "id": "f2b2d4cf9a367c58",
-   "title": "Tesla Cybercab: erste Verkäufe auch wegen Wette mit MKBHD",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUkYxMFF3QmRtOVEycm9KN1Y5SWd5dzJmRG9GWnpsd3RNTVFSOHNQUzBBSDNSajRkSHJZWVlsREt2QXo3X2JRNkdqTDl1T2NHZTN5MmxmT2NPU0NmckpDTUJ0TUZscjB6MUQwN2htbGk4QVEwSnhVdTFlbThzT1JLRkREWGZTZHB5UFVUZzdON3loLW5RNkRPWFJ5UlZfWVU?oc=5",
-   "source": "Golem.de",
-   "topic": "tesla",
-   "published": "2026-12-04T16:17:02Z",
-   "fetchedAt": "2026-12-07T12:05:13Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "f0fab4af3f1b9d7a",
-   "title": "Börse: Bitcoin-Kurs fällt unter 45.000 Dollar",
-   "url": "https://www.msn.com/de-de/finanzen/allgemein/b%C3%B6rse-bitcoin-kurs-f%C3%A4llt-unter-45-000-dollar/ar-AA2iTO3J",
-   "source": "ZEIT ONLINE via MSN",
-   "topic": "crypto",
-   "published": "2026-12-04T16:01:39Z",
-   "fetchedAt": "2026-12-05T07:05:28Z",
-   "summary": "Anleger reagieren mit Panikverkäufen auf Berichte, dass KI Verschlüsselungen im Internet knacken könnte. Der Bitcoin-Kurs fällt auf den tiefsten Stand seit Januar 2024.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.kKDPiTS3GL1_RqH2l0YvrQ&pid=News"
-  },
-  {
-   "id": "648b4058edb2a1a1",
-   "title": "Myth 9/6 Loot Returns on Last Two Mythic Bosses on Patch 12.2 PTR",
-   "url": "https://www.wowhead.com/news=384095/myth-9-6-loot-returns-on-last-two-mythic-bosses-on-patch-12-2-ptr",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-04T16:00:00Z",
-   "fetchedAt": "2026-12-04T16:05:24Z",
-   "summary": "On the Patch 12.2 PTR, Myth 9/6 loot has returned and drops off the last two Mythic bosses. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56336-myth-9-6-loot-returns-on-last-two-mythic-bosses-on-patch-12-2-ptr.jpg"
-  },
-  {
-   "id": "7ce51aa2f310289c",
-   "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-   "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-04T16:00:00Z",
-   "fetchedAt": "2026-12-04T17:05:24Z",
-   "summary": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg"
-  },
-  {
-   "id": "79303e2cbab52087",
-   "title": "Kritik an SpaceX-Vorhaben: Eine Million KI-Satelliten bedrohen Astronomie",
-   "url": "https://www.epochtimes.de/wissen/technik/spacex-bald-1-million-neue-ki-satelliten-im-orbit-organisationen-aeussern-kritik-a5677486.html",
-   "source": "Epoch Times",
-   "topic": "spacex",
-   "published": "2026-12-04T16:00:00Z",
-   "fetchedAt": "2026-12-05T07:05:28Z",
-   "summary": "SpaceX sprengt erneut die Maßstäbe: Das Weltraumunternehmen erhielt die Genehmigung, eine Million Satelliten in den Erdorbit zu schießen. Jeder von ihnen soll ein kleines Rechenzentrum beherbergen und ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.SyCQrGYPhuGwZELzlxHsUQ&pid=News"
-  },
-  {
-   "id": "15ce002ab7b1ef79",
-   "title": "Bitcoin verliert 19 Prozent: Droht jetzt der große Krypto-Crash?",
-   "url": "https://www.msn.com/de-de/nachrichten/other/bitcoin-verliert-19-prozent-droht-jetzt-der-gro%C3%9Fe-krypto-crash/ar-AA2iT4L0",
-   "source": "Frankfurter Rundschau via MSN",
-   "topic": "crypto",
-   "published": "2026-12-04T15:31:53Z",
-   "fetchedAt": "2026-12-05T00:05:25Z",
-   "summary": "Roter Monat am Kryptomarkt: Der Bitcoin hat innerhalb kurzer Zeit rund 19 Prozent verloren. Rekordabflüsse aus ETFs und Zinsängste belasten. Droht jetzt ein tieferer Absturz?",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.vQ1h7vf2li9HBXkOQamCNA&pid=News"
   }
  ]
 }
