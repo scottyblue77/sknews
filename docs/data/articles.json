@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-15T12:05:09Z",
+ "generatedAt": "2026-12-15T13:05:08Z",
  "articles": [
+  {
+   "id": "6ea5baf7d696d4c7",
+   "title": "Versicherungen: Der nächste Schritt für Trade Republic",
+   "url": "https://www.faz.net/aktuell/finanzen/trade-republic-wird-versicherer-was-das-fuer-kunden-bedeutet-201777713.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-15T12:57:51Z",
+   "fetchedAt": "2026-12-15T13:05:08Z",
+   "summary": "Trade Republic hat den Bankenmarkt aufgemischt, nun folgt die Versicherung. Die Banken haben längst reagiert. Die Kunden kann das freuen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/81910839432d/w7195h4047x0y750/202610/43601.0.2631433167/ploetzlich-wird-die-rente-zum.webp"
+  },
+  {
+   "id": "b431240026eb7d86",
+   "title": "Bank of England: Erhöht die Londoner Zentralbank die Zinsen?",
+   "url": "https://www.faz.net/aktuell/finanzen/bank-of-england-kommt-die-zweite-zinserhoehung-in-diesem-jahr-accg-201777764.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-15T12:30:28Z",
+   "fetchedAt": "2026-12-15T13:05:08Z",
+   "summary": "Angesichts der hohen Inflation erwarten Analysten eine Zinserhöhung der Bank of England. Doch die Entscheidung könnte knapp ausfallen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/56ec19f3624a/w5398h3036x0y153/202611/73fe795f-5b19-44b0-91ae-50a7e1c5971b/notenbank-gouverneur-andrew.webp"
+  },
   {
    "id": "7d72547c2ad8b055",
    "title": "Tesla Holiday Update 2026.44.25 goes wide release for legacy HW3 and non-FSD HW4 cars globally",
@@ -214,6 +240,66 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W2E36HMTCP0ZWHJ8PK72HW/hi-crypto-needs-to-self-regulate-before-regulators-crack-down.jpg"
   },
   {
+   "id": "59e150c464bd41fc",
+   "title": "WoW: Patch 12.2 verschoben – Blizzard zieht Konsequenzen aus seinen Fehlern",
+   "url": "https://www.buffed.de/World-of-Warcraft-Spiel-42971/News/WoW-Ion-Hazzikostas-Mitteilung-Patches-1562587/",
+   "source": "buffed",
+   "topic": "wow",
+   "published": "2026-12-15T05:00:00Z",
+   "fetchedAt": "2026-12-15T13:05:08Z",
+   "summary": "Nach mehreren Pannen-Patches hintereinander ändern die Entwickler von World of Warcraft den Patch-Rhythmus. Patch 12.2 verschiebt sich.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wseCYaqkKlrIrWfHTff0lA&pid=News"
+  },
+  {
+   "id": "6dab6caa6f2bce3d",
+   "title": "Tesla erhält Zustimmung der EU-Staaten für „Assisted Driving“",
+   "url": "https://ecomento.de/2026/12/15/tesla-fsd-eu-abstimmung-ebnet-den-weg-fuer-deutschlandstart/",
+   "source": "ecomento.de",
+   "topic": "tesla",
+   "published": "2026-12-15T05:00:00Z",
+   "fetchedAt": "2026-12-15T13:05:08Z",
+   "summary": "Die EU-Staaten stimmen für die Zulassung von Tesla Assisted Driving. Nach der formellen Genehmigung kann der Deutschlandstart erfolgen.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.C4w1iOJz0kWU8MipdeA6CA&pid=News"
+  },
+  {
+   "id": "1c3cdfb9aab08085",
+   "title": "Tesla Assisted Driving: EU ermöglicht Einsatz von Teslas teilautonomem Fahrassistenzsystem",
+   "url": "https://www.msn.com/de-de/nachrichten/other/tesla-assisted-driving-eu-erm%C3%B6glicht-einsatz-von-teslas-teilautonomem-fahrassistenzsystem/ar-AA2jAtdq",
+   "source": "ZEIT ONLINE via MSN",
+   "topic": "tesla",
+   "published": "2026-12-15T04:57:00Z",
+   "fetchedAt": "2026-12-15T13:05:08Z",
+   "summary": "Es kann bremsen, lenken, beschleunigen: In den USA ist das Tesla-Fahrassistenzsystem bereits seit Jahren im Einsatz. Nun steht das System vor einer EU-weiten Zulassung.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ORMS.3f855fbd7d04a46c0a4ec6d5e07967e6&pid=News"
+  },
+  {
+   "id": "6c68a177451d7926",
+   "title": "Tesla: EU gibt grünes Licht für neues Fahrassistenzsystem TAD",
+   "url": "https://www.spiegel.de/mobilitaet/tesla-eu-gibt-gruenes-licht-fuer-neues-fahrassistenzsystem-tad-a-6b81ada3-9880-446f-b796-b5d7054d730f",
+   "source": "DER SPIEGEL",
+   "topic": "tesla",
+   "published": "2026-12-15T04:02:00Z",
+   "fetchedAt": "2026-12-15T13:05:08Z",
+   "summary": "Kritiker von Teslas Fahrassistenzsystem TAD berichten von zu schnellem Tempo und ignorierten Radfahrern. Nun wird die Technik offenbar dennoch EU-weit zugelassen.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.IIJ-6GdI9C44T7NURSCgUg&pid=News"
+  },
+  {
    "id": "4b14a99ac6aea68c",
    "title": "Autonom fahrende Autos: Tesla will in der EU jetzt Fakten schaffen",
    "url": "https://www.derwesten.de/service/tesla-auto-autonom-eu-plaene-id302217593.html",
@@ -228,6 +314,21 @@
     "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Tg_t1P7qoOV-h3hD_jPbqg&pid=News"
+  },
+  {
+   "id": "de4b53356f27f498",
+   "title": "Eilmeldung: EU-Staaten stimmen laut Tesla für FSD in ganz Europa",
+   "url": "https://www.elektroquatsch.de/artikel/eilmeldung-eu-freigabe-tesla-fsd-assisted-driving-europa",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-15T03:59:00Z",
+   "fetchedAt": "2026-12-15T13:05:08Z",
+   "summary": "Die EU-Mitgliedstaaten haben laut Tesla für die europaweite Freigabe von Tesla Assisted Driving (FSD Supervised) gestimmt.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.UQTxf7OYPCeHXYW4u6JoKw&pid=News"
   },
   {
    "id": "3f92aa5cb2753942",
@@ -786,6 +887,21 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.FUR3poX3rYufRaiRVhB2wg&pid=News"
+  },
+  {
+   "id": "64f78fadf093f853",
+   "title": "Tesla Assisted Driving: EU-Zulassung für Fahrassistenzsystem – bald auch in Deutschland",
+   "url": "https://www.sueddeutsche.de/wirtschaft/tesla-fahrassistenzsystem-eu-zulassung-autonomes-fahren-deutschland-li.3596667",
+   "source": "Süddeutsche Zeitung",
+   "topic": "tesla",
+   "published": "2026-12-14T15:31:00Z",
+   "fetchedAt": "2026-12-15T13:05:08Z",
+   "summary": "Ein EU-Fachausschuss hat Teslas Fahrassistenzsystem TAD zugestimmt. Nach der formellen Freigabe dürfen Fahrer die Hände vom Lenkrad nehmen.",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.OdPkyuFn00tSmtk9C9QNsA&pid=News"
   },
   {
    "id": "926970676a4f0a76",
@@ -10898,6 +11014,19 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M912QS5CQ08W85WW1PGRTWPZ/piece-unite-blockchain-cube.png"
   },
   {
+   "id": "4a9fd8913b1ed760",
+   "title": "Bitcoin Kurssturz unter 50.000 Dollar: Kryptowährung durch KI \"existenziell bedroht\"",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/bitcoin-droht-sturz-unter-50-000-dollar-kryptowaehrung-laut-experten-durch-ki-existenziell-bedroht-a-8a6f8bd5-2ef8-4c15-9038-5b8e1c7c7f33#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-04T19:50:00Z",
+   "fetchedAt": "2026-12-15T13:05:08Z",
+   "summary": "Bitcoin basiert auf einem dezentralen Open-Source-Netzwerk. In Zeiten von KI wird dieses Merkmal zu einem Sicherheitsproblem, das im Extremfall die Existenz der Währung gefährdet. Die Kryptowährung stürzt ab.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/ddfb8da0-a0d0-476e-a4e4-c94a5ff9144c_w520_r2.08_fpx56.78_fpy49.98.jpg"
+  },
+  {
    "id": "d4c5da43bd471a29",
    "title": "Elon Musk confirms Tesla Cybertruck v2, but it isn’t what you think",
    "url": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
@@ -11256,130 +11385,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.vQ1h7vf2li9HBXkOQamCNA&pid=News"
-  },
-  {
-   "id": "c80d40b54bdd0e14",
-   "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-   "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-04T15:10:31Z",
-   "fetchedAt": "2026-12-04T16:05:24Z",
-   "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/c357579ddef2051b405b9e89f8525dd02709081d-5760x3240.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "b41f68444f8790c9",
-   "title": "Droht dem Bitcoin jetzt der Crash?",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-04T14:57:25Z",
-   "fetchedAt": "2026-12-04T15:05:22Z",
-   "summary": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck. Risiken bei der Datenverschlüsselung sorgen für viel Verunsicherung. Sind Kryptowährungen insgesamt bedroht? Die wichtigsten Fragen und Antworten.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://images.tagesschau.de/image/9a47edc9-1c88-4c95-93b4-480bd04bab75/AAABokAXG3s/AAABnSSvrFg/16x9-big/bitcoin-238.jpg?width=1920"
-  },
-  {
-   "id": "b532705529f35efc",
-   "title": "Tesla Cybercab: US-Kauf laut Bericht auf Einladung",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN01fdjZzRUx1WjNHSGVFWkdublF5VHFMQjJQc0hlbkRMbktoZElhVHhTTjNQTVcwUEZmVUdROG5zUE15Rm04S2pibUJVUXlyYmNCU1ctUFd4ZW1lWE9peVJsRjg3RjIwdWRZRjM2djA4NTlSaXBlMVRrU1NPZFN2X3dHLVBzYkI2Vm84bGlnbGJ0bmtmZWlWbnZpYjF6UQ?oc=5",
-   "source": "NeoTeo",
-   "topic": "tesla",
-   "published": "2026-12-04T14:42:33Z",
-   "fetchedAt": "2026-12-07T12:05:13Z",
-   "summary": "",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": ""
-  },
-  {
-   "id": "4833c7424c3d855d",
-   "title": "Schlussglocke: Dow und Nasdaq sinken, Bitcoin, Nvidia und OpenAI bereiten Sorgen",
-   "url": "https://www.deraktionaer.de/artikel/aktien/schlussglocke-dow-und-nasdaq-sinken-bitcoin-nvidia-und-openai-bereiten-sorgen-20461772.html",
-   "source": "DER AKTIONÄR",
-   "topic": "crypto",
-   "published": "2026-12-04T14:38:00Z",
-   "fetchedAt": "2026-12-05T10:05:24Z",
-   "summary": "Die US-Börsen litten unter KI-Zweifeln, insbesondere bei Tech-Aktien wie Nvidia. Bitcoin fiel unter 50.000 USD und erhöhte Anlegervorsicht.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.2hMm_ZlDrFU9tMUjvzuu7w&pid=News"
-  },
-  {
-   "id": "047db4121ce37678",
-   "title": "Vermögensverwalter: Wie BlackRock Europas Altersvorsorge-Strategien bewertet",
-   "url": "https://www.faz.net/aktuell/finanzen/wie-blackrock-europas-altersvorsorge-strategien-bewertet-201738727.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-04T14:27:44Z",
-   "fetchedAt": "2026-12-04T15:05:22Z",
-   "summary": "BlackRock traut Europa zu, wirtschaftlich wieder stärker zu werden. Altersvorsorgereformen könnten ein Instrument dafür sein. Voraussetzung dafür sei aber ein grundlegendes Umdenken.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/5c40be8774ce/w5689h3200x0y564/202612/1c7a3db2-0c84-4abb-a4aa-e50256a0b62e/ein-beispiel-fuer-eine.webp"
-  },
-  {
-   "id": "0c8be8b8588bf3e7",
-   "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
-   "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-04T13:49:00Z",
-   "fetchedAt": "2026-12-04T14:05:22Z",
-   "summary": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging threat to encryption systems.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90KNM9452JGDVA38ZEQ2NM2/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto.jpg"
-  },
-  {
-   "id": "d09dc355ccb90fda",
-   "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-   "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-04T13:32:32Z",
-   "fetchedAt": "2026-12-04T14:05:22Z",
-   "summary": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/96315225ecbf1c0d74045ce4e0f98472d39ee7ec-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "29a352cac253dfeb",
-   "title": "Marktbericht: Anthropic steigt in den Nasdaq 100 auf",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-04T13:26:01Z",
-   "fetchedAt": "2026-12-04T14:05:22Z",
-   "summary": "Mit Anthropic steigt nach SpaceX ein weiterer Tech-Riese in den US-Auswahlindex Nasdaq 100 auf. OpenAI ist auf dem Sprung, musste aber zuletzt Rückschläge hinnehmen.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/7669917f-cf86-44a9-ab08-76ce5bf571f0/AAABohxjluw/AAABnSSvrFg/16x9-big/anthropic-158.jpg?width=1920"
-  },
-  {
-   "id": "4309e46f6036092f",
-   "title": "Tesla expands Austin Robotaxi geofence to include major suburbs",
-   "url": "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-04T13:24:35Z",
-   "fetchedAt": "2026-12-04T14:05:22Z",
-   "summary": "Tesla has once again expanded its geofence for the Robotaxi platform in Austin, Texas, which now spans 690 square miles. On December 2, Tesla revealed a new a map of Austin, Texas, stating, “Getting even bigger in Austin,” illustrating a substantial enlargement of the service’s o",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2025/06/robotaxi-austin-launch-1000x600.jpeg",
-   "imgTried": true
   }
  ]
 }
