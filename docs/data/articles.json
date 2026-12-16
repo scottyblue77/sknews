@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-16T14:05:20Z",
+ "generatedAt": "2026-12-16T15:05:12Z",
  "articles": [
+  {
+   "id": "79c16718c5b765ae",
+   "title": "Am Freitag: Der Hexensabbat wirbelt die Kurse durcheinander",
+   "url": "https://www.faz.net/aktuell/finanzen/hexensabbat-was-anleger-am-verfallstag-beim-dax-und-an-der-wall-street-erwartet-201780752.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-16T14:43:54Z",
+   "fetchedAt": "2026-12-16T15:05:12Z",
+   "summary": "Am Freitag ist es so weit: Der Hexensabbat steht an, dann verfallen Optionen und Kontrakte, was die Kurse bewegen wird. Ein Ausblick.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/7ad4df5d976a/w3000h1687x0y384/201502/431.0.35041949/alljaehrlich-feiern-die.webp"
+  },
   {
    "id": "4106ebd60e33c4f9",
    "title": "Not Much to Say About Vengeance's 2-Set, but the 4-Set is Interesting in Patch 12.2",
@@ -183,6 +196,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/4f32ca1e5f6d/w5399h3037x227y76/202611/cb790eeb-aef3-4c9d-9857-5fd82e4699be/festival-des-lichts-das-spiel.webp"
+  },
+  {
+   "id": "d17326d6e0af8756",
+   "title": "KI-Aktien erholen sich – Nasdaq startet im Plus",
+   "url": "https://www.msn.com/de-de/nachrichten/other/ki-aktien-erholen-sich-nasdaq-startet-im-plus/ar-AA2jHpzV",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-16T06:47:18Z",
+   "fetchedAt": "2026-12-16T15:05:12Z",
+   "summary": "KI-Aktien erholen sich – Nasdaq startet im Plus ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ZIn-Rd-OlQyMu2B-DfqN7w&pid=News"
   },
   {
    "id": "8a8008b44f39c783",
@@ -11370,35 +11398,6 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.O5l_jzGxaKDl2Ob8nfLhdg&pid=News"
-  },
-  {
-   "id": "7f9685f415e9b096",
-   "title": "Bitcoin: Kurs schmiert ab - Angst in der Kryptobranche",
-   "url": "https://www.n-tv.de/wirtschaft/Bitcoin-Kurs-schmiert-ab-Angst-in-der-Kryptobranche-id31616831.html",
-   "source": "n-tv Nachrichten",
-   "topic": "crypto",
-   "published": "2026-12-06T09:56:00Z",
-   "fetchedAt": "2026-12-07T07:05:13Z",
-   "summary": "Der Bitcoin-Kurs legt in Folge von Sicherheitsbedenken eine tagelange Talfahrt hin. Es wird zwar beschwichtigt, doch noch ist ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.n-tv.de/img/31616864/1796627943/Img_16_9/1200/572999603.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "bf52635c5a441d72",
-   "title": "Staranleger: Warren Buffett: Ein Leben in 15 Börsentipps",
-   "url": "https://www.faz.net/aktuell/finanzen/warren-buffett-ist-tot-seine-15-wichtigsten-boersentipps-accg-201738647.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-06T09:48:08Z",
-   "fetchedAt": "2026-12-06T10:05:24Z",
-   "summary": "Warren Buffett, der berühmteste Investor der Welt, ist gestorben. Ein Nachruf auf einen außergewöhnlichen Menschen – und was sich von ihm lernen lässt.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/ec1973c80b6f/w3600h2025x0y232/202505/43601.0.1008154267/mach-s-gut-warren-warren.webp"
   }
  ]
 }
