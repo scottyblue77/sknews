@@ -1,6 +1,33 @@
 {
- "generatedAt": "2026-12-16T17:05:13Z",
+ "generatedAt": "2026-12-16T18:05:24Z",
  "articles": [
+  {
+   "id": "dd2d8190252a18d3",
+   "title": "Tesla looks to transition its ride-hailing service into a Robotaxi in California",
+   "url": "https://www.teslarati.com/tesla-looks-transition-ride-hailing-service-into-robotaxi-california/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-16T17:49:08Z",
+   "fetchedAt": "2026-12-16T18:05:24Z",
+   "summary": "Tesla is looking to transition its California ride-hailing service into a Robotaxi platform, leading to an expansion of the driverless platform as the automaker aims to gain a permit to test autonomous cars in the Golden State. Tesla currently has the ability to operate a ride-ha",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2021/05/Tesla-California-License-Plate-1-e1620150665681.jpeg",
+   "imgTried": true
+  },
+  {
+   "id": "77735ea3bcc23abc",
+   "title": "Cum-Ex-Skandal: Prozess gegen frühere Warburg-Banker eingestellt",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/cum-ex-prozess-warburg-banker-kommen-mit-geldauflagen-davon-201781311.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-16T16:57:47Z",
+   "fetchedAt": "2026-12-16T18:05:24Z",
+   "summary": "Zwei frühere Warburg-Angestellte kommen im Cum-Ex-Verfahren vorläufig mit Geldauflagen davon. Einer Hamburger Finanzbeamtin könnte nun zeitnah ein Prozess bevorstehen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/04adcf805c00/w3000h1687x0y156/202208/43600.0.1089024510/das-strafverfahren-gegen-drei.webp"
+  },
   {
    "id": "9b44293f3aeb1d20",
    "title": "This Neuralink patient moved his bed with his mind, thanks to an unexpected helper",
@@ -11367,36 +11394,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.2ECw6_Y0m38bc2MKKrh2sw&pid=News"
-  },
-  {
-   "id": "e86bc01a15f77dfc",
-   "title": "Tesla Aktie Prognose: SpaceX-Lock-up, Fed-Zinsschritt und EMAG-Deal - Die Woche der Wahrheit für die 410-Dollar-Marke",
-   "url": "https://aktiencheck.de/artikel/tesla-aktie-prognose-spacex-lock-up-fed-zinsschritt-und-emag-deal-die-woche-der",
-   "source": "aktiencheck.de",
-   "topic": "aktien",
-   "published": "2026-12-06T13:22:00Z",
-   "fetchedAt": "2026-12-07T11:05:13Z",
-   "summary": "Keine Einigung mit SpaceX, ein gestrichener KI-Chip und ein Lock-up-Ende, das bis zu 798 Millionen SpaceX-Aktien freigibt: Die Tesla-Aktie geht mit Gegenwind in ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.XF-fl7sICpPjCVertL1GkQ&pid=News"
-  },
-  {
-   "id": "10fe6b0e54951797",
-   "title": "Tesla‑Aktie: Neuer Meilenstein in China",
-   "url": "https://www.deraktionaer.de/artikel/aktien/tesla-aktie-neuer-meilenstein-in-china-20462789.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-06T13:16:00Z",
-   "fetchedAt": "2026-12-07T11:05:13Z",
-   "summary": "Tesla hat in China das fünfmillionste Fahrzeug in Giga Shanghai produziert, was den Erfolg des Werks trotz Herausforderungen im Heimatmarkt zeigt.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.6DMD-xPmmVWhda2rEa4uaw&pid=News"
   }
  ]
 }
