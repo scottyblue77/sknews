@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-16T12:05:22Z",
+ "generatedAt": "2026-12-16T12:24:23Z",
  "articles": [
+  {
+   "id": "6ea5581c16ffaad3",
+   "title": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-16T12:21:52Z",
+   "fetchedAt": "2026-12-16T12:24:23Z",
+   "summary": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen. Das durchschnittliche Ruhegehalt war rund 4,7 Prozent höher als vor Jahresfrist. Zugleich stieg die Zahl von Ruheständlern im Staatsdienst.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/10a8302b-2022-4942-8be3-df30cd84c9ac/AAABon52sWQ/AAABnSSvrFg/16x9-big/rentner-324.jpg?width=1920"
+  },
   {
    "id": "d340fa5b20030e08",
    "title": "Gender Pay Gap 2026 leicht gesunken",
@@ -157,6 +170,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SAJE04G4XHFQ9EKTKW7KXN/hi-teardrop-attacks-in-crypto-what-they-are-and-how-to-stop-them.jpg"
+  },
+  {
+   "id": "2f279835bee21c84",
+   "title": "Wdh/Aktien Frankfurt: Dax fällt deutlich unter 25.000 Punkte",
+   "url": "https://www.cash.ch/news/wdhaktien-frankfurt-dax-fallt-deutlich-unter-25000-punkte-993300",
+   "source": "cash",
+   "topic": "aktien",
+   "published": "2026-12-16T04:15:00Z",
+   "fetchedAt": "2026-12-16T12:24:23Z",
+   "summary": "Der Dax ist zur Wochenmitte abermals unter die runde Marke von 25.000 Punkten gerutscht. Am Mittwochmittag verlor der deutsche Leitindex 0,8 Prozent auf 24.935 Punkte. Damit fiel der Dax auch unter se ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.q6CkUkzGB3uZFSVCzUNy_A&pid=News"
   },
   {
    "id": "46f48238680cd4a3",
@@ -11376,36 +11404,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.YXAc0h2CVlH4S28jTUI5Og&pid=News"
-  },
-  {
-   "id": "e725ba64ff7461f6",
-   "title": "Tesla: Alles in Ordnung? Aktienanalyse",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV2oyTzNNNGZHbjQtdDBQa0d4Y0FLdmlDOHVvZHg2TGpBYWpYYW01emRraTRwaHE5eFVTeEpibFNDRG8xai14aWgtcng3NU1McElobGRMSWR6cnphcjJjQUwweF9oTFFuWUVrdURkd2ZGdjFIQUpCRmpJa0d3dGZ5NnRXdkVzbHZxTVE?oc=5",
-   "source": "AktienCheck.de",
-   "topic": "tesla",
-   "published": "2026-12-06T02:30:37Z",
-   "fetchedAt": "2026-12-12T11:06:05Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "c81c9c86bf540b8e",
-   "title": "Bitcoin-Absturz - KI wirft Fragen zu Sicherheit des Finanzsystems auf",
-   "url": "https://www.srf.ch/news/international/bitcoin-absturz-ki-wirft-fragen-zu-sicherheit-des-finanzsystems-auf",
-   "source": "Schweizer Radio und Fernsehen (SRF)",
-   "topic": "crypto",
-   "published": "2026-12-06T01:26:00Z",
-   "fetchedAt": "2026-12-06T10:05:24Z",
-   "summary": "Der Bitcoin ist dieser Tage massiv unter Druck. Aufgeschreckt hat die Anlegerinnen und Anleger der amerikanische Geheimdienst NSA. Er warnte diese Woche, dass die Künstliche Intelligenz bald ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.LHDmJlX81WHS9FhaNM0d-g&pid=News"
   }
  ]
 }
