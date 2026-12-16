@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-16T04:05:09Z",
+ "generatedAt": "2026-12-16T05:05:16Z",
  "articles": [
+  {
+   "id": "c1ea8ef66840bb2c",
+   "title": "Berufliche Neuorientierung: 1000 Euro weniger im Monat, aber glücklich",
+   "url": "https://www.faz.net/aktuell/finanzen/weniger-gehalt-mehr-sinn-drei-menschen-erzaehlen-vom-berufsneustart-accg-201754887.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-16T04:49:34Z",
+   "fetchedAt": "2026-12-16T05:05:16Z",
+   "summary": "Viele Menschen fangen mitten im Berufsleben noch mal ganz was Neues an. Drei Wechsler haben uns erzählt, wie sich das auf ihr Gehalt ausgewirkt hat.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/d6c1ab14aab8/w8124h4570x0y425/202603/43601.0.1921976594/manche-traeumen-sogar-davon.webp"
+  },
+  {
+   "id": "91922e7ea9608ee5",
+   "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+   "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-16T04:32:00Z",
+   "fetchedAt": "2026-12-16T05:05:16Z",
+   "summary": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SAJE04G4XHFQ9EKTKW7KXN/hi-teardrop-attacks-in-crypto-what-they-are-and-how-to-stop-them.jpg"
+  },
   {
    "id": "46f48238680cd4a3",
    "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
@@ -11378,34 +11404,6 @@
     "Bitcoin"
    ],
    "image": "https://cdn.prod.www.manager-magazin.de/images/e7374baa-73f4-496d-b7fb-c16857b8145b_w520_r2.08_fpx30_fpy54.99.jpg"
-  },
-  {
-   "id": "df91ed9b59aa8210",
-   "title": "Tesla-Fans rufen „Rettet den Cybertruck“ – doch Musk setzt aufs Cybercab",
-   "url": "https://www.businessinsider.de/wirtschaft/tesla-fans-rufen-rettet-den-cybertruck-doch-musk-setzt-aufs-cybercab/rge930d/",
-   "source": "Business Insider Deutschland",
-   "topic": "tesla",
-   "published": "2026-12-05T10:46:00Z",
-   "fetchedAt": "2026-12-06T08:05:29Z",
-   "summary": "Tesla stellt die Produktion des Cybertrucks zugunsten des Robotaxis Cybercab ein. Auf der Hauptversammlung protestierten Aktionäre, Musk lässt die Zukunft offen.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.c_xLP93c4gAMR3jhnbfjeA&pid=News"
-  },
-  {
-   "id": "d88be9516b0cde52",
-   "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-   "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-05T10:23:00Z",
-   "fetchedAt": "2026-12-05T11:05:28Z",
-   "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg"
   }
  ]
 }
