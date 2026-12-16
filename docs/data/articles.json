@@ -1,6 +1,33 @@
 {
- "generatedAt": "2026-12-16T16:05:14Z",
+ "generatedAt": "2026-12-16T17:05:13Z",
  "articles": [
+  {
+   "id": "9b44293f3aeb1d20",
+   "title": "This Neuralink patient moved his bed with his mind, thanks to an unexpected helper",
+   "url": "https://www.teslarati.com/this-neuralink-patient-moved-his-bed-with-his-mind-thanks-to-an-unexpected-helper/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-16T16:27:30Z",
+   "fetchedAt": "2026-12-16T17:05:13Z",
+   "summary": "A Neuralink patient with ALS says Grok built apps that let him control his home. The post This Neuralink patient moved his bed with his mind, thanks to an unexpected helper appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2022/11/Neuralink-R1-Implant-Robot-1000x600.jpeg",
+   "imgTried": true
+  },
+  {
+   "id": "9709e2376de61a53",
+   "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-16T16:24:15Z",
+   "fetchedAt": "2026-12-16T17:05:13Z",
+   "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZPZVE7DED0HDMVZXDX5VA9/analysic-analytics-coat-of-arms-red-bear-bitcoin-1.jpg"
+  },
   {
    "id": "fe2ceae12c23f836",
    "title": "One of the Strongest in a Long Time: Mistweaver Monk Tier Set Review for Patch 12.2",
@@ -920,6 +947,19 @@
    "topic": "aktien",
    "published": "2026-12-15T14:38:51Z",
    "fetchedAt": "2026-12-15T15:05:15Z",
+   "summary": "Auf den Euro-Scheinen werden von 2030 an Vögel zu sehen sein. Die Gestaltung stammt von einem Regensburger Künstlerpaar. Im Gespräch erklären sie, was für ihren Entwurf vorgegeben war – und was sie selbst entschieden haben.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/453cb4a99bb6/w2200h1237x0y802/202612/a60382e2-b535-48c4-9c5d-a75776dcf06e/florian-toperngpong-und-gisela.webp"
+  },
+  {
+   "id": "0185508b7fe8ace6",
+   "title": "Aus Regensburg: Das sind die Künstler hinter den neuen Euro-Scheinen",
+   "url": "https://www.faz.net/aktuell/finanzen/wir-waren-ganz-ueberwaeltigt-das-ist-das-kuenstler-paar-hinter-den-neuen-euroscheinen-201777945.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-15T14:38:51Z",
+   "fetchedAt": "2026-12-16T17:05:13Z",
    "summary": "Auf den Euro-Scheinen werden von 2030 an Vögel zu sehen sein. Die Gestaltung stammt von einem Regensburger Künstlerpaar. Im Gespräch erklären sie, was für ihren Entwurf vorgegeben war – und was sie selbst entschieden haben.",
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
@@ -10738,6 +10778,21 @@
    "image": "https://www.bing.com/th?id=ONUT.8CklcDDwHcbSUOnZEF3IwQ&pid=News"
   },
   {
+   "id": "c536a935991cda36",
+   "title": "KI-Boom vor der Vollbremsung? Warum Goldman Sachs den S&P 500 2028 deutlich tiefer sieht",
+   "url": "https://www.boerse-online.de/nachrichten/aktien/ki-boom-vor-der-vollbremsung-warum-goldman-sachs-den-sp-500-2028-deutlich-tiefer-sieht-20462585.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "aktien",
+   "published": "2026-12-07T00:30:00Z",
+   "fetchedAt": "2026-12-16T17:05:13Z",
+   "summary": "Goldman Sachs warnt vor sinkendem Gewinnwachstum im S&P 500, das 2027 bei 18% liegen könnte, stark abhängig von wenigen Unternehmen wie Nvidia.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.O5l_jzGxaKDl2Ob8nfLhdg&pid=News"
+  },
+  {
    "id": "1e0ca1ac6c252a83",
    "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
    "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11342,62 +11397,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.6DMD-xPmmVWhda2rEa4uaw&pid=News"
-  },
-  {
-   "id": "fad049fc8d986b1a",
-   "title": "SpaceX Aktie: Musk sieht Starlink V4 vor dem Seekabel – was hinter der Ansage steckt und welche Zahlen noch fehlen",
-   "url": "https://aktiencheck.de/artikel/spacex-aktie-starlink-v4-seekabel-musk-einordnung-kapazitaet-2026-12-07",
-   "source": "aktiencheck.de",
-   "topic": "spacex",
-   "published": "2026-12-06T13:06:00Z",
-   "fetchedAt": "2026-12-07T11:05:13Z",
-   "summary": "Elon Musk hat am Wochenende erklärt, die vierte Generation der Starlink-Satelliten solle Seekabel bei der Datenübertragung übertreffen. Anlass war eine Äußerung ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.HA9-HHmJ74K6mSD1S01U5g&pid=News"
-  },
-  {
-   "id": "42ba7e0d74ec221e",
-   "title": "NYSE und Nasdaq starten nächtlichen Handel",
-   "url": "https://www.manager-magazin.de/finanzen/geldanlage/nyse-und-nasdaq-starten-naechtlichen-handel-a-48127b96-1527-4068-9fa1-5064a2e79847#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-06T12:19:00Z",
-   "fetchedAt": "2026-12-06T13:05:26Z",
-   "summary": "An den wichtigsten Börsen der Wall Street wird künftig beinahe rund um die Uhr gehandelt. Nasdaq-Chefin Adena Friedman und ihre Kollegin Lynn Martin von der NYSE reagieren damit auf internationale Konkurrenz – auch von Krypto-Plattformen.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/5e85a780-3f3b-46ae-b63d-ce2080afb753_w520_r2.08_fpx52.03_fpy50.jpg"
-  },
-  {
-   "id": "cf9754ba454668c5",
-   "title": "Neues vom Finanzplatz: DWS zieht bei noch einem Immobilienfonds die Notbremse",
-   "url": "https://www.faz.net/aktuell/finanzen/dws-stoppt-anteilsruecknahmen-bei-weiterem-immobilienfonds-accg-201744023.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-06T11:43:50Z",
-   "fetchedAt": "2026-12-06T12:05:24Z",
-   "summary": "Außerdem bekommt die Förderbank KfW einen neuen Finanzvorstand, im Wirecard-Prozess geht es voran, und Bitcoin verliert heftig. Die wichtigsten Personal- und Strategiewechsel kurz und knapp. Schon gehört, dass …?",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/f3475be8fc9e/w4898h2755x0y255/202609/43601.0.2496860164/dws-chef-stefan-hoops-kommt-in.webp"
-  },
-  {
-   "id": "f50bbd63a4b5f898",
-   "title": "Bitcoin-Kurs aktuell: Bitcoin bewegt sich nahe seines Drei-Jahres-Tief",
-   "url": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-aktuell-bitcoin-bewegt-sich-nahe-seines-drei-jahres-tief/27382428.html",
-   "source": "WirtschaftsWoche",
-   "topic": "crypto",
-   "published": "2026-12-06T11:17:00Z",
-   "fetchedAt": "2026-12-07T09:05:22Z",
-   "summary": "Lesen Sie die aktuellsten Bitcoin-Nachrichten von heute im Newsblog der WirtschaftsWoche und prüfen Sie den aktuellen Bitcoin-Kurs in Euro (€) und US-Dollar ($).",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.JhFgXg3S4rdlT0jiEug1Qg&pid=News"
   }
  ]
 }
