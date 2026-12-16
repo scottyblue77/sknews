@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-16T19:05:20Z",
+ "generatedAt": "2026-12-16T20:05:20Z",
  "articles": [
+  {
+   "id": "bc4bcf571bcfa9ba",
+   "title": "Tesla Full Self-Driving v15.1.2 proves unsupervised is within reach",
+   "url": "https://www.teslarati.com/tesla-full-self-driving-v15-1-2-unsupervised-within-reach/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-16T19:39:04Z",
+   "fetchedAt": "2026-12-16T20:05:20Z",
+   "summary": "Tesla released its latest Full Self-Driving (Supervised) update earlier this week, and now it is making its way to a wider batch of vehicles mid-week. This is, without a doubt, the most impressive Full Self-Driving release Tesla has put out in my 16 months of ownership, and for m",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-fsd-v15-1-2-release-notes-landscape-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "042a795fa679fb12",
+   "title": "Blizzard Under DDoS Attack - December 16th",
+   "url": "https://www.wowhead.com/news=384266/blizzard-under-ddos-attack-december-16th",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-16T19:17:20Z",
+   "fetchedAt": "2026-12-16T20:05:20Z",
+   "summary": "Blizzard has reported that both Midnight and WoW: Forever are experiencing a DDoS attack this afternoon. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56513-blizzard-under-ddos-attack-december-16th.jpg"
+  },
+  {
+   "id": "f93dcde26ff6d483",
+   "title": "Three More Levels Coming to Player Housing in Patch 12.2",
+   "url": "https://www.wowhead.com/news=384228/three-more-levels-coming-to-player-housing-in-patch-12-2",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-16T19:11:13Z",
+   "fetchedAt": "2026-12-16T20:05:20Z",
+   "summary": "Players can look forward to even more budget for decor in Patch 12.2, with Player Housing gaining three more levels to unlock! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56471-three-more-levels-coming-to-player-housing-in-patch-12-2.jpg"
+  },
   {
    "id": "104adb52dfa761dc",
    "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
@@ -171,6 +211,21 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/10a8302b-2022-4942-8be3-df30cd84c9ac/AAABon52sWQ/AAABnSSvrFg/16x9-big/rentner-324.jpg?width=1920"
+  },
+  {
+   "id": "02be344ef49760dd",
+   "title": "De-Orbit-Manöver: Elon Musk lässt 1000 Starlink-Satelliten kontrolliert verglühen",
+   "url": "https://www.merkur.de/wissen/spacex-1000-starlink-satelliten-stuerzen-kontrolliert-ab-94642859.html",
+   "source": "Merkur.de",
+   "topic": "spacex",
+   "published": "2026-12-16T11:53:00Z",
+   "fetchedAt": "2026-12-16T20:05:20Z",
+   "summary": "SpaceX holt rund 1000 Starlink-Satelliten kontrolliert zur Erde zurück. Dahinter steckt eine neue, striktere Sicherheitsrichtlinie im Erdorbit.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Jf03RCkvSd5LVwUu7quAHg&pid=News"
   },
   {
    "id": "d340fa5b20030e08",
@@ -702,6 +757,21 @@
    "matched": [],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "3dc097cba742806f",
+   "title": "Tesla-Aktie trotzt der Auto-Flaute: Was dahintersteckt",
+   "url": "https://www.aktiencheck.de/artikel/warum-steigt-tesla-aktie-gegen-schwachen-automarkt-eu-votum-dezember-2026",
+   "source": "aktiencheck.de",
+   "topic": "aktien",
+   "published": "2026-12-15T22:28:00Z",
+   "fetchedAt": "2026-12-16T20:05:20Z",
+   "summary": "VW, BMW und Daimler Truck fallen, Tesla hält sich: Die Tesla-Aktie hat drei Tage in Folge gewonnen. Auslöser ist ein Votum der EU-Staaten für Teslas ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.aVSaBK_yVOXnwVCuBqT4NA&pid=News"
   },
   {
    "id": "d2043bacaa31a519",
@@ -11323,73 +11393,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/de1dd28cc40d/w5315h2990x0y277/202511/43601.0.1438891448/ein-rentnerehepaar-geniesst-am.webp"
-  },
-  {
-   "id": "671d46f35bcb0223",
-   "title": "Tesla-Aktie bricht 10% ein: Die Hintergründe",
-   "url": "https://www.boerse-online.de/nachrichten/aktien/tesla-aktie-bricht-10-ein-die-hintergruende-20462992.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "aktien",
-   "published": "2026-12-06T15:19:00Z",
-   "fetchedAt": "2026-12-07T13:05:23Z",
-   "summary": "Tesla hat die Fusionsgespräche mit SpaceX abgebrochen, was zu einem Aktienrückgang von bis zu 10% führte, während SpaceX um fast 4% zulegte.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.yLO6FzpKNY6x80SuRcxIpA&pid=News"
-  },
-  {
-   "id": "cab5cae21a2a3bf4",
-   "title": "Kraftstoffabsatz sinkt: Die Deutschen lassen immer öfter das Auto stehen",
-   "url": "https://www.faz.net/aktuell/finanzen/kraftstoffabsatz-sinkt-doch-das-e-auto-ist-nicht-am-wertstabilsten-accg-201710403.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-06T15:12:27Z",
-   "fetchedAt": "2026-12-06T16:05:24Z",
-   "summary": "Teure Spritpreise drücken den Absatz an deutschen Tankstellen. Die Folge sind weniger Fahrten und wachsendes Interesse an Alternativen.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/5c65a2c2c156/w5616h3159x0y0/202603/43601.0.1909561592/diesel-und-benziner-bleiben.webp"
-  },
-  {
-   "id": "74e78f382e583b3f",
-   "title": "Weapon Models in Patch 12.2: Azerite, Void, and Legendary",
-   "url": "https://www.wowhead.com/news=384111/weapon-models-in-patch-12-2-azerite-void-and-legendary",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-06T15:00:00Z",
-   "fetchedAt": "2026-12-06T15:05:26Z",
-   "summary": "We've datamined the weapon models from Patch 12.2, and from open-world to raid, there are azerite themes, void everywhere, and of course the legendary dagger. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56355-weapon-models-in-patch-12-2-azerite-void-and-legendary.jpg"
-  },
-  {
-   "id": "d27e482961b0367b",
-   "title": "Payward wins conditional OCC approval for US national trust bank",
-   "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-06T14:08:00Z",
-   "fetchedAt": "2026-12-06T15:05:26Z",
-   "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg"
-  },
-  {
-   "id": "fe541ab392a5d65f",
-   "title": "France’s DeFi liability proposal could leave platforms paying",
-   "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-06T14:00:00Z",
-   "fetchedAt": "2026-12-06T15:05:26Z",
-   "summary": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg"
   }
  ]
 }
