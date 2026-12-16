@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-16T06:05:15Z",
+ "generatedAt": "2026-12-16T07:05:10Z",
  "articles": [
+  {
+   "id": "8a8008b44f39c783",
+   "title": "Marktbericht: DAX schwächer erwartet",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-16T06:37:45Z",
+   "fetchedAt": "2026-12-16T07:05:10Z",
+   "summary": "Die Marke von 25.000 Punkten im DAX könnte heute wackeln. Schwache Vorgaben von der Wall Street lassen zu Handelsbeginn Kursverluste erwarten. Neben den KI-Sorgen spielen auch Zinssorgen eine Rolle.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/42152e4c-2b1d-4f6e-a48d-9c1adf615e01/AAABnYVt-C0/AAABnSSvrFg/16x9-big/boerse-504.jpg?width=1920"
+  },
   {
    "id": "c1ea8ef66840bb2c",
    "title": "Berufliche Neuorientierung: 1000 Euro weniger im Monat, aber glücklich",
@@ -145,6 +158,21 @@
    "matched": [],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "d2043bacaa31a519",
+   "title": "S&P 500: Lesen Sie hier aktuelle News und neuste Nachrichten von heute zum Standard & Poor’s 500",
+   "url": "https://www.handelsblatt.com/themen/sundp-500",
+   "source": "Handelsblatt",
+   "topic": "aktien",
+   "published": "2026-12-15T22:15:00Z",
+   "fetchedAt": "2026-12-16T07:05:10Z",
+   "summary": "Der S&P 500 (Standard & Poor’s 500) ist ein Aktienindex. Lesen Sie hier aktuelle News und neuste Nachrichten von heute zum S&P 500.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.eaue_4Wt4QJLwYk6gf_dxQ&pid=News"
   },
   {
    "id": "97be72d90bfff8db",
@@ -315,6 +343,22 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56479-will-it-be-memorable-or-boring-brewmaster-monk-tier-set-review-for-patch-12-2.jpg"
+  },
+  {
+   "id": "06533ef745d822df",
+   "title": "Tesla Aktie: Morgan Stanley hält an 440 Dollar fest",
+   "url": "https://www.finanztrends.de/news/tesla-aktie-morgan-stanley-haelt-an-440-dollar-fest/",
+   "source": "Finanztrends",
+   "topic": "tesla",
+   "published": "2026-12-15T16:00:00Z",
+   "fetchedAt": "2026-12-16T07:05:10Z",
+   "summary": "Robotaxis und Netzwerkdienste tragen knapp 70 Prozent zum Tesla-Kursziel bei; die Wirtschaftlichkeit des Fahrdienstes ist noch nicht belegt.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Aktie",
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.zOvtf5d4VE7toNMyQ6zgug&pid=News"
   },
   {
    "id": "81e05ebf8dc0301a",
@@ -526,6 +570,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VG4E2GN0K5ZT4VMK1FTD52/sweating-coin-character.png"
+  },
+  {
+   "id": "1514d742df64a3b0",
+   "title": "Tesla Aktie News: Tesla schiebt sich am Dienstagabend vor",
+   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-19-10-2026-14752043",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-15T11:23:00Z",
+   "fetchedAt": "2026-12-16T07:05:10Z",
+   "summary": "Zu den Hoffnungsträgern des Tages zählt am Dienstagabend die Aktie von Tesla. Die Tesla-Aktie stieg im NASDAQ-Handel.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "bb0bd06fa4099c36",
@@ -11346,64 +11406,6 @@
     "Tesla Roadster"
    ],
    "image": ""
-  },
-  {
-   "id": "8633c86f6a528679",
-   "title": "Tesla: Elon Musk räumt Chip-Defekt bei vier Millionen Elektroautos ein",
-   "url": "https://winfuture.de/news,163139.html",
-   "source": "WinFuture.de",
-   "topic": "tesla",
-   "published": "2026-12-05T11:44:00Z",
-   "fetchedAt": "2026-12-06T09:05:32Z",
-   "summary": "Ein Designfehler drosselt die Fahrcomputer der Generation Hardware 3 (HW3), die in rund vier Millionen Tesla-Elektroautos verbaut sind. Das räumte Konzernchef Elon Musk auf der jüngsten Aktionärsversa ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.TTZG7jJg2PTG2qAScD_pPQ&pid=News"
-  },
-  {
-   "id": "d36bcaa71287b339",
-   "title": "Aktiv oder passiv?: Welche ETF sind 2027 die richtigen?",
-   "url": "https://www.faz.net/aktuell/finanzen/etf-anleger-aufgepasst-klumpenrisiken-durch-passive-produkte-accg-201734178.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-05T11:31:57Z",
-   "fetchedAt": "2026-12-05T12:05:23Z",
-   "summary": "Wenige Aktien haben in den großen Indizes äußerst viel Gewicht. Ist es an der Zeit, 2027 die passiven ETF zu hinterfragen?",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/97292d902e55/w4000h2250x0y294/202610/b04cc28c-c8e7-403b-a221-fbc2e4b215f1/gleichlauf-mit-der-masse.webp"
-  },
-  {
-   "id": "01f73cd2d93d8c41",
-   "title": "Tesla Motors-Aktie: Spekulationen und Kursschwankungen halten an - Aktienanalyse",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQamc4VGlXYks5WkhsNUxIRmItWGljTkQwMnNOZmZJMktiRnA1TWotWHp2a3V2ZkVMbGx1QlVlQWJnWE1Vb29HVmF5bWdERjQxTDBEcjFvRkt4QndfSWNHdHhxU09La3JnZ3A1SFAyZGphV2VKQk5wekZDbmRTMWN0aEdXSS05eEdYSlEybG1oVkZMdHZsUWtnTWpFS0NxNDNzaU51MUttZHNuNURXbHE2RkpIMWprUVZYZXhkQ3Iybw?oc=5",
-   "source": "AktienCheck.de",
-   "topic": "tesla",
-   "published": "2026-12-05T11:24:16Z",
-   "fetchedAt": "2026-12-12T11:06:05Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "7cea8f5ae12271e0",
-   "title": "Bitcoin beschleunigt Absturz – Binance kündigt Gegenwehr an",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/bitcoin-beschleunigt-absturz-binance-kuendigt-gegenwehr-an-a-b7ad0807-b981-4f16-b8df-e5a9c379e914#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-05T11:06:00Z",
-   "fetchedAt": "2026-12-05T12:05:23Z",
-   "summary": "Der Bitcoin fällt weiter auf zeitweise 42.000 Dollar. Während Experten schon die Existenz der Kryptowährung gefährdet sehen, will die Plattform Binance sie mit Millionen Dollar retten.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/e7374baa-73f4-496d-b7fb-c16857b8145b_w520_r2.08_fpx30_fpy54.99.jpg"
   }
  ]
 }
