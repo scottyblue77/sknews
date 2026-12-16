@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-16T07:05:10Z",
+ "generatedAt": "2026-12-16T08:05:09Z",
  "articles": [
+  {
+   "id": "b0c5f36e41272bbc",
+   "title": "Börse: Dax bleibt im Rückwärtsgang, Gerresheimer ziehen an",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-bleibt-im-rueckwaertsgang-gerresheimer-ziehen-an-a-ea525716-04b6-4e3b-8933-fc79a4ac0476#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-16T07:46:00Z",
+   "fetchedAt": "2026-12-16T08:05:09Z",
+   "summary": "Mit schwachen Vorgaben aus Übersee wird der Dax am Mittwoch niedriger erwartet. Im Fokus stehen weiter die Aktien von Gerresheimer, die durch Interesse von Finanzinvestoren Auftrieb erhalten.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
+   "id": "1c168372e7a0f586",
+   "title": "Tesla Cybertruck shields businessman and daughter from rifle attack",
+   "url": "https://www.teslarati.com/tesla-cybertruck-shields-businessman-and-daughter-from-rifle-attack/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-16T07:13:39Z",
+   "fetchedAt": "2026-12-16T08:05:09Z",
+   "summary": "Gunmen hit a Bolivian businessman's Tesla Cybertruck 13 times, but he and his daughter survived. The post Tesla Cybertruck shields businessman and daughter from rifle attack appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybertruck-bullet-proof-gun-rifle-bolivia-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "e21fe8b9709ed0b2",
+   "title": "Aktienmarkt: Viel Licht und ein Schatten an der Börse Amsterdam",
+   "url": "https://www.faz.net/aktuell/finanzen/aktienmarkt-in-den-niederlanden-viel-licht-und-ein-schatten-an-der-boerse-amsterdam-accg-201771444.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-16T07:04:17Z",
+   "fetchedAt": "2026-12-16T08:05:09Z",
+   "summary": "Der Leitindex AEX ist gut gelaufen dieses Jahr. Die Schwergewichte ASML und Shell treiben ihn an. Der Chipmaschinenhersteller allerdings hat ein politisches Problem: Die USA untergraben sein Chinageschäft.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/4f32ca1e5f6d/w5399h3037x227y76/202611/cb790eeb-aef3-4c9d-9857-5fd82e4699be/festival-des-lichts-das-spiel.webp"
+  },
   {
    "id": "8a8008b44f39c783",
    "title": "Marktbericht: DAX schwächer erwartet",
@@ -131,6 +171,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56497-play-radiant-screams-with-the-world-of-warcraft-team-tomorrow-on-12-2-ptr.jpg"
+  },
+  {
+   "id": "baa51db323a4be00",
+   "title": "DAX‑Prognose: Schwächer – Rheinmetall, Bayer, VW, Nvidia, Gerresheimer, Thyssenkrupp Nucera im Fokus",
+   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-schwaecher-rheinmetall-bayer-vw-nvidia-gerresheimer-thyssenkrupp-nucera-im-fokus-20472192.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-15T22:42:00Z",
+   "fetchedAt": "2026-12-16T08:05:09Z",
+   "summary": "DAX und Wall Street fallen nach schwachem ZEW-Index und Fed-Aussagen. Öl, Gold und Bitcoin zeigen sich stabil. Wichtige Wirtschaftsdaten stehen an.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
   },
   {
    "id": "3c73b6a75a4d66ae",
@@ -359,6 +414,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.zOvtf5d4VE7toNMyQ6zgug&pid=News"
+  },
+  {
+   "id": "68554c3923ec12f9",
+   "title": "Tesla FSD v15.1 steht vor dem breiteren Rollout",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-1-breiter-rollout-hardware-4",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-15T16:00:00Z",
+   "fetchedAt": "2026-12-16T08:05:09Z",
+   "summary": "Tesla bereitet den breiteren Rollout von Full Self-Driving (Supervised) v15.1 vor. Elon Musk zufolge braucht die Software nur noch ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.NpiLcJ5wCMf-KpEOAOHGhQ&pid=News"
   },
   {
    "id": "81e05ebf8dc0301a",
@@ -11325,80 +11395,6 @@
    "source": "AktienCheck.de",
    "topic": "tesla",
    "published": "2026-12-05T13:41:20Z",
-   "fetchedAt": "2026-12-12T11:06:05Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "ca490374cadd0fa5",
-   "title": "Tesla Aktie: Terafab bekommt jetzt konkrete Termine",
-   "url": "https://www.finanztrends.de/news/tesla-aktie-terafab-bekommt-jetzt-konkrete-termine/",
-   "source": "Finanztrends",
-   "topic": "aktien",
-   "published": "2026-12-05T13:02:00Z",
-   "fetchedAt": "2026-12-05T22:05:24Z",
-   "summary": "In Texas sollen 2027 erste Anlagen anlaufen; die Serienproduktion ist für Ende 2028 vorgesehen, bleibt aber noch ein Zukunftsziel.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.finanztrends.de/wp-content/uploads/2026/12/Tesla-2382384-2026-12-05-21-02-17.webp",
-   "imgTried": true
-  },
-  {
-   "id": "4f17cc931d226103",
-   "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-   "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-05T13:00:00Z",
-   "fetchedAt": "2026-12-05T13:05:24Z",
-   "summary": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/1f36f4b6075554c7a225b5bdef6b7d0bb9142a62-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "a67cda9b32677d4b",
-   "title": "Satelliten : Sonne, Mond und Starlink",
-   "url": "https://www.zeit.de/2026/52/satelliten-spacex-weltraum-nachthimmel-astronomie",
-   "source": "ZEIT ONLINE",
-   "topic": "spacex",
-   "published": "2026-12-05T12:59:00Z",
-   "fetchedAt": "2026-12-10T09:37:51Z",
-   "summary": "Millionen Satelliten im Erdorbit: Was Weltraumfirmen wie SpaceX planen, bedeutet das Ende des Nachthimmels, wie wir ihn kennen. Droht am Ende gar der Tod der Astronomie?",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.NsdpXh07ofgHl38OlfojkQ&pid=News"
-  },
-  {
-   "id": "7325d7d6b02c5150",
-   "title": "Tesla Cybertruck: Engerer Wendekreis fürs Finale",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-cybertruck-engerer-wendekreis-modelljahr-2027",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-12-05T12:53:00Z",
-   "fetchedAt": "2026-12-05T22:05:24Z",
-   "summary": "Tesla verbessert beim Cybertruck des Modelljahres 2027 die Lenkung und drückt den Wendekreis unter das Niveau des Model Y.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.w41198BMrSpo_LGLthjjCQ&pid=News"
-  },
-  {
-   "id": "25b43fda8c11bde9",
-   "title": "Tesla Motors-Aktie kurzfristig unter Druck erwartet - Vorsicht walten lassen! Aktienanalyse",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSXptd2xPcHVRVXJGU1N4bnFkbFltOW1VWDZZb05mOXgwV0NDQlJBU1cyUEJHeUlxYzVIdTlYR1JMN2s4NkpkSmlUNXdZckhEUWNoQXBQUF9IclNya2tEd3pJWjZGM09SZmxKcW1yOHlqVncwVEphLUFjOEJzei04QTBtZnlmQkRrTTJLVkgxSmV3V2loRlR2VVFVemZFam5MMVhaSlBrbXhvU0VqamlFVnB5TTN1dFpoRkN3eXZybEEwQW5jUGI1NDQza3lScmJtdnc?oc=5",
-   "source": "AktienCheck.de",
-   "topic": "tesla",
-   "published": "2026-12-05T12:32:57Z",
    "fetchedAt": "2026-12-12T11:06:05Z",
    "summary": "",
    "via": "Suche: Tesla Roadster",
