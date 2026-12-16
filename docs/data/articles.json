@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-16T00:05:18Z",
+ "generatedAt": "2026-12-16T01:05:18Z",
  "articles": [
+  {
+   "id": "27e8e494cbefd148",
+   "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+   "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+   "source": "spaceflightnow.com",
+   "topic": "spacex",
+   "published": "2026-12-16T00:39:49Z",
+   "fetchedAt": "2026-12-16T01:05:18Z",
+   "summary": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a four-hour window that opens at 6:21 p.m. PST (9:21 p.m. EST / 0221 UTC).",
+   "via": "https://spaceflightnow.com/feed/",
+   "matched": [],
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/01/20260116_NROL-105_F9_pad.jpeg"
+  },
   {
    "id": "16251242b0a1d3f7",
    "title": "WoW: Midnight Hotfixes - December 15, 2026",
@@ -11395,21 +11408,6 @@
    "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "matched": [],
    "image": "https://cdn.sanity.io/images/s3y3vcno/production/ae67298326f644aa274bf9999ba37526e7377a80-2560x1920.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-  },
-  {
-   "id": "6ed52f1a81e5afc6",
-   "title": "Kryptowährung: War’s das jetzt für den Bitcoin?",
-   "url": "https://www.zeit.de/geld/2026-12/bitcoin-kurs-absturz-krise-ki-sicherheit",
-   "source": "ZEIT ONLINE",
-   "topic": "crypto",
-   "published": "2026-12-05T08:57:00Z",
-   "fetchedAt": "2026-12-05T17:05:27Z",
-   "summary": "Der Bitcoin ist binnen einer Woche um 25 Prozent abgestürzt. Anleger fürchten um die Sicherheit ihrer digitalen Vermögen. Denn die Kryptowährung ist verwundbar.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.gcVtKWxNaEC6QHIyq3M-bg&pid=News"
   }
  ]
 }
