@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-16T11:05:22Z",
+ "generatedAt": "2026-12-16T12:05:22Z",
  "articles": [
+  {
+   "id": "d340fa5b20030e08",
+   "title": "Gender Pay Gap 2026 leicht gesunken",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-gesunken-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-16T11:05:05Z",
+   "fetchedAt": "2026-12-16T12:05:22Z",
+   "summary": "Das sogenannte Gender Pay Gap ist 2026 leicht gesunken. Im unteren Lohnsegment ist der Abstand gering, während bei den Spitzenposten Frauen im Schnitt deutlich weniger verdienen als Männer.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/44ffc2c0-0bac-4a73-bf26-5cf22fc6aa4d/AAABon4G33Q/AAABnSSvrFg/16x9-big/gender-pay-gap-148.jpg?width=1920"
+  },
   {
    "id": "f369a46b2d934e66",
    "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
@@ -159,6 +172,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YC1H3CN4X0JFES9TVV899Z/emin-gun-sirer.png"
   },
   {
+   "id": "abbd873025ee1635",
+   "title": "Börse: Dax droht erstes Verlustjahr seit 2022",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/b%C3%B6rse-dax-droht-erstes-verlustjahr-seit-2022/ar-AA2jEcJW",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-16T03:10:12Z",
+   "fetchedAt": "2026-12-16T12:05:22Z",
+   "summary": "Der Dax fällt unter die Marke von 25.000 Zählern, die Gewinne seit Jahresbeginn schmelzen dahin. Gegen den Trend legen Infineon-Aktien zu. In der zweiten Reihe sind Gerresheimer gefragt.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
+  },
+  {
    "id": "daf5d23ab87e5ecf",
    "title": "Bitcoin: 30.000 oder 130.000 Dollar? Experte erklärt, was Anleger jetzt wissen müssen",
    "url": "https://www.welt.de/finanzen/plus6b1c26828324fcf23b740b99/bitcoin-30-000-oder-130-000-dollar-experte-erklaert-was-anleger-jetzt-wissen-muessen.html",
@@ -172,6 +200,21 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.dPb9DMzRpBTOY5La8tJN2Q&pid=News"
+  },
+  {
+   "id": "7c7526cb45362b9f",
+   "title": "maydornsmeinung: Moderna, SanDisk, Nvidia, Oracle, Anthropic, SpaceX, Nebius, IREN, Lumentum, Credo Technology",
+   "url": "https://www.deraktionaer.de/videos/maydornsmeinung/maydornsmeinung-moderna-sandisk-nvidia-oracle-anthropic-spacex-nebius-iren-lumentum-credo-technology-20472633.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-16T02:33:00Z",
+   "fetchedAt": "2026-12-16T12:05:22Z",
+   "summary": "Der S&P 500 bleibt 2026 nahezu unverändert. Value-Aktien übertreffen Wachstumswerte, während Analysten für 2027 optimistisch auf KI setzen.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.5JFiLGzHkl7iJ3s7P9BCdw&pid=News"
   },
   {
    "id": "3fbefee09754b114",
@@ -302,6 +345,21 @@
    "matched": [],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "7ea6e91f8d4020ab",
+   "title": "Schwache US-Börsen: Dax vor Xetra-Start unter 25.000",
+   "url": "https://www.onvista.de/news/2026/12-16-schwache-us-boersen-dax-vor-xetra-start-unter-25-000-41121301-19-26592911",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-15T23:08:00Z",
+   "fetchedAt": "2026-12-16T12:05:22Z",
+   "summary": "Der XDax signalisiert für den deutschen Leitindex eine Stunde vor dem Xetra-Start eine Eröffnung rund ein Prozent tiefer auf 24.925 Punkte.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.3RtmsCpI4e7xcrkUY4z45w&pid=News"
   },
   {
    "id": "5806270fa6d112fc",
@@ -639,6 +697,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/453cb4a99bb6/w2200h1237x0y802/202612/a60382e2-b535-48c4-9c5d-a75776dcf06e/florian-toperngpong-und-gisela.webp"
+  },
+  {
+   "id": "089b40a3c422571d",
+   "title": "Blizzard verschiebt den Start von WoW Midnight Staffel 3 und verspricht für die Zukunft weniger häufige Updates",
+   "url": "https://de.ign.com/world-of-warcraft/158087/blizzard-verschiebt-den-start-von-wow-midnight-staffel-3-und-verspricht-fur-die-zukunft-weniger-hauf",
+   "source": "IGN Deutschland",
+   "topic": "wow",
+   "published": "2026-12-15T14:37:00Z",
+   "fetchedAt": "2026-12-16T12:05:22Z",
+   "summary": "Während World of Warcraft Forever nach einem rekordverdächtigen Start immer noch auf Erfolgskurs ist, hat die aktuelle Version von WoW aufgrund von Fehlern und sich wiederholenden Inhalten zu kämpfen.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.vVgAya3ckE7ltx6naZ03fw&pid=News"
   },
   {
    "id": "29d2c3a2cb1e9a64",
@@ -11333,82 +11406,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.LHDmJlX81WHS9FhaNM0d-g&pid=News"
-  },
-  {
-   "id": "34146b33e68439c6",
-   "title": "Musks Zwei-Tonnen-Koloss rauscht zurück zur Erde: Starlink-Satellit nach Fehlfunktion abgestürzt",
-   "url": "https://www.msn.com/de-de/nachrichten/other/musks-zwei-tonnen-koloss-rauscht-zur%C3%BCck-zur-erde-starlink-satellit-nach-fehlfunktion-abgest%C3%BCrzt/ar-AA2iL2YO",
-   "source": "Merkur.de via MSN",
-   "topic": "spacex",
-   "published": "2026-12-06T00:35:07Z",
-   "fetchedAt": "2026-12-06T09:05:32Z",
-   "summary": "Ein zwei Tonnen schwerer Starlink-Satellit ist nach dem Starship-Start ausgefallen und unkontrolliert abgestürzt. Jetzt ist er wieder in die Atmosphäre eingtreten.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "SpaceX Starship",
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.dFmPGFZz8C_2UtVlUbWIww&pid=News"
-  },
-  {
-   "id": "6d6b176e968d1802",
-   "title": "Tesla-Aktie steigt 23 Prozent: Analyst sieht Kaufpreis bei 258 Dollar",
-   "url": "https://www.aktien.news/tesla-aktie-steigt-23-prozent-analyst-sieht-kaufpreis-bei-258-dollar",
-   "source": "aktien.news",
-   "topic": "aktien",
-   "published": "2026-12-05T23:55:00Z",
-   "fetchedAt": "2026-12-06T10:05:24Z",
-   "summary": "Zwischen dem 20. November und dem 3. Dezember legte die Tesla-Aktie rund 23 Prozent zu – ein Motley-Fool-Analyst nennt dennoch einen deutlich niedrigeren Kaufpreis.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.dGNrhKG0sSsG493D1CcLfQ&pid=News"
-  },
-  {
-   "id": "fe156c6426492d69",
-   "title": "Künstliche Intelligenz: Anthropic und OpenAI schlagen Verschlüsselungs-Alarm – der Bitcoin bricht ein",
-   "url": "https://www.msn.com/de-de/technik/cybersicherheit/k%C3%BCnstliche-intelligenz-anthropic-und-openai-schlagen-verschl%C3%BCsselungs-alarm-der-bitcoin-bricht-ein/ar-AA2iXiDF",
-   "source": "FAZ.NET via MSN",
-   "topic": "crypto",
-   "published": "2026-12-05T22:19:13Z",
-   "fetchedAt": "2026-12-06T07:05:31Z",
-   "summary": "„Forschern haben Schwachstellen in einigen der kryptografischen Verfahren entdeckt, die das Internet schützen“, heißt es in einer gemeinsamen Erklärung der KI-Unternehmen. Auch der amerikanische Gehei ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Nkx4NQv-USTG2P5u4wK2Tg&pid=News"
-  },
-  {
-   "id": "5012574d6ff8eb99",
-   "title": "Citis gewagte Prognose: So hoch soll der S&P 500 2027 steigen",
-   "url": "https://www.wallstreet-online.de/nachricht/21788477-trotz-ki-absturz-citis-gewagte-prognose-s-p-500-2027",
-   "source": "wallstreet-online",
-   "topic": "aktien",
-   "published": "2026-12-05T22:12:00Z",
-   "fetchedAt": "2026-12-07T13:05:23Z",
-   "summary": "Trotz KI-Sorgen und Nvidia-Absturz rechnet Citi mit steigenden Aktienkursen. Das Kursziel für den S&P 500 fällt überraschend optimistisch aus. Trotz ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Wu0Is-4nQX0LRBrU-_4IFQ&pid=News"
-  },
-  {
-   "id": "b8d33fac673b56e4",
-   "title": "Wann entscheidet die EU über Teslas assistiertes Fahren?",
-   "url": "https://www.msn.com/de-de/nachrichten/other/wann-entscheidet-die-eu-%C3%BCber-teslas-assistiertes-fahren/ar-AA25moOn",
-   "source": "Auto Bild via MSN",
-   "topic": "tesla",
-   "published": "2026-12-05T21:13:00Z",
-   "fetchedAt": "2026-12-06T06:05:27Z",
-   "summary": "In sieben EU-Ländern hat Tesla das Go für seinen Fahrassistenten, die EU-weite Freigabe des automatisierten Fahrens steht noch aus. Nun steht der Entscheid an.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.bDRDEErXF3H8P7bxiuYlSA&pid=News"
   }
  ]
 }
