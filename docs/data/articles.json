@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-16T01:11:35Z",
+ "generatedAt": "2026-12-16T02:05:11Z",
  "articles": [
+  {
+   "id": "f38bcd74474c0a57",
+   "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+   "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-16T01:55:33Z",
+   "fetchedAt": "2026-12-16T02:05:11Z",
+   "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Y8WRA2RA2W42RENSDEAH05/hi-dr-reichentals-digital-future-quantum-computing.jpg"
+  },
   {
    "id": "27e8e494cbefd148",
    "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
@@ -420,6 +433,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/56ec19f3624a/w5398h3036x0y153/202611/73fe795f-5b19-44b0-91ae-50a7e1c5971b/notenbank-gouverneur-andrew.webp"
+  },
+  {
+   "id": "40e7aa56906fdbeb",
+   "title": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year.",
+   "url": "https://www.fool.com/investing/2026/12/15/can-stocks-bounce-back-in-2027-here-s-where-wall-street-sees-the-s-and-p-500-in-a-year/",
+   "source": "The Motley Fool",
+   "topic": "aktien",
+   "published": "2026-12-15T12:17:00Z",
+   "fetchedAt": "2026-12-16T02:05:11Z",
+   "summary": "To be sure, sell-side analysts are an optimistic bunch. Late last year, analysts expected the index to close 2026 above 8,000. While it was on pace to do that in early October, the drop since then has ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.yU-pAUjLvzn3Du47yHFFKg&pid=News"
   },
   {
    "id": "7d72547c2ad8b055",
@@ -11380,34 +11408,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ihx3SQw_srusZFrzu11tCQ&pid=News"
-  },
-  {
-   "id": "e2e175bceb211367",
-   "title": "Bitcoin im freien Fall: Kryptowährung rutscht zeitweise unter 41.000 US-Dollar",
-   "url": "https://www.msn.com/de-de/finanzen/allgemein/bitcoin-im-freien-fall-kryptow%C3%A4hrung-rutscht-zeitweise-unter-41-000-us-dollar/ar-AA2iVFH4",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-12-05T09:17:00Z",
-   "fetchedAt": "2026-12-05T20:05:23Z",
-   "summary": "Der Bitcoin hat seine Abwärtsfahrt der vergangenen Tage ungehemmt fortgesetzt. Sicherheitsbedenken und geldpolitischer Gegenwind setzen der Kryptowährung zu.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.dIiGVN6iSJ05zZSwImOcrQ&pid=News"
-  },
-  {
-   "id": "ab3f6c63518c9358",
-   "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-   "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-05T09:00:00Z",
-   "fetchedAt": "2026-12-05T09:04:31Z",
-   "summary": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/ae67298326f644aa274bf9999ba37526e7377a80-2560x1920.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
