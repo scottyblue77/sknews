@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-16T21:05:29Z",
+ "generatedAt": "2026-12-16T21:44:17Z",
  "articles": [
+  {
+   "id": "91ce35e3160f0a8d",
+   "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+   "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-16T21:19:53Z",
+   "fetchedAt": "2026-12-16T21:44:17Z",
+   "summary": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png"
+  },
   {
    "id": "6eaa0bb5be633650",
    "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
@@ -486,6 +499,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.q6CkUkzGB3uZFSVCzUNy_A&pid=News"
+  },
+  {
+   "id": "68cec6b1a913ee26",
+   "title": "Vonovia, Mercedes‑Benz und wer noch? Die größten DAX‑Verlierer 2026",
+   "url": "https://www.deraktionaer.de/artikel/aktien/vonovia-mercedes-benz-und-wer-noch-die-groessten-dax-verlierer-2026-20472632.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-16T04:05:00Z",
+   "fetchedAt": "2026-12-16T21:44:17Z",
+   "summary": "Mittlerweile ist das Börsenjahr 2026 fast vorbei. Zeit, eine Zwischenbilanz zu ziehen. DER AKTIONÄR zeigt auf, wer bislang die Top-Performer und wer die größten Verlierer im DAX waren.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.XOSUawGjxcBIm4-ESSShUw&pid=News"
   },
   {
    "id": "2e1c86ec1742aa61",
@@ -1972,7 +2000,8 @@
    "summary": "Es kann bremsen, lenken, beschleunigen: In den USA ist das Tesla-Fahrassistenzsystem bereits seit Jahren im Einsatz. Nun steht das System vor einer EU-weiten Zulassung.",
    "via": "Suche: Tesla FSD",
    "matched": [
-    "Tesla FSD"
+    "Tesla FSD",
+    "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ORMS.3f855fbd7d04a46c0a4ec6d5e07967e6&pid=News"
   },
@@ -11364,34 +11393,6 @@
     "Tesla Cybercab"
    ],
    "image": ""
-  },
-  {
-   "id": "cc4b40925083c22e",
-   "title": "Bonusprogramme: Die Apps der Supermärkte im Check",
-   "url": "https://www.faz.net/aktuell/finanzen/supermarkt-apps-mit-bonusprogramm-lohnt-sich-das-wirklich-accg-201711625.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-06T16:09:34Z",
-   "fetchedAt": "2026-12-06T17:05:25Z",
-   "summary": "Mit Bonusprogrammen locken Supermärkte die Kunden in den Laden. Nicht immer spart man damit tatsächlich Geld.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/6ae56e11ed29/w3688h2074x0y88/202609/43601.0.2607905734/prospekte-werden-seltener.webp"
-  },
-  {
-   "id": "fbc3c6cc358a7c63",
-   "title": "Tesla FSD v15: Reality View startet im neuen Model Y",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-reality-view-neues-model-y",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-12-06T16:00:00Z",
-   "fetchedAt": "2026-12-07T07:05:13Z",
-   "summary": "Tesla überarbeitet mit FSD (Supervised) v15.0.2 das komplette Fahrnetzwerk und führt die neue Reality View ein.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.HoxNDO00oOGoM62cDWP-PA&pid=News"
   }
  ]
 }
