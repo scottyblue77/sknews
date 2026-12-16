@@ -1,8 +1,9 @@
 {
- "lastRun": "2026-12-16T08:05:09Z",
- "added": 22,
+ "lastRun": "2026-12-16T09:05:09Z",
+ "added": 21,
  "total": 800,
  "errors": {
+  "Feed https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10": "HTTP Error 502: Bad Gateway",
   "Feed https://www.coindesk.com/arc/outboundfeeds/rss/": "HTTP Error 429: Too Many Requests"
  },
  "videos": {
