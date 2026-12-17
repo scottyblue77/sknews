@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-17T06:05:27Z",
+ "generatedAt": "2026-12-17T07:05:23Z",
  "articles": [
+  {
+   "id": "225f76c07f812704",
+   "title": "Wird 2027 ein Anleihejahr?: „Anleihen bieten so attraktive Perspektiven wie seit 20 Jahren nicht mehr“",
+   "url": "https://www.faz.net/premium/meine-finanzen/anleihen-so-attraktiv-wie-seit-20-jahren-nicht-mehr-was-anleger-jetzt-wissen-sollten-accg-201774827.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-17T06:57:32Z",
+   "fetchedAt": "2026-12-17T07:05:23Z",
+   "summary": "Mit Anleihen lässt sich wieder Geld verdienen. Wer neu einsteigt, kann sich über auskömmliche Renditen freuen – und über ein Gegengewicht zu Aktien.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/2ac6df4da0e6/w6000h3375x0y313/202609/43601.0.2557065675/schrittwechsel-in-den.webp"
+  },
+  {
+   "id": "56ac21882ddd31c6",
+   "title": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-17T06:47:59Z",
+   "fetchedAt": "2026-12-17T07:05:23Z",
+   "summary": "Die Halbleiterbranche bestimmt weiter das Börsengeschehen. Gute Prognosen und neue Kooperationen haben in den USA zu einer Erholung der wichtigen Indizes geführt. Das verspricht Auftrieb für den DAX.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/61468022-1c6c-4b32-9f9b-7ac157e174af/AAABoh1_IqI/AAABnSSvrFg/16x9-big/anthropic-156.jpg?width=1920"
+  },
   {
    "id": "8335677f4d89fa4a",
    "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
@@ -52,6 +78,51 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/7e6c05ea04ec/w3667h2063x0y0/202612/77c7cf22-c55c-45a0-8725-bcdaa748f0d4/pablo-hern-ndez-de-cos-bei.webp"
+  },
+  {
+   "id": "5e8380198ef13be4",
+   "title": "Autonomes Fahren - Die nächste Revolution im Auto beginnt – und Mercedes ist schneller als Tesla",
+   "url": "https://www.msn.com/de-de/nachrichten/other/autonomes-fahren-die-n%C3%A4chste-revolution-im-auto-beginnt-und-mercedes-ist-schneller-als-tesla/ar-AA2jBOav",
+   "source": "WELT via MSN",
+   "topic": "tesla",
+   "published": "2026-12-16T22:48:13Z",
+   "fetchedAt": "2026-12-17T07:05:23Z",
+   "summary": "Autos, die selbstständig durch Städte navigieren, abbiegen und überholen: Was bislang vor allem in den USA und China möglich war, kommt jetzt nach Deutschland. Doch die EU setzt der Technik engere Gre ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.aYxg-nwIgz90Ealw5j-AXA&pid=News"
+  },
+  {
+   "id": "af1860966ad28c80",
+   "title": "\"Hätte tragisch ausgehen können\": Robotaxi von Tesla fährt auf Fußgängerpromenade",
+   "url": "https://www.msn.com/de-de/nachrichten/other/h%C3%A4tte-tragisch-ausgehen-k%C3%B6nnen-robotaxi-von-tesla-f%C3%A4hrt-auf-fu%C3%9Fg%C3%A4ngerpromenade/ar-AA2jJRCV",
+   "source": "n-tv via MSN",
+   "topic": "tesla",
+   "published": "2026-12-16T22:30:53Z",
+   "fetchedAt": "2026-12-17T07:05:23Z",
+   "summary": "Erst vor wenigen Tagen startet Tesla seinen Robotaxi-Dienst in Miami. Doch das Debüt des Elektroautobauers läuft nicht ganz nach Plan. Eines der fahrerlosen Taxis verirrt sich in eine Fußgängerzone.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.oZHBxkKlyNnwBAGRjUkvwA&pid=News"
+  },
+  {
+   "id": "ce67f766adcbb042",
+   "title": "Teslas fahrerloses Robotaxi verirrt sich in Fussgänger-Promenade in Miami",
+   "url": "https://www.bluewin.ch/de/news/teslas-cybercab-robotaxi-verirrt-sich-in-fussgaenger-promenade-li.3714649",
+   "source": "bluewin",
+   "topic": "tesla",
+   "published": "2026-12-16T22:10:00Z",
+   "fetchedAt": "2026-12-17T07:05:23Z",
+   "summary": "Mit dem fahrerlosen Cybercab will Tesla-Chef Elon Musk den Robotaxi-Markt aufrollen. Kurz nach dem Debüt der Fahrzeuge in Miami gibt es einen Zwischenfall: Den Wagen zieht es an den Strand.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.-2Z4mPiB9fT0_86PORefaQ&pid=News"
   },
   {
    "id": "5b86b38a1cfa12cf",
@@ -299,6 +370,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.2JMg0Kntd6ftfS89awh1kQ&pid=News"
+  },
+  {
+   "id": "5ec28301085810e5",
+   "title": "Tesla darf EU-weit freihändiges Fahren in der Stadt anbieten",
+   "url": "https://www.elektroauto-news.net/news/tesla-assisted-driving-eu-freihaendig-stadtverkehr",
+   "source": "Elektroauto-News.net",
+   "topic": "tesla",
+   "published": "2026-12-16T16:00:00Z",
+   "fetchedAt": "2026-12-17T07:05:23Z",
+   "summary": "Tesla darf seinen Fahrassistenten EU-weit auch für freihändiges Fahren in der Stadt anbieten. Davon könnten Mercedes und BMW profitieren.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.NbNEdfu0UpTIc7VhRlRZzg&pid=News"
   },
   {
    "id": "79c16718c5b765ae",
@@ -11307,92 +11393,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.kL5JbsScxtrLlx9KBZ3BHA&pid=News"
-  },
-  {
-   "id": "8b63550f59aa21b3",
-   "title": "Batteriehersteller stellt Produktion ein: Tesla & GM betroffen, CATL profitiert!",
-   "url": "https://www.wallstreet-online.de/nachricht/21800858-hacker-angriff-batteriehersteller-stellt-produktion-ein-tesla-gm-betroffen-catl-profitiert",
-   "source": "wallstreet-online",
-   "topic": "aktien",
-   "published": "2026-12-07T00:41:00Z",
-   "fetchedAt": "2026-12-07T09:05:22Z",
-   "summary": "Der südkoreanische Batteriehersteller LG Energy Solution ist Opfer einer Cyberattacke geworden. Der Produktionsausfall betrifft auch Tesla und General Motors.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.td8XSUf_6so0gL3oFi8O8w&pid=News"
-  },
-  {
-   "id": "5eab7ffac9f48be3",
-   "title": "Tesla Roadster: Details zu Preis und geplanter Auslieferung",
-   "url": "https://www.msn.com/de-at/technik/technologieunternehmen/tesla-roadster-details-zu-preis-und-geplanter-auslieferung/vi-AA2j12vk",
-   "source": "YouTube via MSN",
-   "topic": "tesla",
-   "published": "2026-12-07T00:30:00Z",
-   "fetchedAt": "2026-12-07T09:05:22Z",
-   "summary": "Der geplante Tesla Roadster soll in den drei Modellvarianten Performance, Thrust und Rocket erscheinen. Insbesondere die Thrust-Version verspricht durch den Einsatz von Kaltgastriebwerken eine Beschle ...",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.8CklcDDwHcbSUOnZEF3IwQ&pid=News"
-  },
-  {
-   "id": "c536a935991cda36",
-   "title": "KI-Boom vor der Vollbremsung? Warum Goldman Sachs den S&P 500 2028 deutlich tiefer sieht",
-   "url": "https://www.boerse-online.de/nachrichten/aktien/ki-boom-vor-der-vollbremsung-warum-goldman-sachs-den-sp-500-2028-deutlich-tiefer-sieht-20462585.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "aktien",
-   "published": "2026-12-07T00:30:00Z",
-   "fetchedAt": "2026-12-16T17:05:13Z",
-   "summary": "Goldman Sachs warnt vor sinkendem Gewinnwachstum im S&P 500, das 2027 bei 18% liegen könnte, stark abhängig von wenigen Unternehmen wie Nvidia.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.O5l_jzGxaKDl2Ob8nfLhdg&pid=News"
-  },
-  {
-   "id": "1e0ca1ac6c252a83",
-   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-   "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-06T23:49:31Z",
-   "fetchedAt": "2026-12-07T00:05:12Z",
-   "summary": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg"
-  },
-  {
-   "id": "104c505bf6bb1248",
-   "title": "Tesla Vision 2026: Cybercab, FSD 15 und humanoide Roboter",
-   "url": "https://www.msn.com/de-de/auto/allgemein/tesla-vision-2026-cybercab-fsd-15-und-humanoide-roboter/vi-AA2j0WSE",
-   "source": "YouTube via MSN",
-   "topic": "tesla",
-   "published": "2026-12-06T23:30:00Z",
-   "fetchedAt": "2026-12-07T09:05:22Z",
-   "summary": "Auf der Tesla-Hauptversammlung 2026 in der Gigafactory Texas skizziert Elon Musk die Zukunft des Unternehmens mit einem Fokus auf künstliche Intelligenz und Robotik. Die Präsentation umfasst die Weite ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.mbC5tvntPEYTYukGDvGygg&pid=News"
-  },
-  {
-   "id": "1a7c34d9a925cb85",
-   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-   "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-06T23:18:18Z",
-   "fetchedAt": "2026-12-07T00:05:12Z",
-   "summary": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96K0GYCS8MRXPFTPDS193Y4/screenshot-2026-12-07-080840.jpg"
   }
  ]
 }
