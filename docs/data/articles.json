@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T21:05:20Z",
+ "generatedAt": "2026-12-17T21:13:14Z",
  "articles": [
   {
    "id": "bd00588f70d597ae",
@@ -582,6 +582,21 @@
    "image": "https://images.tagesschau.de/image/61468022-1c6c-4b32-9f9b-7ac157e174af/AAABoh1_IqI/AAABnSSvrFg/16x9-big/anthropic-156.jpg?width=1920"
   },
   {
+   "id": "047d7a853c022b62",
+   "title": "Aktien Frankfurt: Dax weiter auf Erholungskurs nach EZB-Zinserhöhung",
+   "url": "https://www.cash.ch/news/aktien-frankfurt-dax-weiter-auf-erholungskurs-nach-ezb-zinserhohung-993688",
+   "source": "cash",
+   "topic": "aktien",
+   "published": "2026-12-17T06:38:00Z",
+   "fetchedAt": "2026-12-17T21:13:14Z",
+   "summary": "Der deutsche Aktienmarkt hat am Donnerstag nach der erwartungsgemässen Zinsanhebung der Europäischen Zentralbank (EZB) seine deutlichen Gewinne gehalten. Starke Vorgaben der US-Börsen und einiger asia ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.L30BKnu8g53atlwZgxcwlQ&pid=News"
+  },
+  {
    "id": "cbd845410f522405",
    "title": "WoW players queued for a single quest – now Blizzard steps in with a hotfix",
    "url": "https://www.pcgames.de/World-of-Warcraft-Forever-Spiel-78891/News/Hotfix-December-16-1562786/",
@@ -874,6 +889,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg"
+  },
+  {
+   "id": "dfb0ffb362b144f5",
+   "title": "DAX-Check LIVE: Aixtron, Infineon, Redcare Pharmacy, Rheinmetall, Siemens, SMA Solar im Fokus",
+   "url": "https://www.deraktionaer.de/videos/dax-checklive/dax-check-live-aixtron-infineon-redcare-pharmacy-rheinmetall-siemens-sma-solar-im-fokus-20473694.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-16T23:50:00Z",
+   "fetchedAt": "2026-12-17T21:13:14Z",
+   "summary": "DAX erholt sich um 0,9 % über 25.000 Punkte. Fokus auf EZB-Zinserhöhung. Unternehmen wie Siemens und Infineon profitieren von KI-Trends.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.vUfqzuVITqSH73fJzzmsKA&pid=News"
   },
   {
    "id": "a3d20c9f325d80db",
@@ -11318,32 +11348,6 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.q2aHkLorAqybxcwHPNAVHA&pid=News"
-  },
-  {
-   "id": "b431ea497743c593",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-07T14:10:09Z",
-   "fetchedAt": "2026-12-08T00:05:14Z",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
-  },
-  {
-   "id": "c64aae91bbc7baaa",
-   "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
-   "url": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-07T13:51:07Z",
-   "fetchedAt": "2026-12-07T14:05:12Z",
-   "summary": "The UK Treasury expects tax guidance on tokenized funds by year-end and plans to replace paper share certificates with digital records from December 2027.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg"
   }
  ]
 }
