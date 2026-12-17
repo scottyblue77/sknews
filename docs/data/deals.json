@@ -1,5 +1,5 @@
 {
- "updated": 1797469222,
+ "updated": 1797493398,
  "products": [
   {
    "id": "samsung-neo-g9-57-de",
@@ -18,7 +18,7 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "ALTERNATE GmbH",
-     "observed": 1797469222,
+     "observed": 1797493398,
      "cents": 147899,
      "available": 1,
      "url": "https://www.alternate.de/Samsung/Odyssey-Neo-G95NC-S57CG954NU-Gaming-Monitor/html/product/100012937",
@@ -29,8 +29,8 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "BECHTLE",
-     "observed": 1797469222,
-     "cents": 151600,
+     "observed": 1797493398,
+     "cents": 151400,
      "available": 1,
      "url": "https://www.bechtle.com/shop/samsung-odyssey-neo-g95nc-curved-monitor--4767885--p",
      "campaign": "",
@@ -51,7 +51,7 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "cls-computer.de",
-     "observed": 1797469222,
+     "observed": 1797493398,
      "cents": 138097,
      "available": 1,
      "url": "https://cls-computer.de/cls-hardware/samsung-odyssey-neo-g9-s57cg954nu-gaming-monitor-145cm-57-pcs8467413",
@@ -62,7 +62,7 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "Easynotebooks",
-     "observed": 1797469222,
+     "observed": 1797493398,
      "cents": 154560,
      "available": 1,
      "url": "https://www.easynotebooks.de/Aktionen/Aktionen/397084/Samsung-Odyssey-Neo-G9-G95NC-LS57CG954NUXEN-Curved-Monitor-144.8cm-57-Dual-UHD-VA-1ms",
@@ -95,7 +95,7 @@
      "watch": "samsung-neo-g9-57-de",
      "source": "web",
      "merchant": "office-partner.de",
-     "observed": 1797469222,
+     "observed": 1797493398,
      "cents": 142900,
      "available": 1,
      "url": "https://www.office-partner.de/samsung-odyssey-neo-g9-s57cg954nu-gaming-monitor-145-cm-57-27866122",
@@ -130,7 +130,7 @@
     "watch": "samsung-neo-g9-57-de",
     "source": "web",
     "merchant": "cls-computer.de",
-    "observed": 1797469222,
+    "observed": 1797493398,
     "cents": 138097,
     "available": 1,
     "url": "https://cls-computer.de/cls-hardware/samsung-odyssey-neo-g9-s57cg954nu-gaming-monitor-145cm-57-pcs8467413",
@@ -391,6 +391,10 @@
      [
       1797469222,
       147899
+     ],
+     [
+      1797493398,
+      147899
      ]
     ],
     "BECHTLE": [
@@ -553,6 +557,10 @@
      [
       1797469222,
       151600
+     ],
+     [
+      1797493398,
+      151400
      ]
     ],
     "notebook.de": [
@@ -636,6 +644,10 @@
      ],
      [
       1797469222,
+      138097
+     ],
+     [
+      1797493398,
       138097
      ]
     ],
@@ -727,6 +739,10 @@
      [
       1797469222,
       154560
+     ],
+     [
+      1797493398,
+      154560
      ]
     ],
     "beamer-discount.de": [
@@ -812,6 +828,10 @@
      ],
      [
       1797469222,
+      142900
+     ],
+     [
+      1797493398,
       142900
      ]
     ],
@@ -901,7 +921,7 @@
    "source": "www.bechtle.com",
    "url": "https://www.bechtle.com/shop/samsung-odyssey-neo-g95nc-curved-monitor--4767885--p",
    "ok": true,
-   "found": 151600,
+   "found": 151400,
    "via": "web"
   },
   {
