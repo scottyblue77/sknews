@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-17T20:05:19Z",
+ "generatedAt": "2026-12-17T21:05:20Z",
  "articles": [
+  {
+   "id": "bd00588f70d597ae",
+   "title": "Japan’s megabanks near stablecoin trading approval: Report",
+   "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-17T20:55:43Z",
+   "fetchedAt": "2026-12-17T21:05:20Z",
+   "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png"
+  },
+  {
+   "id": "f847fc0c2d43a348",
+   "title": "Aktienkurse: Nvidia springt um mehr als zehn Prozent",
+   "url": "https://www.faz.net/aktuell/finanzen/boersen-maerkte/nvidia-springt-um-mehr-als-zehn-prozent-nasdaq-legt-3-9-prozent-zu-201786867.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-17T20:12:43Z",
+   "fetchedAt": "2026-12-17T21:05:20Z",
+   "summary": "Die US-Börsen setzen ihren Aufwärtstrend fort. Besonders Chipaktien sind den zweiten Tag in Folge gefragt. Der Nasdaq steigt um 3,9 Prozent, der Blick auf den Jahresstart fällt optimistisch aus.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/8374db4b58fe/w5830h3279x0y304/202612/6456acfb-ac8c-43f2-9419-51865a3f7a13/die-new-yorker-boerse.webp"
+  },
+  {
+   "id": "86c9e8807b9e4ba2",
+   "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+   "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-17T20:05:06Z",
+   "fetchedAt": "2026-12-17T21:05:20Z",
+   "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg"
+  },
   {
    "id": "044c7aa1a9825d42",
    "title": "Tesla Robotaxi ‘Hub’ heads to Orlando, smack dab in the middle of tourism",
@@ -291,6 +330,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XTT45HF7DNVDFWQYX09A81/memecoin-rain.png"
   },
   {
+   "id": "b4e315a369d0f590",
+   "title": "Kursrally an der Wall Street – Nasdaq springt um vier Prozent",
+   "url": "https://www.msn.com/de-de/nachrichten/other/kursrally-an-der-wall-street-nasdaq-springt-um-vier-prozent/ar-AA2jMXXQ",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-17T12:51:00Z",
+   "fetchedAt": "2026-12-17T21:05:20Z",
+   "summary": "US-Börsen im Aufwind – kommt die „Weihnachtsrally“ doch noch?",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ZIn-Rd-OlQyMu2B-DfqN7w&pid=News"
+  },
+  {
    "id": "2396e77ec80f9552",
    "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
    "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -374,6 +428,21 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.bU_XutayCQh7waBsXinh6g&pid=News"
+  },
+  {
+   "id": "089b634319575508",
+   "title": "Aktien Frankfurt Schluss: Dax weiter erholt nach EZB-Zinserhöhung",
+   "url": "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-weiter-erholt-nach-ezb-zinserhohung-993745",
+   "source": "cash",
+   "topic": "aktien",
+   "published": "2026-12-17T09:59:00Z",
+   "fetchedAt": "2026-12-17T21:05:20Z",
+   "summary": "Die erwartungsgemässe Zinserhöhung der Europäischen Zentralbank (EZB) hat weiteren Dax-Gewinnen am Donnerstag nicht im Weg gestanden. Eine anhaltende Erholungsrally im US-Technologiesektor war weiterh ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.hTF_SQAWzLgdcQdLi6vrIQ&pid=News"
   },
   {
    "id": "fbeaa72e2245839f",
@@ -1582,6 +1651,22 @@
    "published": "2026-12-16T08:12:00Z",
    "fetchedAt": "2026-12-16T23:05:25Z",
    "summary": "Die Aktie von Tesla zählt am Mittwochabend zu den Gewinnern des Tages. Die Aktionäre schickten das Papier von Tesla nach oben.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "480c1b471ac94368",
+   "title": "Tesla Aktie News: Tesla präsentiert sich am Abend stärker",
+   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-09-07-2026-14752043",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-16T08:12:00Z",
+   "fetchedAt": "2026-12-17T21:05:20Z",
+   "summary": "Zu den Verlierern des Tages zählt am Mittwochabend die Aktie von Tesla. Das Papier von Tesla befand sich zuletzt im Sinkflug und ...",
    "via": "Suche: Tesla Aktie",
    "matched": [
     "Tesla Aktie"
@@ -11259,88 +11344,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg"
-  },
-  {
-   "id": "0e79c570e1c22544",
-   "title": "um 25 Basispunkte: Analysten erwarten Zinserhöhung der US-Notenbank",
-   "url": "https://www.faz.net/aktuell/finanzen/fed-zinsentscheid-analysten-erwarten-erhoehung-um-25-basispunkte-accg-201751660.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-07T13:47:01Z",
-   "fetchedAt": "2026-12-07T14:05:12Z",
-   "summary": "Neben den Nachrichten um KI-Chipkonzern Nvidia blicken Anleger auf die kommende Zinsentscheidung der Fed. Analysten erwarten, dass die Zinsen um 25 Basispunkte angehoben werden.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/11f7b956c7e0/w2000h1125x0y72/202610/b4e27523-7386-4fb9-a201-5eb5fc833771/marktbeobachter-gehen-davon.webp"
-  },
-  {
-   "id": "62cd78c992e38e41",
-   "title": "Nvidia-Affäre zieht weitere Kreise",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-nvidia-bilanzierung-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-07T13:34:19Z",
-   "fetchedAt": "2026-12-07T14:05:12Z",
-   "summary": "Nicht nur der Nvidia-Chef, auch ein weiterer ehemaliger Topmanager des KI-Vorreiters hatte eine brisante Beziehung. Auch sie könnte die die nationalen Sicherheitsinteressen der USA betreffen. Von D. Landmesser.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/21f4db5d-bb6e-4b63-8d45-71079cf73b9e/AAABolAx58U/AAABnSSvrFg/16x9-big/nvidia-boerse-102.jpg?width=1920"
-  },
-  {
-   "id": "7ba9a2b170bc1d09",
-   "title": "Elon Musks große Pläne sind geplatzt: Warum Tesla und SpaceX nun doch nicht fusionieren",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUENOTnZ4NWFRYlFsdzh5ZS1jd3BwaE51V25JcENZRFNrRmFPQ0szeHN3V0Q4Z2hIZmJIMzhDRlNkeGJtNGxXTGxPcGdMOGpCUXVsR3VNOVYtM1A3dmRiZ1RZM1RvWVdFd0htdWtWb2ZjSjVHd1FPaFBjU2loMVZockJkUV9TU3pxTUF1cloyaXFLRUVfYkJLQjBIcWl0T2Y0Y19Md1BYMkJxNFl4czJOdk96MFJhX3B5Y1VvdVpYbU5zUFZLb1ZjTzcxeWZCcUdudDFXVmh3?oc=5",
-   "source": "Business Insider Deutschland",
-   "topic": "tesla",
-   "published": "2026-12-07T13:32:11Z",
-   "fetchedAt": "2026-12-12T11:06:05Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "62beeabc94fb6d63",
-   "title": "Tesla Aktie verliert 10,36% nach SpaceX-Fusionsaus – Tom Narayan bleibt bei 480 USD",
-   "url": "https://www.aktiencheck.de/artikel/tesla-aktie-verliert-1036-nach-spacex-fusionsaus-tom-narayan-bleibt-bei-480-usd",
-   "source": "aktiencheck.de",
-   "topic": "aktien",
-   "published": "2026-12-07T13:30:00Z",
-   "fetchedAt": "2026-12-08T11:05:22Z",
-   "summary": "Die Tesla-Aktie bricht nach dem Aus der SpaceX-Fusionsgespräche um 10,36% ein, doch RBC hält am Kursziel von 480 USD fest.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.GZ7KKTac24e2MUae8uuGTA&pid=News"
-  },
-  {
-   "id": "04cf8b9758264965",
-   "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
-   "url": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-07T13:29:45Z",
-   "fetchedAt": "2026-12-07T14:05:12Z",
-   "summary": "Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M989YE4HJP0M8J02PG21BZD2/hi-japan-basic-knowledge-for-beginners-in-stock-investment-strategy.jpg"
-  },
-  {
-   "id": "9d1ff58f4811a5cf",
-   "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-   "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-07T13:08:46Z",
-   "fetchedAt": "2026-12-07T14:05:12Z",
-   "summary": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9810JSDZFEW1RXBSKQH5JE2/bitcoin-labirynth.jpg"
   }
  ]
 }
