@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-17T00:05:19Z",
+ "generatedAt": "2026-12-17T01:05:19Z",
  "articles": [
+  {
+   "id": "c04020a82f89c81a",
+   "title": "SEC staff says certain DeFi lending activities don’t require registration",
+   "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-17T00:44:15Z",
+   "fetchedAt": "2026-12-17T01:05:19Z",
+   "summary": "The decentralized lending market spans more than 600 protocols with nearly $37 billion in total value locked.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg"
+  },
+  {
+   "id": "a363cf264a2930dc",
+   "title": "Robinhood joins crypto firms seeking US national bank charters",
+   "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-16T23:54:23Z",
+   "fetchedAt": "2026-12-17T01:05:19Z",
+   "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg"
+  },
   {
    "id": "5b11af0568cc274e",
    "title": "Nachfolge von Lagarde: Spanier Hernández de Cos wird neuer EZB-Präsident",
@@ -11372,34 +11398,6 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.-Ttho0zeNt3dtylf67VVNg&pid=News"
-  },
-  {
-   "id": "2db26ed3c442e28e",
-   "title": "Tesla- und SpaceX-Fusionsgespräche gescheitert: Was bedeutet das für die Aktienkurse?",
-   "url": "https://de.finance.yahoo.com/nachrichten/tesla-spacex-fusionsgespr%C3%A4che-gescheitert-bedeutet-115958836.html",
-   "source": "Yahoo Finanzen",
-   "topic": "aktien",
-   "published": "2026-12-06T19:59:00Z",
-   "fetchedAt": "2026-12-07T15:05:14Z",
-   "summary": "Tesla beendete die Gespräche mit SpaceX über eine Fusion wegen der Bewertung, woraufhin Tesla vorbörslich um 9% fiel und SpaceX stieg. Hier erfahren Sie, was beide als Nächstes bewegen könnte.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT._GEUz1VZfQlgL5DQ57LZhA&pid=News"
-  },
-  {
-   "id": "d0b75335b05b1d79",
-   "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-   "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-   "source": "coindesk.com",
-   "topic": "crypto",
-   "published": "2026-12-06T19:30:00Z",
-   "fetchedAt": "2026-12-06T20:05:24Z",
-   "summary": "For a few hours — twice — the sky was falling on encryption. Turns out digital armageddon may not be immediate, but it's still likely imminent. How should that have been communicated?",
-   "via": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "matched": [],
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/39aef47b93f60ebf7e668e371d51320693bb79e3-3364x1894.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
   }
  ]
 }
