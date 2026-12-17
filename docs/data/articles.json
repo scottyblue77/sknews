@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-17T11:05:20Z",
+ "generatedAt": "2026-12-17T12:05:22Z",
  "articles": [
+  {
+   "id": "8a450246f6e9a756",
+   "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+   "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-17T11:39:11Z",
+   "fetchedAt": "2026-12-17T12:05:22Z",
+   "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2J0C2PCAGZC7WZDC6R7BJFX/hi-solana-ecosystem-expands-institutional-push-with-europe-focused-research-arm-1.jpg"
+  },
   {
    "id": "b105587e5f2b422c",
    "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
@@ -120,6 +133,81 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA16PRKYHD2TBMF3H5HC4V91/hi-tornado-cash-shows-that-defi-cant-escape-regulation.jpg"
   },
   {
+   "id": "21cee3715c2654cb",
+   "title": "Elon Musks autonomes Tesla-Taxi verirrt sich in die Fußgängerzone",
+   "url": "https://www.mopo.de/news/panorama/elon-musks-autonomes-tesla-taxi-verirrt-sich-in-die-fussgaengerzone/5141202",
+   "source": "Hamburger Morgenpost",
+   "topic": "tesla",
+   "published": "2026-12-17T03:18:00Z",
+   "fetchedAt": "2026-12-17T12:05:22Z",
+   "summary": "Spaziergänger mussten offenbar einem fahrerlosen Taxi von Elon Musks Firma Tesla ausweichen: Ein Robotaxi vom Typ Cybercab hat sich in Miami Beach im US-Bundesstaat Florida auf eine Strandpromenade ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.M9ZnzEIRKn7O7tqetuOYqQ&pid=News"
+  },
+  {
+   "id": "eba379374b3951bc",
+   "title": "Panne für Elon Musk: Radfahrer muss fahrerloses Tesla-Cybercab auf Strandpromenade stoppen",
+   "url": "https://www.msn.com/de-de/nachrichten/other/panne-f%C3%BCr-elon-musk-radfahrer-muss-fahrerloses-tesla-cybercab-auf-strandpromenade-stoppen/ar-AA2jLy6b",
+   "source": "Merkur.de via MSN",
+   "topic": "tesla",
+   "published": "2026-12-17T03:12:35Z",
+   "fetchedAt": "2026-12-17T12:05:22Z",
+   "summary": "Es sollte der große Start von Elon Musks Zukunftsflotte werden. Doch in Miami Beach brauchte es keine Software, um ein Cybercab zu stoppen – sondern einen Radler.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.fhTj3fcYX4QNW8cPQIYnqQ&pid=News"
+  },
+  {
+   "id": "8b9ab1ece4d3c78b",
+   "title": "Cybercab von Tesla verirrt sich in Miami auf Fussgänger-Promenade",
+   "url": "https://www.nau.ch/news/wirtschaft/cybercab-von-tesla-verirrt-sich-in-miami-auf-fussganger-promenade-67216826",
+   "source": "Nau.ch",
+   "topic": "tesla",
+   "published": "2026-12-17T03:11:00Z",
+   "fetchedAt": "2026-12-17T12:05:22Z",
+   "summary": "Ein fahrerloses Cybercab von Tesla landet in Miami Beach auf einer Fussgängerpromenade. Passanten müssen ausweichen, die Polizei greift ein.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.0iQ30m-eIYRh6mfofJ72ng&pid=News"
+  },
+  {
+   "id": "0516273f47417216",
+   "title": "Tesla: Robotaxi verirrt sich in Fußgängerpromenade in Miami Beach",
+   "url": "https://www.msn.com/de-de/technik/technologieunternehmen/tesla-robotaxi-verirrt-sich-in-fu%C3%9Fg%C3%A4ngerpromenade-in-miami-beach/ar-AA2jKyF2",
+   "source": "DER SPIEGEL via MSN",
+   "topic": "tesla",
+   "published": "2026-12-17T02:41:26Z",
+   "fetchedAt": "2026-12-17T12:05:22Z",
+   "summary": "Autonomes Fahren verspricht riesiges Einsparpotenzial und Freiheit. Ein fahrerloses Cybercab von Tesla setzte in Miami Beach nun aber seinen eigenen Willen durch.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.JF3XSNp0ou90EoDXcEDQew&pid=News"
+  },
+  {
+   "id": "d9b375b02b798a26",
+   "title": "Tesla: Was die EU-Freigabe der Fahrassistenz für Robotaxis bedeutet",
+   "url": "https://www.hna.de/wirtschaft/tesla-was-die-eu-freigabe-der-fahrassistenz-fuer-robotaxis-bedeutet-zr-94643317.html",
+   "source": "Hessische/Niedersächsische Allgemeine",
+   "topic": "tesla",
+   "published": "2026-12-17T02:27:00Z",
+   "fetchedAt": "2026-12-17T12:05:22Z",
+   "summary": "Die EU-Staaten haben Teslas Fahrassistenz den Weg für eine EU-weite Einführung geebnet. Was das für das Umsatzpotenzial, das Robotaxigeschäft und die hoch bewertete Tesla-Aktie bedeutet.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wDn7QFGN4dPlp1W_bgos7g&pid=News"
+  },
+  {
    "id": "12f6ceaca08cf630",
    "title": "Cybercab-Robotaxi von Tesla verirrt sich in Fussgänger-Zone in Florida",
    "url": "https://www.watson.ch/international/auto/152934306-cybercab-robotaxi-von-tesla-verirrt-sich-in-fussgaenger-zone-in-florida",
@@ -133,6 +221,36 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.GlzV059EQWnr_D1G_sYYXA&pid=News"
+  },
+  {
+   "id": "146e2354a0aa28b2",
+   "title": "Teslas Cybercab-Robotaxi verirrt sich in Fußgänger-Promenade",
+   "url": "https://www.msn.com/de-at/nachrichten/other/teslas-cybercab-robotaxi-verirrt-sich-in-fu%C3%9Fg%C3%A4nger-promenade/ar-AA2jJLsL",
+   "source": "Schwäbische via MSN",
+   "topic": "tesla",
+   "published": "2026-12-17T01:24:00Z",
+   "fetchedAt": "2026-12-17T12:05:22Z",
+   "summary": "Mit dem fahrerlosen Cybercab will Tesla-Chef Elon Musk den Robotaxi-Markt aufrollen. Kurz nach dem Debüt der Fahrzeuge in Miami gibt es einen Zwischenfall: Den Wagen zieht es an den Strand.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.d1JcvT155H-dLHU1IGHJVA&pid=News"
+  },
+  {
+   "id": "e2f88dacdbac2dc2",
+   "title": "Dax notiert über 25.000 Punkte – warten auf EZB-Zinsentscheid",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/dax-startet-%C3%BCber-25-000-punkte-warten-auf-ezb-zinsentscheid/ar-AA2jLJbS",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-17T00:44:21Z",
+   "fetchedAt": "2026-12-17T12:05:22Z",
+   "summary": "Dax startet über 25.000-Punkte – Warten auf EZB-Zinsentscheid ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wDARceEqAzdcBu_gQSLSOw&pid=News"
   },
   {
    "id": "c04020a82f89c81a",
@@ -11259,129 +11377,6 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ytNNAFCOL9afLEwZmodX2w&pid=News"
-  },
-  {
-   "id": "d7bff52fbeafcf97",
-   "title": "Musk gibt Chip-Defekt bei vier Millionen Teslas zu – und hat den Schuldigen gefunden",
-   "url": "https://www.msn.com/de-ch/technologie/hardware-und-ger%C3%A4te/musk-gibt-chip-defekt-bei-vier-millionen-teslas-zu-und-hat-den-schuldigen-gefunden/ar-AA2j2na7",
-   "source": "watson (Deutsch) via MSN",
-   "topic": "tesla",
-   "published": "2026-12-07T04:59:00Z",
-   "fetchedAt": "2026-12-07T14:05:12Z",
-   "summary": "Elon Musk räumt erstmals ein, dass der Bordcomputer Hardware 3 (HW3) in rund vier Millionen Teslas einen Hardwarefehler aufweise.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.4LWVNpJEA5B0VaI2illAMQ&pid=News"
-  },
-  {
-   "id": "e172dd4d8beaff9a",
-   "title": "Börse: Dax mit Verlusten, Mercedes-Aktie legt zu, TKMS rutscht ab, Bitcoin erholt sich",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/b%C3%B6rse-dax-mit-verlusten-mercedes-aktie-legt-zu-tkms-rutscht-ab-bitcoin-erholt-sich/ar-AA2j0Dp4",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-12-07T04:52:48Z",
-   "fetchedAt": "2026-12-07T15:05:14Z",
-   "summary": "Der deutsche Leitindex startet mit Verlusten in die neue Woche. Anleger sorgen sich weiter um den KI-Sektor. Die Aktie von Mercedes legt zu nach der Einigung auf ein Sparpaket. Der Bitcoin erholt sich ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.kqQqc4qzXDqOrPafSGg0RA&pid=News"
-  },
-  {
-   "id": "07ad03a43063ddb2",
-   "title": "Tesla und Spacex stoppen Fusionsgespräche – es geht um 3,6 Billionen Dollar",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/tesla-und-spacex-stoppen-fusionsgespr%C3%A4che-es-geht-um-36-billionen-dollar/ar-AA2j2i4P",
-   "source": "Tages-Anzeiger via MSN",
-   "topic": "tesla",
-   "published": "2026-12-07T04:46:01Z",
-   "fetchedAt": "2026-12-07T13:05:23Z",
-   "summary": "Aus Tesla und Spacex sollte noch vor Jahresende ein gemeinsamer Konzern entstehen. Doch die Verhandlungspartner finden keine Einigung über die Bedingungen.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Aktie",
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.W-Ga1eZy-acbVXOIPxV66Q&pid=News"
-  },
-  {
-   "id": "8a30bce34e4278fe",
-   "title": "Tesla und SpaceX beenden Fusionsgespräche",
-   "url": "https://www.msn.com/de-de/finanzen/allgemein/tesla-und-spacex-beenden-fusionsgespr%C3%A4che/ar-AA2j1woF",
-   "source": "DER SPIEGEL via MSN",
-   "topic": "spacex",
-   "published": "2026-12-07T04:46:00Z",
-   "fetchedAt": "2026-12-07T14:05:12Z",
-   "summary": "Ein Zusammenschluss von Elon Musks Firmen Tesla und ​SpaceX ist vorerst vom Tisch. Wie aus einer Börsenmitteilung hervorgeht, konnten sich die Unterhändler beider Unternehmen nicht einigen.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship",
-    "Tesla Roadster"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.rcPOv_J_KQU-vWebYqE3Rw&pid=News"
-  },
-  {
-   "id": "859412254f698e32",
-   "title": "Fusion von Tesla und SpaceX geplatzt - Tesla-Aktie rutscht ab",
-   "url": "https://www.boerse-online.de/dpa-afx/fusion-von-tesla-und-spacex-geplatzt-tesla-aktie-rutscht-ab-571204.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "aktien",
-   "published": "2026-12-07T04:12:00Z",
-   "fetchedAt": "2026-12-07T15:05:14Z",
-   "summary": "AUSTIN/STARBASE (dpa-AFX) - Der diskutierte Zusammenschluss der von Elon Musk geführten Unternehmen Tesla und SpaceX ist geplatzt. Beide Seiten hätten sich nicht auf eine Bewertung der beiden Unterneh ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Ar_Ca5EcYwqeG5wfuaMhqg&pid=News"
-  },
-  {
-   "id": "61deeb660898f89e",
-   "title": "Digitalwährungen im Fokus: So bewegen sich Bitcoin & Co. am Mittag",
-   "url": "https://www.msn.com/de-de/nachrichten/other/digitalw%C3%A4hrungen-im-fokus-so-bewegen-sich-bitcoin-co-am-mittag/ar-AA2j1SfY",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-12-07T03:43:07Z",
-   "fetchedAt": "2026-12-07T17:05:13Z",
-   "summary": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Mittag.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.VKSbSrRK3fx5JKwtBr4s9Q&pid=News"
-  },
-  {
-   "id": "432e6b9ac9e8bb27",
-   "title": "KI-Angst macht den Bitcoin platt",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/ki-angst-macht-den-bitcoin-platt/ar-AA2j1X8H",
-   "source": "Blick via MSN",
-   "topic": "crypto",
-   "published": "2026-12-07T03:25:35Z",
-   "fetchedAt": "2026-12-07T14:05:12Z",
-   "summary": "Die Kryptowährung verliert massiv an Wert. Die Angst geht um, dass künstliche Intelligenz die Sicherheitsmechanismen der digitalen Portemonnaies knacken könnte. Warum dieser Bitcoin-Crash anders ist a ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.vNGSFV5Hcl6rHofiAEmyLw&pid=News"
-  },
-  {
-   "id": "3c080f439a1234fc",
-   "title": "Home Wirtschaft Invest Bitcoin unter 42’000 Dollar: KI-Angst erschüttert Anleger",
-   "url": "https://www.blick.ch/wirtschaft/invest/bitcoin-unter-42000-dollar-ki-angst-erschuettert-anleger/5lcte39",
-   "source": "Blick",
-   "topic": "crypto",
-   "published": "2026-12-07T03:25:00Z",
-   "fetchedAt": "2026-12-07T23:05:14Z",
-   "summary": "Die Kryptowährung verliert massiv an Wert. Die Angst geht um, dass künstliche Intelligenz die Sicherheitsmechanismen der digitalen Portemonnaies knacken könnte. Warum dieser Bitcoin-Crash anders ist a",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://images.blick.ch/1/whqk9l6aHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMtdHJhbnNmb3Jtcy8xL1RwcWt0a3VUVVJCWHk4ME1HVTFOek01TVMwMVlqQXhMVFF6TTJFdE9UUmhOUzAxTldJeFpXUTNPR1psWWpVdWFuQmxaNUdWQXdETXlNMEhnTTBFT0GQgaEwBw",
-   "imgTried": true
   }
  ]
 }
