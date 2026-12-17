@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-17T15:05:44Z",
+ "generatedAt": "2026-12-17T16:05:23Z",
  "articles": [
+  {
+   "id": "6150715d2c000697",
+   "title": "Good, but Could be Better: Windwalker Monk Patch 12.2 Tier Set Review",
+   "url": "https://www.wowhead.com/news=384275/good-but-could-be-better-windwalker-monk-patch-12-2-tier-set-review",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-17T16:00:00Z",
+   "fetchedAt": "2026-12-17T16:05:23Z",
+   "summary": "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Windwalker Monk expert, Babylonius, dives into the details of the design and implementation of the Burden of the Ox's Chosen. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56524-good-but-could-be-better-windwalker-monk-patch-12-2-tier-set-review.jpg"
+  },
   {
    "id": "5153ee723c7d9d31",
    "title": "Will Void Damage Throw Off the Balance of Balance Druids? Patch 12.2 Tier Set Review",
@@ -195,6 +208,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg"
+  },
+  {
+   "id": "3b30c05af0368793",
+   "title": "Börse: DAX im Plus, Nvidia Aktie und Moderna mit Kursrallye",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/b%C3%B6rse-dax-im-plus-nvidia-aktie-und-moderna-mit-kursrallye/ar-AA2jL949",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-17T07:09:02Z",
+   "fetchedAt": "2026-12-17T16:05:23Z",
+   "summary": "Die EZB erhöht erneut die Zinsen, der deutsche Leitindex legt daraufhin weiter zu. Gefragt sind vor allem KI-Highflyer wie Siemens Energy und Infineon. In den USA steigt die Aktie von Moderna zweistel ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.BvROyKZnfjoZQrEzcl-L_g&pid=News"
   },
   {
    "id": "697e9136dba662d0",
@@ -725,6 +753,36 @@
    ],
    "image": "https://images.onvista.com/onvista-media/image/upload/w_1200,f_webp/v1/article/el1om33i4tebsmd9zmqk",
    "imgTried": true
+  },
+  {
+   "id": "6110f70e542e4e76",
+   "title": "Lufthansa Group bringt Starlink-Internet auf die Langstrecke",
+   "url": "https://www.airliners.de/lufthansa-group-bringt-starlink-internet-langstrecke/92303",
+   "source": "airliners.de",
+   "topic": "spacex",
+   "published": "2026-12-16T18:38:00Z",
+   "fetchedAt": "2026-12-17T16:05:23Z",
+   "summary": "Die Lufthansa Group rüstet Langstreckenjets mit Starlink-Internet aus. Bis Ende 2027 soll mehr als ein Drittel der Flotte online sein, bis 2029 alle 850 Jets.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.1QDuCBm1_IEDYYKJSzY42A&pid=News"
+  },
+  {
+   "id": "3998218165e21d25",
+   "title": "Ethereum gibt Gas – besser für die Zukunft gerüstet als Bitcoin?",
+   "url": "https://www.deraktionaer.de/artikel/deraktionaerplus/ethereum-gibt-gas-besser-fuer-die-zukunft-geruestet-als-bitcoin-20474351.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-16T18:35:00Z",
+   "fetchedAt": "2026-12-17T16:05:23Z",
+   "summary": "Ethereum ist womöglich besser für KI- und Quantenrisiken gerüstet als Bitcoin. Der Kurs steigt um mehr als zehn Prozent.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.CMvMNH9l0asCpGkc501ZtQ&pid=News"
   },
   {
    "id": "c04a9370dc654c6a",
@@ -11298,66 +11356,6 @@
    ],
    "image": "https://www.netz-trends.de/wp-content/uploads/2026/12/tesla-aktie-spacex-fusionsaus-dezember-2026_V28_violett_lime_kein-teilen-de-v5-1200x630.jpg",
    "imgTried": true
-  },
-  {
-   "id": "de06e35e83f0104c",
-   "title": "Bitcoin steigt nach Verlusten wegen US-Warnung zu KI-Verschlüsselungsrisiken",
-   "url": "https://www.msn.com/de-ch/finanzen/allgemein/bitcoin-steigt-nach-verlusten-wegen-us-warnung-zu-ki-verschl%C3%BCsselungsrisiken/ar-AA2j26Fk",
-   "source": "Euronews Deutsch via MSN",
-   "topic": "crypto",
-   "published": "2026-12-07T07:08:56Z",
-   "fetchedAt": "2026-12-07T17:05:13Z",
-   "summary": "Bitcoin erholt sich am Montag nach einer Woche mit schweren Verlusten. Auslöser war eine US-Warnung, dass KI Verschlüsselung knacken könnte. Banken und Zahlungsdienste haben dasselbe Problem, nur acht ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.PSik4j-PV0yAOaTLPLsZMw&pid=News"
-  },
-  {
-   "id": "d26392d1806cc251",
-   "title": "Ethereum: Tornado-Cash-Warnung?",
-   "url": "https://www.stock-world.de/ethereum-tornado-cash-warnung/",
-   "source": "Stock-World",
-   "topic": "crypto",
-   "published": "2026-12-07T07:04:00Z",
-   "fetchedAt": "2026-12-15T08:05:27Z",
-   "summary": "Die Foundation sieht BN254-Anwendungen gefährdet, gewöhnliche Ether-Wallets jedoch nicht; Buterin fordert schnellere Schritte bei Validator-Kryptografie.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ozyP59AzCf9Z4Z7x_4mvzQ&pid=News"
-  },
-  {
-   "id": "c180c61b1ecc4643",
-   "title": "Das Sicherheitsnetz am deutschen Aktienmarkt wird dünner",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/das-sicherheitsnetz-am-deutschen-aktienmarkt-wird-d%C3%BCnner/ar-AA2j1YRT",
-   "source": "Handelsblatt via MSN",
-   "topic": "aktien",
-   "published": "2026-12-07T07:03:00Z",
-   "fetchedAt": "2026-12-12T16:05:27Z",
-   "summary": "Das Sicherheitsnetz am deutschen Aktienmarkt wird dünner ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.QZ7T5uBM4zpvp9aB5vYW0Q&pid=News"
-  },
-  {
-   "id": "2e245daa1c22eb21",
-   "title": "Börse: Dax unter Druck, KI-Sektor verunsichert Anleger, Tesla fällt zweistellig",
-   "url": "https://www.msn.com/de-de/nachrichten/other/b%C3%B6rse-dax-unter-druck-ki-sektor-verunsichert-anleger-tesla-f%C3%A4llt-zweistellig/ar-AA2j0Dp4",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-12-07T06:59:44Z",
-   "fetchedAt": "2026-12-07T16:05:14Z",
-   "summary": "Der deutsche Leitindex startet mit Verlusten in die neue Woche. Anleger sorgen sich weiter um den KI-Sektor. Die Aktie von Mercedes legt zu nach der Einigung auf ein Sparpaket. Die Tesla-Aktie bricht ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.6Hvh6WMfoTF2_8i-Tw4UPA&pid=News"
   }
  ]
 }
