@@ -1,5 +1,5 @@
 {
- "updated": 1797493398,
+ "updated": 1797520813,
  "products": [
   {
    "id": "samsung-neo-g9-57-de",
@@ -126,17 +126,7 @@
     }
    ],
    "shops": [],
-   "current": {
-    "watch": "samsung-neo-g9-57-de",
-    "source": "web",
-    "merchant": "cls-computer.de",
-    "observed": 1797493398,
-    "cents": 138097,
-    "available": 1,
-    "url": "https://cls-computer.de/cls-hardware/samsung-odyssey-neo-g9-s57cg954nu-gaming-monitor-145cm-57-pcs8467413",
-    "campaign": "",
-    "shipping_known": 0
-   },
+   "current": null,
    "history": [
     {
      "day": 1795737600,
@@ -856,7 +846,7 @@
    "source": "bing",
    "ok": true,
    "query": "8806094972313",
-   "hits": 10
+   "hits": 0
   },
   {
    "watch": "samsung-neo-g9-57-de",
@@ -884,7 +874,7 @@
    "source": "bing",
    "ok": true,
    "query": "LS57CG954NUXEN kaufen",
-   "hits": 10
+   "hits": 0
   },
   {
    "watch": "samsung-neo-g9-57-de",
@@ -892,88 +882,6 @@
    "ok": true,
    "query": "LS57CG954NUXEN kaufen",
    "hits": 0
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.alternate.de",
-   "url": "https://www.alternate.de/Samsung/Odyssey-Neo-G95NC-S57CG954NU-Gaming-Monitor/html/product/100012937",
-   "ok": true,
-   "found": 142900,
-   "via": "web"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.conrad.de",
-   "url": "https://www.conrad.de/de/p/samsung-odyssey-neo-g9-ls57cg954nu-gaming-monitor-eek-g-a-g-144-8-cm-57-zoll-7680-x-2160-pixel-32-9-1-ms-displaypo-3220862.html",
-   "ok": false,
-   "error": "HTTPError"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.office-partner.de",
-   "url": "https://www.office-partner.de/samsung-odyssey-neo-g9-s57cg954nu-gaming-monitor-145-cm-57-27866122",
-   "ok": true,
-   "found": 142900,
-   "via": "web"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.bechtle.com",
-   "url": "https://www.bechtle.com/shop/samsung-odyssey-neo-g95nc-curved-monitor--4767885--p",
-   "ok": true,
-   "found": 151400,
-   "via": "web"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.ieris.com",
-   "url": "https://www.ieris.com/de/8806094972313.html",
-   "ok": false,
-   "error": "HTTPError"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "cls-computer.de",
-   "url": "https://cls-computer.de/cls-hardware/samsung-odyssey-neo-g9-s57cg954nu-gaming-monitor-145cm-57-pcs8467413",
-   "ok": true,
-   "found": 138097,
-   "via": "web"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.jacob.de",
-   "url": "https://www.jacob.de/produkte/samsung-odyssey-neo-ls57cg954nuxen-artnr-9385597.html",
-   "ok": false,
-   "error": "Produkt nicht auf der Seite"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.easynotebooks.de",
-   "url": "https://www.easynotebooks.de/Aktionen/Aktionen/397084/Samsung-Odyssey-Neo-G9-G95NC-LS57CG954NUXEN-Curved-Monitor-144.8cm-57-Dual-UHD-VA-1ms",
-   "ok": true,
-   "found": 154560,
-   "via": "web"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.mediamarkt.de",
-   "url": "https://www.mediamarkt.de/de/product/_samsung-odyssey-neo-g95nc-57-zoll-gaming-monitor-1-ms-reaktionszeit-240-hz-2892092.html",
-   "ok": false,
-   "error": "HTTPError"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.amazon.de",
-   "url": "https://www.amazon.de/Samsung-VA-Panel-Freesync-Bildwiederholrate-Reaktionszeit/dp/B0CDTVRYG5",
-   "ok": false,
-   "error": "Produkt nicht auf der Seite"
-  },
-  {
-   "watch": "samsung-neo-g9-57-de",
-   "source": "www.cyberport.de",
-   "url": "https://www.cyberport.de/pc-und-zubehoer/monitore/gaming-monitore/samsung/pdp/6110-4el/samsung-odyssey-neo-g95nc-ls57cg954nuxen-57-zoll-8k-quantum-dot-panel-32-9-240-hz-curved-gaming-monitor.html",
-   "ok": false,
-   "error": "HTTPError"
   }
  ],
  "method": "Suche + Händlerseiten + KI"
