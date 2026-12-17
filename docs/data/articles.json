@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T14:05:20Z",
+ "generatedAt": "2026-12-17T15:05:44Z",
  "articles": [
   {
    "id": "5153ee723c7d9d31",
@@ -237,6 +237,36 @@
    "image": "https://images.tagesschau.de/image/61468022-1c6c-4b32-9f9b-7ac157e174af/AAABoh1_IqI/AAABnSSvrFg/16x9-big/anthropic-156.jpg?width=1920"
   },
   {
+   "id": "3df4143c9183b10e",
+   "title": "Hat euer Flug Starlink? Mit diesen Tools findet ihr es schon vor dem Abflug heraus",
+   "url": "https://www.msn.com/de-de/technik/luftfahrt/hat-euer-flug-starlink-mit-diesen-tools-findet-ihr-es-schon-vor-dem-abflug-heraus/ar-AA2jMD9B",
+   "source": "Business Insider Deutschland via MSN",
+   "topic": "spacex",
+   "published": "2026-12-17T06:03:19Z",
+   "fetchedAt": "2026-12-17T15:05:44Z",
+   "summary": "Eine der drängendsten Fragen beim Reisen lässt sich immer leichter beantworten: Hat mein Flug Starlink? Oft ist schwer herauszufinden, welche Maschinen die Technik haben und welche nicht.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.cp4Z9nLSrCXfxCm47v_mDA&pid=News"
+  },
+  {
+   "id": "49dd58f3f5b51149",
+   "title": "Opening Bell: S&P 500, Nvidia, Moderna, Micron Technology, ARM Holdings, Broadcom, Nike",
+   "url": "https://www.deraktionaer.de/videos/boersen-maerkte/opening-bell-sp-500-nvidia-moderna-micron-technology-arm-holdings-broadcom-nike-20474248.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-17T05:36:00Z",
+   "fetchedAt": "2026-12-17T15:05:44Z",
+   "summary": "Die US-Börsen zeigen sich trotz steigender Ölpreise optimistisch. Micron und Nike stehen im Fokus, während Moderna und Nvidia positive Entwicklungen verzeichnen.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.87DD5HIjvaGq2vadnd6s0Q&pid=News"
+  },
+  {
    "id": "8335677f4d89fa4a",
    "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
    "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -362,6 +392,21 @@
    "topic": "aktien",
    "published": "2026-12-17T00:44:21Z",
    "fetchedAt": "2026-12-17T12:05:22Z",
+   "summary": "Dax startet über 25.000-Punkte – Warten auf EZB-Zinsentscheid ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wDARceEqAzdcBu_gQSLSOw&pid=News"
+  },
+  {
+   "id": "eed252bc18a0c431",
+   "title": "Dax notiert über 25.000 Punkte – EZB hebt Leitzins",
+   "url": "https://www.msn.com/de-de/nachrichten/other/dax-startet-%C3%BCber-25000-punkte-warten-auf-ezb-zinsentscheid/ar-AA2jLJbS",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-17T00:44:21Z",
+   "fetchedAt": "2026-12-17T15:05:44Z",
    "summary": "Dax startet über 25.000-Punkte – Warten auf EZB-Zinsentscheid ...",
    "via": "Suche: DAX",
    "matched": [
@@ -11313,52 +11358,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.6Hvh6WMfoTF2_8i-Tw4UPA&pid=News"
-  },
-  {
-   "id": "1a47b7977d1b8930",
-   "title": "Wie Bitcoin, Ethereum und Co. die KI-Bedrohung meistern wollen",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/wie-bitcoin-ethereum-und-co-die-ki-bedrohung-meistern-wollen/ar-AA2j2teR",
-   "source": "watson via MSN",
-   "topic": "crypto",
-   "published": "2026-12-07T06:53:22Z",
-   "fetchedAt": "2026-12-07T19:05:14Z",
-   "summary": "Sicherheitswarnungen haben in der Kryptoszene ein Erdbeben ausgelöst. Doch die Entwickler reagieren.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "d367012b33eed2f1",
-   "title": "Vier Millionen Teslas betroffen! Elon Musk gesteht Hardware-Fehler",
-   "url": "https://www.msn.com/de-de/nachrichten/other/vier-millionen-teslas-betroffen-elon-musk-gesteht-hardware-fehler/ar-AA2j23Ot",
-   "source": "TECHBOOK via MSN",
-   "topic": "tesla",
-   "published": "2026-12-07T06:38:00Z",
-   "fetchedAt": "2026-12-07T15:05:14Z",
-   "summary": "Ein Designproblem im sogenannten Fahrcomputer Hardware 3 bremst rund vier Millionen Tesla-Fahrzeuge aus. Elon Musk hat den Fehler nun eingeräumt, doch statt einer Nachrüstung zeichnet sich für viele K ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Up_l4oZGe44xDZtJh3-w2A&pid=News"
-  },
-  {
-   "id": "ef8f6b79da369f88",
-   "title": "Marktbericht: Fed-Zinsentscheid macht Anleger unruhig",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-07T06:30:44Z",
-   "fetchedAt": "2026-12-07T07:05:13Z",
-   "summary": "Vor dem Zinsentscheid der US-Notenbank am Mittwoch bleiben die Anleger zurückhaltend. Nach zwei Gewinnwochen in Folge dürften einige auch zu Gewinnmitnahmen neigen. Der Bitcoin bleibt ebenfalls ein Thema.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://images.tagesschau.de/image/60328dbe-55d8-4ee8-b40f-4767492cbee2/AAABocRyROQ/AAABnSSvrFg/16x9-big/boerse-548.jpg?width=1920"
   }
  ]
 }
