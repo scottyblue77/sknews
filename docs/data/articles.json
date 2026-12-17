@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-17T09:05:19Z",
+ "generatedAt": "2026-12-17T09:50:18Z",
  "articles": [
+  {
+   "id": "fbeaa72e2245839f",
+   "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+   "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-17T09:26:02Z",
+   "fetchedAt": "2026-12-17T09:50:18Z",
+   "summary": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QD479E84FW5KWH0FVCRS42/hi-how-zcash-went-from-low-profile-token-to-the-most-searched-asset-in-november-2.jpg"
+  },
   {
    "id": "1dc78afd00e9c36a",
    "title": "Tesla opens a private Robotaxi/Cybercab charging station in Austin, Texas, get the fleet growth numbers",
@@ -94,6 +107,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA16PRKYHD2TBMF3H5HC4V91/hi-tornado-cash-shows-that-defi-cant-escape-regulation.jpg"
   },
   {
+   "id": "12f6ceaca08cf630",
+   "title": "Cybercab-Robotaxi von Tesla verirrt sich in Fussgänger-Zone in Florida",
+   "url": "https://www.watson.ch/international/auto/152934306-cybercab-robotaxi-von-tesla-verirrt-sich-in-fussgaenger-zone-in-florida",
+   "source": "watson",
+   "topic": "tesla",
+   "published": "2026-12-17T01:24:00Z",
+   "fetchedAt": "2026-12-17T09:50:18Z",
+   "summary": "Ein fahrerloses Cybercab-Robotaxi von Tesla hat sich in der Stadt Miami Beach im US-Bundesstaat Florida auf eine Strandpromenade für Fussgänger verirrt.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.GlzV059EQWnr_D1G_sYYXA&pid=News"
+  },
+  {
    "id": "c04020a82f89c81a",
    "title": "SEC staff says certain DeFi lending activities don’t require registration",
    "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -120,6 +148,21 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pWXqCVIlSnp5_9CezG1CmA&pid=News"
+  },
+  {
+   "id": "80a2f50fed25e4ab",
+   "title": "Börse: Dax startet mit über 25.000 Punkten, Siemens Energy und Infineon im Plus, Aumovio im Minus, EZB-Zinsentscheid im Blick",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/b%C3%B6rse-dax-startet-mit-%C3%BCber-25000-punkten-siemens-energy-und-infineon-im-plus-aumovio-im-minus-ezb-zinsentscheid-im-blick/ar-AA2jL949",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-17T00:18:00Z",
+   "fetchedAt": "2026-12-17T09:50:18Z",
+   "summary": "Die Tech-Erholung an der Wall Street hebt den Dax über 25.000 Punkte. Am Tag der erwarteten EZB-Zinserhöhung erwarten Anleger zudem das ifo-Geschäftsklima. Die Ölpreise steigen nach neuen Tankerangrif ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
   },
   {
    "id": "a363cf264a2930dc",
@@ -564,6 +607,22 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/a6552e39-faba-4ed3-9dc2-ac5cf71506f1/AAABon5OCII/AAABnSSvrFg/16x9-big/ezb-524.jpg?width=1920"
+  },
+  {
+   "id": "69370b4ff06edb92",
+   "title": "Starlink-Satelliten Live 2026: So finden Sie Elon Musk Satelliten heute",
+   "url": "https://starwalk.space/de/news/spacex-starlink-satellites-night-sky-visibility-guide",
+   "source": "starwalk",
+   "topic": "spacex",
+   "published": "2026-12-16T12:58:00Z",
+   "fetchedAt": "2026-12-17T09:50:18Z",
+   "summary": "Möchten Sie eine Starlink-Satellitenkette mit eigenen Augen sehen? Beachten Sie, dass das Timing entscheidend ist: Diese ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://starwalk.space/gallery/images/starlink-composite/de/1140x641.jpg",
+   "imgTried": true
   },
   {
    "id": "6ea5581c16ffaad3",
@@ -11326,67 +11385,6 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.-Ttho0zeNt3dtylf67VVNg&pid=News"
-  },
-  {
-   "id": "6c12b53efd510110",
-   "title": "Tesla-Aktie vor heikler Entscheidung: Wird Musks China-Werk zum Preis der SpaceX-Fusion?",
-   "url": "https://www.msn.com/de-de/finanzen/technik/tesla-aktie-vor-heikler-entscheidung-wird-musks-china-werk-zum-preis-der-spacex-fusion/ar-AA2j18Tw",
-   "source": "finanzen.net via MSN",
-   "topic": "aktien",
-   "published": "2026-12-07T02:55:00Z",
-   "fetchedAt": "2026-12-07T12:05:13Z",
-   "summary": "Die möglichen Fusionspläne von Elon Musk werfen für Tesla immer mehr Fragen auf – insbesondere mit Blick auf das wichtige China-Geschäft. Warum das Werk in Schanghai zum Knackpunkt werden könnte.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.NuMRphcLXRCh31zzLZSoLA&pid=News"
-  },
-  {
-   "id": "270881572e3ad172",
-   "title": "„Das ist ein kryptografischer Krieg“",
-   "url": "https://insideparadeplatz.ch/2026/12/07/das-ist-ein-kryptografischer-krieg/",
-   "source": "Inside Paradeplatz",
-   "topic": "crypto",
-   "published": "2026-12-07T02:47:00Z",
-   "fetchedAt": "2026-12-07T11:05:13Z",
-   "summary": "US-Geheimdienst zieht Notbremse, Google pausiert Krypto-Forschung via KI. Doch für Banken könnte es eng werden.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "f6ac7f4f28be0161",
-   "title": "Wie viel Verlust eine Investition in Ethereum von vor 5 Jahren eingebracht hätte",
-   "url": "https://www.msn.com/de-de/finanzen/allgemein/wie-viel-verlust-eine-investition-in-ethereum-von-vor-5-jahren-eingebracht-h%C3%A4tte/ar-AA2j1nss",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-12-07T02:03:04Z",
-   "fetchedAt": "2026-12-07T11:05:13Z",
-   "summary": "So viel hätten Anleger mit einem frühen Engagement in Ethereum verlieren können.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.YKynf89_wH0b47U9IRKSNQ&pid=News"
-  },
-  {
-   "id": "8373bb6634be43ed",
-   "title": "Tesla: In Seitwärtsrange gefangen - Aktienanalyse",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeXZzVnBubHRkd3FNYnVCVkkxaEZVTWlqaEo5T1ZiRlVhYkFiUVE4WDlleDFYRWJUOFlodjQtSW1kcE56cUpveS16a1pld0xpRDJmN3FDaUNwZHJqbFVsOXdiN3VsNHgxSUNuUGV5Z1R6dGhCazlEcWZfQjRXZFc3a04wRUM3Ry1ZemxmNEdnRWpiUVJMekRsLQ?oc=5",
-   "source": "AktienCheck.de",
-   "topic": "tesla",
-   "published": "2026-12-07T01:57:13Z",
-   "fetchedAt": "2026-12-12T11:06:05Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
   }
  ]
 }
