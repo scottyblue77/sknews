@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-17T12:05:22Z",
+ "generatedAt": "2026-12-17T13:05:27Z",
  "articles": [
+  {
+   "id": "ae034f4a46a151fe",
+   "title": "2026 sind laut IW weniger Wohnungen neu gebaut worden.",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-wohnungen-bauen-zinsen-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-17T13:01:17Z",
+   "fetchedAt": "2026-12-17T13:05:27Z",
+   "summary": "Die Zahl der neu gebauten Wohnungen dürfte dieses Jahr unter 200.000 sinken, trotz mehr Baugenehmigungen. Dass weniger gebaut wurde, hat verschiedene Gründe. Die gestiegenen Bauzinsen sind nur einer davon.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/da0287b1-d78d-4e4a-a475-49f223d8be71/AAABooOthVI/AAABnSSvrFg/16x9-big/wohnungsbau-358.jpg?width=1920"
+  },
+  {
+   "id": "2396e77ec80f9552",
+   "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+   "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-17T12:30:46Z",
+   "fetchedAt": "2026-12-17T13:05:27Z",
+   "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg"
+  },
   {
    "id": "8a450246f6e9a756",
    "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
@@ -11346,37 +11372,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.5v5rh8V45GmpcUIIPMUqjQ&pid=News"
-  },
-  {
-   "id": "8c8a46b17a3074df",
-   "title": "Fusion von Tesla und SpaceX vorerst gescheitert",
-   "url": "https://www.ksta.de/wirtschaft/fusion-von-tesla-und-spacex-vorerst-gescheitert-1434415",
-   "source": "Kölner Stadt-Anzeiger",
-   "topic": "spacex",
-   "published": "2026-12-07T05:10:00Z",
-   "fetchedAt": "2026-12-07T14:05:12Z",
-   "summary": "Tesla beendet Gespräche über Zusammenschluss mit SpaceX vorerst. Das teilte das Unternehmen von Elon Musk mit.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship",
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Ho4s0P75xgMECwKWpzMShA&pid=News"
-  },
-  {
-   "id": "8efe22cfdc0ca72f",
-   "title": "Debakel für Tesla: Musk gibt Chip-Defekt bei vier Millionen Teslas zu",
-   "url": "https://www.watson.ch/digital/auto/500895652-debakel-fuer-tesla-musk-gibt-chip-defekt-bei-vier-millionen-teslas-zu",
-   "source": "watson",
-   "topic": "tesla",
-   "published": "2026-12-07T04:59:00Z",
-   "fetchedAt": "2026-12-07T13:05:23Z",
-   "summary": "Elon Musk räumt erstmals ein, dass der Bordcomputer Hardware 3 (HW3) in rund vier Millionen Teslas einen Hardwarefehler aufweise.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ytNNAFCOL9afLEwZmodX2w&pid=News"
   }
  ]
 }
