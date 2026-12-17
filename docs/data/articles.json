@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-17T21:13:14Z",
+ "generatedAt": "2026-12-17T22:05:22Z",
  "articles": [
+  {
+   "id": "b431ea497743c593",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-17T21:53:05Z",
+   "fetchedAt": "2026-12-17T22:05:22Z",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+  },
+  {
+   "id": "a6e5a84920a86b25",
+   "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+   "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-17T21:44:08Z",
+   "fetchedAt": "2026-12-17T22:05:22Z",
+   "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png"
+  },
   {
    "id": "bd00588f70d597ae",
    "title": "Japan’s megabanks near stablecoin trading approval: Report",
@@ -685,6 +711,21 @@
    "image": "https://www.bing.com/th?id=ONUT.mhW1ex0T0og9dHvIEQ03mg&pid=News"
   },
   {
+   "id": "5230033a5c7e6bb6",
+   "title": "Ethereum Foundation hält einen „verheerenderen” Angriff auf die Mathematik hinter Bitcoin zurück",
+   "url": "https://de.finance.yahoo.com/nachrichten/ethereum-foundation-h%C3%A4lt-verheerenderen-angriff-200000240.html",
+   "source": "Yahoo Finanzen",
+   "topic": "crypto",
+   "published": "2026-12-17T04:01:00Z",
+   "fetchedAt": "2026-12-17T22:05:22Z",
+   "summary": "Justin Drake von der Ethereum Foundation warnt vor einer stärkeren Attacke auf Bitcoin-Kryptografie und empfiehlt Tornado Cash-Ausstiege in wenigen Tagen.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.XwdE9_UyHDQISho884j3jg&pid=News"
+  },
+  {
    "id": "21cee3715c2654cb",
    "title": "Elon Musks autonomes Tesla-Taxi verirrt sich in die Fußgängerzone",
    "url": "https://www.mopo.de/news/panorama/elon-musks-autonomes-tesla-taxi-verirrt-sich-in-die-fussgaengerzone/5141202",
@@ -828,6 +869,21 @@
    "published": "2026-12-17T00:44:21Z",
    "fetchedAt": "2026-12-17T15:05:44Z",
    "summary": "Dax startet über 25.000-Punkte – Warten auf EZB-Zinsentscheid ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wDARceEqAzdcBu_gQSLSOw&pid=News"
+  },
+  {
+   "id": "c2e7aaecc8f8843d",
+   "title": "Dax schließt über 25.000 Punkte – Tech-Aktien im Plus",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/dax-notiert-%C3%BCber-25-000-punkte-ezb-hebt-leitzins/ar-AA2jLJbS",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-17T00:44:21Z",
+   "fetchedAt": "2026-12-17T22:05:22Z",
+   "summary": "Dax notiert über 25.000-Punkte – Warten auf EZB-Zinsentscheid ...",
    "via": "Suche: DAX",
    "matched": [
     "DAX"
@@ -11288,66 +11344,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56346-new-timewalking-vendor-decor-coming-in-patch-12-2-for-wod-and-legion.jpg"
-  },
-  {
-   "id": "d1f23e90d8b0cdd5",
-   "title": "Tesla-Aktie verliert zehn Prozent nach gescheiterter Fusion mit SpaceX",
-   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tesla-aktie-verliert-zehn-prozent-nach-gescheiterter-fusion-mit-spacex-accg-201752389.html",
-   "source": "FAZ.NET",
-   "topic": "spacex",
-   "published": "2026-12-07T14:55:00Z",
-   "fetchedAt": "2026-12-08T11:05:22Z",
-   "summary": "Tesla hat Gespräche über einen rekordträchtigen Zusammenschluss mit SpaceX vorerst beendet. Die Fusion hätte ein Unternehmen im Wert von rund 3,5 Billionen ⁠Dollar geschaffen. Die Aktie von Tesla gab ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship",
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.OZR34pIQhUOsu2GiPFG0xA&pid=News"
-  },
-  {
-   "id": "f5807b4ea1ec4014",
-   "title": "Tesla and SpaceX call off merger talks officially",
-   "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-07T14:53:18Z",
-   "fetchedAt": "2026-12-07T15:05:14Z",
-   "summary": "Tesla and SpaceX announced this morning that the two companies are no longer in talks to merge, ending perhaps the largest potential conglomeration between two companies in modern times. Tesla filed an 8-K with the SEC this morning that confirmed the two companies have ended talk",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/10/cybertruck-rocket-spacex-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "e948c2dbfcf998fa",
-   "title": "Tesla Roadster an SpaceX-Startrampe in Texas gesichtet",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOGZ6QXQ3d1hZVWpRY043MjU1ODlpX1gxUEhmRVdXbklmWE5wV183M2JreHZ6cXJQYnZOUEV0UFJ4b1NkSWlYODRrWnBNcHB0a3RSWGhxdGp4QVFTZDYtVXFCM3JrUWl3OURMY21mLXY4T1R1MzctOXlJeEtaLXBRamtQWQ?oc=5",
-   "source": "Tuningblog",
-   "topic": "tesla",
-   "published": "2026-12-07T14:30:16Z",
-   "fetchedAt": "2026-12-12T11:06:05Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "02b5cbf44038c607",
-   "title": "WoW: Blizzard warnt – Wer jetzt nicht sein UI sichert, ist selbst schuld",
-   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Midnight-Rollback-UI-1562067/",
-   "source": "PC Games",
-   "topic": "wow",
-   "published": "2026-12-07T14:30:00Z",
-   "fetchedAt": "2026-12-08T12:05:14Z",
-   "summary": "Blizzard ergreift harte Maßnahmen und führt in WoW Midnight einen Rollback durch. Wer jetzt nicht sein UI sichert, ist selbst schuld. Das müsst ihr tun: ...",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.q2aHkLorAqybxcwHPNAVHA&pid=News"
   }
  ]
 }
