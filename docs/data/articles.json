@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-18T02:05:10Z",
+ "generatedAt": "2026-12-18T03:05:11Z",
  "articles": [
+  {
+   "id": "f917453876559ded",
+   "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+   "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+   "source": "spaceflightnow.com",
+   "topic": "spacex",
+   "published": "2026-12-18T02:17:01Z",
+   "fetchedAt": "2026-12-18T03:05:11Z",
+   "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
+   "via": "https://spaceflightnow.com/feed/",
+   "matched": [],
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg"
+  },
   {
    "id": "a176a89ca1f12fcb",
    "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
@@ -197,6 +210,22 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56528-world-of-warcraft-holiday-sale-on-battle-net-shop-midnight-50-off.jpg"
+  },
+  {
+   "id": "c4db10e9e66ef26f",
+   "title": "Tesla Aktie: Mobilität statt Besitz",
+   "url": "https://www.aktiencheck.de/artikel/tesla-aktie-mobilitaet-statt-besitz",
+   "source": "aktiencheck.de",
+   "topic": "aktien",
+   "published": "2026-12-17T18:22:00Z",
+   "fetchedAt": "2026-12-18T03:05:11Z",
+   "summary": "Tesla erweitert sein Robotaxi-Netz, doch ein Unfall, offene Genehmigungen und schwächere Quartalszahlen erschweren den Übergang zum Mobilitätsdienst.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "46c0d968e88d0727",
@@ -1385,6 +1414,21 @@
    "image": "https://media0.faz.net/image/04adcf805c00/w3000h1687x0y156/202208/43600.0.1089024510/das-strafverfahren-gegen-drei.webp"
   },
   {
+   "id": "7215a564d8a29f55",
+   "title": "Dax springt über 25.000 Punkte - Singulus setzt Rally fort",
+   "url": "https://www.onvista.de/news/2026/12-17-dax-springt-ueber-25-000-punkte-singulus-setzt-rally-fort-41121301-19-26593592",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-16T16:57:00Z",
+   "fetchedAt": "2026-12-18T03:05:11Z",
+   "summary": "Der Dax hat sich am Donnerstag spürbar von seinen Vortagesverlusten erholt und dabei ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dBfzV_iaAzhhZ0ihTkIZzw&pid=News"
+  },
+  {
    "id": "680dbcd18d0247d9",
    "title": "WoW-Spieler standen für eine einzige Quest Schlange – jetzt greift Blizzard mit Hotfix ein",
    "url": "https://www.pcgames.de/World-of-Warcraft-Forever-Spiel-78891/News/Hotfix-16-Dezember-1562783/",
@@ -2214,6 +2258,21 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.EscDNLil_tyv7o_TfRABiA&pid=News"
+  },
+  {
+   "id": "b542dce3d04a8c4d",
+   "title": "Dax sinkt trotz KI-Erholung - Rheinmetall am Indexende",
+   "url": "https://www.onvista.de/news/2026/12-16-dax-sinkt-trotz-ki-erholung-rheinmetall-am-indexende-41121301-19-26593322",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-16T00:55:00Z",
+   "fetchedAt": "2026-12-18T03:05:11Z",
+   "summary": "Der Dax hat am Mittwoch seine Talfahrt fortgesetzt. Nachdem er schon zu Beginn unter ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7fSSfIkwpoXXptqBSG5zGA&pid=News"
   },
   {
    "id": "27e8e494cbefd148",
@@ -11279,67 +11338,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98KY9P0E3ZXRH7G3TZ70SFT/hi-how-binance-legal-victory-turned-it-into-wall-streets-favorite-crypto.png"
-  },
-  {
-   "id": "ead68d1b5402160a",
-   "title": "S&P 500 steuert 2026 auf ein durchschnittliches Renditejahr zu",
-   "url": "https://www.aktien.news/sp-500-steuert-2026-auf-ein-durchschnittliches-renditejahr-zu",
-   "source": "aktien.news",
-   "topic": "aktien",
-   "published": "2026-12-07T16:37:00Z",
-   "fetchedAt": "2026-12-08T16:05:13Z",
-   "summary": "Der S&P 500 kommt 2026 auf eine annualisierte Gesamtrendite von 7,1 Prozent – knapp unter dem Jahrhundertschnitt von 8 Prozent.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.hsQOCUfyCNcYhx5ay9EUcw&pid=News"
-  },
-  {
-   "id": "195931ac8de09b93",
-   "title": "Privatkauf des Tesla Cybercab bleibt vorerst die Ausnahme",
-   "url": "https://www.elektroauto-news.net/news/privatkauf-tesla-cybercab-bleibt-ausnahme",
-   "source": "Elektroauto-News.net",
-   "topic": "tesla",
-   "published": "2026-12-07T16:00:00Z",
-   "fetchedAt": "2026-12-08T05:05:13Z",
-   "summary": "Tesla will das Cybercab ab 2027 in größerem Umfang privat verkaufen. Zum Preis von rund 27.590 Euro kommt ein Pflicht-Abo für monatlich 275 Euro hinzu.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.pJ-T7V3dIe5tzVPyZLMYZA&pid=News"
-  },
-  {
-   "id": "006bba086f207f3e",
-   "title": "Sorgen um Verschlüsselung: Bitcoin massenhaft auf neue Adressen verschoben",
-   "url": "https://www.heise.de/news/Sorgen-um-Verschluesselung-Bitcoin-massenhaft-auf-neue-Adressen-verschoben-11552440.html",
-   "source": "heise online",
-   "topic": "crypto",
-   "published": "2026-12-07T16:00:00Z",
-   "fetchedAt": "2026-12-08T07:05:14Z",
-   "summary": "Nach den vagen Andeutungen über angeblich per KI entdeckte Schwächen in Verschlüsselungsverfahren werden massenhaft Bitcoin transferiert – um sie zu schützen.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.e_qkVUvzM4eqap9P1V-QTw&pid=News"
-  },
-  {
-   "id": "f9295cad20c69bab",
-   "title": "Ethereum-Preis",
-   "url": "https://www.okx.com/de/price/ethereum-eth",
-   "source": "okx",
-   "topic": "crypto",
-   "published": "2026-12-07T16:00:00Z",
-   "fetchedAt": "2026-12-08T07:42:32Z",
-   "summary": "Ethereum ist eine dezentralisierte Blockchain. Seine Kryptowährung ETH oder Ether hilft bei der Erstellung und Bereitstellung ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.okx.com/cdn/assets/imgs/778/CACC5AC2797F48E5A126C1DF834D970F.jpg",
-   "imgTried": true
   }
  ]
 }
