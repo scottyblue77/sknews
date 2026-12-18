@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-18T20:05:39Z",
+ "generatedAt": "2026-12-18T21:05:34Z",
  "articles": [
+  {
+   "id": "50386c518466b9ff",
+   "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+   "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-18T20:49:01Z",
+   "fetchedAt": "2026-12-18T21:05:34Z",
+   "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg"
+  },
+  {
+   "id": "e5e79ffa453eb7be",
+   "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+   "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-18T20:42:03Z",
+   "fetchedAt": "2026-12-18T21:05:34Z",
+   "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png"
+  },
   {
    "id": "7a748c7adf139051",
    "title": "Campfire Buffs No Longer Removed by Class Buffs",
@@ -173,6 +199,22 @@
    "image": "https://images.tagesschau.de/image/f081e973-e1bf-4775-8a3e-01de28b5aaaf/AAABooLzGSA/AAABnSSvrFg/16x9-big/ezb-574.jpg?width=1920"
   },
   {
+   "id": "271386d0efba027f",
+   "title": "BTC/EUR - Bitcoin Euro",
+   "url": "https://de.investing.com/crypto/bitcoin/btc-eur",
+   "source": "Investing",
+   "topic": "crypto",
+   "published": "2026-12-18T12:45:00Z",
+   "fetchedAt": "2026-12-18T21:05:34Z",
+   "summary": "Bitcoin Kurs Euro im Fokus: Alle wichtigen Daten auf einen Blick. Verfolgen Sie den aktuellen BTC EUR (Bitcoin Euro) Wechselkurs ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
    "id": "758beb3ab4ab7c78",
    "title": "Private Altersvorsorge: Makler verklagen Scalable wegen Werbeversprechen",
    "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/klage-gegen-scalable-capital-makler-werfen-bank-irrefuehrende-werbung-zu-altersvorsorgedepot-vor-accg-201785065.html",
@@ -223,6 +265,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg"
+  },
+  {
+   "id": "0d27b96fd2af40fb",
+   "title": "Aktien steigen und der S&P 500 steuert auf seinen besten 3-Tages-Lauf seit 2025 zu, da die Ängste vor KI nachlassen.",
+   "url": "https://de.qz.com/stocks-rally-sp500-three-day-run-ai-fears-ease-121826",
+   "source": "de.qz",
+   "topic": "aktien",
+   "published": "2026-12-18T10:28:00Z",
+   "fetchedAt": "2026-12-18T21:05:34Z",
+   "summary": "Alle 11 Sektoren des S&P 500 liegen im Plus und der Nasdaq 100 ist um 1,4 % gestiegen (Stand 12:44 Uhr in New York), während Investoren Microns Prognose abwägen.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.QUll-xaxxBRWwDqcBNwcFQ&pid=News"
   },
   {
    "id": "68a2fcf339e867d1",
@@ -557,6 +614,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg"
+  },
+  {
+   "id": "df52c77934e740d2",
+   "title": "Elon Musk News: Aktuelle Nachrichten von heute zum SpaceX & Tesla Gründer & Milliardär",
+   "url": "https://www.handelsblatt.com/themen/elon-musk",
+   "source": "Handelsblatt",
+   "topic": "aktien",
+   "published": "2026-12-18T04:29:00Z",
+   "fetchedAt": "2026-12-18T21:05:34Z",
+   "summary": "Elon Musk News: Aktuelle Nachrichten & Schlagzeilen zum Gründer von SpaceX ✓ Tesla ✓ und Eigentümer von X (ehemals Twitter) ► Überblick zum Milliardär beim Handelsblatt ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.B-vuAAMt9symHFubG-WZlQ&pid=News"
   },
   {
    "id": "41915a50a6518069",
@@ -3520,6 +3592,19 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.IQ1Obc0h9cc0Rt7q69JOYA&pid=News"
+  },
+  {
+   "id": "69ab4f12f9292e70",
+   "title": "AfD in Sachsen-Anhalt: Nur Naive warten darauf, dass sich die AfD entzaubert",
+   "url": "https://www.faz.net/aktuell/wirtschaft/afd-in-sachsen-anhalt-warum-ihre-wirtschaftspolitik-nicht-isoliert-bewertet-werden-darf-201766797.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-16T05:32:57Z",
+   "fetchedAt": "2026-12-18T21:05:34Z",
+   "summary": "So wie es kein richtiges Leben im Falschen gibt, so gibt es auch keine gute Wirtschaftspolitik, die auf die Ziele einer als gesichert rechtsextrem eingestuften Partei einzahlt.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/fc5b375d0158/w4635h2607x0y198/202612/7e2b32dd-2460-49f8-8465-7c60a02ef391/peter-kurth-rechts-wird-in.webp"
   },
   {
    "id": "c1ea8ef66840bb2c",
@@ -11345,87 +11430,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56396-datamined-class-changes-and-tier-set-tuning-for-patch-12-2-ptr.jpg"
-  },
-  {
-   "id": "190cbd3a6d27346e",
-   "title": "DAX vor Fed‑Zinsentscheid fester erwartet – BMW, Mercedes‑Benz, VW, TUI und Infineon im Blickpunkt",
-   "url": "https://www.deraktionaer.de/artikel/aktien/dax-vor-fed-zinsentscheid-fester-erwartet-bmw-mercedes-benz-vw-tui-und-infineon-im-blickpunkt-20465150.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-08T22:42:00Z",
-   "fetchedAt": "2026-12-09T09:05:15Z",
-   "summary": "DAX fiel nach schwachen Industriedaten um 0,2%. Fed-Zinserhöhung und Tui-Zahlen stehen bevor. Anleger beobachten US-Börsen und Asien folgt dem Abwärtstrend.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
-  },
-  {
-   "id": "d67eaab815eeedfa",
-   "title": "Patch 12.2 PTR - Build 71330",
-   "url": "https://www.mmo-champion.com/content/14768-Patch-12-2-PTR-Build-71330",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-08T22:39:00Z",
-   "fetchedAt": "2026-12-08T23:05:15Z",
-   "summary": "Patch 12.2 PTR - Build 71330 Build 71330 has been deployed to the Public Test Realms. New Icons Midnight: Eclipse PTR Development Notes - December 8, 2026 Blizzard has posted the development notes for Build 71330. New Housing Decor This build brings 4 new decor items . Achievemen",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "https://media.mmo-champion.com/images/news/2026/september/thumb/ptrdevelopmentnotes.jpg"
-  },
-  {
-   "id": "ea15ac84d7f4bced",
-   "title": "Midnight: Eclipse PTR Development Notes - December 8, 2026",
-   "url": "https://www.mmo-champion.com/content/14767-Midnight-Eclipse-PTR-Development-Notes-December-8-2026",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-08T22:10:00Z",
-   "fetchedAt": "2026-12-08T23:05:15Z",
-   "summary": "Midnight: Eclipse PTR Development Notes - December 8, 2026 Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Midnight Season 3 Normal and Mythic raid and lair testing this week. Raid schedule here . Mythic+ dungeon testing this week: Iron Docks, Stonecore, Underrot",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "334e6d3b9453057e",
-   "title": "More Class Changes and Increased Conquest Rewards - Patch 12.2 Development Notes",
-   "url": "https://www.wowhead.com/news=384150/more-class-changes-and-increased-conquest-rewards-patch-12-2-development-notes",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-08T22:08:12Z",
-   "fetchedAt": "2026-12-08T23:05:15Z",
-   "summary": "Blizzard has posted Patch 12.2 development notes for this week, which includes more class changes and an increase to Conquest rewards! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56394-more-class-changes-and-increased-conquest-rewards-patch-12-2-development-notes.jpg"
-  },
-  {
-   "id": "1b59ff7215aff6c4",
-   "title": "Midnight Season 3 Delves Features Optional Challenges for Increased Rewards",
-   "url": "https://www.wowhead.com/news=384147/midnight-season-3-delves-features-optional-challenges-for-increased-rewards",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-08T21:39:57Z",
-   "fetchedAt": "2026-12-08T22:05:23Z",
-   "summary": "Players can get increased rewards in Season 3 Delves by activating optional challenges, such as having only one life or capping their item level at 324! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56389-midnight-season-3-delves-features-optional-challenges-for-increased-rewards.jpg"
-  },
-  {
-   "id": "d660b9b01213a6df",
-   "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
-   "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-08T21:19:13Z",
-   "fetchedAt": "2026-12-08T22:05:23Z",
-   "summary": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png"
   }
  ]
 }
