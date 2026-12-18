@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-18T21:05:34Z",
+ "generatedAt": "2026-12-18T22:05:15Z",
  "articles": [
+  {
+   "id": "5a5ec8d84c76552f",
+   "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+   "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-18T21:31:21Z",
+   "fetchedAt": "2026-12-18T22:05:15Z",
+   "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png"
+  },
+  {
+   "id": "3fe4ed0d1b65ba47",
+   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-18T21:09:22Z",
+   "fetchedAt": "2026-12-18T22:05:15Z",
+   "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg"
+  },
   {
    "id": "50386c518466b9ff",
    "title": "French Parliament passes 2027 budget without stablecoin swap tax",
@@ -355,6 +381,21 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ohleH7QDx5Vki20YXjNI3A&pid=News"
+  },
+  {
+   "id": "b9ed0980e5b79052",
+   "title": "Airbus A350 startet mit Starlink bei Lufthansa",
+   "url": "https://www.nau.ch/news/europa/airbus-a350-startet-mit-starlink-bei-lufthansa-67217467",
+   "source": "Nau.ch",
+   "topic": "spacex",
+   "published": "2026-12-18T08:30:00Z",
+   "fetchedAt": "2026-12-18T22:05:15Z",
+   "summary": "Lufthansa führt Starlink-Internet auf Langstreckenflügen ein. Der Airbus A350-1000 ist bereits mit der neuen Satellitentechnik unterwegs.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.OWAxWbLgWTVw0V9pwF954Q&pid=News"
   },
   {
    "id": "3777c06d8d786e24",
@@ -7850,6 +7891,21 @@
    "imgTried": true
   },
   {
+   "id": "a38eb3eca12eade6",
+   "title": "KI als Bedrohung für Bitcoin und Online-Banking: Was wirklich dran ist",
+   "url": "https://www.faz.net/aktuell/finanzen/ki-als-bedrohung-fuer-bitcoin-und-online-banking-was-wirklich-dran-ist-accg-201766896.html",
+   "source": "FAZ.NET",
+   "topic": "crypto",
+   "published": "2026-12-11T23:46:00Z",
+   "fetchedAt": "2026-12-18T22:05:15Z",
+   "summary": "Es gibt immer neue Gerüchte über Bedrohungen für Passwörter, Konten und den Bitcoin durch Künstliche Intelligenz. Da ist etwas dran – aber anders, als man denkt.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.whv-1qxTNL60BoKzWjNC7Q&pid=News"
+  },
+  {
    "id": "5613232662868b79",
    "title": "US lawmaker moves to block CFTC’s prediction market framework",
    "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11219,6 +11275,21 @@
    "image": "https://www.bing.com/th?id=ONUT.hjp9gww_C7h-I_0dNPbs9g&pid=News"
   },
   {
+   "id": "7af842dc25bd4a4a",
+   "title": "Der TagStarlink-Internet: Hat Elon Musks Vater für die Hamas vermittelt?",
+   "url": "https://www.n-tv.de/der_tag/Starlink-Internet-Hat-Elon-Musks-Vater-fuer-die-Hamas-vermittelt-id31627227.html",
+   "source": "n-tv",
+   "topic": "spacex",
+   "published": "2026-12-09T04:55:00Z",
+   "fetchedAt": "2026-12-18T22:05:15Z",
+   "summary": "Der Vater des Tech-Milliardärs Elon Musk, Errol Musk, will nach eigenen Angaben derjenige gewesen sein, der zwischen seinem Sohn und der terroristischen Palästinenserorganisation Hamas im Gazastreifen ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.q3y0ZqNS4mTBmB6YQNL0Ig&pid=News"
+  },
+  {
    "id": "78701fdedf2d46bb",
    "title": "Vermögen aufbauen: Wie Sie mit Wertpapieren die Rente aufbessern",
    "url": "https://www.faz.net/aktuell/finanzen/tipps-von-profis-wie-man-mit-wertpapieren-die-rente-aufbessert-accg-201740776.html",
@@ -11361,75 +11432,6 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.KMr_5_N6I7sAU_llPKvfxg&pid=News"
-  },
-  {
-   "id": "13e19eea48a6c981",
-   "title": "Börse: Dax im Plus vor Zinserhöhung der Fed, VW-Aktie im Plus trotz Gewinnwarnung",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/b%C3%B6rse-dax-im-plus-vor-zinserh%C3%B6hung-der-fed-vw-aktie-im-plus-trotz-gewinnwarnung/ar-AA2jaKqb",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-12-08T23:59:00Z",
-   "fetchedAt": "2026-12-09T09:05:15Z",
-   "summary": "Der Dax legt vor der Zinsentscheidung der US-Notenbank zu. Beobachter erwarten eine Zinserhöhung. Die Wall Street setzt zur Erholung an.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
-  },
-  {
-   "id": "30ec92ddc33269b0",
-   "title": "DAX-Check LIVE: Heidelberg Materials, Porsche SE, SAP, Schott Pharma, Singulus, TUI im Fokus",
-   "url": "https://www.deraktionaer.de/videos/dax-checklive/dax-check-live-heidelberg-materials-porsche-se-sap-schott-pharma-singulus-tui-im-fokus-20465416.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-08T23:44:00Z",
-   "fetchedAt": "2026-12-09T09:05:15Z",
-   "summary": "DAX steigt auf 25.759 Punkte, unterstützt von sinkenden Renditen. Volkswagen und TUI glänzen, während Infineon unter Druck bleibt. Fokus auf Fed-Entscheid.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.igk0oRHG9Gn0fbFP9_WrjQ&pid=News"
-  },
-  {
-   "id": "8dd29e7039ab3821",
-   "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
-   "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-08T23:35:03Z",
-   "fetchedAt": "2026-12-09T00:05:15Z",
-   "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BYZMHB4FCTH4X4ZJBGEX15/hi-how-to-buy-bitcoin-gamestop.jpg"
-  },
-  {
-   "id": "a3abd4f467ceacfe",
-   "title": "What do Fabled Stats Do on Gear in Patch 12.2?",
-   "url": "https://www.wowhead.com/news=384149/what-do-fabled-stats-do-on-gear-in-patch-12-2",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-08T23:32:50Z",
-   "fetchedAt": "2026-12-09T00:05:15Z",
-   "summary": "New in Patch 12.2, Fabled gear will have new effects and stats - but what do those stats actually do? Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56390-what-do-fabled-stats-do-on-gear-in-patch-12-2.jpg"
-  },
-  {
-   "id": "dcfe6f9750bf9a69",
-   "title": "Datamined Class Changes and Tier Set Tuning for Patch 12.2 PTR",
-   "url": "https://www.wowhead.com/news=384152/datamined-class-changes-and-tier-set-tuning-for-patch-12-2-ptr",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-08T22:53:08Z",
-   "fetchedAt": "2026-12-08T23:05:15Z",
-   "summary": "Here are the datamined class changes for this week's Patch 12.2 PTR build, which seems to include a Holy Paladin change not listed in the development notes. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56396-datamined-class-changes-and-tier-set-tuning-for-patch-12-2-ptr.jpg"
   }
  ]
 }
