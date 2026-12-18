@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T18:54:38Z",
+ "generatedAt": "2026-12-18T19:05:15Z",
  "articles": [
   {
    "id": "7a748c7adf139051",
@@ -831,6 +831,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "e1cf192936044ec9",
+   "title": "Dax schließt im Plus – MTU-Aktie sackt ab",
+   "url": "https://www.msn.com/de-de/finanzen/top-aktien/dax-notiert-im-plus-micron-rutsch-belastet-deutsche-chipwerte-nicht/ar-AA2jQf7S",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-18T00:25:57Z",
+   "fetchedAt": "2026-12-18T19:05:15Z",
+   "summary": "Dax notiert leicht im Plus – KI-Werte mit Gewinnen ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wDARceEqAzdcBu_gQSLSOw&pid=News"
   },
   {
    "id": "cc113a77f01053d7",
@@ -11411,21 +11426,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png"
-  },
-  {
-   "id": "6533cce117ad7ac7",
-   "title": "Tesla-Aktie nach dem Kurssturz: Was ist der Konzern ohne SpaceX-Fusion wert?",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUW9qd0VabmNxVjNFN2EwdHRQdDBZaU9vQXRFNmpuQlAyV04ta0luTEhYVXZWVEp5VEl5aVRWYS00bG1FWUh5VS11ZmxKMkJKWWxLTkt0aWc3WnNzZWh4T0psbW9tUHM5TjlhSFQ3eTk5RUdoSDVzbnFRdE83UE1Ja1pyODJlVmo1bXBnWk5sbUY1LVBlSlRIUGpwVGVlZnpIUzVBci1UOVpjYXFhcGFJYllpdW1oeU81Z05CVEJVZXRaRXNyV3psTC1tWTJVeFFZek1SRHFLcm5GaloxSHhZY0IwMU8xdw?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-12-08T21:11:10Z",
-   "fetchedAt": "2026-12-13T16:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
   }
  ]
 }
