@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-18T22:05:15Z",
+ "generatedAt": "2026-12-18T22:47:48Z",
  "articles": [
+  {
+   "id": "a9525f226e582ba6",
+   "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
+   "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+   "source": "spaceflightnow.com",
+   "topic": "spacex",
+   "published": "2026-12-18T22:46:37Z",
+   "fetchedAt": "2026-12-18T22:47:48Z",
+   "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled during a window that opens at 3:53 a.m. EST (0853 UTC).",
+   "via": "https://spaceflightnow.com/feed/",
+   "matched": [],
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261218_Leo_Falcon-4_fairing.jpeg"
+  },
+  {
+   "id": "7716747f305c0e29",
+   "title": "New Red Eye Customization Available for Blood Elves in Patch 12.2",
+   "url": "https://www.wowhead.com/news=384229/new-red-eye-customization-available-for-blood-elves-in-patch-12-2",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-18T22:45:07Z",
+   "fetchedAt": "2026-12-18T22:47:48Z",
+   "summary": "New Red Eye customizations are available for Blood Elves in Patch 12.2 that aren't tied to the Dark Ranger customization! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56480-new-red-eye-customization-available-for-blood-elves-in-patch-12-2.jpg"
+  },
+  {
+   "id": "bf5128732090b2ea",
+   "title": "Binance restricts KuCoin transactions following EU sanctions",
+   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-18T22:05:48Z",
+   "fetchedAt": "2026-12-18T22:47:48Z",
+   "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png"
+  },
   {
    "id": "5a5ec8d84c76552f",
    "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
@@ -11386,52 +11425,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56400-another-omnium-folio-fix-midnight-hotfixes-for-december-8th.jpg"
-  },
-  {
-   "id": "74857634c674cb2f",
-   "title": "Tesla Aktie News: Tesla am Mittwochabend im Minus",
-   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-13-11-2026-14752043",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-12-09T01:12:00Z",
-   "fetchedAt": "2026-12-09T22:05:17Z",
-   "summary": "Zu den Hoffnungsträgern des Tages zählt am Donnerstagabend die Aktie von Tesla. Die Aktionäre schickten das Papier von Tesla ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "fb70e45e737d1673",
-   "title": "Invesco S&P 500 UCITS ETF (Dist) Kurs - 1 Jahr",
-   "url": "https://www.finanzen.ch/etf/invesco-sp-500-etf-ie00byml9w36",
-   "source": "finanzen.ch",
-   "topic": "aktien",
-   "published": "2026-12-09T01:12:00Z",
-   "fetchedAt": "2026-12-13T02:05:21Z",
-   "summary": "INVESCO S&P 500 UCITS ETF (DIST) - (Valor:29885363/ ISIN: IE00BYML9W36 ) - Alle wichtigen Informationen, Kursdaten, Charts und News.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.qklqnqwzgq9aivlUkudsXg&pid=News"
-  },
-  {
-   "id": "f9e3543fc060f1d5",
-   "title": "Bitcoin, Ethereum, Ripple & Co.: Wie sich die Kryptokurse am Mittwochvormittag entwickeln",
-   "url": "https://www.msn.com/de-de/nachrichten/other/bitcoin-ethereum-ripple-co-wie-sich-die-kryptokurse-am-mittwochvormittag-entwickeln/ar-AA2jbqIU",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-12-09T00:48:20Z",
-   "fetchedAt": "2026-12-09T10:05:17Z",
-   "summary": "Aktueller Marktbericht zu Bitcoinkurs, Etherkurs und Ripplekurs.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.KMr_5_N6I7sAU_llPKvfxg&pid=News"
   }
  ]
 }
