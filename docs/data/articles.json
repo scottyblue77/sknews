@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T05:05:16Z",
+ "generatedAt": "2026-12-18T06:05:14Z",
  "articles": [
   {
    "id": "07fb9f9f3b20f6df",
@@ -79,6 +79,21 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg"
+  },
+  {
+   "id": "88819e2c13199505",
+   "title": "DAX‑Prognose: Stabil, großer Verfallstag – Micron, Infineon, Omterra, Siemens, Nike, Nvidia im Fokus",
+   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-stabil-grosser-verfallstag-micron-infineon-omterra-siemens-nike-nvidia-im-fokus-20474805.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-17T22:05:00Z",
+   "fetchedAt": "2026-12-18T06:05:14Z",
+   "summary": "DAX zeigt sich stabil, Micron bremst Chip-Rally. Infineon im Fokus Wichtige Daten und Verfall stehen bevor. Wall Street legt stark zu.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
   },
   {
    "id": "f9b23376cfec7dae",
@@ -11326,19 +11341,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.qXxXAr2IDFTtlKUlbm3lYQ&pid=News"
-  },
-  {
-   "id": "ad4491b1b7d5220d",
-   "title": "Börse: Dax unter Druck, KI-Sektor verunsichert Anleger, Tesla fällt zweistellig",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-im-minus-zum-wochenstart-bitcoin-erholt-sich-vom-kursrutsch-a-cf98d99d-ee5a-4272-88af-91fb9c2e897e#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-07T17:22:00Z",
-   "fetchedAt": "2026-12-17T17:05:29Z",
-   "summary": "Der deutsche Leitindex schließt mit Verlusten. Anleger sorgen sich weiter um den KI-Sektor, Techwerte stehen unter Druck. Die Tesla-Aktie bricht zweistellig ein. Der Bitcoin erholt sich.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   }
  ]
 }
