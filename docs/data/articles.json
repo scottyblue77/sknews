@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T03:05:11Z",
+ "generatedAt": "2026-12-18T04:05:18Z",
  "articles": [
   {
    "id": "f917453876559ded",
@@ -676,6 +676,21 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2025/03/Elon-Musk-Trump-Tesla-White-House-4-1000x600.jpg",
    "imgTried": true
+  },
+  {
+   "id": "fc91b3d0dee0b75a",
+   "title": "Starlink im Flugzeug: So prüft ihr, ob euer Flug schnelles WLAN hat",
+   "url": "https://www.businessinsider.de/wirtschaft/starlink-im-flugzeug-so-prueft-ihr-ob-euer-flug-schnelles-wlan-hat/ybr7t7n/",
+   "source": "Business Insider Deutschland",
+   "topic": "spacex",
+   "published": "2026-12-17T07:02:00Z",
+   "fetchedAt": "2026-12-18T04:05:18Z",
+   "summary": "Hat euer Flug Starlink? BUSINESS INSIDER erklärt, mit welchen Online-Tools ihr schon vor der Reise prüfen könnt, ob euch schnelles WLAN im Flugzeug erwartet – doch es gibt einen Haken.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7Z0HI0UVUJ0X5MlslL5boA&pid=News"
   },
   {
    "id": "225f76c07f812704",
@@ -11325,19 +11340,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.gU8k84NzYXwKyGFBgtiRZg&pid=News"
-  },
-  {
-   "id": "67fbf44b70b6d215",
-   "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-   "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-07T16:52:29Z",
-   "fetchedAt": "2026-12-07T17:05:13Z",
-   "summary": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98KY9P0E3ZXRH7G3TZ70SFT/hi-how-binance-legal-victory-turned-it-into-wall-streets-favorite-crypto.png"
   }
  ]
 }
