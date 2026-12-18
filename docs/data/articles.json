@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-18T08:05:31Z",
+ "generatedAt": "2026-12-18T09:05:16Z",
  "articles": [
+  {
+   "id": "3777c06d8d786e24",
+   "title": "Börse: Dax-Erholung stockt, Techwerte im Fokus",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-erholung-stockt-techwerte-im-fokus-a-a80f0bf0-f4ab-4aaa-8e18-ede9628a1789#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-18T08:16:00Z",
+   "fetchedAt": "2026-12-18T09:05:16Z",
+   "summary": "Nach der Rallye an der Wall Street fehlt dem Dax der Schwung. Techwerte stehen im Fokus. Die Ölpreise stabilisieren sich.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
   {
    "id": "7c85bfac8a8555b6",
    "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
@@ -119,6 +132,37 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg"
+  },
+  {
+   "id": "f3f9e87eb29efaa5",
+   "title": "Gelingt der Turnaround? Nasdaq 100, S&P 500, Nvidia, Micron, Nike, Robinhood, Bitcoin im Check",
+   "url": "https://www.deraktionaer.de/videos/heavytraderz/gelingt-der-turnaround-nasdaq-100-sp-500-nvidia-micron-nike-robinhood-bitcoin-im-check-20475033.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-18T00:36:00Z",
+   "fetchedAt": "2026-12-18T09:05:16Z",
+   "summary": "Die US-Börsen erholten sich stark, angeführt von Nvidia. Chipwerte stiegen, während Nike enttäuschte. Krypto bleibt volatil, Moderna sprang um 22%.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.mf1HwDfVRPGVzpM2VUByZw&pid=News"
+  },
+  {
+   "id": "1b48d405124656dd",
+   "title": "Dax öffnet kaum verändert bei über 25.000 Punkten",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/dax-%C3%B6ffnet-kaum-ver%C3%A4ndert-bei-%C3%BCber-25-000-punkten/ar-AA2jQf7S?ocid=BingNewsVerp",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-18T00:25:57Z",
+   "fetchedAt": "2026-12-18T09:05:16Z",
+   "summary": "Dax öffnet kaum verändert bei über 25.000 Punkten",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "cc113a77f01053d7",
@@ -11305,47 +11349,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png"
-  },
-  {
-   "id": "6b3c0dd2396d30a8",
-   "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
-   "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-07T22:05:31Z",
-   "fetchedAt": "2026-12-07T23:05:14Z",
-   "summary": "The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png"
-  },
-  {
-   "id": "3d7b3f3260957ff3",
-   "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-   "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-07T21:21:48Z",
-   "fetchedAt": "2026-12-07T21:53:50Z",
-   "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992MQ7GK67VNMY4MT68XN6Z/hi-what-determines-bitcoins-price-across-exchanges.png"
-  },
-  {
-   "id": "65cc91284b02908d",
-   "title": "Tesla-Aktie an der NASDAQ unter Druck: Dieser Streitpunkt brachte den SpaceX-Deal zu Fall",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQX3NieVBnVDQycXpxeEFoYlBfQnJKMVR1UUlVeE9OeDYzalB2ZUk0bVc1Uk9kc3FYRUZGN242UXpKSWRjUGh6UXFqOHp6TXJfUTItaFFETXdsN3B3Wjl5dnQwZEZCNTlZcVB1aUJTTERHa196Y1NJUVNaOUVRQklYa19mNHJVUVd6bkhrOGg4MEQzR2NiLVZ1X1JiWFpPODhfYXByZm01b0tsOHNQX0hUdlJLMUhFUkFudHdtZDVkemE1Y3FTV2NvMEZvdWQteWRVTVhLNTJ0YVdlU3pSTmNsc1hTN3Jkc3RUYUE?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-12-07T21:04:00Z",
-   "fetchedAt": "2026-12-13T16:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
   }
  ]
 }
