@@ -1,6 +1,33 @@
 {
- "generatedAt": "2026-12-18T04:05:18Z",
+ "generatedAt": "2026-12-18T05:05:16Z",
  "articles": [
+  {
+   "id": "07fb9f9f3b20f6df",
+   "title": "Elon Musk boosts the case for keeping oil and gas while betting on solar",
+   "url": "https://www.teslarati.com/elon-musk-oil-gas-energy-transition/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-18T04:51:58Z",
+   "fetchedAt": "2026-12-18T05:05:16Z",
+   "summary": "Musk reposted a case against abandoning oil and gas early, days after praising China's solar. The post Elon Musk boosts the case for keeping oil and gas while betting on solar appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/elon-musk-solar-farm-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "35a582af38715bfd",
+   "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+   "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-18T04:43:46Z",
+   "fetchedAt": "2026-12-18T05:05:16Z",
+   "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg"
+  },
   {
    "id": "f917453876559ded",
    "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
@@ -11312,34 +11339,6 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "2499c6541e9c45bb",
-   "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-   "url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-07T17:17:35Z",
-   "fetchedAt": "2026-12-07T18:05:13Z",
-   "summary": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98NWD44PFFMBTSD7W9P0MH1/article-covers-159187-bitcoin-fomc-reaction-btc-price-new-76-5-k-record-1280x853.webp"
-  },
-  {
-   "id": "cbe25d452a856d06",
-   "title": "Bitcoin & Altcoins: Was steckt hinter dem Crash – und was jetzt?",
-   "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-altcoins-was-steckt-hinter-dem-crash-und-was-jetzt-20464556.html",
-   "source": "DER AKTIONÄR",
-   "topic": "crypto",
-   "published": "2026-12-07T17:09:00Z",
-   "fetchedAt": "2026-12-08T15:05:13Z",
-   "summary": "Bitcoin bei 41.000 Dollar: Chefkorrespondentin Johanna Krämer und Krypto-Experte Oliver Michel ordnen Crash, Fed, Inflation und Kaufchancen ein.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.gU8k84NzYXwKyGFBgtiRZg&pid=News"
   }
  ]
 }
