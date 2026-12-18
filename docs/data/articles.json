@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-18T13:05:16Z",
+ "generatedAt": "2026-12-18T13:52:30Z",
  "articles": [
+  {
+   "id": "065b1d0a1b299b40",
+   "title": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-18T13:15:30Z",
+   "fetchedAt": "2026-12-18T13:52:30Z",
+   "summary": "Die EZB erwartet weiter eine hartnäckige Inflation und fährt dabei auf Sicht. Entsprechend dürfte im kommenden Jahr mit einem weiteren Zinsschritt zu rechnen sein.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/f081e973-e1bf-4775-8a3e-01de28b5aaaf/AAABooLzGSA/AAABnSSvrFg/16x9-big/ezb-574.jpg?width=1920"
+  },
   {
    "id": "758beb3ab4ab7c78",
    "title": "Private Altersvorsorge: Makler verklagen Scalable wegen Werbeversprechen",
@@ -144,6 +157,36 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/af4ade31-885c-454e-9f9b-3f597efa4ad4_w520_r2.08_fpx48.63_fpy44.98.jpg"
+  },
+  {
+   "id": "59a96b145047ae4f",
+   "title": "Lufthansa führt Starlink auf der Langstrecke ein",
+   "url": "https://www.touristik-aktuell.de/verkehr/lufthansa-starlink-langstrecke/",
+   "source": "touristik aktuell",
+   "topic": "spacex",
+   "published": "2026-12-18T05:18:00Z",
+   "fetchedAt": "2026-12-18T13:52:30Z",
+   "summary": "Lufthansa startet Starlink-Internet auf der Langstrecke: Ab Dezember im A350-1000, bis 2029 in der gesamten Flotte. Highspeed-WLAN gratis für Statuskunden.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.QvykIvgjs0bW8kDLKRgAxw&pid=News"
+  },
+  {
+   "id": "74d96bff6a88e912",
+   "title": "Surfen über den Wolken: Lufthansa rüstet Langstreckenflieger mit Starlink-Internet auf",
+   "url": "https://www.fnp.de/frankfurt/lufthansa-startet-starlink-wlan-auf-langstreckenfluegen-94645247.html",
+   "source": "Frankfurter Neue Presse",
+   "topic": "spacex",
+   "published": "2026-12-18T05:00:00Z",
+   "fetchedAt": "2026-12-18T13:52:30Z",
+   "summary": "Lufthansa rüstet ihre Langstreckenjets mit Starlink-Internet von SpaceX aus. Der erste Airbus A350 ist bereits mit Highspeed-WLAN abgehoben.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.omdiG-wpn3AmJ8PaarRqrw&pid=News"
   },
   {
    "id": "07fb9f9f3b20f6df",
@@ -442,6 +485,22 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.BdtZ6djZ4jhCu0p4gL1LUQ&pid=News"
+  },
+  {
+   "id": "338b607231715509",
+   "title": "DAX – Kursanstiege könnten weitere Kaufsignale auslösen",
+   "url": "https://www.onvista.de/news/2026/12-18-dax-kursanstiege-koennten-weitere-kaufsignale-ausloesen-0-0-26594215",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-17T23:31:00Z",
+   "fetchedAt": "2026-12-18T13:52:30Z",
+   "summary": "Im Durchschnitt erleiden 7 von 10 Kleinanlegern Verluste beim Handel mit Turbo-Zertifikaten. Turbo-Zertifikate sind hoch risikoreiche Produkte und nicht für langfristige Anlagestrategien geeignet. Der ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.onvista.de/og/onvista.png?v=2",
+   "imgTried": true
   },
   {
    "id": "5ad04710fa3338e5",
@@ -858,6 +917,22 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.isK0ppUD0L9ROXDAtWgi_Q&pid=News"
+  },
+  {
+   "id": "5c3b72b3194a0cc7",
+   "title": "Tesla: Kaufsignal voraus",
+   "url": "https://www.deraktionaer.de/artikel/aktien/tesla-kaufsignal-voraus-20474968.html",
+   "source": "DER AKTIONÄR",
+   "topic": "tesla",
+   "published": "2026-12-17T16:13:00Z",
+   "fetchedAt": "2026-12-18T13:52:30Z",
+   "summary": "Tesla-Aktie steigt dank EU-Zulassung für verbessertes Fahrassistenzsystem. Analysten sehen Wachstumspotenzial und setzen Kursziel bei 380 Dollar.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla Aktie",
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.V5hNKbkg9_lYRbs7zHXXaw&pid=News"
   },
   {
    "id": "717686cfa98c184f",
@@ -4552,6 +4627,21 @@
    "image": "https://www.bing.com/th?id=ORMS.3f855fbd7d04a46c0a4ec6d5e07967e6&pid=News"
   },
   {
+   "id": "8c320d40077f3077",
+   "title": "Tesla vor EU-Zulassung: Was das neue Fahrassistenzsystem kann und was nicht",
+   "url": "https://www.nachrichten.at/wirtschaft/tesla-vor-eu-zulassung-was-das-neue-fahrassistenzsystem-kann-und-was-nicht;art15,4242220",
+   "source": "Oberösterreichische Nachrichten",
+   "topic": "tesla",
+   "published": "2026-12-15T04:50:00Z",
+   "fetchedAt": "2026-12-18T13:52:30Z",
+   "summary": "Teslas Fahrassistenzsystem steht vor der EU-weiten Zulassung. Was die Software im Straßenverkehr übernehmen kann und warum der Fahrer weiterhin verantwortlich bleibt.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.veWxb97oy82UJ0tA9bGpNg&pid=News"
+  },
+  {
    "id": "9d9416c3cd919ec5",
    "title": "Dax-Aufsichtsräte verdienen mehr - VW und Deutsche Bank vorn",
    "url": "https://www.t-online.de/finanzen/boersen-news/id_101577814/dax-aufsichtsraete-verdienen-mehr-vw-und-deutsche-bank-vorn.html",
@@ -5703,6 +5793,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T3PQVVXBW1R2DCVTM6Z7R1/vitalik-portrait-crypto-002.jpg"
+  },
+  {
+   "id": "c0dfacb4f1c9a97e",
+   "title": "Aktuell: EU vor Votum über Tesla-Assistenz TAD – Minister Bilger sieht gute Konsens-Chancen",
+   "url": "https://teslamag.de/news/tesla-assistent-tad-kommission-eu-zulassung-veraendert-werden-67880",
+   "source": "Teslamag.de",
+   "topic": "tesla",
+   "published": "2026-12-14T11:16:00Z",
+   "fetchedAt": "2026-12-18T13:52:30Z",
+   "summary": "Im Dezember könnte ein EU-Ausschuss über die Zulassung der Tesla-Assistenz TAD (früher FSD) entscheiden. Vorher sollen Änderungen nötig sein ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://teslamag.de/wp-content/uploads/tesla-fsd-cockpit-hands-off.jpg",
+   "imgTried": true
   },
   {
    "id": "fbbe08e06601fe72",
@@ -10875,6 +10981,19 @@
    "imgTried": true
   },
   {
+   "id": "3cf995dd2903723d",
+   "title": "Börse: Dax-Erholung wackelt vor Fed-Zinsentscheid, Nvidia stützt Halbleiter",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-startet-mit-gewinnen-anleger-vor-fed-zinsentscheid-vorsichtig-a-7aa1be97-8ad9-49f7-b005-3a6c33af3b2b#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-08T17:13:00Z",
+   "fetchedAt": "2026-12-18T13:52:30Z",
+   "summary": "Der Dax schließt am Dienstag vor der anstehenden Feld-Zinsentscheidung schwächer. Im Sog der letzten Nvidia-Stabilisierung geht es für deutsche Halbleiterwerte nach oben. Auch an der Wall Street stehen die Zeichen auf Erholung.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
    "id": "de99ccaf50e4125f",
    "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
    "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11263,121 +11382,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AK1ZWSJFEPGBGJZJ780XMG/apecoin-token.jpg"
-  },
-  {
-   "id": "3b75466b2ccef06e",
-   "title": "DAX greift vor Fed‑Entscheidung an – Singulus‑Hype setzt sich fort",
-   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/dax-greift-vor-fed-entscheidung-an-singulus-hype-setzt-sich-fort-20465432.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-08T11:00:00Z",
-   "fetchedAt": "2026-12-09T08:05:17Z",
-   "summary": "Der DAX zeigt trotz schwacher Vorgaben Stabilität. Fed-Entscheidung und Broadcom-Zahlen sorgen für Unsicherheit. Wichtige Unternehmen stehen im Fokus.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.AJw37GwWqkKBOGvKyZ1jhA&pid=News"
-  },
-  {
-   "id": "c946ce0323fe71fb",
-   "title": "Vorerst keine Fusion: Tesla und SpaceX brechen Gespräche ab",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbVotQ3NFcUNNQUoxS1p4V0tUb1VvMDJiNWpzUlQ3T1FZVlBfMEZWbndTY1V0ZlRRNW5wR09oTjkyb1dEQzlpTkpqdS1KelYtZk82VkZJSklKZWg2WTNaOW5tZFVteVlhYy0tVVpkWHRvdVRVMlhaN1FVMGs3NURiOGVpSlpjWUdDeFNJ?oc=5",
-   "source": "AnlegerPlus",
-   "topic": "tesla",
-   "published": "2026-12-08T10:41:50Z",
-   "fetchedAt": "2026-12-12T11:06:05Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "35f98d199290c13d",
-   "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
-   "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-08T10:31:57Z",
-   "fetchedAt": "2026-12-08T11:05:22Z",
-   "summary": "DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AJ6YKDE5HA46PWQ5BM8NE6/hi-what-are-tokenized-debt-instruments.jpg"
-  },
-  {
-   "id": "36dd7e680f278bda",
-   "title": "Startseite Wirtschaft Finanzen Marktberichte Marktbericht: DAX driftet erneut ins Minus",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-08T10:16:00Z",
-   "fetchedAt": "2026-12-18T13:05:16Z",
-   "summary": "In den USA bleibt die KI-Branche unter Druck, aber der DAX stemmt sich gegen die negative Stimmung. Die Aktien von Tesla und Nvidia fallen weit zurück und der Fed-Zinsentscheid sorgt für Spannung.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.8XQUf0901w1izEWokxLrEg&pid=News"
-  },
-  {
-   "id": "bdd1e1ddc4a7a302",
-   "title": "Börse am Abend Dax schließt schwächer – Wall Street mit Gewinnen",
-   "url": "https://www.manager-magazin.de/thema/dax/",
-   "source": "manager magazin",
-   "topic": "aktien",
-   "published": "2026-12-08T10:13:00Z",
-   "fetchedAt": "2026-12-09T02:05:15Z",
-   "summary": "Der Dax sinkt auf den niedrigsten Stand seit Juli. VW und BMW verzeichnen nach einer Branchenstudie Gewinne, Infineon-Titel ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://cdn.prod.www.manager-magazin.de/public/mmo/images/logos/social_logo_default.png",
-   "imgTried": true
-  },
-  {
-   "id": "0f2e39869fea933b",
-   "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-   "url": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-08T10:03:06Z",
-   "fetchedAt": "2026-12-08T11:05:22Z",
-   "summary": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AFBT5PZP462XJZHNG33383/smaller-pink-suitcase.png"
-  },
-  {
-   "id": "82d977fabdf8c33c",
-   "title": "Der Börsen-TagDax bleibt vor Fed-Entscheid in Deckung",
-   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-bleibt-vor-Fed-Entscheid-in-Deckung-id31624207.html",
-   "source": "n-tv",
-   "topic": "aktien",
-   "published": "2026-12-08T09:37:00Z",
-   "fetchedAt": "2026-12-15T20:05:10Z",
-   "summary": "Der Dax war kurzzeitig auf dem Weg in Richtung 26.000 Stellen und stieg bis auf 25.985 Zähler. Danach kam der deutsche Leitindex aber wieder zurück. Den Handel verließ der Dax 0,2 Prozent tiefer mit ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.RC6U319iLNHz1_M9Mgo71A&pid=News"
-  },
-  {
-   "id": "436649355106a84b",
-   "title": "Ökonom Volker Wieland: „De Cos wird zeigen müssen, dass er unabhängig ist“",
-   "url": "https://www.faz.net/aktuell/finanzen/ezb-unter-druck-volker-wieland-ueber-den-neuen-kurs-der-notenbank-accg-201744832.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-08T09:13:21Z",
-   "fetchedAt": "2026-12-08T10:05:13Z",
-   "summary": "Der Geldpolitik-Fachmann Volker Wieland spricht über die neue Spitze der Europäischen Zentralbank, den Druck der Politik auf die Notenbank und den wahrscheinlichen Einsatz des Rettungsprogramms TPI.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/949d7974171d/w5722h3219x0y39/202612/d995f641-1901-4da2-8df9-99d60248709a/volker-wieland-ist-professor.webp"
   }
  ]
 }
