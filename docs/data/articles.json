@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-18T12:05:16Z",
+ "generatedAt": "2026-12-18T13:05:16Z",
  "articles": [
+  {
+   "id": "758beb3ab4ab7c78",
+   "title": "Private Altersvorsorge: Makler verklagen Scalable wegen Werbeversprechen",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/klage-gegen-scalable-capital-makler-werfen-bank-irrefuehrende-werbung-zu-altersvorsorgedepot-vor-accg-201785065.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-18T12:41:33Z",
+   "fetchedAt": "2026-12-18T13:05:16Z",
+   "summary": "Der Konkurrenzkampf in der privaten Altersvorsorge ist hart. Jetzt gibt es einen Gerichtsstreit wegen möglicher irreführender Werbung.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/95d1d6b83937/w6982h3927x0y66/202612/646a53b8-0e21-4050-80d6-c19460f63889/eine-werbung-fuer-scalable-in.webp"
+  },
+  {
+   "id": "14242b04f9a4bcc5",
+   "title": "„Die Börsenwoche“: Der MSCI World hat den Nvidia-Stresstest bestanden",
+   "url": "https://www.faz.net/aktuell/finanzen/msci-world-hat-nvidia-stresstest-bestanden-accg-201788425.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-18T12:05:27Z",
+   "fetchedAt": "2026-12-18T13:05:16Z",
+   "summary": "Die Kapriolen der Nvidia-Akte waren beste Werbung für breit gestreute Aktienindizes. Der MSCI World hat sich besonders gut geschlagen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/20d13f674815/w4512h2538x0y260/202612/abee969a-093f-4d6f-8c82-9caed93df45d/jensen-huang-musste-nun-schon.webp"
+  },
+  {
+   "id": "918a0ab31aa07ebb",
+   "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+   "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-18T12:00:07Z",
+   "fetchedAt": "2026-12-18T13:05:16Z",
+   "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg"
+  },
   {
    "id": "01f24b0c24d4c240",
    "title": "OKX credits regulated derivatives for its European volume surge",
@@ -134,6 +173,22 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg"
   },
   {
+   "id": "41915a50a6518069",
+   "title": "Aktien Frankfurt: Dax knüpft an Erholung vom Vortag an",
+   "url": "https://www.t-online.de/finanzen/boerse/ticker/aktien-frankfurt-dax-knuepft-an-erholung-vom-vortag-an/0DBB24000A1C5467/",
+   "source": "t-online.de",
+   "topic": "aktien",
+   "published": "2026-12-18T04:10:00Z",
+   "fetchedAt": "2026-12-18T13:05:16Z",
+   "summary": "FRANKFURT (dpa-AFX) - Nach einem verhaltenen Auftakt hat der Dax am Freitag seine Erholung fortgesetzt. Manche Anleger wagten nach dem positiven Donnerstag Anschlusskäufe, deren Fehlen zuletzt von ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
    "id": "0041bbd958d8459c",
    "title": "SpaceX will 1000 Starlink-Satelliten verglühen lassen: Warum das nötig ist",
    "url": "https://www.heise.de/news/SpaceX-will-1000-Starlink-Satelliten-vergluehen-lassen-Warum-das-noetig-ist-11565946.html",
@@ -250,6 +305,52 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
+  },
+  {
+   "id": "b562c97d3460e206",
+   "title": "Börse am Mittag Dax legt zu, Adidas-Aktie profitiert von Nike",
+   "url": "https://www.manager-magazin.de/finanzen/",
+   "source": "manager magazin",
+   "topic": "aktien",
+   "published": "2026-12-18T01:16:00Z",
+   "fetchedAt": "2026-12-18T13:05:16Z",
+   "summary": "Deutschlands erste Adresse für Wirtschaftsnachrichten. Alles Wichtige über Konzernriesen und Newcomer, Wirtschaftspolitik, Banken und Finanzen sowie Lifestyle.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.QJ6LEPQF6C464N_m78_mVg&pid=News"
+  },
+  {
+   "id": "b88b314027f6f24b",
+   "title": "Der Börsen-TagDax schaukelt sich Richtung Wochenende",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-schaukelt-sich-Richtung-Wochenende-id31659169.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-18T01:14:00Z",
+   "fetchedAt": "2026-12-18T13:05:16Z",
+   "summary": "Der Dax bleibt sich auch am letzten Handelstag der Börsenwoche treu: Der deutsche Börsenleitindex, der im gestrigen Geschäft 1,4 Prozent auf 25.176 Punkte zugelegt hatte und damit die Scharte vom Mitt ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.4iex5z1bIBTy_BvjyZxzZA&pid=News"
+  },
+  {
+   "id": "dca1d019e1937984",
+   "title": "Krypto-Markt im Blick: Bitcoin kann Stabilisierung bei 45.000 Dollar nicht halten",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/krypto-markt-im-blick-bitcoin-kann-stabilisierung-bei-45-000-dollar-nicht-halten/ar-AA2jQC07",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-18T01:05:09Z",
+   "fetchedAt": "2026-12-18T13:05:16Z",
+   "summary": "Nach Wochen heftiger Turbulenzen findet die älteste Kryptowährung vorerst eine Verschnaufpause – doch die Jahresbilanz bleibt desaströs.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "699c2605b9c396f7",
@@ -905,6 +1006,19 @@
    "topic": "aktien",
    "published": "2026-12-17T13:16:36Z",
    "fetchedAt": "2026-12-17T14:05:20Z",
+   "summary": "Die Inflation im Euroraum bleibt nach EZB-Schätzungen auch 2027 zu hoch. Doch die schwache Konjunktur stellt weitere Zinserhöhungen infrage.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/cf5a59a11911/w4177h2350x0y527/v/2026/12/17/d_n8QlLj/die-chefin-und-ihr-vize.webp"
+  },
+  {
+   "id": "f5c108421081eb0e",
+   "title": "Gegen hohe Inflation: EZB rechnet mit hartnäckig hoher Inflation",
+   "url": "https://www.faz.net/aktuell/finanzen/warum-die-ezb-2027-mit-hartnaeckig-hoher-inflation-rechnet-201783937.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-17T13:16:36Z",
+   "fetchedAt": "2026-12-18T13:05:16Z",
    "summary": "Die Inflation im Euroraum bleibt nach EZB-Schätzungen auch 2027 zu hoch. Doch die schwache Konjunktur stellt weitere Zinserhöhungen infrage.",
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
@@ -2986,6 +3100,21 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.EscDNLil_tyv7o_TfRABiA&pid=News"
+  },
+  {
+   "id": "e4a6628e6d87ca97",
+   "title": "Der Börsen-TagDax muss kämpfen",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-muss-kaempfen-id31650636.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-16T01:17:00Z",
+   "fetchedAt": "2026-12-18T13:05:16Z",
+   "summary": "Der Dax muss um die 25.000er-Marke kämpfen. Der deutsche Börsenleitindex notiert aktuell im Bereich von 25.040 Punkten, nachdem er gestern mit einem Abschlag von 0,9 Prozent und 25.142 Zählern geschlo ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.iJN3JwM9EIVJ-aC2V0XdRg&pid=News"
   },
   {
    "id": "b542dce3d04a8c4d",
@@ -8962,6 +9091,21 @@
    "image": "https://www.bing.com/th?id=ONUT._r9oD22rqk8jwilo8Hslag&pid=News"
   },
   {
+   "id": "382046f659667fcc",
+   "title": "Bitcoin-Kurs bewegt sich nahe seines Drei-Jahres-Tief",
+   "url": "https://www.msn.com/de-de/nachrichten/other/nach-us-zinsentscheid-bitcoin-kurs-f%C3%A4llt-unter-die-50000-dollar-marke/ar-AA2jgDRM",
+   "source": "Wirtschaftswoche via MSN",
+   "topic": "crypto",
+   "published": "2026-12-10T04:39:00Z",
+   "fetchedAt": "2026-12-18T13:05:16Z",
+   "summary": "Bitcoin-Kurs bewegt sich nahe seines Drei-Jahres-Tief ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.SDJYIWny5dtDKm9PFgKtgw&pid=News"
+  },
+  {
    "id": "03fa3151d03fec21",
    "title": "Talebound Classes Buffed - World of Warcraft: Midnight Hotfixes in December 9",
    "url": "https://www.wowhead.com/news=384173/talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-december-9",
@@ -10147,6 +10291,21 @@
    "image": "https://images.tagesschau.de/image/5c52df02-e6ba-4229-a355-64a0f5be2ce1/AAABnLJUK0w/AAABnSSvrFg/16x9-big/boerse-492.jpg?width=1920"
   },
   {
+   "id": "72ff28d4964a7829",
+   "title": "Cathie Wood kauft diese abgestürzte Aktie mit 109 Prozent Kurspotenzial",
+   "url": "https://www.boerse-online.de/nachrichten/aktien/-cathie-wood-kauft-diese-abgestuerzte-aktie-mit-109-prozent-kurspotenzial-20464392.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "aktien",
+   "published": "2026-12-09T06:05:00Z",
+   "fetchedAt": "2026-12-18T13:05:16Z",
+   "summary": "Cathie Wood kauft 61.024 SpaceX-Aktien im Wert von 7,8 Millionen USD, trotz eines Downgrades für Tesla-Aktien nach dem geplatzten Zusammenschluss.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.q3wPw7_6TXAPpmzqX7gdhQ&pid=News"
+  },
+  {
    "id": "7354ba3905c65df3",
    "title": "US-Notenbank: Trumps Schonzeit für Fed-Chef Warsh ist vorbei",
    "url": "https://www.faz.net/aktuell/finanzen/naechste-zinserhoehung-donald-trumps-schonzeit-fuer-fed-chef-kevin-warsh-ist-vorbei-accg-201757877.html",
@@ -11149,6 +11308,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AJ6YKDE5HA46PWQ5BM8NE6/hi-what-are-tokenized-debt-instruments.jpg"
   },
   {
+   "id": "36dd7e680f278bda",
+   "title": "Startseite Wirtschaft Finanzen Marktberichte Marktbericht: DAX driftet erneut ins Minus",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-08T10:16:00Z",
+   "fetchedAt": "2026-12-18T13:05:16Z",
+   "summary": "In den USA bleibt die KI-Branche unter Druck, aber der DAX stemmt sich gegen die negative Stimmung. Die Aktien von Tesla und Nvidia fallen weit zurück und der Fed-Zinsentscheid sorgt für Spannung.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.8XQUf0901w1izEWokxLrEg&pid=News"
+  },
+  {
    "id": "bdd1e1ddc4a7a302",
    "title": "Börse am Abend Dax schließt schwächer – Wall Street mit Gewinnen",
    "url": "https://www.manager-magazin.de/thema/dax/",
@@ -11204,178 +11378,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/949d7974171d/w5722h3219x0y39/202612/d995f641-1901-4da2-8df9-99d60248709a/volker-wieland-ist-professor.webp"
-  },
-  {
-   "id": "b0e1d3f490b21c4a",
-   "title": "TÜV-Experte Thomas Quernheim sagt, ob Musks fliegender Tesla die Chance auf eine Zulassung hat",
-   "url": "https://www.focus.de/finanzen/tuev-experte-thomas-quernheim-sagt-ob-musks-fliegender-tesla-die-chance-auf-eine-zulassung-hat_a669804b-1eee-4f6e-8564-7cfb43e0240e.html",
-   "source": "FOCUS Online",
-   "topic": "tesla",
-   "published": "2026-12-08T09:09:00Z",
-   "fetchedAt": "2026-12-09T07:05:14Z",
-   "summary": "Elon Musks Tesla Roadster soll mit Raketendüsen abheben können. Der TÜV-Experte Thomas Quernheim erklärt, ob das Auto in Deutschland eine Straßenzulassung bekommen könnte.",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.7E2lZNbdoYm9kJNzx3vy3A&pid=News"
-  },
-  {
-   "id": "dd921bbd0d27fe5b",
-   "title": "1.000 Starship-Raketenstarts pro Jahr reichen nicht für KI-Rechenzentren im All",
-   "url": "https://www.scinexx.de/news/kosmos/1-000-starship-raketenstarts-pro-jahr-reichen-nicht-fuer-ki-rechenzentren-im-all/",
-   "source": "scinexx",
-   "topic": "spacex",
-   "published": "2026-12-08T09:06:00Z",
-   "fetchedAt": "2026-12-08T19:05:15Z",
-   "summary": "Rechenzentren im All sollen den wachsenden Energiebedarf der KI decken. Doch selbst 1000 Starship-Raketenstarts pro Jahr könnten nicht ausreichen, um den ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.hq-RzXdKft4-gXsTvw3BQA&pid=News"
-  },
-  {
-   "id": "aa7c827df657db2a",
-   "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-   "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-08T08:31:57Z",
-   "fetchedAt": "2026-12-08T09:05:13Z",
-   "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3BNHNN1HMXCX6AA83T10V84/bitcoin-etf-5.jpg"
-  },
-  {
-   "id": "4ad05718af2ac2fe",
-   "title": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Nachmittag",
-   "url": "https://www.msn.com/de-de/nachrichten/other/so-bewegen-sich-die-kurse-von-bitcoin-ripple-bitcoin-cash-und-ethereum-am-nachmittag/ar-AA2j7sO9",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-12-08T08:23:14Z",
-   "fetchedAt": "2026-12-10T13:05:16Z",
-   "summary": "So entwickeln sich Bitcoin & Co. am Nachmittag.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.-Y9k8lhB2LQ-8w2nPq26-w&pid=News"
-  },
-  {
-   "id": "3cf995dd2903723d",
-   "title": "Börse: Dax startet mit Gewinnen, Anleger vor Fed-Zinsentscheid vorsichtig",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-startet-mit-gewinnen-anleger-vor-fed-zinsentscheid-vorsichtig-a-7aa1be97-8ad9-49f7-b005-3a6c33af3b2b#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-08T08:19:00Z",
-   "fetchedAt": "2026-12-08T09:05:13Z",
-   "summary": "Der Dax startet mit Gewinnen in den ​Handel. Die Stabilisierung gönnt Anlegern eine Atempause vor der Zinsentscheidung der US-Notenbank Fed am Mittwoch. Zweifel an der Rentabilität der hohen KI-Investitionen machen die Erholung anfällig für erneute Rückschläge.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "2c69516f51312f1c",
-   "title": "Bitcoin-Crash: Jetzt kaufen oder abwarten? Profi warnt vor Denkfehler",
-   "url": "https://www.msn.com/de-ch/finanzen/wirtschaft/bitcoin-crash-jetzt-kaufen-oder-abwarten-profi-warnt-vor-denkfehler/ar-AA2j7S1U",
-   "source": "Berliner Morgenpost via MSN",
-   "topic": "crypto",
-   "published": "2026-12-08T08:17:16Z",
-   "fetchedAt": "2026-12-08T18:05:24Z",
-   "summary": "Bitcoin hat seit seinem Rekordhoch stark an Wert verloren. Ein Profi sieht eine Kaufchance, andere warnen vor dem Einstieg – die Gründe.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.GT2m_RCPr5rIWmuebF-7tQ&pid=News"
-  },
-  {
-   "id": "241b9a09d645c4fc",
-   "title": "Tesla und SpaceX: Musks gute Nachrichten",
-   "url": "https://www.faz.net/aktuell/finanzen/tesla-und-spacex-warum-die-gescheiterte-fusion-eine-gute-nachricht-ist-201752592.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-08T07:44:38Z",
-   "fetchedAt": "2026-12-08T08:05:14Z",
-   "summary": "Die Fusion von Tesla und SpaceX ist vom Tisch. Die Enttäuschung wird sich bald legen. Die Vorteile überwiegen.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/e69507555861/w4893h2752x0y255/202610/43601.0.2658300032/der-chef-von-tesla-und-spacex.webp"
-  },
-  {
-   "id": "6ebbf60de3357f9a",
-   "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-   "url": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-08T07:43:49Z",
-   "fetchedAt": "2026-12-08T08:05:14Z",
-   "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg"
-  },
-  {
-   "id": "7435507a9c05d6e2",
-   "title": "Tesla-Aktie unter 50-Tage-Linie",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wUlludVNpUG1pODd1cmduZFpjUXRYYVJleHlHXzZTeVkxaG5aVEw3V3lhSDlaNEtvQmZDYWM0dnJSdW9oNXVvTF80dEI4UThvSE82QW50a0FUZXdsZXJkcjlrUkFIY0g3emdGZGk3X195ZTVQeXQ0V0wtNzhSNlE?oc=5",
-   "source": "boerse.de",
-   "topic": "aktien",
-   "published": "2026-12-08T07:40:00Z",
-   "fetchedAt": "2026-12-13T16:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "f0c86032f2de7d7a",
-   "title": "Das bedeutet das Ende der Sperrfrist bei SpaceX",
-   "url": "https://www.msn.com/de-de/nachrichten/other/das-bedeutet-das-ende-der-sperrfrist-bei-spacex/ar-AA2j7jen",
-   "source": "WirtschaftsWoche via MSN",
-   "topic": "spacex",
-   "published": "2026-12-08T07:38:40Z",
-   "fetchedAt": "2026-12-08T18:05:24Z",
-   "summary": "Das bedeutet das Ende der Sperrfrist bei SpaceX ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.4upyILBYxK30J_gonZox6A&pid=News"
-  },
-  {
-   "id": "0ec33c84fe59b79e",
-   "title": "WoW Hotfixes - December 7, 2026",
-   "url": "https://www.mmo-champion.com/content/14763-WoW-Hotfixes-December-7-2026",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-08T07:29:00Z",
-   "fetchedAt": "2026-12-08T07:42:32Z",
-   "summary": "WoW Hotfixes - December 7, 2026 Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Characters Fixed an issue where typing \"lol\" caused your character to punch the air. Apparently, the joke hit harder than intended. Classes Hunter Hunters with the Animal Companion ta",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "b8ce5ab9351eccc1",
-   "title": "Keybindings, Macros, CVars and Edit Mode Settings Restoration - December 9",
-   "url": "https://www.mmo-champion.com/content/14762-Keybindings-Macros-CVars-and-Edit-Mode-Settings-Restoration-December-9",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-08T07:20:00Z",
-   "fetchedAt": "2026-12-08T07:42:32Z",
-   "summary": "Keybindings, Macros, CVars and Edit Mode Settings Restoration - December 9 Originally Posted by Blizzard ( Blue Tracker / Official Forums ) With the launch of Talebound last week, we introduced a bug that could overwrite some players’ keybindings, macros, Edit Mode settings, and ",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
