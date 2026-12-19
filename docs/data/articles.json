@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:09:11Z",
+ "generatedAt": "2026-12-19T23:05:22Z",
  "articles": [
   {
    "id": "53bdf28184005fa8",
@@ -145,6 +145,7 @@
    "summary": "Aktueller Marktbericht zu Bitcoinkurs, Etherkurs und Ripplekurs.",
    "via": "Suche: Ethereum",
    "matched": [
+    "Bitcoin",
     "Ethereum"
    ],
    "image": "",
@@ -588,6 +589,22 @@
     "Bitcoin"
    ],
    "image": "https://cryptoticker.io/hero.png",
+   "imgTried": true
+  },
+  {
+   "id": "913318903cbc63bf",
+   "title": "S&P 500-Titel CVS Health-Aktie: So viel Gewinn hätte ein CVS Health-Investment von vor einem Jahr abgeworfen (finanzen.at)",
+   "url": "https://www.finanzen.at/aktien/cvs-aktie",
+   "source": "finanzen.at",
+   "topic": "aktien",
+   "published": "2026-12-18T16:00:00Z",
+   "fetchedAt": "2026-12-19T23:05:22Z",
+   "summary": "Realtime-Kurs der CVS Health Aktie • Chart & Kursentwicklung • Nachrichten & Analysen • Kennzahlen & Prognosen • kostenlose Watchlist ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
    "imgTried": true
   },
   {
@@ -11440,19 +11457,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.2ECw6_Y0m38bc2MKKrh2sw&pid=News"
-  },
-  {
-   "id": "0e649dd63d89d4bf",
-   "title": "Nachfrage: Kakaopreis entspannt sich, doch Schokolade bleibt teuer",
-   "url": "https://www.faz.net/aktuell/finanzen/kakaopreis-entspannt-sich-doch-schokolade-bleibt-teuer-201758920.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-09T14:29:29Z",
-   "fetchedAt": "2026-12-09T15:05:16Z",
-   "summary": "Im Supermarkt zahlen Verbraucher für Schokolade 67 Prozent mehr als 2020. Dabei ist der Kakaopreis zuletzt gesunken. Was die Gründe dafür sind.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/09b9d442c0a9/w7514h4227x0y28/202612/d82aa1c9-ddd0-421b-aacb-104c05e66a86/schokoweihnachtsmaenner-finden.webp"
   }
  ]
 }
