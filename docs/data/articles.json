@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T08:05:18Z",
+ "generatedAt": "2026-12-19T09:05:17Z",
  "articles": [
   {
    "id": "aef1466be5cd0bb2",
@@ -53,6 +53,21 @@
    "matched": [],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "2f50d4731d300ad0",
+   "title": "Doppelter Fang am 20. Dezember: SpaceX will erstmals beide Starship-Stufen aus der Luft zurückholen",
+   "url": "https://www.msn.com/de-de/technik/weltraumforschung/doppelter-fang-am-20-dezember-spacex-will-erstmals-beide-starship-stufen-aus-der-luft-zur%C3%BCckholen/ar-AA2jV0H0",
+   "source": "Netzwelt via MSN",
+   "topic": "spacex",
+   "published": "2026-12-19T00:15:00Z",
+   "fetchedAt": "2026-12-19T09:05:17Z",
+   "summary": "Am 20. Dezember will SpaceX erstmals Booster und Oberstufe von Starship-Flug 16 in der Luft auffangen. Startfenster ab 22 Uhr - perfekt für deutsche Zuschauer im Livestream! Am Sonntag, dem 20. Dezemb ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.P_akLmb8W8daUZ55_EU6XA&pid=News"
   },
   {
    "id": "0f5db4ac274d08e3",
@@ -473,6 +488,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg"
+  },
+  {
+   "id": "57635ddef0426d21",
+   "title": "Bitcoin steigt auf 47.000 US-Dollar, Ethereum springt um 10 Prozent: Das steckt dahinter",
+   "url": "https://www.btc-echo.de/news/bitcoin-steigt-auf-47-100-us-dollar-das-steckt-dahinter-242794/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-18T11:14:00Z",
+   "fetchedAt": "2026-12-19T09:05:17Z",
+   "summary": "Nach dem Rücksetzer unter 44.000 US-Dollar dreht der Krypto-Markt kräftig ins Plus. Doch eine Gruppe von Anlegern fehlt noch.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.mfjzKu1Cqiekyn9Opu1tgA&pid=News"
   },
   {
    "id": "01f24b0c24d4c240",
@@ -11415,32 +11445,6 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.rc7zjW1DIIHZCSTjk4OxEA&pid=News"
-  },
-  {
-   "id": "5242ec73b0a92004",
-   "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
-   "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-09T08:56:39Z",
-   "fetchedAt": "2026-12-09T09:05:15Z",
-   "summary": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg"
-  },
-  {
-   "id": "169fc5bff614ca3e",
-   "title": "Feature-packed 2026 Tesla Holiday Update with FSD v15 and Roadster Stunt Arena is here (Official Release Notes)",
-   "url": "https://www.teslaoracle.com/2026/12/09/feature-packed-2026-tesla-holiday-update-with-fsd-v15-is-here-official-release-notes/",
-   "source": "teslaoracle.com",
-   "topic": "tesla",
-   "published": "2026-12-09T08:40:56Z",
-   "fetchedAt": "2026-12-09T09:05:15Z",
-   "summary": "Tesla (TSLA) has finally announced the 2026 Holiday Update. The automaker shared details of the features and improvements packed into the mega holiday-season software update. As of this writing, this year’s Tesla Holiday Software Update hasn’t started going out to customer vehicl",
-   "via": "https://www.teslaoracle.com/feed/",
-   "matched": [],
-   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/2026-Tesla-Holiday-Update-1024x639.jpg"
   }
  ]
 }
