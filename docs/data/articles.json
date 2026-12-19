@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:05:38Z",
+ "generatedAt": "2026-12-19T22:09:11Z",
  "articles": [
   {
    "id": "53bdf28184005fa8",
@@ -3235,6 +3235,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
+  },
+  {
+   "id": "929cfd7717ed582d",
+   "title": "Der Börsen-TagDax nimmt die 25.000 ins Visier",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-nimmt-die-25-000-ins-Visier-id31654505.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-17T00:05:00Z",
+   "fetchedAt": "2026-12-19T22:09:11Z",
+   "summary": "Europas Börsen dürften kräftig erholt in den Handel starten. Positive Vorgaben kommen von der Wall Street und aus Asien, vor allem aus dem Technologiesektor. Der Dax wird wieder mit Kursen über 25.000 ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.OhBLA-xoyfhfWd6c-uRbTQ&pid=News"
   },
   {
    "id": "a363cf264a2930dc",
@@ -11438,19 +11453,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/09b9d442c0a9/w7514h4227x0y28/202612/d82aa1c9-ddd0-421b-aacb-104c05e66a86/schokoweihnachtsmaenner-finden.webp"
-  },
-  {
-   "id": "5ccd86f49d0e6e11",
-   "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-   "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-09T14:16:46Z",
-   "fetchedAt": "2026-12-09T15:05:16Z",
-   "summary": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M66WK9FWJATF4KMADN8DRH10/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022.jpg"
   }
  ]
 }
