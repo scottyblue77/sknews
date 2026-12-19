@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-19T06:05:17Z",
+ "generatedAt": "2026-12-19T07:05:15Z",
  "articles": [
+  {
+   "id": "dc7c870c9eede4e4",
+   "title": "Xbox Announces Warcraft Television Series in Development",
+   "url": "https://www.wowhead.com/news=384308/xbox-announces-warcraft-television-series",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-19T06:24:25Z",
+   "fetchedAt": "2026-12-19T07:05:15Z",
+   "summary": "Xbox has announced that a Warcraft television series is in the works! This series will be produced by Kilter Films, known for producing the popular TV series Westworld and Fallout. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56551-xbox-announces-warcraft-television-series.png"
+  },
   {
    "id": "3800a982c692faaf",
    "title": "US-Börsen: Schnäppchenjäger treiben Wall Street zum dritten Gewinntag",
@@ -278,6 +291,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56535-boring-uninspired-and-just-plain-weak-elemental-shaman-tier-set-review-for-patch.jpg"
+  },
+  {
+   "id": "534e05824465690b",
+   "title": "Tesla FSD-Abo in China: Website sorgt für Verwirrung",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-abo-china-website-verwirrung",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-18T16:00:00Z",
+   "fetchedAt": "2026-12-19T07:05:15Z",
+   "summary": "Tesla führt China auf seiner internationalen Support-Seite als Markt für das monatliche FSD-Abo auf. Im chinesischen Konfigurator bleibt bislang jedoch nur der einmalige Kauf für 64.000 Yuan verfügbar ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.cBkKQzM0sNfD0EGx4Dr_Qg&pid=News"
   },
   {
    "id": "39cd40764fa96b70",
@@ -1067,6 +1095,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "e1495166688b5d5b",
+   "title": "Dax behält Schwung bei und verbucht Wochenplus",
+   "url": "https://www.onvista.de/news/2026/12-18-dax-behaelt-schwung-bei-und-verbucht-wochenplus-41121301-19-26594603",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-18T00:55:00Z",
+   "fetchedAt": "2026-12-19T07:05:15Z",
+   "summary": "Nach einem verhaltenen Auftakt hat der Dax am Freitag seine Vortagserholung ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.aiyWoAcs1UYq3uj_eMXxUA&pid=News"
   },
   {
    "id": "699c2605b9c396f7",
@@ -3331,7 +3374,8 @@
    "summary": "Die Zukunft von Tesla liegt nicht in Elektroautos, ließ CEO Elon Musk bei der Hauptversammlung des Unternehmens am Donnerstag ein weiteres Mal wissen. Stattdessen werde Tesla wohl 80 Prozent seines ...",
    "via": "Suche: Tesla Cybercab",
    "matched": [
-    "Tesla Cybercab"
+    "Tesla Cybercab",
+    "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.a3Iq5n5JxYDakalvC-CEew&pid=News"
   },
@@ -11396,48 +11440,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.xq3Xsbf8dgdBCGk-Y9WXJQ&pid=News"
-  },
-  {
-   "id": "c6047e5e61691311",
-   "title": "WoW Hotfixes - December 8, 2026",
-   "url": "https://www.mmo-champion.com/content/14769-WoW-Hotfixes-December-8-2026",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-09T07:24:00Z",
-   "fetchedAt": "2026-12-09T08:05:17Z",
-   "summary": "WoW Hotfixes - December 8, 2026 Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Dungeons and Raids The Nighthold Gul’dan Fixed an issue where The Demon Within could fail to cast Will of the Demon Within, blocking progression of the encounter. Housing The Runed Ni",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "3f8f724358fb3511",
-   "title": "Bitcoin notiert nach tiefem Absturz wieder über 50'000 Dollar",
-   "url": "https://www.bluewin.ch/de/news/wirtschaft/bitcoin-notiert-nach-tiefem-absturz-wieder-ueber-50-000-dollar-li.3705036",
-   "source": "bluewin",
-   "topic": "crypto",
-   "published": "2026-12-09T07:11:00Z",
-   "fetchedAt": "2026-12-09T16:05:16Z",
-   "summary": "Der Bitcoin-Kurs hat sich nach den herben Verlusten fangen können. Im Nachgang des grossen Ausverkaufs wegen der Sorgen um die Sicherheit des Bitcoin-Netzwerks ist die «Krypto-Leitwährung» am Mittwoch ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.R5Q_oe-E6fNI9lCe-alQ-A&pid=News"
-  },
-  {
-   "id": "ec8b6b5971568d6d",
-   "title": "Marktbericht: DAX vor positivem Start",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-09T06:38:29Z",
-   "fetchedAt": "2026-12-09T07:05:14Z",
-   "summary": "Die weltweiten Sorgen um die Nachhaltigkeit des KI-Booms halten an, dennoch haben sich die US-Börsen am Dienstag im späten Geschäft noch deutlich erholt. Dem DAX winkt daher ein höherer Start.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/5c52df02-e6ba-4229-a355-64a0f5be2ce1/AAABnLJUK0w/AAABnSSvrFg/16x9-big/boerse-492.jpg?width=1920"
   }
  ]
 }
