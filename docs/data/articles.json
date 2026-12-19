@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T19:05:21Z",
+ "generatedAt": "2026-12-19T20:05:35Z",
  "articles": [
   {
    "id": "29144805baff0a3d",
@@ -2905,6 +2905,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA16PRKYHD2TBMF3H5HC4V91/hi-tornado-cash-shows-that-defi-cant-escape-regulation.jpg"
+  },
+  {
+   "id": "373a0c8db8a03aea",
+   "title": "iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc)",
+   "url": "https://www.finanzen.at/etf/ishares-sp-500-information-technology-sector-etf-ie00b3wjkg14",
+   "source": "finanzen",
+   "topic": "aktien",
+   "published": "2026-12-17T04:42:00Z",
+   "fetchedAt": "2026-12-19T20:05:35Z",
+   "summary": "So investiert der iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc): Der Fonds bildet möglichst genau die ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "ef9aaf0eedd24604",
@@ -11434,19 +11450,6 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261209_Starlab-External-Config-06.jpeg"
-  },
-  {
-   "id": "bea3a2cbd6c1b0cd",
-   "title": "Knowledge Point Patron Orders Have All Materials Provided in Patch 12.2",
-   "url": "https://www.wowhead.com/news=384133/knowledge-point-patron-orders-have-all-materials-provided-in-patch-12-2",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-09T14:00:00Z",
-   "fetchedAt": "2026-12-09T14:05:22Z",
-   "summary": "In Patch 12.2, Patron Orders that have a knowledge reward will always provide every reagent! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56373-knowledge-point-patron-orders-have-all-materials-provided-in-patch-12-2.png"
   }
  ]
 }
