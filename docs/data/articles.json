@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T13:05:21Z",
+ "generatedAt": "2026-12-19T14:05:21Z",
  "articles": [
   {
    "id": "143072a34cf84f86",
@@ -672,6 +672,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg"
+  },
+  {
+   "id": "13f37ab22c711648",
+   "title": "FOKUS 2-Dax schließt freundlich, Infineon und Adidas gefragt",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/fokus-2-dax-schlie%C3%9Ft-freundlich-infineon-und-adidas-gefragt/ar-AA2jSvSn",
+   "source": "Reuters via MSN",
+   "topic": "aktien",
+   "published": "2026-12-18T09:42:40Z",
+   "fetchedAt": "2026-12-19T14:05:21Z",
+   "summary": "* Ungewisse Zinspolitik bremst Investoren * Hexensabbat bewegt Einzelwerte * Micron kann mit Quartalszahlen nicht punkten (Neu: Schlusskurse) Frankfurt, 18. Dez (Reuters) - Der ungewisse Zinspfad der ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Klwy7S7gjzwWe8htadd-MA&pid=News"
   },
   {
    "id": "7f511dd177f40ff3",
@@ -5293,6 +5308,19 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/79ff0275-17ff-4a3a-86c8-f9a38cde25d3_w520_r2.08_fpx56.67_fpy44.99.jpg"
+  },
+  {
+   "id": "8e4c40e21fa74a64",
+   "title": "Regierungskommission: So soll das Gesundheitssystem radikal reformiert werden",
+   "url": "https://www.faz.net/aktuell/wirtschaft/gesundheitsreform-so-soll-das-gesundheitssystem-radikal-reformiert-werden-accg-201776971.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-15T10:35:46Z",
+   "fetchedAt": "2026-12-19T14:05:21Z",
+   "summary": "80 Milliarden Euro fehlen dem Gesundheitswesen im Jahr 2040, erwartet die Reformkommission der Bundesregierung. Feste Bindung an den Hausarzt, persönliche Gesundheitsdepots und harte Maßnahmen gegen Alkohol und Tabak sollen gegensteuern.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/bc299ce22f8f/w3000h1687x0y14/202008/43601.0.1245254247/auch-mit-bier-fuer.webp"
   },
   {
    "id": "ff3adadd002e4a71",
@@ -11415,34 +11443,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/da082a138390/w5742h3230x0y191/202606/43601.0.2229028263/kunde-bezahlt-mit-kreditkarte.webp"
-  },
-  {
-   "id": "ed7cfcfe6b0a574f",
-   "title": "Tesla 2026 Holiday Update adds many new requested features and functions",
-   "url": "https://www.teslarati.com/tesla-2026-holiday-update-adds-many-new-requested-features-functions/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-09T12:28:06Z",
-   "fetchedAt": "2026-12-09T13:05:15Z",
-   "summary": "Tesla has finally unveiled its 2026 Holiday Update, with the software update expected to begin rolling out shortly. Headlined by the addition of Full Self-Driving (Supervised) v15, the release brings several new features — both functional and fun — to Tesla vehicles. With the add",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-grok-bot-status.jpeg"
-  },
-  {
-   "id": "b6edf47977e15f6b",
-   "title": "Dax aktuell: Dax verliert nach US-Zinsentscheid leicht – bleibt an 26.000er-Marke",
-   "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-verliert-nach-us-zinsentscheid-leicht-bleibt-an-26.000er-marke/100276614.html",
-   "source": "Handelsblatt",
-   "topic": "aktien",
-   "published": "2026-12-09T11:14:00Z",
-   "fetchedAt": "2026-12-10T09:05:17Z",
-   "summary": "Nach dem Zinsentscheid der US-Notenbank startet der Index mit einem kleinen Minus in den Tag. Am Nachmittag beschäftigen die US-Inflationsdaten die Anleger.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.QPMpie854j-GSril9hoyqA&pid=News"
   }
  ]
 }
