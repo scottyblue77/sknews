@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T04:05:18Z",
+ "generatedAt": "2026-12-19T05:05:23Z",
  "articles": [
   {
    "id": "3800a982c692faaf",
@@ -3803,7 +3803,9 @@
    "fetchedAt": "2026-12-16T07:05:10Z",
    "summary": "Die Marke von 25.000 Punkten im DAX könnte heute wackeln. Schwache Vorgaben von der Wall Street lassen zu Handelsbeginn Kursverluste erwarten. Neben den KI-Sorgen spielen auch Zinssorgen eine Rolle.",
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
+   "matched": [
+    "DAX"
+   ],
    "image": "https://images.tagesschau.de/image/42152e4c-2b1d-4f6e-a48d-9c1adf615e01/AAABnYVt-C0/AAABnSSvrFg/16x9-big/boerse-504.jpg?width=1920"
   },
   {
