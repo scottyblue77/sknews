@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T07:54:51Z",
+ "generatedAt": "2026-12-19T08:05:18Z",
  "articles": [
   {
    "id": "aef1466be5cd0bb2",
@@ -502,6 +502,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "b202eff18a27e032",
+   "title": "SpaceX wagt mit Starship Flug 16 erstmals eine doppelte Turmlandung",
+   "url": "https://www.forschung-und-wissen.de/nachrichten/astronomie/spacex-wagt-mit-starship-flug-16-erstmals-eine-doppelte-turmlandung-133717654",
+   "source": "Forschung und Wissen",
+   "topic": "spacex",
+   "published": "2026-12-18T10:51:00Z",
+   "fetchedAt": "2026-12-19T08:05:18Z",
+   "summary": "Bei Starship Flug 16 am 20. Dezember 2026 versucht SpaceX erstmals, sowohl den Super-Heavy-Booster als auch die Oberstufe am Startturm aufzufangen.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.qATRcJAUQnbfWAlkQAaK7g&pid=News"
   },
   {
    "id": "0d27b96fd2af40fb",
@@ -3419,7 +3434,8 @@
    "via": "Suche: Tesla Cybercab",
    "matched": [
     "Tesla Cybercab",
-    "Tesla FSD"
+    "Tesla FSD",
+    "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.a3Iq5n5JxYDakalvC-CEew&pid=News"
   },
@@ -10880,6 +10896,19 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain.jpg"
   },
   {
+   "id": "8bcc7d2d8bdf1bb7",
+   "title": "Börse: Dax im Plus vor Zinserhöhung der Fed, VW-Aktie im Plus trotz Gewinnwarnung",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-im-plus-vor-zinsentscheid-der-us-notenbank-fed-a-e64babf9-e52d-4e15-bd88-9bfa1cbf65d8#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-09T17:16:00Z",
+   "fetchedAt": "2026-12-19T08:05:18Z",
+   "summary": "Der Dax startet einen Erholungsversuch. Beobachter erwarten, dass die Fed heute Abend die Zinsen erhöht. Die VW-Aktie legt trotz einer weiteren Gewinnwarnung zu.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
    "id": "40dd6ec35aefbf90",
    "title": "Fusionsfantasie verpufft: Was bleibt für Tesla-Anleger?",
    "url": "https://www.deraktionaer.de/artikel/deraktionaerplus/fusionsfantasie-verpufft-was-bleibt-fuer-tesla-anleger-20467396.html",
@@ -11412,35 +11441,6 @@
    "via": "https://www.teslaoracle.com/feed/",
    "matched": [],
    "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/2026-Tesla-Holiday-Update-1024x639.jpg"
-  },
-  {
-   "id": "8f6b477dd7389bbf",
-   "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
-   "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-09T08:20:00Z",
-   "fetchedAt": "2026-12-09T09:05:15Z",
-   "summary": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5VG5FEK5DYH3VAXH3PE69X7/bitcoin-etf-7.jpg"
-  },
-  {
-   "id": "a90b7255063d0526",
-   "title": "«Sie schickten Blümchen und wollten Starlink»",
-   "url": "https://www.blick.ch/ausland/errol-musk-ueber-starlink-anfrage-von-hamas/t8yr57x",
-   "source": "Blick",
-   "topic": "spacex",
-   "published": "2026-12-09T08:00:00Z",
-   "fetchedAt": "2026-12-09T18:05:17Z",
-   "summary": "Ein Anruf der Hamas aus Ägypten soll Errol Musk dazu gebracht haben, seinen Sohn Elon um Starlink-Zugang zu bitten. Dieser habe unter einer Bedingung zugestimmt, behauptet der Vater: Der Dienst müsse ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://images.blick.ch/1/RFmk9mAaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMtdHJhbnNmb3Jtcy8xL2p3SGt0a3RUVVJCWHk4d1ptVmlORFZrWkMwd1pURm1MVFJrTWpjdE9HVXhNaTFtT0Rkak9UZGhaV1ExTW1ZdWNHNW5rcE1NelFIN3pQMlZBejRBelFON3pRSDGQgaEwBw",
-   "imgTried": true
   }
  ]
 }
