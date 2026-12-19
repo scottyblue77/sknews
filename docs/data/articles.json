@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-19T17:05:43Z",
+ "generatedAt": "2026-12-19T18:05:31Z",
  "articles": [
+  {
+   "id": "591c4892587af7a0",
+   "title": "Text messaging in your Tesla with Grok just got so much better",
+   "url": "https://www.teslarati.com/text-messaging-tesla-grok-just-got-so-much-better/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-19T17:06:15Z",
+   "fetchedAt": "2026-12-19T18:05:31Z",
+   "summary": "Text messaging in your Tesla with Grok just got a huge upgrade thanks to the team, who made some improvements based on our recommendations last night. Tesla rolled out a new texting with Grok feature with the Holiday Update, which improved the messaging feature within Teslas. How",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-grok-texting-improvements-1000x600.jpg",
+   "imgTried": true
+  },
   {
    "id": "26b477dd1b224149",
    "title": "Astalor Nemesis Boss Preview on Patch 12.2 PTR",
@@ -80,6 +94,21 @@
    "image": "https://media0.faz.net/image/b725816cb15a/w6240h3510x0y131/202605/43601.0.2147527708/nur-37-1-prozent-der-frauen.webp"
   },
   {
+   "id": "5dcdc9eaed49524f",
+   "title": "Goldman Sachs: Tesla-FSD könnte in der EU 1,4 Milliarden Dollar umsetzen",
+   "url": "https://www.aktien.news/goldman-sachs-tesla-fsd-konnte-in-der-eu-14-milliarden-dollar-umsetzen",
+   "source": "aktien.news",
+   "topic": "tesla",
+   "published": "2026-12-19T09:08:00Z",
+   "fetchedAt": "2026-12-19T18:05:31Z",
+   "summary": "Die EU-Kommission hat für die EU-weite Einführung von Teslas Full Self-Driving gestimmt; Goldman Sachs beziffert das Umsatzpotenzial bis 2027.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.KBre6tdiCNSTIMrefogFtg&pid=News"
+  },
+  {
    "id": "c6e71745bde6e32f",
    "title": "Bitcoin, Ethereum, Ripple & Co.: Wie sich die Kryptokurse am Samstagnachmittag entwickeln",
    "url": "https://www.msn.com/de-de/nachrichten/other/bitcoin-ethereum-ripple-co-wie-sich-die-kryptokurse-am-samstagnachmittag-entwickeln/ar-AA2jWjd1",
@@ -120,6 +149,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56551-xbox-announces-warcraft-television-series.png"
+  },
+  {
+   "id": "4911150360cdde11",
+   "title": "Quo vadis Bitcoin? Die Prognosen reichen von 3000 Dollar bis zu neuem Rekordhoch",
+   "url": "https://www.msn.com/de-at/nachrichten/other/quo-vadis-bitcoin-die-prognosen-reichen-von-3000-dollar-bis-zu-neuem-rekordhoch/ar-AA2jWgCW",
+   "source": "Kleine Zeitung via MSN",
+   "topic": "crypto",
+   "published": "2026-12-19T05:53:46Z",
+   "fetchedAt": "2026-12-19T18:05:31Z",
+   "summary": "Analysten sehen den Boden nahe, die meisten rechnen aber frühestens 2028 mit einem neuen Rekord. Einige erwarten gar keinen mehr.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.K5WshaT45E-PnDnjiPBe1w&pid=News"
   },
   {
    "id": "3800a982c692faaf",
@@ -11406,47 +11450,6 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.b5eJw4pbHj91MniFzu8Alg&pid=News"
-  },
-  {
-   "id": "44e58a5e1a4fe7ff",
-   "title": "Nach Musks geplatztem Deal: Tesla Aktie stürzt ab, SpaceX-Papiere geraten unter Druck",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUnhnV2RVdVpLUkVCbG5PNlJzSDNVS2xxZmpkU1I2aUNyeXc0dGpOYV9FUmQ1YWxlNWFFVWtLVXNtbzRyZTdBQlFRV01seENfOGVpVXBXMTFZd1NmWThHYVFONFIxckRFcVJZUkVOamJ4UkNJcHljWl9zTFQ1ZVAxX2RrZXlLVGdRa0s2VUNPMzdEbWlONWgtTHJCaDkzbEhpcVhIR0s2WlpKNmVvUk84S1FiYkpKTkhtc1E?oc=5",
-   "source": "Business Insider Deutschland",
-   "topic": "aktien",
-   "published": "2026-12-09T13:35:26Z",
-   "fetchedAt": "2026-12-13T16:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "55978d0696c356f3",
-   "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
-   "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-09T13:30:00Z",
-   "fetchedAt": "2026-12-09T14:05:22Z",
-   "summary": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png"
-  },
-  {
-   "id": "b6e657dd6f314945",
-   "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
-   "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-09T13:30:00Z",
-   "fetchedAt": "2026-12-09T15:05:16Z",
-   "summary": "The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W4DT6X2QGZPW2Z4XXWSZW4/hi-setting-the-foundation-for-web3-starts-with-proper-infrastructure.jpg"
   }
  ]
 }
