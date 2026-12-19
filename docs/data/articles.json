@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T14:05:21Z",
+ "generatedAt": "2026-12-19T14:10:40Z",
  "articles": [
   {
    "id": "143072a34cf84f86",
@@ -659,6 +659,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.XEYhz4i8MrAWsCuKPWna0w&pid=News"
+  },
+  {
+   "id": "23853956e1d1bb96",
+   "title": "S&P 500 aktuell: S&P 500 legt zum Start des Freitagshandels zu",
+   "url": "https://www.finanzen.net/nachricht/aktien/s-p-500-aktuell-s-p-500-legt-zum-start-des-freitagshandels-zu-16125104",
+   "source": "finanzen.net",
+   "topic": "aktien",
+   "published": "2026-12-18T10:12:00Z",
+   "fetchedAt": "2026-12-19T14:10:40Z",
+   "summary": "Die Aktie im S&P 500 mit dem größten Handelsvolumen ist derzeit die NVIDIA -Aktie. 17.856.009 Aktien wurden zuletzt an der Heimatbörse gehandelt. Die Apple -Aktie weist im S&P 500 mit 4,428 Bio. Euro ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.FR0NhP4F3qXVAbsklV6c6g&pid=News"
   },
   {
    "id": "68a2fcf339e867d1",
@@ -5849,6 +5864,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.tGWH-lvf0R19zLjGqqAYsQ&pid=News"
+  },
+  {
+   "id": "832f6dc08ecae8f0",
+   "title": "J.P. Morgan und Jefferies senken S&P-500-Ziele, da die Marktrally an Schwung verliert",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/j-p-morgan-und-jefferies-senken-s-p-500-ziele-da-die-marktrally-an-schwung-verliert-ce7850ded08ef62d",
+   "source": "MarketScreener",
+   "topic": "aktien",
+   "published": "2026-12-15T05:02:00Z",
+   "fetchedAt": "2026-12-19T14:10:40Z",
+   "summary": "J.P. Morgan und Jefferies haben ihre Jahresendziele für den Leitindex S&P 500 für 2027 gesenkt. Grund sind zunehmende Bedenken hinsichtlich der Geldpolitik der US-Notenbank sowie Risiken für ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.B9Vk7N2O62Pira6psbIstw&pid=News"
   },
   {
    "id": "59e150c464bd41fc",
@@ -11414,35 +11444,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DCBWV25TAWB9GTEQZDVWPZ/first-2-days-of-unitize-crypto-conference-round-up.jpg"
-  },
-  {
-   "id": "dec9d0bc2bb9ff8e",
-   "title": "S&P 500 (SPX)",
-   "url": "https://de.investing.com/indices/us-spx-500",
-   "source": "Investing",
-   "topic": "aktien",
-   "published": "2026-12-09T12:59:00Z",
-   "fetchedAt": "2026-12-10T06:05:17Z",
-   "summary": "Hier finden Sie Informationen über den US SPX 500 CFD Index. Der US SPX 500 Index ist der bekannteste der vielen Indizes im ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://i-invdn-com.investing.com/redesign/images/seo/investing_300X300.png",
-   "imgTried": true
-  },
-  {
-   "id": "8919567d82f61661",
-   "title": "Kostenfallen vermeiden: Darauf sollten Sie beim Kauf einer Kreditkarte achten",
-   "url": "https://www.faz.net/aktuell/finanzen/kreditkarte-richtig-waehlen-worauf-verbraucher-achten-sollten-201688899.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-09T12:38:54Z",
-   "fetchedAt": "2026-12-09T13:05:15Z",
-   "summary": "Viele Anbieter vermarkten ihre Kreditkarten mit verlockenden Konditionen. Wo trotz Werbung mit null Euro Grundgebühr Kostenfallen liegen und wann sich eine Karte lohnt.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/da082a138390/w5742h3230x0y191/202606/43601.0.2229028263/kunde-bezahlt-mit-kreditkarte.webp"
   }
  ]
 }
