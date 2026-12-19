@@ -1,9 +1,8 @@
 {
- "lastRun": "2026-12-19T12:05:20Z",
- "added": 14,
+ "lastRun": "2026-12-19T13:05:21Z",
+ "added": 19,
  "total": 800,
  "errors": {
-  "Feed https://www.teslaoracle.com/feed/": "kein RSS-Feed auf der Seite gefunden",
   "Feed https://www.coindesk.com/arc/outboundfeeds/rss/": "HTTP Error 429: Too Many Requests"
  },
  "videos": {
