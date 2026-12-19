@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T16:05:41Z",
+ "generatedAt": "2026-12-19T17:05:43Z",
  "articles": [
   {
    "id": "26b477dd1b224149",
@@ -78,6 +78,22 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/b725816cb15a/w6240h3510x0y131/202605/43601.0.2147527708/nur-37-1-prozent-der-frauen.webp"
+  },
+  {
+   "id": "c6e71745bde6e32f",
+   "title": "Bitcoin, Ethereum, Ripple & Co.: Wie sich die Kryptokurse am Samstagnachmittag entwickeln",
+   "url": "https://www.msn.com/de-de/nachrichten/other/bitcoin-ethereum-ripple-co-wie-sich-die-kryptokurse-am-samstagnachmittag-entwickeln/ar-AA2jWjd1",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-19T08:23:14Z",
+   "fetchedAt": "2026-12-19T17:05:43Z",
+   "summary": "Aktueller Marktbericht zu Bitcoinkurs, Etherkurs und Ripplekurs.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "aef1466be5cd0bb2",
@@ -11431,19 +11447,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W4DT6X2QGZPW2Z4XXWSZW4/hi-setting-the-foundation-for-web3-starts-with-proper-infrastructure.jpg"
-  },
-  {
-   "id": "5d6d83daa774cad1",
-   "title": "Marktbericht: Trump attackiert US-Notenbank vor Zinsentscheid",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-fed-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-09T13:22:13Z",
-   "fetchedAt": "2026-12-09T14:05:22Z",
-   "summary": "An den Kapitalmärkten gibt es keine Zweifel: Die US-Notenbank Federal Reserve (Fed) wird am Abend die Zinsen weiter erhöhen. Störfeuer kommt aber weiter aus dem politischen Washington. Von Robert Minde.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/3169631a-35d4-47d7-954b-0b92f9e5daeb/AAABolpKX4k/AAABnSSvrFg/16x9-big/fed-174.jpg?width=1920"
   }
  ]
 }
