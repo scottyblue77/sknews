@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-19T07:05:15Z",
+ "generatedAt": "2026-12-19T07:54:51Z",
  "articles": [
+  {
+   "id": "aef1466be5cd0bb2",
+   "title": "Neue Bezahlmöglichkeit: Was PayPal vom digitalen Euro unterscheidet",
+   "url": "https://www.faz.net/aktuell/finanzen/digitaler-euro-vs-paypal-was-sie-ueber-die-unterschiede-wissen-sollten-accg-201788143.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-19T07:01:53Z",
+   "fetchedAt": "2026-12-19T07:54:51Z",
+   "summary": "Von 2029 an soll der digitale Euro die Wege zum Bezahlen erweitern. Aber einiges ist bei der neuen Methode anders als bei PayPal & Co. Das sollten Sie wissen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/8c59028f8f57/w6720h3780x0y350/202608/43601.0.2455178650/bargeldlos-bezahlen-dafuer.webp"
+  },
   {
    "id": "dc7c870c9eede4e4",
    "title": "Xbox Announces Warcraft Television Series in Development",
@@ -306,6 +319,37 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.cBkKQzM0sNfD0EGx4Dr_Qg&pid=News"
+  },
+  {
+   "id": "4f821725dd4a8696",
+   "title": "Warnung um Kryptowährung - ETH-Professor: «Die Sorgen um den Bitcoin sind berechtigt»",
+   "url": "https://www.srf.ch/news/wirtschaft/warnung-um-kryptowaehrung-eth-professor-die-sorgen-um-den-bitcoin-sind-berechtigt",
+   "source": "Schweizer Radio und Fernsehen (SRF)",
+   "topic": "crypto",
+   "published": "2026-12-18T16:00:00Z",
+   "fetchedAt": "2026-12-19T07:54:51Z",
+   "summary": "KI und Quantentechnologie könnten der Kryptowährung gefährlich werden. Florian Tramèr erklärt, was das bedeutet.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.0LRGgCHMPfzw-LeY7gjH0A&pid=News"
+  },
+  {
+   "id": "ee4819232279aeb4",
+   "title": "Bitcoin Kurs (BTC) in Euro und Dollar",
+   "url": "https://cryptoticker.io/de/kurs/bitcoin/",
+   "source": "cryptoticker.io",
+   "topic": "crypto",
+   "published": "2026-12-18T16:00:00Z",
+   "fetchedAt": "2026-12-19T07:54:51Z",
+   "summary": "Der Bitcoin Preis allein sagt wenig darüber, wie der Markt gerade tickt. Erst zusammen mit Handelsvolumen, Marktkapitalisierung ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://cryptoticker.io/hero.png",
+   "imgTried": true
   },
   {
    "id": "39cd40764fa96b70",
@@ -7108,7 +7152,9 @@
    "fetchedAt": "2026-12-14T07:05:24Z",
    "summary": "Zum Start in die neue Börsenwoche dürften die Anleger vorsichtig bleiben. Der EZB-Zinsentscheid steht an und die Sorgen um den KI-Boom reißen nicht ab. Von einer Jahresendrally spricht derzeit kaum jemand.",
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
+   "matched": [
+    "DAX"
+   ],
    "image": "https://images.tagesschau.de/image/d9d4ee9e-7741-471b-9ff8-7482d6779b3e/AAABoasB5dg/AAABnSSvrFg/16x9-big/dax-284.jpg?width=1920"
   },
   {
@@ -11395,51 +11441,6 @@
    ],
    "image": "https://images.blick.ch/1/RFmk9mAaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMtdHJhbnNmb3Jtcy8xL2p3SGt0a3RUVVJCWHk4d1ptVmlORFZrWkMwd1pURm1MVFJrTWpjdE9HVXhNaTFtT0Rkak9UZGhaV1ExTW1ZdWNHNW5rcE1NelFIN3pQMlZBejRBelFON3pRSDGQgaEwBw",
    "imgTried": true
-  },
-  {
-   "id": "e6584fdb217aeebf",
-   "title": "Tesla: Diese Neuerungen stecken im Weihnachts-Update 2026",
-   "url": "https://stadt-bremerhaven.de/tesla-diese-neuerungen-stecken-im-weihnachts-update-2026/",
-   "source": "stadt bremerhaven",
-   "topic": "tesla",
-   "published": "2026-12-09T08:00:00Z",
-   "fetchedAt": "2026-12-09T21:05:16Z",
-   "summary": "Tesla hat sein alljährliches Weihnachts-Update angekündigt. Nachdem im vergangenen Jahr Grok als Sprachassistent Einzug gehalten hat, hat ...",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.sneT6IubhrtR6pXo7t9WIw&pid=News"
-  },
-  {
-   "id": "8bcc7d2d8bdf1bb7",
-   "title": "Börse: Dax im Plus vor Zinserhöhung der US-Notenbank Fed",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-im-plus-vor-zinsentscheid-der-us-notenbank-fed-a-e64babf9-e52d-4e15-bd88-9bfa1cbf65d8#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-09T07:59:00Z",
-   "fetchedAt": "2026-12-09T08:05:17Z",
-   "summary": "Der Dax legt vor der Zinsentscheidung der US-Notenbank zu. Beobachter erwarten eine Zinserhöhung. Die Wall Street setzt zur Erholung an.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "cc4e098be5c8c998",
-   "title": "Hat Elon Musk der Hamas Zugang zu Starlink gewährt?",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/hat-elon-musk-der-hamas-zugang-zu-starlink-gew%C3%A4hrt/ar-AA2jdjJD",
-   "source": "Blick via MSN",
-   "topic": "spacex",
-   "published": "2026-12-09T07:57:29Z",
-   "fetchedAt": "2026-12-09T18:05:17Z",
-   "summary": "Ein Anruf der Hamas aus Ägypten soll Errol Musk dazu gebracht haben, seinen Sohn Elon um Starlink-Zugang zu bitten. Dieser habe unter einer Bedingung zugestimmt, behauptet der Vater: Der Dienst müsse ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.xq3Xsbf8dgdBCGk-Y9WXJQ&pid=News"
   }
  ]
 }
