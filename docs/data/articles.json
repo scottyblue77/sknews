@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-19T20:05:35Z",
+ "generatedAt": "2026-12-19T21:05:22Z",
  "articles": [
+  {
+   "id": "53bdf28184005fa8",
+   "title": "Teure Elektrizität: Warum der Strompreis steigt",
+   "url": "https://www.faz.net/aktuell/finanzen/strompreise-steigen-wegen-des-irankriegs-so-sparen-sie-bis-zu-330-euro-201781516.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-19T20:00:09Z",
+   "fetchedAt": "2026-12-19T21:05:22Z",
+   "summary": "Strom ist schon wieder teuer. Das hat mit dem Irankrieg zu tun. Aber ein Anbieterwechsel spart bis zu 330 Euro.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/50bc9d426a61/w8192h4608x0y762/v/2026/12/17/km-bU3Xf/ein-netzuebergabepunkt-steht.webp"
+  },
   {
    "id": "29144805baff0a3d",
    "title": "Naga, Titan, and Kirin Tor Decor Available with Four New Endeavors in Patch 12.2",
@@ -11437,19 +11450,6 @@
     "Tesla Aktie"
    ],
    "image": ""
-  },
-  {
-   "id": "f1601af1a26122b0",
-   "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
-   "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
-   "source": "spaceflightnow.com",
-   "topic": "spacex",
-   "published": "2026-12-09T14:03:21Z",
-   "fetchedAt": "2026-12-09T14:05:22Z",
-   "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
-   "via": "https://spaceflightnow.com/feed/",
-   "matched": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261209_Starlab-External-Config-06.jpeg"
   }
  ]
 }
