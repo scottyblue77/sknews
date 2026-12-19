@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T05:05:23Z",
+ "generatedAt": "2026-12-19T06:05:17Z",
  "articles": [
   {
    "id": "3800a982c692faaf",
@@ -3321,6 +3321,21 @@
    "imgTried": true
   },
   {
+   "id": "752b0d185cb68012",
+   "title": "Aktuell: Tesla Cybertruck übersteht in Bolivien Schusswaffen-Angriff – dank Extra-Panzerung?",
+   "url": "https://teslamag.de/category/news",
+   "source": "Teslamag.de",
+   "topic": "tesla",
+   "published": "2026-12-16T16:00:00Z",
+   "fetchedAt": "2026-12-19T06:05:17Z",
+   "summary": "Die Zukunft von Tesla liegt nicht in Elektroautos, ließ CEO Elon Musk bei der Hauptversammlung des Unternehmens am Donnerstag ein weiteres Mal wissen. Stattdessen werde Tesla wohl 80 Prozent seines ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.a3Iq5n5JxYDakalvC-CEew&pid=News"
+  },
+  {
    "id": "3020160380823567",
    "title": "Was ist das neueste Update in der Codebasis von ETH?",
    "url": "https://coinmarketcap.com/de/cmc-ai/ethereum/latest-updates/",
@@ -4660,6 +4675,7 @@
    "via": "Suche: Tesla Roadster",
    "matched": [
     "Tesla Cybercab",
+    "Tesla FSD",
     "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.oVDE8DYmBg0nltfTwdjEhg&pid=News"
@@ -11422,21 +11438,6 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/5c52df02-e6ba-4229-a355-64a0f5be2ce1/AAABnLJUK0w/AAABnSSvrFg/16x9-big/boerse-492.jpg?width=1920"
-  },
-  {
-   "id": "72ff28d4964a7829",
-   "title": "Cathie Wood kauft diese abgestürzte Aktie mit 109 Prozent Kurspotenzial",
-   "url": "https://www.boerse-online.de/nachrichten/aktien/-cathie-wood-kauft-diese-abgestuerzte-aktie-mit-109-prozent-kurspotenzial-20464392.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "aktien",
-   "published": "2026-12-09T06:05:00Z",
-   "fetchedAt": "2026-12-18T13:05:16Z",
-   "summary": "Cathie Wood kauft 61.024 SpaceX-Aktien im Wert von 7,8 Millionen USD, trotz eines Downgrades für Tesla-Aktien nach dem geplatzten Zusammenschluss.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.q3wPw7_6TXAPpmzqX7gdhQ&pid=News"
   }
  ]
 }
