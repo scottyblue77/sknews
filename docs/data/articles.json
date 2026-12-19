@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T02:05:17Z",
+ "generatedAt": "2026-12-19T02:10:33Z",
  "articles": [
   {
    "id": "95a4e3e0e07ef154",
@@ -385,6 +385,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg"
+  },
+  {
+   "id": "646e71fd3fcca7ef",
+   "title": "S&P 500 (SPX) - Chart",
+   "url": "https://de.investing.com/indices/us-spx-500-chart",
+   "source": "Investing",
+   "topic": "aktien",
+   "published": "2026-12-18T10:55:00Z",
+   "fetchedAt": "2026-12-19T02:10:33Z",
+   "summary": "Der SPX 500 Chart zeigt Ihnen den aktuellen Indexstand in Echtzeit – kostenlos und ohne Anmeldung. Unser intuitiver Chart ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "0d27b96fd2af40fb",
@@ -11416,19 +11432,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "154e3d781781ea01",
-   "title": "Vermögen aufbauen: So bessern Sie mit Wertpapieren Ihre Rente auf",
-   "url": "https://www.faz.net/aktuell/finanzen/tipps-von-profis-wie-sie-mit-wertpapieren-die-rente-aufbessern-accg-201740776.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-09T04:59:00Z",
-   "fetchedAt": "2026-12-09T05:45:57Z",
-   "summary": "Sparen im Altersvorsorgedepot ist schön und gut. Doch mindestens so wichtig ist für Anleger die Strategie für ihre Rentenphase. Worauf Sie achten sollten.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/70f2d75aaf9c/w8192h4608x0y428/202611/154087fc-c521-464b-a0e3-473313737a08/wer-geld-spart-und-dieses.webp"
   }
  ]
 }
