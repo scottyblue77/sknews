@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:05:22Z",
+ "generatedAt": "2026-12-19T22:05:38Z",
  "articles": [
   {
    "id": "53bdf28184005fa8",
@@ -205,6 +205,21 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.uk3POueNmojJX_CUhgBtIg&pid=News"
+  },
+  {
+   "id": "3ed243de550e55bb",
+   "title": "Die Stimmung am Krypto-Markt ist so schlecht wie selten. Zwei Analysehäuser haben ausgerechnet, wo der Bitcoin-Boden liegen könnte.",
+   "url": "https://www.btc-echo.de/kategorie/kryptowaehrungen/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-19T03:30:00Z",
+   "fetchedAt": "2026-12-19T22:05:38Z",
+   "summary": "Aktuelle Nachrichten zum Thema Kryptowährungen. Deutschsprachige News zu Bitcoin, Blockchain & Kryptowährungen auf BTC-ECHO.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.WwJ87zYvDNC14FvYxE2NLA&pid=News"
   },
   {
    "id": "3800a982c692faaf",
@@ -1207,7 +1222,8 @@
    "via": "Suche: Tesla Aktie",
    "matched": [
     "SpaceX Starship",
-    "Tesla Aktie"
+    "Tesla Aktie",
+    "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.B-vuAAMt9symHFubG-WZlQ&pid=News"
   },
@@ -11435,21 +11451,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M66WK9FWJATF4KMADN8DRH10/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022.jpg"
-  },
-  {
-   "id": "29384baa437f56ff",
-   "title": "Tesla Aktie: BNP Paribas senkt Rating nach geplatzten SpaceX-Gesprächen",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSUwyRDVBV3lGWFBKY2pTU1VIeEFWWmdwdEg5STFFbTNlU2xKWnotc3FJUXpyZ1B2OHhHQm1Lekkzc0tQVkdJRnRaMFJvZ3lZSzR0cm82X25hSnJqLVdXRzJjX0s3UjVQR2V5ZlppR1BIR3VqWmFOUjUwb0NqVTNFaEViOW4zSjVycHhHN2JmZ2hRUHhoUXEySHZIa0kzUVFhNG1DLQ?oc=5",
-   "source": "Goldesel",
-   "topic": "aktien",
-   "published": "2026-12-09T14:14:12Z",
-   "fetchedAt": "2026-12-13T16:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
   }
  ]
 }
