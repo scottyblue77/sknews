@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-19T02:10:33Z",
+ "generatedAt": "2026-12-19T03:05:16Z",
  "articles": [
+  {
+   "id": "3800a982c692faaf",
+   "title": "US-Börsen: Schnäppchenjäger treiben Wall Street zum dritten Gewinntag",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/us-boersen-schnaeppchenjaeger-treiben-wall-street-zum-dritten-gewinntag-accg-201790926.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-19T02:04:40Z",
+   "fetchedAt": "2026-12-19T03:05:16Z",
+   "summary": "Alle drei großen US-Indizes legen deutlich zu. „Viele Werte waren unglaublich günstig“, sagt ein Wertpapierhändler. Auch Nvidia schließt im Plus.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/238ec692a402/w6144h3456x0y320/202612/a5756504-cacc-43f9-b8e6-05a7cb52133c/der-handelssaal-der-new-yorker.webp"
+  },
   {
    "id": "95a4e3e0e07ef154",
    "title": "Warcraft TV Series Officially Announced by Skydance and Xbox",
@@ -265,6 +278,22 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56535-boring-uninspired-and-just-plain-weak-elemental-shaman-tier-set-review-for-patch.jpg"
+  },
+  {
+   "id": "39cd40764fa96b70",
+   "title": "Ethereum-Kurs aktuell",
+   "url": "https://www.btc-echo.de/kurs/ethereum/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-18T15:48:00Z",
+   "fetchedAt": "2026-12-19T03:05:16Z",
+   "summary": "Eine Analyse sieht die Ethereum-Kurserholung auf wackeligen Beinen. Zugleich fehlen Bitmine nur noch 5.595 Ether zum Ziel, wodurch die Aktivitäten des großen Ethereum-Halters im Fokus stehen. Im ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.btc-echo.de/kurs/ethereum/opengraph-image/",
+   "imgTried": true
   },
   {
    "id": "736c8c6ea70ce91d",
@@ -1460,6 +1489,21 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.o5mXU4n9IHKk1g7umZSu1Q&pid=News"
+  },
+  {
+   "id": "eec7105637bf33f0",
+   "title": "S&P 500 Prognose 2027 von Morgan Stanley: Mike Wilson sieht 8.700 Punkte und sagt „maximal übergewichten“",
+   "url": "https://www.aktiencheck.de/artikel/sp-500-prognose-2027-morgan-stanley",
+   "source": "aktiencheck.de",
+   "topic": "aktien",
+   "published": "2026-12-17T20:00:00Z",
+   "fetchedAt": "2026-12-19T03:05:16Z",
+   "summary": "Morgan-Stanley-Chefstratege Mike Wilson ist einer der größten Bullen der Wall Street: Er sieht den S&P 500 Ende 2027 bei 8.700 Punkten und hält die Korrektur ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.5cNOZpZ3gshCgem6X20gMA&pid=News"
   },
   {
    "id": "044c7aa1a9825d42",
@@ -11390,48 +11434,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.q3wPw7_6TXAPpmzqX7gdhQ&pid=News"
-  },
-  {
-   "id": "7354ba3905c65df3",
-   "title": "US-Notenbank: Trumps Schonzeit für Fed-Chef Warsh ist vorbei",
-   "url": "https://www.faz.net/aktuell/finanzen/naechste-zinserhoehung-donald-trumps-schonzeit-fuer-fed-chef-kevin-warsh-ist-vorbei-accg-201757877.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-09T05:48:45Z",
-   "fetchedAt": "2026-12-09T06:05:16Z",
-   "summary": "Amerikas Präsident wird wieder laut und fordert deutlich niedrigere Zinsen. Dabei erwägt die US-Notenbank eine Zinserhöhung.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/44ebbdcf3299/w5500h3094x0y239/202609/43601.0.2585301072/donald-trump-und-kevin-warsh.webp"
-  },
-  {
-   "id": "b8aa85aa3a5a5c69",
-   "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
-   "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-09T05:44:07Z",
-   "fetchedAt": "2026-12-09T06:05:16Z",
-   "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg"
-  },
-  {
-   "id": "a31f6e977802cf5f",
-   "title": "Terrorgruppe habe nett gefragt: Elon Musks Vater soll Starlink-Vermittler für Hamas sein",
-   "url": "https://www.msn.com/de-de/nachrichten/other/terrorgruppe-habe-nett-gefragt-elon-musks-vater-soll-starlink-vermittler-f%C3%BCr-hamas-sein/ar-AA2jbLiF",
-   "source": "n-tv via MSN",
-   "topic": "spacex",
-   "published": "2026-12-09T05:09:04Z",
-   "fetchedAt": "2026-12-10T15:05:17Z",
-   "summary": "Elon Musks Vater wird in einem italienischen Krankenhaus behandelt und gibt dort ein Interview. Teile davon wurden nun veröffentlicht. So sagt der 80-Jährige, er sei Vermittler zwischen seinem Sohn un ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
