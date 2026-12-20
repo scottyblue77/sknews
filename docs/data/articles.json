@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T23:05:22Z",
+ "generatedAt": "2026-12-20T00:05:33Z",
  "articles": [
   {
    "id": "53bdf28184005fa8",
@@ -3221,6 +3221,22 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pWXqCVIlSnp5_9CezG1CmA&pid=News"
+  },
+  {
+   "id": "36edfb2858d3752e",
+   "title": "Vorfall in Miami Beach Teslas Robotaxi verirrt sich in Fußgängerpromenade",
+   "url": "https://www.spiegel.de/thema/tesla/",
+   "source": "SPIEGEL",
+   "topic": "tesla",
+   "published": "2026-12-17T00:25:00Z",
+   "fetchedAt": "2026-12-20T00:05:33Z",
+   "summary": "Das Autogeschäft bei Tesla schwächelt. Der Gewinn ist im dritten Quartal eingebrochen, der Umsatz stagniert. Chef Elon Musk ...",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "https://cdn.prod.www.spiegel.de/public/spon/images/logos/fb_logo_default.jpg",
+   "imgTried": true
   },
   {
    "id": "f57d341a3270acff",
@@ -11442,21 +11458,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DEQPC6MAGNPS9XD97S7M29/woman-office-screen-computer-polymarket-1.jpg"
-  },
-  {
-   "id": "6af0ddc53a983bf9",
-   "title": "Space X: Warum Elon Musk 1000 Starlink-Satelliten gezielt abstürzen lassen will",
-   "url": "https://www.businessinsider.de/wirtschaft/space-x-warum-elon-musk-1000-starlink-satelliten-gezielt-abstuerzen-lassen-will/s5mf7gl/",
-   "source": "Business Insider Deutschland",
-   "topic": "spacex",
-   "published": "2026-12-09T14:37:00Z",
-   "fetchedAt": "2026-12-10T12:05:17Z",
-   "summary": "SpaceX plant, 1000 Starlink-Satelliten abstürzen zu lassen. Experten warnen vor möglichen Folgen für die Atmosphäre.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.2ECw6_Y0m38bc2MKKrh2sw&pid=News"
   }
  ]
 }
