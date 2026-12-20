@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:05:18Z",
+ "generatedAt": "2026-12-20T22:05:18Z",
  "articles": [
   {
    "id": "b333bed361ce92ee",
@@ -68,6 +68,36 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg"
   },
   {
+   "id": "aca209668cbe40c0",
+   "title": "Starship: SpaceX sagt 16. Testflug wegen Bodenproblem ab",
+   "url": "https://www.tagesanzeiger.ch/starship-spacex-sagt-16-testflug-wegen-bodenproblem-ab-419389080967",
+   "source": "Tages-Anzeiger",
+   "topic": "spacex",
+   "published": "2026-12-20T13:50:00Z",
+   "fetchedAt": "2026-12-20T22:05:18Z",
+   "summary": "Ein mögliches Leck am Treibstoffsystem macht SpaceX einen Strich durch die Rechnung. Elon Musk nennt bereits einen neuen Termin.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.yyd3nqlGvV2_0oJJYvZ_Ag&pid=News"
+  },
+  {
+   "id": "8faba87f7de1ef24",
+   "title": "Starship-Testflug abgesagt – Problem am Boden",
+   "url": "https://www.msn.com/de-de/nachrichten/other/starship-testflug-abgesagt-problem-am-boden/ar-AA2k0aKl",
+   "source": "Nordbayern via MSN",
+   "topic": "spacex",
+   "published": "2026-12-20T13:42:00Z",
+   "fetchedAt": "2026-12-20T22:05:18Z",
+   "summary": "Elon Musk will den Mars erschließen. Jetzt sollte die Starship-Rakete erneut zu einem Testflug aufbrechen. Doch die Pläne wurden durchkreuzt.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.YozFKOQ3-y9OFrqpMoiqhA&pid=News"
+  },
+  {
    "id": "5c0951d502093f20",
    "title": "Die wichtigsten Kryptos: Bitcoin, Dogecoin, Ethereum am Sonntagnachmittag",
    "url": "https://www.finanzen.net/nachricht/devisen/bitcoinkurs-co-aktuell-so-steht-es-am-sonntagnachmittag-um-die-kurse-der-digitalwaehrungen-16126465",
@@ -81,6 +111,21 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.F8D6Zi3mg9o79eA1fuoZMg&pid=News"
+  },
+  {
+   "id": "9539b46eab40d5ed",
+   "title": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
+   "url": "https://www.suedkurier.de/panorama/raumfahrt-starship-testflug-abgesagt-problem-am-boden-115927011",
+   "source": "SÜDKURIER",
+   "topic": "spacex",
+   "published": "2026-12-20T12:13:00Z",
+   "fetchedAt": "2026-12-20T22:05:18Z",
+   "summary": "Elon Musk will den Mars erschließen. Jetzt sollte die Starship-Rakete erneut zu einem Testflug aufbrechen. Doch die Pläne wurden durchkreuzt.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.3NprU6-MgMk1n0bBHccfWA&pid=News"
   },
   {
    "id": "9c817af3f66954bf",
@@ -206,6 +251,21 @@
    "via": "https://www.teslarati.com/feed/",
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-app-cybercab-banish-drop-off.jpg"
+  },
+  {
+   "id": "5457eabc7f7cf452",
+   "title": "Tesla Holiday Update 2026: Welche Modelle profitieren",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-holiday-update-2026-modelle-funktionen",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-20T04:24:00Z",
+   "fetchedAt": "2026-12-20T22:05:18Z",
+   "summary": "Teslas Holiday Update 2026 bringt neue Kamerafunktionen, Grok-Erweiterungen und mehr Unterhaltung ins Fahrzeug.",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.vjL-AZ2v0CGt5Kj-1nlC9g&pid=News"
   },
   {
    "id": "065c03765a6fc637",
@@ -11432,66 +11492,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/6a43955b35cb/w7000h3938x0y0/202604/43601.0.2010842378/private-krankenversicherer.webp"
-  },
-  {
-   "id": "3e1e564aff16eb98",
-   "title": "Keine Fusion, aber Millionengeschäfte: So eng sind Tesla und SpaceX miteinander verflochten",
-   "url": "https://www.msn.com/de-de/finanzen/allgemein/keine-fusion-aber-millionengesch%C3%A4fte-so-eng-sind-tesla-und-spacex-miteinander-verflochten/ar-AA2jh2VW",
-   "source": "Business Insider Deutschland via MSN",
-   "topic": "tesla",
-   "published": "2026-12-10T06:36:50Z",
-   "fetchedAt": "2026-12-10T15:05:17Z",
-   "summary": "SpaceX hat Tesla keinen Ring an den Finger gesteckt. Ein Grund für eine Trennung ist das nach Ansicht von Bret Johnsen aber noch lange nicht: Der Finanzchef von SpaceX betonte die enge Verbindung beid ...",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.NSgbcYxPgPSO0XyQkM-5Hg&pid=News"
-  },
-  {
-   "id": "150f1f86be0136c6",
-   "title": "Marktbericht: Leichte Missstimmung nach Fed-Zinsentscheid",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-10T06:29:24Z",
-   "fetchedAt": "2026-12-10T07:05:16Z",
-   "summary": "Die US-Notenbank hat wie erwartet den Leitzins angehoben. Während die Wall Street gelassen reagierte, dürfte der DAX zum Handelsstart nachgeben - trotz starker Zahlen des Chipherstellers Broadcom.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://images.tagesschau.de/image/2609e1b0-d1f0-4c7b-b37c-1557eb7b88f2/AAABn8telGg/AAABnSSvrFg/16x9-big/boerse-536.jpg?width=1920"
-  },
-  {
-   "id": "52630c9e344f83a6",
-   "title": "Aktuell: Tesla bringt zu Weihnachten Update mit FSD V15, Grok-KI für Intel und Roadster-Spiel",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2stSzFlTm5GU1Nyc1hGYkM0cnpxYzhqR1l3X3VJZjdCYmk2bTJ4QU41ZGItZEtUM1RFOHpIbE95QU1leTljd1dlTF84WE15a3J2WERaTFlCWURiNHRLdFFLVVJKNnl5V3JfWTBNaTJPMzdhSkVPNUoySWVHY21CTk82VDBkeFlXbjFMcG9mM2U0ZXVERjZZ0gGcAUFVX3lxTE1MazZObzJwelRkQ21TQi1tcl9JQTRqcUtzWXgyd3lhZWhEQVN0SGZ5bU9RWGgxdVVVandjWWFuSTg5eThhV1Nia0RSb0FJTVV2dnBLN1RzcjI4ekNYQWw0MTd1NEtQNDJhUjNDeTY5RENoMWtZTlAyVmhWQ21kTDJIeFMzNi0weDZBUVVqa241TGZJRDZybmdFSGFCVg?oc=5",
-   "source": "Teslamag.de",
-   "topic": "tesla",
-   "published": "2026-12-10T05:56:33Z",
-   "fetchedAt": "2026-12-12T11:06:05Z",
-   "summary": "",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "a0f991ad9ca1e061",
-   "title": "Tesla Aktie: Morgan Stanley sieht Billionen-Dollar-Lücke als Hürde für SpaceX-Deal",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU1BqNUVQQUxzc2xDWWNBS0VkVE9hQldTdWlZcHZ4eXRpRGxsRDFYS3lyb3U1MHg1eHhvQThhMDQ5aFk1Y3F5cHcxVHBKdnp2MV9Ha3VJaV9YZC15T1VIYVZQVnZGNlJsYUs0RTRNaWZTLU1aV2IyZERxVVVlSlhQWTNzUlVVSVMwNDlPRTNQMGdxSWN2cFJxR09SNDlFd1hSWUJVTEoyanE3X0V1Q1RjRWFhWQ?oc=5",
-   "source": "Goldesel",
-   "topic": "aktien",
-   "published": "2026-12-10T05:45:04Z",
-   "fetchedAt": "2026-12-13T16:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
   }
  ]
 }
