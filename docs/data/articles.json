@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T18:05:18Z",
+ "generatedAt": "2026-12-20T18:22:33Z",
  "articles": [
   {
    "id": "da4dbb7c2f913090",
@@ -105,6 +105,22 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/a3d4208d9b50/w6386h3592x453y1522/202309/43600.0.2066364655/es-lohnt-sich-angebote-zu.webp"
+  },
+  {
+   "id": "cea0eac697c6e006",
+   "title": "BTC/USD - Bitcoin US Dollar",
+   "url": "https://de.investing.com/crypto/bitcoin/btc-usd",
+   "source": "Investing",
+   "topic": "crypto",
+   "published": "2026-12-20T06:34:00Z",
+   "fetchedAt": "2026-12-20T18:22:33Z",
+   "summary": "Verfolgen Sie den Bitcoin Kurs Dollar bei 46.790,0 in Realtime und behalten Sie den aktuellen BTC USD Wechselkurs jederzeit im ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "37df4f3904f23550",
@@ -302,6 +318,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.J2Vvy5aKMkagXWnKaZW9Gg&pid=News"
+  },
+  {
+   "id": "722f83bc13ab8b14",
+   "title": "Tesla-Aktie: Konzern plant massiven Stellenaufbau in Grünheide",
+   "url": "https://www.finanzen.net/nachricht/aktien/werksausbau-tesla-aktie-konzern-plant-massiven-stellenaufbau-in-gruenheide-00-16126346",
+   "source": "finanzen.net",
+   "topic": "aktien",
+   "published": "2026-12-19T22:12:00Z",
+   "fetchedAt": "2026-12-20T18:22:33Z",
+   "summary": "Werksleiter André Thierig spricht über konkrete Pläne für die Erweiterung des Brandenburger Standorts und die Produktion der künftigen Cybercabs.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dj1BmvWtjH4gNtbrLKCwKg&pid=News"
   },
   {
    "id": "57cc683363f29d90",
@@ -11460,36 +11491,6 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.OGVk06clN8ZLIbgySReHiw&pid=News"
-  },
-  {
-   "id": "c41f7fb42d163de9",
-   "title": "Ab 2027: Deutsche Bahn testet Satelliteninternet per Starlink in ICE-Zügen",
-   "url": "https://www.heise.de/news/Ab-2027-Deutsche-Bahn-testet-Satelliteninternet-per-Starlink-in-ICE-Zuegen-11556096.html",
-   "source": "heise online",
-   "topic": "spacex",
-   "published": "2026-12-10T04:43:00Z",
-   "fetchedAt": "2026-12-10T13:05:16Z",
-   "summary": "Die Deutsche Bahn will besseres Internet in ihren Fernzügen anbieten. Ab 2027 testet der Konzern dafür Satelliteninternet ergänzend zum Mobilfunk.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT._r9oD22rqk8jwilo8Hslag&pid=News"
-  },
-  {
-   "id": "382046f659667fcc",
-   "title": "Bitcoin-Kurs bewegt sich nahe seines Drei-Jahres-Tief",
-   "url": "https://www.msn.com/de-de/nachrichten/other/nach-us-zinsentscheid-bitcoin-kurs-f%C3%A4llt-unter-die-50000-dollar-marke/ar-AA2jgDRM",
-   "source": "Wirtschaftswoche via MSN",
-   "topic": "crypto",
-   "published": "2026-12-10T04:39:00Z",
-   "fetchedAt": "2026-12-18T13:05:16Z",
-   "summary": "Bitcoin-Kurs bewegt sich nahe seines Drei-Jahres-Tief ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.SDJYIWny5dtDKm9PFgKtgw&pid=News"
   }
  ]
 }
