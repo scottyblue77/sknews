@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-20T06:19:31Z",
+ "generatedAt": "2026-12-20T07:05:19Z",
  "articles": [
+  {
+   "id": "ef9787cea0af7ca6",
+   "title": "Tages- und Festgeld: Hier gibt es vier Prozent",
+   "url": "https://www.faz.net/aktuell/finanzen/tagesgeld-und-festgeld-wo-es-nach-ezb-zinserhoehung-bis-zu-vier-prozent-gibt-accg-201785842.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-20T06:52:04Z",
+   "fetchedAt": "2026-12-20T07:05:19Z",
+   "summary": "Die Europäische Zentralbank hat die Leitzinsen erhöht. Es sind gute Zeiten für Sparer, die Tages- und Festgeld lieben.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/a3d4208d9b50/w6386h3592x453y1522/202309/43600.0.2066364655/es-lohnt-sich-angebote-zu.webp"
+  },
   {
    "id": "ba58f40625555f65",
    "title": "Tesla app gives Cybercab owners a Banish style drop off",
@@ -116,6 +129,21 @@
    "imgTried": true
   },
   {
+   "id": "04b8d22eb7edf5ed",
+   "title": "Tesla FSD V15.1.1: Garagenparken kommt dazu",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-1-1-garagenparken-minikarte",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-19T16:00:00Z",
+   "fetchedAt": "2026-12-20T07:05:19Z",
+   "summary": "Tesla verteilt FSD V15.1.1 zunächst begrenzt an Model 3, Model Y und Cybertruck. Das Update ergänzt Garagenparken, eine dynamische Minikarte, ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.W0NA701mcd0C4rCwtwIZEQ&pid=News"
+  },
+  {
    "id": "26b477dd1b224149",
    "title": "Astalor Nemesis Boss Preview on Patch 12.2 PTR",
    "url": "https://www.wowhead.com/news=384175/astalor-nemesis-boss-preview-on-patch-12-2-ptr",
@@ -181,6 +209,21 @@
    "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/2026-Tesla-Holiday-Update-Santa-Elf-1024x640.jpg"
   },
   {
+   "id": "f07b0ac1d617ba14",
+   "title": "Unterbewertete S&P-500-Aktien: Chipwerte am günstigsten",
+   "url": "https://aktiencheck.de/artikel/unterbewertete-sp-500-aktien",
+   "source": "aktiencheck.de",
+   "topic": "aktien",
+   "published": "2026-12-19T09:30:00Z",
+   "fetchedAt": "2026-12-20T07:05:19Z",
+   "summary": "Marvell 59 %, Broadcom 54 %, Nvidia 48 % unter fairem Wert: Morningstar sieht im S&P 500 die größten Abschläge bei KI-Werten. Dazu Lennar und Netflix.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ZwSVx5slwKlgopPN_nvBoQ&pid=News"
+  },
+  {
    "id": "4f2ba8cbf7f30a65",
    "title": "Altersvorsorgedepot: Frauen hätten gern weiter Garantien in der Altersvorsorge",
    "url": "https://www.faz.net/aktuell/finanzen/frauen-haetten-gern-weiter-garantien-in-der-altersvorsorge-accg-201789307.html",
@@ -192,6 +235,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/b725816cb15a/w6240h3510x0y131/202605/43601.0.2147527708/nur-37-1-prozent-der-frauen.webp"
+  },
+  {
+   "id": "2f5012010a52b477",
+   "title": "Beste Autonomes-Fahren-Aktien 2027: Tesla und Waymo",
+   "url": "https://www.aktiencheck.de/artikel/beste-autonomes-fahren-aktien-2027",
+   "source": "aktiencheck.de",
+   "topic": "aktien",
+   "published": "2026-12-19T09:13:00Z",
+   "fetchedAt": "2026-12-20T07:05:19Z",
+   "summary": "Wells Fargo erwartet 2027 den Durchbruch der Robotaxis und sieht Tesla und Alphabets Waymo vorn. Uber und Lyft werden abgestuft.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.gGOcyAk9g5KXpxBv8feSIg&pid=News"
   },
   {
    "id": "5dcdc9eaed49524f",
@@ -11413,63 +11471,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E0EKR8G2BRGQ14JK89KTKN/digital-euro-background.png"
-  },
-  {
-   "id": "dc901cd670ee120e",
-   "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
-   "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-09T18:21:30Z",
-   "fetchedAt": "2026-12-09T19:05:18Z",
-   "summary": "The US legislation would restrict insider trading by military and intelligence personnel, extend the CBDC ban to 2031 and set quantum security deadlines.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DW2QM7XH5YRERQDCZGFFHH/top-10-congresspeople-involved-in-crypto-cbdc-2.png"
-  },
-  {
-   "id": "413845ee4b3588e5",
-   "title": "Vitalik Buterin strebt letztes Ethereum-Hash-Upgrade 2027:2028 an",
-   "url": "https://de.finance.yahoo.com/nachrichten/vitalik-buterin-strebt-letztes-ethereum-065814901.html",
-   "source": "Yahoo Finanzen",
-   "topic": "crypto",
-   "published": "2026-12-09T17:58:00Z",
-   "fetchedAt": "2026-12-10T09:05:17Z",
-   "summary": "Vitalik Buterin schlägt eine letzte Ethereum-Hash-Umstellung auf SHA3-384 in 2027–2028 vor, danach soll eine Block- und State-Freeze erfolgen.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.8PvefGV1-4919tmAJanKbQ&pid=News"
-  },
-  {
-   "id": "a73b2fab4e73b508",
-   "title": "Tesla just got its biggest hint that Full Self-Driving will get its elusive EU approval",
-   "url": "https://www.teslarati.com/tesla-biggest-hint-full-self-driving-get-elusive-eu-approval/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-09T17:57:33Z",
-   "fetchedAt": "2026-12-09T18:05:17Z",
-   "summary": "Tesla just got its biggest hint from German Transport Minister Steffen Bilger that the company will receive its elusive bloc-wide approval for Full Self-Driving operation in the EU. Tesla has been getting individual approvals in various countries in Europe, but through the Dutch ",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "99824cf4cbe18837",
-   "title": "Dow, S&P 500, Nasdaq: US-Börsen eröffnen nach Leitzins-Erhöhung im Minus",
-   "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-eroeffnen-nach-leitzins-erhoehung-im-minus/100276733.html",
-   "source": "Handelsblatt",
-   "topic": "aktien",
-   "published": "2026-12-09T17:48:00Z",
-   "fetchedAt": "2026-12-10T15:05:17Z",
-   "summary": "Die weiterhin hohe Inflation trübt die Stimmung an den Märkten und weitere Zinserhöhungen durch die Fed sind in naher Zukunft erwartbar. Bei Nvidia steht außerdem die nächste Anhörung an.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.qXxXAr2IDFTtlKUlbm3lYQ&pid=News"
   }
  ]
 }
