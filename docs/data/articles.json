@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T22:05:18Z",
+ "generatedAt": "2026-12-20T22:23:52Z",
  "articles": [
   {
    "id": "b333bed361ce92ee",
@@ -53,6 +53,21 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg"
+  },
+  {
+   "id": "dbf6b5105d190d8e",
+   "title": "Problem am Boden: SpaceX sagt Starship-Testflug kurzfristig ab",
+   "url": "https://www.msn.com/de-de/nachrichten/other/problem-am-boden-spacex-sagt-starship-testflug-kurzfristig-ab/ar-AA2jZGQm",
+   "source": "n-tv via MSN",
+   "topic": "spacex",
+   "published": "2026-12-20T14:09:58Z",
+   "fetchedAt": "2026-12-20T22:23:52Z",
+   "summary": "Bei bisherigen Tests der SpaceX-Rakete Starship ist es noch nicht gelungen, beide Raketenstufen wieder unzerstört auf der Erde aufzufangen. Nun soll es einen neuen Versuch geben. Doch der muss kurzfri ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.17-YpsEPQeoQnHqmSyQJjw&pid=News"
   },
   {
    "id": "4d1b31d65c494e9f",
@@ -126,6 +141,22 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.3NprU6-MgMk1n0bBHccfWA&pid=News"
+  },
+  {
+   "id": "871e927002ca6c8a",
+   "title": "Fear and Greed Index Bitcoin: Stimmung aktuell",
+   "url": "https://cryptoticker.io/de/charts/fear-greed/",
+   "source": "cryptoticker.io",
+   "topic": "crypto",
+   "published": "2026-12-20T12:13:00Z",
+   "fetchedAt": "2026-12-20T22:23:52Z",
+   "summary": "Was zeigt der Fear and Greed Index für Bitcoin? Der Fear and Greed Index von CoinMarketCap steht aktuell bei 8 von 100 Punkten ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://cryptoticker.io/api/og/charts/de/fear-greed/",
+   "imgTried": true
   },
   {
    "id": "9c817af3f66954bf",
@@ -1468,6 +1499,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg"
+  },
+  {
+   "id": "8d6df346f7884d8c",
+   "title": "Warum hohe US-Zinsen und ein starker Dollar Bitcoin dermassen unter Druck setzen",
+   "url": "https://www.cash.ch/top-news/kryptowahrungen/warum-hohe-us-zinsen-und-ein-starker-dollar-bitcoin-dermassen-unter-druck-setzen-994006",
+   "source": "cash",
+   "topic": "crypto",
+   "published": "2026-12-18T11:16:00Z",
+   "fetchedAt": "2026-12-20T22:23:52Z",
+   "summary": "Bei der Suche nach den Ursachen für die jüngsten Probleme der Kryptobranche gerät ein altbekanntes ökonomisches Prinzip aus dem Blick: Wer auf Sicherheit setzt, wird dafür derzeit üppig belohnt.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.soTdimvEdIqy2EmI3dOT6Q&pid=News"
   },
   {
    "id": "57635ddef0426d21",
@@ -11296,6 +11342,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FNXWQCNNFSY16D8KQK0GJJ/16codemonitor-deepseek.jpg"
   },
   {
+   "id": "150f1f86be0136c6",
+   "title": "DAX fällt wieder zurück Anleger scheuen weitere Risiken",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-10T10:10:00Z",
+   "fetchedAt": "2026-12-20T22:23:52Z",
+   "summary": "Die US-Notenbank hat wie erwartet den Leitzins angehoben. Während die Wall Street gelassen reagierte, dürfte der DAX zum Handelsstart nachgeben - trotz starker Zahlen des Chipherstellers Broadcom.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.di2BE35NhiuuAuiGF7ea6g&pid=News"
+  },
+  {
    "id": "6c5c318806df2bfe",
    "title": "Börse am Abend Zins- und KI-Sorgen belasten den Dax schwer",
    "url": "https://www.manager-magazin.de/thema/boerse/",
@@ -11434,64 +11495,6 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "b7780e2bc73d31de",
-   "title": "Der Börsen-TagWie hoch geht der Dax 2027?",
-   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Wie-hoch-geht-der-Dax-2027-id31632461.html",
-   "source": "n-tv",
-   "topic": "aktien",
-   "published": "2026-12-10T08:29:00Z",
-   "fetchedAt": "2026-12-12T23:05:22Z",
-   "summary": "Die Deutsche Asset Management (DAM, ehemals DWS) blickt zuversichtlich auf das kommende Jahr. Dieses werde zwar Wende- und Höhepunkte bei mehreren außergewöhnlichen Entwicklungen mit sich bringen, etw ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.n-tv.de/img/31518306/1794328591/Img_16_9/1200/image.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "ea4d942e1f5402bd",
-   "title": "SpaceX just fired its harshest shot yet at AT&T",
-   "url": "https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-10T07:22:02Z",
-   "fetchedAt": "2026-12-10T08:05:16Z",
-   "summary": "SpaceX called AT&T's objection a laughable conspiracy theory and revealed 22 million Starlink Mobile customers. The post SpaceX just fired its harshest shot yet at AT&T appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/02/spacex-xai-merger-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "0059cbdf3124afbf",
-   "title": "Karriere: „Im DAX-Bereich gilt: Man kennt sich jahrelang und bleibt unter sich“",
-   "url": "https://www.handelsblatt.com/karriere/karriere-im-dax-bereich-gilt-man-kennt-sich-jahrelang-und-bleibt-unter-sich/100147821.html",
-   "source": "Handelsblatt",
-   "topic": "aktien",
-   "published": "2026-12-10T07:08:00Z",
-   "fetchedAt": "2026-12-11T03:27:52Z",
-   "summary": "Aus dem Handelsblatt-Archiv: Warum Unternehmen häufig die gleichen Menschentypen befördern und die Belegschaft frustriert zurücklassen. Experten erklären die Mechanismen – und was sich ändern muss.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.v93Qmju1InxMH98Y7r7aiA&pid=News"
-  },
-  {
-   "id": "dd1e0486e77edce5",
-   "title": "Beiträge Steigen: Private Krankenversicherung wird zur Armutsfalle im Alter",
-   "url": "https://www.faz.net/aktuell/finanzen/private-krankenversicherung-wenn-die-praemie-die-rente-auffrisst-accg-201752577.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-10T06:51:23Z",
-   "fetchedAt": "2026-12-10T07:05:16Z",
-   "summary": "Privat Krankenversicherte müssen vom kommenden Jahr an tiefer in die Tasche greifen und zum Teil Hunderte Euro mehr bezahlen. In einigen Fällen fressen diese einen Großteil der Rente auf.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/6a43955b35cb/w7000h3938x0y0/202604/43601.0.2010842378/private-krankenversicherer.webp"
   }
  ]
 }
