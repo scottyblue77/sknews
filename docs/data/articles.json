@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T20:05:18Z",
+ "generatedAt": "2026-12-20T21:05:18Z",
  "articles": [
   {
    "id": "b333bed361ce92ee",
@@ -66,6 +66,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg"
+  },
+  {
+   "id": "5c0951d502093f20",
+   "title": "Die wichtigsten Kryptos: Bitcoin, Dogecoin, Ethereum am Sonntagnachmittag",
+   "url": "https://www.finanzen.net/nachricht/devisen/bitcoinkurs-co-aktuell-so-steht-es-am-sonntagnachmittag-um-die-kurse-der-digitalwaehrungen-16126465",
+   "source": "finanzen.net",
+   "topic": "crypto",
+   "published": "2026-12-20T12:13:00Z",
+   "fetchedAt": "2026-12-20T21:05:18Z",
+   "summary": "Der Bitcoin -Kurs ist am Nachmittag gesunken. So verlor Bitcoin um 17:11 1,22 Prozent auf 46.484,32 US-Dollar. Gestern lag der Kurs bei 47.057,89 US-Dollar.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.F8D6Zi3mg9o79eA1fuoZMg&pid=News"
   },
   {
    "id": "9c817af3f66954bf",
@@ -11477,19 +11492,6 @@
     "Tesla Aktie"
    ],
    "image": ""
-  },
-  {
-   "id": "3ab46cecac457326",
-   "title": "Kanzlei Baker McKenzie: „Junge Kollegen müssen so lernen, wie wir gelernt haben, damit sie sich entwickeln können“",
-   "url": "https://www.faz.net/aktuell/wirtschaft/baker-mckenzie-wie-ki-die-arbeit-von-anwaelten-veraendert-accg-201738955.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-10T05:25:09Z",
-   "fetchedAt": "2026-12-10T09:05:17Z",
-   "summary": "KI verändert, wie Anwälte arbeiten und abrechnen. Auf welche Kompetenzen die Mandanten heute achten, berichten Sunny Mann, globaler Chef von Baker McKenzie, und Deutschlandchefin Anahita Thoms.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/1fdc90fe16f6/w3464h1948x0y76/c3309069-b810-4db3-b679-24daef1b8577-BakerMcKenzie-1741263.jpg/neue-koepfe-an-der-spitze-seit.webp"
   }
  ]
 }
