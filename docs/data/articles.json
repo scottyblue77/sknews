@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T00:05:33Z",
+ "generatedAt": "2026-12-20T00:57:37Z",
  "articles": [
   {
    "id": "53bdf28184005fa8",
@@ -152,6 +152,22 @@
    "imgTried": true
   },
   {
+   "id": "6e19362fee8d9e4b",
+   "title": "Dax News: Aktuelle Berichte und neuste Nachrichten von heute zum Deutschen Aktienindex",
+   "url": "https://www.handelsblatt.com/themen/dax",
+   "source": "Handelsblatt",
+   "topic": "aktien",
+   "published": "2026-12-19T08:23:00Z",
+   "fetchedAt": "2026-12-20T00:57:37Z",
+   "summary": "Der Deutsche Aktienindex (Dax) misst die Entwicklung der 40 größten Unternehmen des deutschen Aktienmarktes, wie beispielsweise ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.handelsblatt.com/images/opengraph_default_logo/8744082/2-formatOriginal.png",
+   "imgTried": true
+  },
+  {
    "id": "aef1466be5cd0bb2",
    "title": "Neue Bezahlmöglichkeit: Was PayPal vom digitalen Euro unterscheidet",
    "url": "https://www.faz.net/aktuell/finanzen/digitaler-euro-vs-paypal-was-sie-ueber-die-unterschiede-wissen-sollten-accg-201788143.html",
@@ -191,6 +207,22 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.K5WshaT45E-PnDnjiPBe1w&pid=News"
+  },
+  {
+   "id": "5830b5fb652200cb",
+   "title": "Bitcoin kaufen: Anleitung und die besten Anbieter 2026 im Vergleich",
+   "url": "https://www.btc-echo.de/krypto-kaufen/bitcoin-kaufen/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-19T04:15:00Z",
+   "fetchedAt": "2026-12-20T00:57:37Z",
+   "summary": "Bitcoin hat sich in den vergangenen Jahren trotz hoher Volatilität als eines der bekanntesten digitalen Assets etabliert.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://cdn.sanity.io/images/ed60z6z7/production/3b5ec381bb695d615a8403a1a8e19ad9cfb398b5-1920x1280.webp?rect=0,139,1920,1003&w=1200&h=627&fit=crop&auto=format",
+   "imgTried": true
   },
   {
    "id": "7cb5774ca8f81eaa",
@@ -11430,34 +11462,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "0a66d74be5cd8227",
-   "title": "Tesla Holiday Update 2026 bringt Grok für Intel, aber kein FSD v15",
-   "url": "https://www.schmidtisblog.de/tesla-holiday-update-grok-fsd-1822623/",
-   "source": "schmidtisblog",
-   "topic": "tesla",
-   "published": "2026-12-09T16:00:00Z",
-   "fetchedAt": "2026-12-10T05:05:18Z",
-   "summary": "Tesla verteilt Full Self-Driving (Supervised) v15 seit Ende November 2026 an erste Tester in Nordamerika, während europäische ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ZEqc2fNBvpqNe4MZ7srmXw&pid=News"
-  },
-  {
-   "id": "c58d86d7ae8509f1",
-   "title": "Polymarket says funding commitments exceed target amid delay report",
-   "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-09T14:41:15Z",
-   "fetchedAt": "2026-12-09T15:05:16Z",
-   "summary": "Polymarket says secured capital and investor commitments exceed its financing target amid reported concerns over competition and political backlash.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DEQPC6MAGNPS9XD97S7M29/woman-office-screen-computer-polymarket-1.jpg"
   }
  ]
 }
