@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T00:57:37Z",
+ "generatedAt": "2026-12-20T01:05:33Z",
  "articles": [
   {
    "id": "53bdf28184005fa8",
@@ -2280,6 +2280,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "a341beb47d3f2801",
+   "title": "Neuer JPMorgan-Bericht: Short-Interesse bei BlackRocks Bitcoin-ETF erreicht Rekordniveau",
+   "url": "https://www.blocktrainer.de/blog",
+   "source": "blocktrainer",
+   "topic": "crypto",
+   "published": "2026-12-17T16:00:00Z",
+   "fetchedAt": "2026-12-20T01:05:33Z",
+   "summary": "Blocktrainer behandelt aktuelle News rund um Bitcoin und liefert tiefgehende Blog-Artikel zu wirtschaftlichen und technischen Themen mit BTC-Bezug.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Nj2f5mmV8Vz1The0Hyv7dA&pid=News"
   },
   {
    "id": "e9e4971d8410a617",
@@ -10798,6 +10813,21 @@
    "image": "https://www.bing.com/th?id=ONUT.SDJYIWny5dtDKm9PFgKtgw&pid=News"
   },
   {
+   "id": "6af0ddc53a983bf9",
+   "title": "Space X: Warum Elon Musk 1000 Starlink-Satelliten gezielt abstürzen lassen will",
+   "url": "https://www.businessinsider.de/wirtschaft/space-x-warum-elon-musk-1000-starlink-satelliten-gezielt-abstuerzen-lassen-will/s5mf7gl/",
+   "source": "Business Insider Deutschland",
+   "topic": "spacex",
+   "published": "2026-12-10T04:37:00Z",
+   "fetchedAt": "2026-12-20T01:05:33Z",
+   "summary": "SpaceX plant, 1000 Starlink-Satelliten abstürzen zu lassen. Experten warnen vor möglichen Folgen für die Atmosphäre.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.2ECw6_Y0m38bc2MKKrh2sw&pid=News"
+  },
+  {
    "id": "03fa3151d03fec21",
    "title": "Talebound Classes Buffed - World of Warcraft: Midnight Hotfixes in December 9",
    "url": "https://www.wowhead.com/news=384173/talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-december-9",
@@ -11433,35 +11463,6 @@
     "Tesla Aktie"
    ],
    "image": ""
-  },
-  {
-   "id": "729328b809890b1a",
-   "title": "New Auction House Filter in Patch 12.2 Makes for Easier Searches",
-   "url": "https://www.wowhead.com/news=384151/new-auction-house-filter-in-patch-12-2-makes-for-easier-searches",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-09T16:00:00Z",
-   "fetchedAt": "2026-12-09T16:05:16Z",
-   "summary": "In Patch 12.2, players can search the auction house for specific stats, making it easier to buy the things that you want! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56395-new-auction-house-filter-in-patch-12-2-makes-for-easier-searches.jpg"
-  },
-  {
-   "id": "7c0950c8bf45afd4",
-   "title": "Bitcoin-Preis",
-   "url": "https://www.okx.com/de/price/bitcoin-btc",
-   "source": "okx",
-   "topic": "crypto",
-   "published": "2026-12-09T16:00:00Z",
-   "fetchedAt": "2026-12-10T01:05:16Z",
-   "summary": "Bitcoin ist eine Kryptowährung und ein Zahlungssystem und wurde zum ersten Mal im Jahr 2008 von einer anonymen Person oder ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
