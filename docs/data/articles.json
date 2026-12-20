@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-20T14:05:16Z",
+ "generatedAt": "2026-12-20T15:05:17Z",
  "articles": [
+  {
+   "id": "fcc0f2aa9979d2fa",
+   "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+   "source": "spaceflightnow.com",
+   "topic": "spacex",
+   "published": "2026-12-20T14:24:25Z",
+   "fetchedAt": "2026-12-20T15:05:17Z",
+   "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m. EST / 2100 UTC).",
+   "via": "https://spaceflightnow.com/feed/",
+   "matched": [],
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg"
+  },
   {
    "id": "4d1b31d65c494e9f",
    "title": "How the fight against financial crime is helping criminals",
@@ -78,6 +91,37 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/a3d4208d9b50/w6386h3592x453y1522/202309/43600.0.2066364655/es-lohnt-sich-angebote-zu.webp"
+  },
+  {
+   "id": "37df4f3904f23550",
+   "title": "Bitcoin Kurs aktuell in Euro und Dollar, BTC Prognose 2026 bis 2030",
+   "url": "https://cryptoticker.io/de/prognose/bitcoin-kurs-prognose/",
+   "source": "cryptoticker.io",
+   "topic": "crypto",
+   "published": "2026-12-20T05:14:00Z",
+   "fetchedAt": "2026-12-20T15:05:17Z",
+   "summary": "Bitcoin (BTC) kostet aktuell 43.563 € (46.476 $), ein Minus von 1,70 % in 24 Stunden. Für 2027 rechnen wir mit 25.837 ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://cryptoticker.io/api/og/prediction/de/bitcoin/",
+   "imgTried": true
+  },
+  {
+   "id": "21418d1c21abcc83",
+   "title": "Bitcoin und Krypto Fear and Greed Index:",
+   "url": "https://www.btc-echo.de/krypto-kaufen/fear-and-greed-index-bitcoin/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-20T04:59:00Z",
+   "fetchedAt": "2026-12-20T15:05:17Z",
+   "summary": "Der Bitcoin Fear and Greed Index ist ein Indikator, der die Stimmung der Anleger im Kryptowährungsmarkt widerspiegelt. Dieser Index bewertet die Marktstimmung auf einer Skala von 0 bis 100, wobei ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.u0D4plXcTDfJ5joJFTJpHw&pid=News"
   },
   {
    "id": "ba58f40625555f65",
@@ -328,6 +372,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/d723ed6cfea3/w4809h2705x452y406/202610/43601.0.2733805424/produktionsstart-von-leapmotor.webp"
+  },
+  {
+   "id": "fb896b9e54254178",
+   "title": "Grünheide: Tesla plant Tausende neue Jobs für Robotaxi-Produktion",
+   "url": "https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotaxi-produktion-2612-216580.html",
+   "source": "Golem.de",
+   "topic": "tesla",
+   "published": "2026-12-19T17:33:00Z",
+   "fetchedAt": "2026-12-20T15:05:17Z",
+   "summary": "Tesla will sein Werk in Grünheide für den Bau autonomer Cybercabs erweitern. Zugleich sind Tausende zusätzliche Stellen geplant.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.hJ6bqzh0qr0S41fThoYrFg&pid=News"
   },
   {
    "id": "591c4892587af7a0",
@@ -1320,6 +1379,22 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.FR0NhP4F3qXVAbsklV6c6g&pid=News"
+  },
+  {
+   "id": "e73a810d16ff9306",
+   "title": "iShares S&P 500 ETF Kurs - 1 Jahr",
+   "url": "https://www.finanzen.net/etf/ishares-sp-500-etf-ie00b3zw0k18",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-18T10:12:00Z",
+   "fetchedAt": "2026-12-20T15:05:17Z",
+   "summary": "So investiert der iShares S&P 500 EUR Hedged UCITS ETF (Acc): Anlageziel des Fonds ist die Erzielung einer Gesamtrendite für die ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "68a2fcf339e867d1",
@@ -11411,79 +11486,6 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.-N6oeZ8Q3ayovN6yPW-06g&pid=News"
-  },
-  {
-   "id": "35bed24ed609b9a6",
-   "title": "Fast alles am neuen WoW-Patch schreit laut „Spiel mich nicht, ich bin Müll“",
-   "url": "https://mein-mmo.de/wow-patch-schreit-laut-spiel-mich-nicht/",
-   "source": "Mein-MMO.de",
-   "topic": "wow",
-   "published": "2026-12-10T04:00:00Z",
-   "fetchedAt": "2026-12-10T13:05:16Z",
-   "summary": "World of Warcraft Midnight ist eine Katastrophe. Auch Patch 12.1.7 ist da keine Ausnahme und brachte mehr Fehler als je zuvor.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.pPib50GUFB6iw88Cpg-XCg&pid=News"
-  },
-  {
-   "id": "0880f706dd03ad62",
-   "title": "Tesla – ist die Krise überwunden? Die Zahlen belegen den Wendepunkt",
-   "url": "https://de.motor1.com/news/818215/tesla-krise-neuzulassungen-motor1-numbers/",
-   "source": "Motor1.com Deutschland",
-   "topic": "tesla",
-   "published": "2026-12-10T04:00:00Z",
-   "fetchedAt": "2026-12-10T14:05:18Z",
-   "summary": "Im Jahr 2026 steigen die Verkaufszahlen von Tesla wieder an. Die treibenden Kräfte sind weiterhin das Model 3 und das Model Y. Die Analyse von Motor1.com.",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.i2ymt7SwNNCj70wr3-OoXA&pid=News"
-  },
-  {
-   "id": "79ce337a18ef1cb9",
-   "title": "Technologie: Verbreiten Bitcoin-Investoren rufschädigende Gerüchte?",
-   "url": "https://www.msn.com/de-de/finanzen/technik/technologie-verbreiten-bitcoin-investoren-rufsch%C3%A4digende-ger%C3%BCchte/ar-AA2jho64",
-   "source": "Süddeutsche Zeitung via MSN",
-   "topic": "crypto",
-   "published": "2026-12-10T03:23:29Z",
-   "fetchedAt": "2026-12-10T14:05:18Z",
-   "summary": "Seit ein paar Tagen wird im Internet gemutmaßt, dass der Infrastruktur-Konzern Cloudflare Probleme habe oder gehackt worden sei. Dahinter steckt wohl ein Rachefeldzug der Bitcoin-Szene.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ar8L6PG73uMfCiYi6oHeMQ&pid=News"
-  },
-  {
-   "id": "b992cf344c006053",
-   "title": "Zahlungsverkehr: EU macht Weg frei für digitalen Euro",
-   "url": "https://www.faz.net/aktuell/finanzen/eu-macht-weg-frei-fuer-digitalen-euro-accg-201761695.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-10T03:20:15Z",
-   "fetchedAt": "2026-12-10T04:05:17Z",
-   "summary": "Die EU hat sich auf den Rechtsrahmen für den digitalen Euro geeinigt. Händler müssen das neue Zahlungsmittel akzeptieren. Zahlen lässt sich sogar offline. Doch wer sein Handy verliert, ist womöglich auch sein Geld los.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/30fe11a5596d/w6048h3402x0y315/202612/7a70ce27-5428-4f3b-a835-d081e5b8eec1/geldstuecke-liegen-auf-einem.webp"
-  },
-  {
-   "id": "df8424834a2707e7",
-   "title": "Morgan Stanley zur SpaceX-Aktie: Eine Billion US-Dollar entscheidet über neue Tesla-Fusion",
-   "url": "https://www.msn.com/de-de/nachrichten/other/morgan-stanley-zur-spacex-aktie-eine-billion-us-dollar-entscheidet-%C3%BCber-neue-tesla-fusion/ar-AA2jfS04",
-   "source": "finanzen.net via MSN",
-   "topic": "aktien",
-   "published": "2026-12-10T03:17:00Z",
-   "fetchedAt": "2026-12-10T12:05:17Z",
-   "summary": "Eine Fusion von SpaceX und Tesla ist vorerst gescheitert. Morgan Stanley nennt eine überraschende Voraussetzung für einen neuen Anlauf – und sieht weitere Hindernisse.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.NuMRphcLXRCh31zzLZSoLA&pid=News"
   }
  ]
 }
