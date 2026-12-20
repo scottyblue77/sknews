@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T13:05:19Z",
+ "generatedAt": "2026-12-20T13:19:27Z",
  "articles": [
   {
    "id": "9c817af3f66954bf",
@@ -109,6 +109,22 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.za6gfKmOnKUwr5GU_mgC-A&pid=News"
+  },
+  {
+   "id": "cb44921279a55a6b",
+   "title": "Börsenrallye in Europa steht 2027 vor Stresstest",
+   "url": "https://www.cash.ch/aktien/dax-index-xetra",
+   "source": "Cash",
+   "topic": "aktien",
+   "published": "2026-12-20T03:00:00Z",
+   "fetchedAt": "2026-12-20T13:19:27Z",
+   "summary": "Sie legen bereits Geld am Aktienmarkt an, haben aber noch nicht die richtige Strategie für sich gefunden? In diesem Ratgeber ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "c935cc9c78cf1227",
@@ -11467,19 +11483,6 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg"
-  },
-  {
-   "id": "0b256c1f11491faa",
-   "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-   "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-10T01:03:24Z",
-   "fetchedAt": "2026-12-10T02:05:17Z",
-   "summary": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9EQABQPHS75CG8VQQPEW4CB/hi-ledger-and-monero-1.jpg"
   }
  ]
 }
