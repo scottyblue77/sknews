@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-20T04:05:49Z",
+ "generatedAt": "2026-12-20T05:05:37Z",
  "articles": [
+  {
+   "id": "ba58f40625555f65",
+   "title": "Tesla app gives Cybercab owners a Banish style drop off",
+   "url": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-20T04:29:07Z",
+   "fetchedAt": "2026-12-20T05:05:37Z",
+   "summary": "Tesla app version 4.64.0 adds Cybercab support and reveals a Banish style drop off flow. The post Tesla app gives Cybercab owners a Banish style drop off appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-app-cybercab-banish-drop-off.jpg"
+  },
   {
    "id": "53bdf28184005fa8",
    "title": "Teure Elektrizität: Warum der Strompreis steigt",
@@ -166,6 +179,21 @@
    ],
    "image": "https://www.handelsblatt.com/images/opengraph_default_logo/8744082/2-formatOriginal.png",
    "imgTried": true
+  },
+  {
+   "id": "f6281a79e8c08e74",
+   "title": "Bis zu 229 % mehr Dividende: Bei diesen Dax-Aktien winken 2027 die größten Steigerungen",
+   "url": "https://www.businessinsider.de/wirtschaft/bis-zu-229-percent-mehr-dividende-bei-diesen-dax-aktien-winken-2027-die-groessten-steigerungen/9j20j8l/",
+   "source": "Business Insider",
+   "topic": "aktien",
+   "published": "2026-12-19T07:59:00Z",
+   "fetchedAt": "2026-12-20T05:05:37Z",
+   "summary": "Sie sind ein Spiegel der Wirtschaft – aber anders, als Kritiker vielleicht denken. Dividenden zeigen, welche Branchen ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.6roOhSfSfMWUIbms9gtO9g&pid=News"
   },
   {
    "id": "aef1466be5cd0bb2",
@@ -11436,34 +11464,6 @@
    ],
    "image": "https://images.boersenmedien.com/images/c091fe65-6243-4efa-89be-e34a41cc97c3.png?w=1280",
    "imgTried": true
-  },
-  {
-   "id": "69cd74ec71b68548",
-   "title": "Tesla Aktie: 20 Milliarden Dollar für Investitionen eingeplant",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHVyQ2FvbjB3UWRKZFpOSk9SR245eElwUmxfOUhSSVRDREx6MDNfRWZ4R0lKWUJtSzlZcGU2aWJseUpQSWl1VGVXbHp1S2EwZWUzSEI5a0Y5Q1pFTVVWUHN5dTNla1ZtMHBWeTRyR3hUdWhnU0hvZldjck40RjZiTWhMZ0Z6bUhWVkJobG9xdFBSM0JrOHFwTDVrRlA?oc=5",
-   "source": "Finanztrends",
-   "topic": "aktien",
-   "published": "2026-12-09T17:07:14Z",
-   "fetchedAt": "2026-12-13T16:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "693c6f47782632a1",
-   "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-   "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-09T16:27:50Z",
-   "fetchedAt": "2026-12-09T17:05:16Z",
-   "summary": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DQVJE8R9ED29X56TYMG5TM/article-covers-124380-bitcoin-hits-50k-first-time-since-dec-2021-960x640.webp"
   }
  ]
 }
