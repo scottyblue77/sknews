@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:19:12Z",
+ "generatedAt": "2026-12-20T13:05:19Z",
  "articles": [
   {
    "id": "9c817af3f66954bf",
@@ -313,6 +313,37 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.W0NA701mcd0C4rCwtwIZEQ&pid=News"
+  },
+  {
+   "id": "8f37d122b358db5a",
+   "title": "Aktuelle Marktberichte auf FinanzNachrichten.de",
+   "url": "https://www.finanznachrichten.de/nachrichten/marktberichte.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "aktien",
+   "published": "2026-12-19T16:00:00Z",
+   "fetchedAt": "2026-12-20T13:05:19Z",
+   "summary": "Aktuelle Marktberichte. FinanzNachrichten.de bietet die wichtigsten Nachrichten aus dem Bereich Aktien, Börse und Wirtschaft mit täglich über 12.000 Wirtschafts-News sowie Aktienkurse ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.finanznachrichten.de/content/g/fb.png",
+   "imgTried": true
+  },
+  {
+   "id": "959604dbd00ccc01",
+   "title": "Starship-Start live verfolgen: Alle Zeiten auf einen Blick",
+   "url": "https://www.diesachsen.de/meissen-news/starship-start-live-verfolgen-alle-zeiten-auf-einen-blick-3214311",
+   "source": "DieSachsen.de",
+   "topic": "spacex",
+   "published": "2026-12-19T15:30:00Z",
+   "fetchedAt": "2026-12-20T13:05:19Z",
+   "summary": "Meißen/Starbase. Wer am Sonntagabend noch nichts vorhat, kann live Raumfahrtgeschichte verfolgen: SpaceX will die Riesenrakete Starship zu ihrem 16. Testflug starten. Das Startfenster öffnet sich um ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.8KFe_9kfp_vvEtDDN36gcQ&pid=News"
   },
   {
    "id": "26b477dd1b224149",
@@ -11449,36 +11480,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9EQABQPHS75CG8VQQPEW4CB/hi-ledger-and-monero-1.jpg"
-  },
-  {
-   "id": "19c40eefd76002a2",
-   "title": "Bitcoin, Ethereum, Ripple & Co.: Wie sich die Kryptokurse am Donnerstagvormittag entwickeln",
-   "url": "https://www.msn.com/de-de/nachrichten/other/bitcoin-ethereum-ripple-co-wie-sich-die-kryptokurse-am-donnerstagvormittag-entwickeln/ar-AA2jgbln",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-12-10T00:48:21Z",
-   "fetchedAt": "2026-12-10T09:37:51Z",
-   "summary": "So entwickeln sich Bitcoin & Co. am Donnerstagvormittag.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ZF-g_mDVYke7-PV6DjMrxg&pid=News"
-  },
-  {
-   "id": "d1829a360041f9b1",
-   "title": "DAX: An der 26.000er-Barriere - UBS",
-   "url": "https://www.4investors.de/aktienindex/dax-40.php",
-   "source": "4investors",
-   "topic": "aktien",
-   "published": "2026-12-10T00:42:00Z",
-   "fetchedAt": "2026-12-20T12:19:12Z",
-   "summary": "Börse Frankfurt - DAX im Überblick: aktuelle Kurse, Charts, News und Analysen zu Deutschlands Aktien-Leitindex.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.KG7kY_1FJ_If2fWOPX5ZKg&pid=News"
   }
  ]
 }
