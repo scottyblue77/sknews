@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-20T11:05:21Z",
+ "generatedAt": "2026-12-20T12:19:12Z",
  "articles": [
+  {
+   "id": "9c817af3f66954bf",
+   "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+   "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-20T11:53:00Z",
+   "fetchedAt": "2026-12-20T12:19:12Z",
+   "summary": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9MGVTKWD4GF9XVJX6W1ZSY/where-can-you-acquire-master-degree-in-crypto2.jpg"
+  },
+  {
+   "id": "1cc9193f411b575d",
+   "title": "Digitaler Euro: Jeder hat die freie Wahl",
+   "url": "https://www.faz.net/aktuell/finanzen/digitaler-euro-eine-innovation-fuer-europas-souveraenitaet-201789315.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-20T11:33:19Z",
+   "fetchedAt": "2026-12-20T12:19:12Z",
+   "summary": "Der digitale Euro gibt den Menschen eine weitere Möglichkeit zum Bezahlen. Er ist eine Innovation für die Souveränität Europas.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/f978258029d7/w5568h3132x0y290/202612/5e469a00-e4b1-4765-9cd6-9ffc5da88b72/das-euro-symbol-in-der.webp"
+  },
   {
    "id": "b62536a39d8656f8",
    "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -52,6 +78,37 @@
    "via": "https://www.teslarati.com/feed/",
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-app-cybercab-banish-drop-off.jpg"
+  },
+  {
+   "id": "eb7b86a3499ca86c",
+   "title": "Digitalwährungen im Fokus: So bewegen sich Bitcoin & Co. am Sonntagmittag",
+   "url": "https://www.msn.com/de-de/nachrichten/other/digitalw%C3%A4hrungen-im-fokus-so-bewegen-sich-bitcoin-co-am-sonntagmittag/ar-AA2jYsYI",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-20T03:43:07Z",
+   "fetchedAt": "2026-12-20T12:19:12Z",
+   "summary": "Kryptowährungen: Aktueller Marktbericht zu Bitcoin & Co..",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "e806eb081317e866",
+   "title": "Tesla FSD in Großbritannien: Freigabe bis März?",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-grossbritannien-freigabe-maerz-2027",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-20T03:33:00Z",
+   "fetchedAt": "2026-12-20T12:19:12Z",
+   "summary": "Elon Musk hält eine britische Freigabe von Tesla FSD bis Anfang März 2027 für wahrscheinlich. Bestätigt ist der Termin jedoch nicht, denn Großbritannien benötigt ein eigenes Genehmigungsverfahren.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.za6gfKmOnKUwr5GU_mgC-A&pid=News"
   },
   {
    "id": "c935cc9c78cf1227",
@@ -198,6 +255,19 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56475-naga-titan-and-kirin-tor-decor-available-with-four-new-endeavors-in-patch-12-2.jpg"
+  },
+  {
+   "id": "70fe5a528b7d4eaf",
+   "title": "Partner aus Fernost: Wie ein chinesischer Autohersteller Opel kapert",
+   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/leapmotor-und-opel-wird-die-deutsche-traditionsmarke-von-chinesen-gekapert-201733176.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-19T17:35:46Z",
+   "fetchedAt": "2026-12-20T12:19:12Z",
+   "summary": "Keine chinesische Automarke ist dieses Jahr in Europa so stark gewachsen wie Leapmotor. Maßgeblich dazu beigetragen hat ein Bündnis mit der Opel-Mutter Stellantis.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/d723ed6cfea3/w4809h2705x452y406/202610/43601.0.2733805424/produktionsstart-von-leapmotor.webp"
   },
   {
    "id": "591c4892587af7a0",
@@ -3445,6 +3515,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.JF3XSNp0ou90EoDXcEDQew&pid=News"
+  },
+  {
+   "id": "87dc047101c722b7",
+   "title": "SpaceX: Neuigkeiten zu Elon Musks Raumfahrtunternehmen",
+   "url": "https://winfuture.de/special/spacex/",
+   "source": "WinFuture.de",
+   "topic": "spacex",
+   "published": "2026-12-17T02:30:00Z",
+   "fetchedAt": "2026-12-20T12:19:12Z",
+   "summary": "SpaceX, auch bekannt als Space Exploration Technologies Corp., ist ein amerikanisches Raumfahrtunternehmen, das im Jahr 2002 von Elon Musk gegründet wurde. Das Hauptziel von SpaceX besteht darin, die ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.L_5dssT3WSY4Bd83o_IDwg&pid=News"
   },
   {
    "id": "d9b375b02b798a26",
@@ -11381,107 +11466,19 @@
    "image": "https://www.bing.com/th?id=ONUT.ZF-g_mDVYke7-PV6DjMrxg&pid=News"
   },
   {
-   "id": "13fb0c0cd9ab455c",
-   "title": "Tesla: Ältere Hardware wird zum Problem für FSD-Kunden",
-   "url": "https://ecomento.de/2026/12/10/tesla-aeltere-hardware-wird-zum-problem-fuer-fsd-kunden/",
-   "source": "ecomento.de",
-   "topic": "tesla",
-   "published": "2026-12-10T00:34:00Z",
-   "fetchedAt": "2026-12-10T09:05:17Z",
-   "summary": "Teslas Hardware 3 reicht für autonomes Fahren nicht aus. Eine Nachrüstung bleibt offen, während neue Assistenzfunktionen HW4 voraussetzen.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.mksq72FSeRHdNFIzSwd2bA&pid=News"
-  },
-  {
-   "id": "35fbbee33680cbe5",
-   "title": "Börse: Dax fällt, SAP und Infineon unter Druck nach Adobe-Prognose",
-   "url": "https://www.msn.com/de-de/finanzen/top-aktien/b%C3%B6rse-dax-f%C3%A4llt-sap-und-infineon-unter-druck-nach-adobe-prognose/ar-AA2jftXF",
-   "source": "manager magazin via MSN",
+   "id": "d1829a360041f9b1",
+   "title": "DAX: An der 26.000er-Barriere - UBS",
+   "url": "https://www.4investors.de/aktienindex/dax-40.php",
+   "source": "4investors",
    "topic": "aktien",
-   "published": "2026-12-10T00:32:00Z",
-   "fetchedAt": "2026-12-10T12:05:17Z",
-   "summary": "Der deutsche Leitindex tut sich mit weiteren Gewinnen schwer und folgt den schwachen Börsenvorgaben aus New York. Diverse Geschäftszahlen, unter anderem von Munich Re und Carl Zeiss Meditec, stehen im ...",
+   "published": "2026-12-10T00:42:00Z",
+   "fetchedAt": "2026-12-20T12:19:12Z",
+   "summary": "Börse Frankfurt - DAX im Überblick: aktuelle Kurse, Charts, News und Analysen zu Deutschlands Aktien-Leitindex.",
    "via": "Suche: DAX",
    "matched": [
     "DAX"
    ],
-   "image": "https://www.bing.com/th?id=ONUT.kqQqc4qzXDqOrPafSGg0RA&pid=News"
-  },
-  {
-   "id": "234baaad1bdfe731",
-   "title": "Bitcoin-Kurs verliert mehr als die Hälfte: Was hinter dem Absturz steckt",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/bitcoin-kurs-verliert-mehr-als-die-h%C3%A4lfte-was-hinter-dem-absturz-steckt/ar-AA2iWWXo",
-   "source": "inFranken.de via MSN",
-   "topic": "crypto",
-   "published": "2026-12-09T23:58:59Z",
-   "fetchedAt": "2026-12-10T12:05:17Z",
-   "summary": "Der Bitcoin ist seit seinem Rekordhoch mehr als 50 Prozent gefallen. Warum KI und Quantencomputer Sorgen auslösen – und wie groß das Risiko tatsächlich ist.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.jsTgfjlvznLdsDTL2H_ZRg&pid=News"
-  },
-  {
-   "id": "9b4bb2d840735f7e",
-   "title": "DAX nach Fed-Zinsentscheid: Jetzt kommt der Inflationstest",
-   "url": "https://finanzmarktwelt.de/dax/",
-   "source": "finanzmarktwelt",
-   "topic": "aktien",
-   "published": "2026-12-09T23:50:00Z",
-   "fetchedAt": "2026-12-10T20:05:17Z",
-   "summary": "Nach der Zinsentscheidung der US-Notenbank Fed steht der DAX am Donnerstag vor dem nächsten wichtigen Test. Die US ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://finanzmarktwelt.de",
-   "imgTried": true
-  },
-  {
-   "id": "1250957c2ecd7e23",
-   "title": "Broadridge pilots stock tokenization for employee shareholders",
-   "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-09T23:10:25Z",
-   "fetchedAt": "2026-12-10T00:05:16Z",
-   "summary": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DY01QBD4053BWFQYEZNRVJ/hi-how-ondo-finance-plans-to-bring-tokenized-us-stocks-to-solana-4.png"
-  },
-  {
-   "id": "2bb608e0b7c5bb03",
-   "title": "Tesla Aktie",
-   "url": "https://www.kapitalmarktexperten.de/aktie/tesla/",
-   "source": "Kapitalmarktexperten",
-   "topic": "aktien",
-   "published": "2026-12-09T23:08:00Z",
-   "fetchedAt": "2026-12-11T02:05:19Z",
-   "summary": "Stand heute, 11. Dezember: Tesla – Kaufen, halten oder verkaufen? Wer in Tesla investiert ist oder einen Einstieg prüft ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www-kapitalmarktexperten-de.b-cdn.net/wp-content/uploads/2026/11/kapitalmarktexperten-social.png",
-   "imgTried": true
-  },
-  {
-   "id": "f7e8a22ac228d24f",
-   "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
-   "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-09T22:23:37Z",
-   "fetchedAt": "2026-12-09T23:05:27Z",
-   "summary": "The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E7PNA6FY5295681V8XVCZ3/kevin-warsh-fed-governor.jpg"
+   "image": "https://www.bing.com/th?id=ONUT.KG7kY_1FJ_If2fWOPX5ZKg&pid=News"
   }
  ]
 }
