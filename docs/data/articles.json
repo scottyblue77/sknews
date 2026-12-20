@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T22:23:52Z",
+ "generatedAt": "2026-12-20T23:05:16Z",
  "articles": [
   {
    "id": "b333bed361ce92ee",
@@ -53,6 +53,21 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg"
+  },
+  {
+   "id": "872b557c83e525d6",
+   "title": "SpaceX sagt Starship-Testflug wegen Problemen am Boden ab",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/spacex-sagt-starship-testflug-wegen-problemen-am-boden-ab/ar-AA2k0nQI",
+   "source": "DER SPIEGEL via MSN",
+   "topic": "spacex",
+   "published": "2026-12-20T14:12:00Z",
+   "fetchedAt": "2026-12-20T23:05:16Z",
+   "summary": "Die Riesenrakete Starship spielt eine wichtige Rolle bei den Weltraumplänen von Elon Musk SpaceX und der US-Raumfahrtbehörde Nasa. Jetzt gab es einen Rückschlag.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.F8CNCGYrsHX9zezTp4Kc1w&pid=News"
   },
   {
    "id": "dbf6b5105d190d8e",
@@ -2494,7 +2509,8 @@
    "summary": "Krypto News täglich von der Redaktion eingeordnet, Kursprognosen für 128 Coins mit offener Methodik und unabhängige Börsenvergleiche. Seit über zehn Jahren.",
    "via": "Suche: Bitcoin",
    "matched": [
-    "Bitcoin"
+    "Bitcoin",
+    "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.JgluV7Y2V91i6PCLMf-5SQ&pid=News"
   },
@@ -11482,19 +11498,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/8e346684cb77/w7207h4054x0y408/79656160-971f-48d1-a623-559aa85e156c-201665676_ROE_Ulrich_Lindner_Discover_062.jpg/ulrich-lindner-ist-seit-einem.webp"
-  },
-  {
-   "id": "67b82c7bfbd19c7c",
-   "title": "Börse: Dax folgt schwachen US-Vorgaben, weitere Gewinne bleiben aus",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-folgt-schwachen-us-vorgaben-weitere-gewinne-bleiben-aus-a-94952f62-29a8-4392-90e4-cf99a5c9721b#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-10T08:32:00Z",
-   "fetchedAt": "2026-12-10T09:05:17Z",
-   "summary": "Der deutsche Leitindex tut sich mit weiteren Gewinnen schwer und folgt den schwachen Börsenvorgaben aus New York. Diverse Geschäftszahlen, unter anderem von Munich Re und Carl Zeiss Meditec, stehen im Fokus.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   }
  ]
 }
