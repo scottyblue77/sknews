@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T15:05:17Z",
+ "generatedAt": "2026-12-20T16:05:18Z",
  "articles": [
   {
    "id": "fcc0f2aa9979d2fa",
@@ -359,6 +359,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56475-naga-titan-and-kirin-tor-decor-available-with-four-new-endeavors-in-patch-12-2.jpg"
+  },
+  {
+   "id": "d558610ae04fb9b2",
+   "title": "Tesla Grünheide: Tausende neue Jobs für Cybercab-Fabrik erwartet",
+   "url": "https://www.berliner-zeitung.de/article/tesla-gruenheide-cybercab-jobs-10721686",
+   "source": "Berliner Zeitung",
+   "topic": "tesla",
+   "published": "2026-12-19T19:00:00Z",
+   "fetchedAt": "2026-12-20T16:05:18Z",
+   "summary": "Der US-Elektroautobauer Tesla will sein Werk in Grünheide bei Berlin ausbauen und dafür voraussichtlich mehrere Tausend ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ghn7ZK7dnBERMT3A8X7FdQ&pid=News"
   },
   {
    "id": "70fe5a528b7d4eaf",
@@ -11471,21 +11486,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
-  },
-  {
-   "id": "f67ca80c5e3d4432",
-   "title": "Ford BlueCruise 2 fordert Tesla FSD heraus",
-   "url": "https://www.elektroquatsch.de/artikel/ford-bluecruise-2-fathom-tesla-fsd-konkurrenz",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-12-10T04:23:00Z",
-   "fetchedAt": "2026-12-10T13:05:16Z",
-   "summary": "Ford entwickelt BlueCruise grundlegend weiter und macht den kommenden Elektro-Pickup Fathom zum ersten Modell mit der neuen Technik. Der für 2027 angekündigte Stromer soll in den USA ab 28.350 ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.-N6oeZ8Q3ayovN6yPW-06g&pid=News"
   }
  ]
 }
