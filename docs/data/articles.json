@@ -1,6 +1,21 @@
 {
- "generatedAt": "2026-12-21T07:05:19Z",
+ "generatedAt": "2026-12-21T08:05:19Z",
  "articles": [
+  {
+   "id": "9dd9c00ef78215bc",
+   "title": "Börse: Dax auf Erholungskurs, US-Tech-Rallye stützt, Infineon-Aktie im Blick",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-auf-erholungskurs-us-tech-rallye-stuetzt-infineon-aktie-im-blick-a-53d08dbe-412c-455c-9e3d-ea2b2c352ed4#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-21T07:34:00Z",
+   "fetchedAt": "2026-12-21T08:05:19Z",
+   "summary": "Die US-Tech-Rallye dürfte den Dax in der Weihnachtswoche tragen. Die Papiere von Infineon stehen im Fokus. Gerresheimer kehrt zurück in den SDax. Der Ölpreis steigt den vierten Tag in Folge.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
   {
    "id": "99060f54cdaaa269",
    "title": "Marktbericht: Letzte Chance für DAX-Endspurt",
@@ -65,6 +80,22 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg"
+  },
+  {
+   "id": "6625f0d48c2e1a85",
+   "title": "SpaceX Aktie: Booster 24 hat zum ersten Mal getankt",
+   "url": "https://www.finanztrends.de/news/spacex-aktie-booster-24-hat-zum-ersten-mal-getankt/",
+   "source": "Finanztrends",
+   "topic": "spacex",
+   "published": "2026-12-20T23:26:00Z",
+   "fetchedAt": "2026-12-21T08:05:19Z",
+   "summary": "Neben dem Betankungstest endeten die Fusionsgespräche mit Tesla; Wells Fargo reduzierte das Kursziel für SpaceX auf 240 Dollar.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.finanztrends.de/wp-content/uploads/2026/12/SpaceX-2385675-2026-12-21-07-26-06.webp",
+   "imgTried": true
   },
   {
    "id": "bd6d3f0de6710ad0",
@@ -11492,34 +11523,6 @@
    "via": "Suche: Tesla Roadster",
    "matched": [
     "Tesla Roadster"
-   ],
-   "image": ""
-  },
-  {
-   "id": "43bc036e79119b22",
-   "title": "Reform-Rechner: So wenig Netto bleibt 2027",
-   "url": "https://www.faz.net/aktuell/finanzen/einkommensteuerreform-was-bleibt-ihnen-wirklich-netto-vom-brutto-201762369.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-10T14:35:37Z",
-   "fetchedAt": "2026-12-11T14:05:19Z",
-   "summary": "Die Regierung hat ihre Reformpläne geändert. Unser Rechner zeigt, was das für Ihren Geldbeutel heißt.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/f550a6a9b75d/w1865h1049x168y0/202608/b9dac208-625d-4dc9-a7c3-cd699219da2d/fi7eg6p-0ogt.webp"
-  },
-  {
-   "id": "40aef9980c6778d4",
-   "title": "Tesla Aktie: SpaceX-Fusion scheitert an Preis und Bedingungen",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX0xlUlVXdHF1MUtBRTJ6b3JGZEQwWlhqWGVlZmM2aU40c0tLUDlJRm9CR0JyUWJNT3FvWE52ODRNRko4ckhXWlAzc1dRaXppS3BxNF90UzlMUTJoejJhNVZ5VG0wM1ExUjVweG5YQUdPYS1KSGxIdmpib09zXy1XcUNJUjIxSXRETVhZS3ZKSV92NGZ4VUNN?oc=5",
-   "source": "Goldesel",
-   "topic": "aktien",
-   "published": "2026-12-10T14:27:03Z",
-   "fetchedAt": "2026-12-13T16:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
    ],
    "image": ""
   }
