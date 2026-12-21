@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T02:05:18Z",
+ "generatedAt": "2026-12-21T03:05:34Z",
  "articles": [
   {
    "id": "e594aaed280c3127",
@@ -369,6 +369,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "b1c54f2d3f585a02",
+   "title": "SpaceX sagt Starship-Testflug ab",
+   "url": "https://www.br.de/nachrichten/meldung/spacex-sagt-starship-testflug-ab,300836272",
+   "source": "Bayerischer Rundfunk",
+   "topic": "spacex",
+   "published": "2026-12-20T06:00:00Z",
+   "fetchedAt": "2026-12-21T03:05:34Z",
+   "summary": "Das US-Raumfahrtunternehmen SpaceX hat einen Testflug der Riesen-Rakete Starship abgesagt. Als Grund wurde ein Problem am Boden an ... Mehr bei BR24 ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7OaTrsVI_vA20n4MiXjYWA&pid=News"
   },
   {
    "id": "37df4f3904f23550",
@@ -6731,6 +6746,21 @@
    "image": "https://media.mmo-champion.com/images/news/2026/october/thumb/148727.jpg"
   },
   {
+   "id": "dfac48a0a0f7869c",
+   "title": "DAX-Aktie schmiert plötzlich ab: Verkaufssignal!",
+   "url": "https://www.boerse-online.de/nachrichten/aktien/dax-aktie-schmiert-ploetzlich-verkaufssignal-20471766.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "aktien",
+   "published": "2026-12-15T08:51:00Z",
+   "fetchedAt": "2026-12-21T03:05:34Z",
+   "summary": "Heidelberg Materials erleidet einen Kursrutsch von 7,6 % nach vorsichtiger Analystenbewertung. Die Aktie fällt unter die 200-Tage-Linie und sendet Verkaufssignale.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ieiCMS5JNjpjo9aVbCbLfg&pid=News"
+  },
+  {
    "id": "4f8812fbbd3ab4b8",
    "title": "Dax schließt nach schwachen Konjunkturdaten im Minus – Ölpreis sinkt",
    "url": "https://www.msn.com/de-de/finanzen/top-aktien/dax-schlie%C3%9Ft-nach-schwachen-konjunkturdaten-im-minus-%C3%B6lpreis-sinkt/ar-AA2jzZAG",
@@ -11472,36 +11502,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FDYQW802MQH62WSPXNV877/hi-crypto-goes-for-nasdaq-whos-next-and-why-only-mining-firms-go-public.jpg"
-  },
-  {
-   "id": "480c4164a0b25281",
-   "title": "Quantencomputer könnten Bitcoin-Schlüssel in 21 Sekunden knacken",
-   "url": "https://www.lessentiel.lu/de/story/digitale-sicherheit-quantencomputer-koennten-bitcoin-schluessel-in-21-sekunden-knacken-103683067",
-   "source": "L'essentiel",
-   "topic": "crypto",
-   "published": "2026-12-10T11:04:00Z",
-   "fetchedAt": "2026-12-10T19:05:24Z",
-   "summary": "Google-Forscher zeigen, wie Quantencomputer Bitcoin-Schlüssel in Rekordzeit entschlüsseln könnten. Die nötige Hardware fehlt jedoch noch.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.HPCF288mjPEq_jhS2cJGDA&pid=News"
-  },
-  {
-   "id": "afd8b2c629d5ca69",
-   "title": "Tesla Aktie: Morgan Stanley sieht Billionenlücke als Hürde für neue SpaceX-Fusion",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQnluNktUTWJwcFZQa3Fya2hjMk95MXI3b3JRUnJtUUZMOEJXZUFWVUprSkw4SW1sU3NnVklhQk9UQngzLVFGTEpZQ3lFUE9nWWhEWjFjVFF3RjF4M1NEbF9ia1IwSWxKb1d5YVQ1d1oxQlRsR2hZZFY5TWVoOEZmM3U5cHZ4TnZJTHJfMDJZNS12SEJPb0tIYmc0TXFVNnIwd0NHQ1BZWFJ0SGcweEx1MG9B?oc=5",
-   "source": "Goldesel",
-   "topic": "aktien",
-   "published": "2026-12-10T10:39:40Z",
-   "fetchedAt": "2026-12-13T16:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
   }
  ]
 }
