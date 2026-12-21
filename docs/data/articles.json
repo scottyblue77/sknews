@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-21T03:05:34Z",
+ "generatedAt": "2026-12-21T04:05:38Z",
  "articles": [
+  {
+   "id": "7e3fe5ac64016f42",
+   "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+   "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-21T03:52:03Z",
+   "fetchedAt": "2026-12-21T04:05:38Z",
+   "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg"
+  },
   {
    "id": "e594aaed280c3127",
    "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
@@ -353,6 +366,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/a3d4208d9b50/w6386h3592x453y1522/202309/43600.0.2066364655/es-lohnt-sich-angebote-zu.webp"
+  },
+  {
+   "id": "0b6572eabcc0116f",
+   "title": "SpaceX sagt Starship-Testflug wegen eines Problems am Boden ab",
+   "url": "https://www.watson.ch/international/raumfahrt/791262161-spacex-sagt-starship-testflug-wegen-eines-problems-am-boden-ab",
+   "source": "watson",
+   "topic": "spacex",
+   "published": "2026-12-20T06:42:00Z",
+   "fetchedAt": "2026-12-21T04:05:38Z",
+   "summary": "SpaceX hat den 16. Starship-Testflug kurz vor dem Start in Texas abgesagt. Elon Musk kündigte an, dass der Test am Montag nachgeholt werden soll.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.9_BEi1HskGn0IRcnXcgBFg&pid=News"
   },
   {
    "id": "cea0eac697c6e006",
@@ -11476,32 +11504,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FRWKN45H2VG076E7Y778NE/big-wave-bitcoin-market-fall-960x640.webp"
-  },
-  {
-   "id": "ed33495bec843e89",
-   "title": "Munich Re: Weltgrößter Rückversicherer stellt für 2027 geringeren Gewinn in Aussicht",
-   "url": "https://www.manager-magazin.de/finanzen/versicherungen/munich-re-weltgroesster-rueckversicherer-stellt-fuer-2027-geringeren-gewinn-in-aussicht-a-8f2f4501-e613-4f49-9a6e-1a1bc8be09fc#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-10T11:28:00Z",
-   "fetchedAt": "2026-12-10T12:05:17Z",
-   "summary": "Der ​Konzern muss beim Gewinn im kommenden Jahr voraussichtlich leichte Abstriche machen. Vorstandschef Christoph Jurecka gibt sich trotzdem optimistischer als Analysten.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/7ecaf5a5-c930-417f-9e80-f935caf7352f_w520_r2.08_fpx67.72_fpy48.99.jpg"
-  },
-  {
-   "id": "a6bc6aea28cdda7d",
-   "title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
-   "url": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-10T11:11:15Z",
-   "fetchedAt": "2026-12-10T12:05:17Z",
-   "summary": "Bitwise and CoinShares analysts say longer US stock trading hours cannot match crypto’s settlement speeds, weekend access and onchain liquidity.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FDYQW802MQH62WSPXNV877/hi-crypto-goes-for-nasdaq-whos-next-and-why-only-mining-firms-go-public.jpg"
   }
  ]
 }
