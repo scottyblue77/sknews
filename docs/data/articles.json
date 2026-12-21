@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-20T23:05:16Z",
+ "generatedAt": "2026-12-21T00:05:22Z",
  "articles": [
+  {
+   "id": "da2308f469b0c26a",
+   "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+   "source": "spaceflightnow.com",
+   "topic": "spacex",
+   "published": "2026-12-20T23:40:59Z",
+   "fetchedAt": "2026-12-21T00:05:22Z",
+   "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC).",
+   "via": "https://spaceflightnow.com/feed/",
+   "matched": [],
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg"
+  },
   {
    "id": "b333bed361ce92ee",
    "title": "New Health Potions and Vantus Rune Profession Recipes in Patch 12.2",
@@ -40,6 +53,21 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/04/tesla-cybercab-police-ticket-1000x600.jpg",
    "imgTried": true
+  },
+  {
+   "id": "93d7ced426f3c42a",
+   "title": "Starship-Testflug wegen Problem am Boden abgesagt",
+   "url": "https://www.bluewin.ch/de/lifestyle/wissen/starship-testflug-wegen-problem-am-boden-abgesagt-li.3721612",
+   "source": "bluewin",
+   "topic": "spacex",
+   "published": "2026-12-20T15:21:00Z",
+   "fetchedAt": "2026-12-21T00:05:22Z",
+   "summary": "Elon Musk will den Mars erschliessen. Jetzt sollte die Starship-Rakete erneut zu einem Testflug aufbrechen. Doch die Pläne wurden durchkreuzt.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.K291mZQjqxfMVFqDLx0ZnQ&pid=News"
   },
   {
    "id": "fcc0f2aa9979d2fa",
@@ -11472,32 +11500,6 @@
     "Tesla Roadster"
    ],
    "image": ""
-  },
-  {
-   "id": "dc657dbb5e81ad4a",
-   "title": "Interview mit dem Discover-Chef: „Die Flugpreise steigen um mehr als zehn Prozent“",
-   "url": "https://www.faz.net/aktuell/finanzen/flugpreise-steigen-um-mehr-als-zehn-prozent-discover-chef-ulrich-lindner-erklaert-warum-accg-201690883.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-10T08:39:20Z",
-   "fetchedAt": "2026-12-10T09:05:17Z",
-   "summary": "Discover ist der Ferienflieger der Lufthansa-Gruppe. Hier erzählt ihr Chef Ulrich Lindner, warum Fliegen noch teurer wird und was die Kunden fürs nächste Jahr buchen.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/8e346684cb77/w7207h4054x0y408/79656160-971f-48d1-a623-559aa85e156c-201665676_ROE_Ulrich_Lindner_Discover_062.jpg/ulrich-lindner-ist-seit-einem.webp"
-  },
-  {
-   "id": "1e7a7dd7c6ecbab1",
-   "title": "Discover-Chef: „Die Flugpreise steigen um mehr als zehn Prozent“",
-   "url": "https://www.faz.net/aktuell/finanzen/flugpreise-steigen-um-mehr-als-zehn-prozent-discover-chef-im-interview-accg-201690883.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-10T08:39:20Z",
-   "fetchedAt": "2026-12-11T13:05:20Z",
-   "summary": "Discover ist der Ferienflieger der Lufthansa-Gruppe. Hier erzählt ihr Chef Ulrich Lindner, warum Fliegen noch teurer wird und was die Kunden fürs nächste Jahr buchen.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/8e346684cb77/w7207h4054x0y408/79656160-971f-48d1-a623-559aa85e156c-201665676_ROE_Ulrich_Lindner_Discover_062.jpg/ulrich-lindner-ist-seit-einem.webp"
   }
  ]
 }
