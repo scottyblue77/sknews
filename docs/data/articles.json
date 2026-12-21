@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-21T13:05:21Z",
+ "generatedAt": "2026-12-21T14:05:28Z",
  "articles": [
+  {
+   "id": "80f21f926e18228d",
+   "title": "Aptos community approves post-quantum signatures with 100% support",
+   "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-21T13:51:00Z",
+   "fetchedAt": "2026-12-21T14:05:28Z",
+   "summary": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg"
+  },
+  {
+   "id": "b72d3149ed642107",
+   "title": "Telekom plant riesiges KI-Rechenzentrum",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-21T13:45:06Z",
+   "fetchedAt": "2026-12-21T14:05:28Z",
+   "summary": "Auch in Europa denken Unternehmen und Politik mit Blick auf Künstliche Intelligenz mittlerweile in größeren Dimensionen. Die Deutsche Telekom will nun in Bayern ihre erste \"KI-Gigafactory\" errichten.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/49cbe0d7-0885-4b36-982d-f2feae967104/AAABopgNFU0/AAABnSSvrFg/16x9-big/telekom-248.jpg?width=1920"
+  },
+  {
+   "id": "6e9f4a22ee07e281",
+   "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+   "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-21T13:28:07Z",
+   "fetchedAt": "2026-12-21T14:05:28Z",
+   "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg"
+  },
   {
    "id": "4e249b8bcd156c5f",
    "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
@@ -121,6 +160,21 @@
    "image": "https://images.tagesschau.de/image/dbf6824c-6636-4bc6-8d94-3f8affb3b5fc/AAABlgxm1Pw/AAABnSSvrFg/16x9-big/boerse-frankfurt-marktbericht-115.jpg?width=1920"
   },
   {
+   "id": "e2bb180afa9c4bfe",
+   "title": "Vonovia-Aktie unter den DAX-Schlusslichtern: Wie die Zinswende den Immobilienriesen bremst",
+   "url": "https://www.msn.com/de-de/nachrichten/other/vonovia-aktie-unter-den-dax-schlusslichtern-wie-die-zinswende-den-immobilienriesen-bremst/ar-AA2k2u55",
+   "source": "finanzen.net via MSN",
+   "topic": "aktien",
+   "published": "2026-12-21T05:55:00Z",
+   "fetchedAt": "2026-12-21T14:05:28Z",
+   "summary": "Die EZB dreht erneut an der Zinsschraube, doch was belastet Vonovia stärker: die Finanzierungskosten, der Bestandswert oder die Politik?",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dcJ2TPGMRSpYxU4bXzvmBw&pid=News"
+  },
+  {
    "id": "b9e293debd467f9b",
    "title": "Tückisches Geschäft: Wie ich beim Autoleasing Tausende Euro draufzahlte",
    "url": "https://www.faz.net/aktuell/finanzen/auto-leasing-warum-es-oft-teurer-wird-als-gedacht-accg-201778381.html",
@@ -148,6 +202,21 @@
    ],
    "image": "https://www.okx.com/cdn/assets/imgs/778/CACC5AC2797F48E5A126C1DF834D970F.jpg",
    "imgTried": true
+  },
+  {
+   "id": "bfeaf1f971c61d35",
+   "title": "SpaceX verschiebt Starship-Flug 16-Test wegen Kraftstoffleck am Boden.",
+   "url": "https://de.qz.com/spacex-starship-flight-16-scrub-propellant-leak-122126",
+   "source": "de.qz",
+   "topic": "spacex",
+   "published": "2026-12-21T04:12:00Z",
+   "fetchedAt": "2026-12-21T14:05:28Z",
+   "summary": "SpaceX sagte den Startversuch seines 16. Starship-Testfluges am Sonntag ab, weil ein Leck in der Treibstoffausrüstung am Boden in Starbase, Texas, aufgetreten ist, laut CNBC.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.52kWj6uCSb1gMLxMekY4aQ&pid=News"
   },
   {
    "id": "974958c12230a469",
@@ -495,6 +564,21 @@
    ],
    "image": "https://www.finanztrends.de/wp-content/uploads/2026/12/SpaceX-2385675-2026-12-21-07-26-06.webp",
    "imgTried": true
+  },
+  {
+   "id": "7d25ce33dbc19d31",
+   "title": "Dax dürfte mit Gewinnen in die Weihnachtswoche starten",
+   "url": "https://www.onvista.de/news/2026/12-21-dax-duerfte-mit-gewinnen-in-die-weihnachtswoche-starten-41121301-19-26595239",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-20T23:03:00Z",
+   "fetchedAt": "2026-12-21T14:05:28Z",
+   "summary": "Der Dax dürfte am Montag mit einem knappen Plus in die verkürzte Weihnachtswoche ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ELrYWMZ1HDW3uEEzJQew2A&pid=News"
   },
   {
    "id": "f45409501aa3054a",
@@ -11158,6 +11242,21 @@
    "image": "https://www.bing.com/th?id=ONUT.GPbgXTOjMa_EXO5Wrf6G5A&pid=News"
   },
   {
+   "id": "603320c02bb89962",
+   "title": "Rivians günstigerer FSD-Konkurrent glänzt in ersten Tests bei Stadt- und Autobahnfahrten",
+   "url": "https://www.notebookcheck.com/Rivians-guenstigerer-FSD-Konkurrent-glaenzt-in-ersten-Tests-bei-Stadt-und-Autobahnfahrten.1475020.0.html",
+   "source": "Notebookcheck",
+   "topic": "tesla",
+   "published": "2026-12-11T06:38:00Z",
+   "fetchedAt": "2026-12-21T14:05:28Z",
+   "summary": "Rivians Antwort auf Teslas FSD wird derzeit ausgerollt, und erste Demos zeigen sowohl Fahrten durch den Stadtverkehr als auch auf der Autobahn. Dabei ist Rivians System zum autonomen Fahren nur halb s ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.PjjOS1BaIRnoFLek2PEKww&pid=News"
+  },
+  {
    "id": "c00622d18697ad97",
    "title": "Marktbericht: US-Techbranche dürfte DAX tief ins Minus drücken",
    "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
@@ -11447,111 +11546,6 @@
     "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.yHhYOnQzgzkH9VhXQoMvTg&pid=News"
-  },
-  {
-   "id": "2241b3f2f2f60279",
-   "title": "Umfrage: Europäer uneins über autonomes Fahren bei Tesla",
-   "url": "https://www.msn.com/de-de/nachrichten/other/umfrage-europ%C3%A4er-uneins-%C3%BCber-autonomes-fahren-bei-tesla/ar-AA2jkwgT",
-   "source": "Reuters via MSN",
-   "topic": "tesla",
-   "published": "2026-12-11T01:25:30Z",
-   "fetchedAt": "2026-12-11T10:05:31Z",
-   "summary": "San Francisco, 11. Dez (Reuters) - Tesla stößt mit seiner Software für autonomes Fahren in Europa nicht nur auf Zustimmung. Vor einem Votum der EU-Mitgliedstaaten über die Zulassung des Tesla-Systems ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Skg3QUN5RZnhWr0RUsEPKw&pid=News"
-  },
-  {
-   "id": "5aeb30207f6d001d",
-   "title": "Tesla Aktie: Cybercab startet in Miami für 5 Dollar pro Fahrt",
-   "url": "https://goldesel.de/aktien/news/tesla-aktie-cybercab-startet-in-miami-fur-5-dollar-pro-fahrt",
-   "source": "goldesel",
-   "topic": "aktien",
-   "published": "2026-12-11T01:08:00Z",
-   "fetchedAt": "2026-12-12T11:05:21Z",
-   "summary": "Tesla hat am 10. Dezember Cybercab-Fahrten in Miami gestartet; jede Fahrt kostet derzeit 5 US-Dollar. Miami ist nach Austin und Dallas der",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://goldesel.azureedge.net/stock-imgs/tesla-showroom-bei-dammerung.png",
-   "imgTried": true
-  },
-  {
-   "id": "c99f32fe33f76de1",
-   "title": "Ethereum muss auch den Konsens umbauen",
-   "url": "https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137-4.html",
-   "source": "Golem.de",
-   "topic": "crypto",
-   "published": "2026-12-11T01:00:00Z",
-   "fetchedAt": "2026-12-11T10:05:31Z",
-   "summary": "KI erleichtert Angriffe auf Kryptowährungen, Quantencomputer könnten deren kryptografische Grundlagen erschüttern. Doch es gibt Gegenmaßnahmen.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.eU5g-sfsdfnhIIokEh7EuQ&pid=News"
-  },
-  {
-   "id": "d3d893fc1994e4f1",
-   "title": "Smart Contracts sind das näherliegende Ziel",
-   "url": "https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137-2.html",
-   "source": "Golem.de",
-   "topic": "crypto",
-   "published": "2026-12-11T01:00:00Z",
-   "fetchedAt": "2026-12-11T12:05:19Z",
-   "summary": "KI erleichtert Angriffe auf Kryptowährungen, Quantencomputer könnten deren kryptografische Grundlagen erschüttern. Doch es gibt Gegenmaßnahmen.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.aeVWfJvkcQd4MrFh8fLtvA&pid=News"
-  },
-  {
-   "id": "77c10de0da25fcc8",
-   "title": "Könnte Bitcoin durch einen Quantenangriff wertlos werden?",
-   "url": "https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137-5.html",
-   "source": "Golem.de",
-   "topic": "crypto",
-   "published": "2026-12-11T01:00:00Z",
-   "fetchedAt": "2026-12-11T13:05:20Z",
-   "summary": "KI erleichtert Angriffe auf Kryptowährungen, Quantencomputer könnten deren kryptografische Grundlagen erschüttern. Doch es gibt Gegenmaßnahmen.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin",
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.eU5g-sfsdfnhIIokEh7EuQ&pid=News"
-  },
-  {
-   "id": "efb9efe20838a839",
-   "title": "DAX-Check LIVE: Fresenius Medical Care, Omterra, Rheinmetall, Siemens, Volkswagen Vz., Vonovia im Fokus",
-   "url": "https://www.deraktionaer.de/videos/dax-checklive/dax-check-live-fresenius-medical-care-omterra-rheinmetall-siemens-volkswagen-vz-vonovia-im-fokus-20468280.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-11T01:00:00Z",
-   "fetchedAt": "2026-12-14T19:05:25Z",
-   "summary": "DAX fällt unter die 50-Tage-Linie, während Fresenius Medical Care sich erholt. Siemens Energy bleibt unter Druck; Immobilienwerte könnten 2027 profitieren.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.CSF3ooIJbUHrOH5cQF7ouw&pid=News"
-  },
-  {
-   "id": "246bec356ca540a0",
-   "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-   "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-11T00:55:47Z",
-   "fetchedAt": "2026-12-11T01:05:18Z",
-   "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GB952CVVD6RRCX1M4BFTKT/hi-what-are-ether-futures-etfs-and-how-do-they-work.png"
   }
  ]
 }
