@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T04:05:38Z",
+ "generatedAt": "2026-12-21T05:05:34Z",
  "articles": [
   {
    "id": "7e3fe5ac64016f42",
@@ -39,6 +39,21 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg"
+  },
+  {
+   "id": "13413f7504758319",
+   "title": "Ethereum-Wallets sollen quantensicher werden, ohne dass Nutzer ihre Coins verschieben",
+   "url": "https://www.btc-echo.de/news/ethereum-wallets-sollen-quantensicher-werden-ohne-dass-nutzer-ihre-coins-verschieben-242811/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-20T20:29:00Z",
+   "fetchedAt": "2026-12-21T05:05:34Z",
+   "summary": "Ethereum will Wallets gegen Quantencomputer absichern, ohne dass Coins umziehen müssen. Wer jetzt vorprescht, riskiert aber Verluste.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Ao19_n7YXPYMe-n8UK8ZIw&pid=News"
   },
   {
    "id": "b333bed361ce92ee",
@@ -11491,19 +11506,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/c493c59d38c5/w6720h3780x0y350/202611/ae9f3174-f580-432e-9078-d6f891252af3/fuer-anleger-sind.webp"
-  },
-  {
-   "id": "dfc157a96f290a29",
-   "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-   "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-10T11:34:16Z",
-   "fetchedAt": "2026-12-10T12:05:17Z",
-   "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FRWKN45H2VG076E7Y778NE/big-wave-bitcoin-market-fall-960x640.webp"
   }
  ]
 }
