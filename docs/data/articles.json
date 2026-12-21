@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-21T09:05:18Z",
+ "generatedAt": "2026-12-21T10:05:21Z",
  "articles": [
+  {
+   "id": "7867b8eb8f93d9dd",
+   "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+   "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-21T09:00:00Z",
+   "fetchedAt": "2026-12-21T10:05:21Z",
+   "summary": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg"
+  },
   {
    "id": "9dd9c00ef78215bc",
    "title": "Börse: Dax auf Erholungskurs, US-Tech-Rallye stützt, Infineon-Aktie im Blick",
@@ -54,6 +67,52 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg"
+  },
+  {
+   "id": "ff16b210de3e6c31",
+   "title": "CBOE Volatility Index (VIX)",
+   "url": "https://de.investing.com/indices/volatility-s-p-500",
+   "source": "Investing",
+   "topic": "aktien",
+   "published": "2026-12-21T01:54:00Z",
+   "fetchedAt": "2026-12-21T10:05:21Z",
+   "summary": "S&P 500 VIX Stand heute: 17,80 - Hier finden Sie den aktuellen VIX-Kurs in Realtime, den Index-Chart sowie gratis News und Analysen.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "f5091bd0bacc756c",
+   "title": "Starship-Testflug abgesagt",
+   "url": "https://www.news.at/technik/starship-testflug-abgesagt",
+   "source": "NEWS.AT",
+   "topic": "spacex",
+   "published": "2026-12-21T01:39:00Z",
+   "fetchedAt": "2026-12-21T10:05:21Z",
+   "summary": "Den geplanten 16. Testflug der Riesen-Rakete Starship hat Elon Musks Raumfahrtunternehmen SpaceX kurz vor dem Start abgesagt. Grund sei ein Problem am Boden, teilte SpaceX auf der Plattform X mit. Mus ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ZInZDhwmS6KtuoKPubG1Fw&pid=News"
+  },
+  {
+   "id": "d87d7658e3b73b95",
+   "title": "Starship: SpaceX plant erneuten Startversuch nach Absage wegen Leck",
+   "url": "https://www.msn.com/de-de/nachrichten/other/starship-spacex-plant-erneuten-startversuch-nach-absage-wegen-leck/ar-AA2k1oXA",
+   "source": "manager magazin via MSN",
+   "topic": "spacex",
+   "published": "2026-12-21T01:37:36Z",
+   "fetchedAt": "2026-12-21T10:05:21Z",
+   "summary": "Wegen eines Lecks im Treibstoffsystem musste SpaceX den 16. Starship-Testflug am Sonntag kurzfristig absagen. Unternehmenschef Elon Musk will sie stattdessen heute starten lassen.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.1147F91lZeJrIQfL6LX5lg&pid=News"
   },
   {
    "id": "e594aaed280c3127",
@@ -113,6 +172,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ITw229scIoAVmYoKwrdOlw&pid=News"
+  },
+  {
+   "id": "9cc7630c3a1c4b95",
+   "title": "Börse: Dax auf Erholungskurs, US-Tech-Rallye stützt, Infineon-Aktie und Thyssenkrupp im Blick",
+   "url": "https://www.msn.com/de-de/nachrichten/other/b%C3%B6rse-dax-auf-erholungskurs-us-tech-rallye-st%C3%BCtzt-infineon-aktie-im-blick/ar-AA2k1mlA",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-21T00:14:26Z",
+   "fetchedAt": "2026-12-21T10:05:21Z",
+   "summary": "Die US-Tech-Rallye dürfte den Dax in der Weihnachtswoche tragen. Die Papiere von Infineon und Thyssenkrupp stehen im Fokus. Gerresheimer kehrt zurück in den SDax. Der Ölpreis steigt den vierten Tag in ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.kqQqc4qzXDqOrPafSGg0RA&pid=News"
   },
   {
    "id": "9b4bb2d840735f7e",
@@ -334,6 +408,21 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.QBxYkmS44cU9dqVq9zRLfw&pid=News"
+  },
+  {
+   "id": "386a1caf64613d72",
+   "title": "SpaceX: Leck im Treibstoffsystem – Textflug von Startship-Rakete abgesagt",
+   "url": "https://www.welt.de/wirtschaft/article6b286ede8046f03a1d38f374/spacex-leck-im-treibstoffsystem-textflug-von-startship-rakete-abgesagt.html",
+   "source": "WELT",
+   "topic": "spacex",
+   "published": "2026-12-20T17:14:00Z",
+   "fetchedAt": "2026-12-21T10:05:21Z",
+   "summary": "Die Nasa will mit der Starship-Rakete von SpaceX auf den Mond, das Unternehmen selbst zielt sogar auf den Mars. Am Sonntag blieb sie vorerst am Boden.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.vHosglRmd_gDUxhpwOiTNQ&pid=News"
   },
   {
    "id": "58e3ecbff4d96fc4",
@@ -11450,89 +11539,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GFTTJ6M9FYG90MY5QXWYEZ/hi-crypto-goes-for-nasdaq.png"
-  },
-  {
-   "id": "f6bb611ad2f35f29",
-   "title": "Tesla expands driverless Cybercab Robotaxi rides to Miami",
-   "url": "https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-10T17:34:48Z",
-   "fetchedAt": "2026-12-10T18:05:16Z",
-   "summary": "Tesla has expanded its Cybercab vehicle to Miami, Florida, marking the second state after Texas that the company has launched its driverless, steering wheel-less and pedal-less vehicle in. Rides launched at 11 a.m. in Miami on Thursday morning, just days after Tesla expanded the ",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "7c89eaa5bd4f24d7",
-   "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
-   "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-10T17:30:39Z",
-   "fetchedAt": "2026-12-10T18:05:16Z",
-   "summary": "US consumer prices fell 0.1% in November, but persistent inflation and the prospect of further Fed rate hikes in 2027 could weigh on crypto markets.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25WNWCPP6BF687FEHQSBZ6X/money-dollar-calculator-inflation.jpg"
-  },
-  {
-   "id": "67b82c7bfbd19c7c",
-   "title": "Börse: Zins- und KI-Sorgen belasten Dax, SAP und Siemens Energy unter Druck",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-folgt-schwachen-us-vorgaben-weitere-gewinne-bleiben-aus-a-94952f62-29a8-4392-90e4-cf99a5c9721b#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-10T17:09:00Z",
-   "fetchedAt": "2026-12-21T02:04:34Z",
-   "summary": "Der deutsche Leitindex verzeichnet einen Tagesverlust von 1,4 Prozent. Besonders unter Druck stehen die Aktien von SAP und Siemens Energy. Papiere von RTL sind dagegen gefragt. Die Inflationsrate in den USA verharrt auf hohem Niveau, das belastet die Aktienmärkte weltweit.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "95014c6bdc947adb",
-   "title": "Dax verliert rund zwei Prozent – Nvidia fällt auf Tiefstand",
-   "url": "https://www.onvista.de/news/2026/12-11-dax-verliert-rund-zwei-prozent-nvidia-faellt-auf-tiefstand-0-19-26590626",
-   "source": "onvista",
-   "topic": "aktien",
-   "published": "2026-12-10T16:55:00Z",
-   "fetchedAt": "2026-12-12T16:05:27Z",
-   "summary": "Im Sog der jüngsten US-Börsenschwäche büßte der deutsche Leitindex im frühen Handel rund 2,4 Prozent auf 25.016 Punkte ein.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.3RtmsCpI4e7xcrkUY4z45w&pid=News"
-  },
-  {
-   "id": "c58487dd822c7e86",
-   "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-   "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-10T16:45:07Z",
-   "fetchedAt": "2026-12-10T17:05:19Z",
-   "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp"
-  },
-  {
-   "id": "a3f760a7a24b39f6",
-   "title": "Zwei Specs dominieren: Die Mythic+ Meta in Season 2 von WoW: Midnight nach den Klassentunings",
-   "url": "https://www.msn.com/de-at/gaming/allgemein/zwei-specs-dominieren-die-mythic-meta-in-season-2-von-wow-midnight-nach-den-klassentunings/vi-AA2jjkG1",
-   "source": "YouTube via MSN",
-   "topic": "wow",
-   "published": "2026-12-10T16:40:02Z",
-   "fetchedAt": "2026-12-11T02:05:19Z",
-   "summary": "Wir schauen uns an, wie sich die Meta im Mythic+ von World of Warcraft: Midnight nach all dem Klassentuning entwickelt hat. ► Abo und Like nicht vergessen!",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.HWI87BcaydAughjWQon_tA&pid=News"
   }
  ]
 }
