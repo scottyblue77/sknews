@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-21T20:05:18Z",
+ "generatedAt": "2026-12-21T21:05:21Z",
  "articles": [
+  {
+   "id": "9a5e39a0dbfa1da7",
+   "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+   "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-21T20:38:35Z",
+   "fetchedAt": "2026-12-21T21:05:21Z",
+   "summary": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png"
+  },
   {
    "id": "c55d2f8dbe818953",
    "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
@@ -369,6 +382,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg"
+  },
+  {
+   "id": "ba696d1ae6fd2a61",
+   "title": "DAX (846900) - Chart",
+   "url": "https://de.investing.com/indices/germany-30-chart",
+   "source": "Investing",
+   "topic": "aktien",
+   "published": "2026-12-21T08:38:00Z",
+   "fetchedAt": "2026-12-21T21:05:21Z",
+   "summary": "Der DAX 30 Chart zeigt Ihnen den aktuellen Indexstand in Echtzeit – kostenlos und ohne Anmeldung. Unser intuitiver Chart ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "9c63c787a5543e8e",
@@ -11536,32 +11565,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QZ8PA38PE2N6K2QE0N13TT/hi-top-5-biggest-mining-farms-zcash-2.jpg"
-  },
-  {
-   "id": "33aba7e71c4025ad",
-   "title": "Marktbericht: Ist der KI-Boom noch zu bezahlen?",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-nvidia-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-11T12:12:34Z",
-   "fetchedAt": "2026-12-11T13:05:20Z",
-   "summary": "Das Platzen einer Finanzierung für ein US-Rechenzentrum weckt an den Börsen weltweit Ängste: Ist die KI-Blase noch bezahlbar? Platzhirsch Nvidia, das Gesicht des KI-Booms, muss kräftig Federn lassen. Von Robert Minde.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/bfc5fd78-2e28-4149-880f-c6510090dd28/AAABomR5G3w/AAABnSSvrFg/16x9-big/nyse-482.jpg?width=1920"
-  },
-  {
-   "id": "addc3d8b02c41ee6",
-   "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-   "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-11T11:52:08Z",
-   "fetchedAt": "2026-12-11T12:05:19Z",
-   "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png"
   }
  ]
 }
