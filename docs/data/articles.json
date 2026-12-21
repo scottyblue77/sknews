@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-21T15:05:22Z",
+ "generatedAt": "2026-12-21T16:05:21Z",
  "articles": [
+  {
+   "id": "35c5a2599d5d19bd",
+   "title": "Tesla Assisted Driving gets its newest approval in Europe",
+   "url": "https://www.teslarati.com/tesla-assisted-driving-newest-approval-europe-switzerland/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-21T16:00:55Z",
+   "fetchedAt": "2026-12-21T16:05:21Z",
+   "summary": "Tesla announced on Monday that it was expanding its Assisted Driving platform, known as TAD, to Switzerland, announcing the start of deployment as soon as today as the Holiday Update begins to roll out. Tesla stated that “A Christmas miracle now rolling out to Swiss owners” to an",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-fsd-tad-approval-switzerland-1000x600.jpg",
+   "imgTried": true
+  },
   {
    "id": "ca20d6cf637534a4",
    "title": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
@@ -158,6 +172,22 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg"
   },
   {
+   "id": "cd68438a5f1aa96a",
+   "title": "SpaceX Aktie: KI zieht an Raketen und Starlink vorbei",
+   "url": "https://www.finanztrends.de/news/spacex-aktie-ki-zieht-an-raketen-starlink-vorbei/",
+   "source": "Finanztrends",
+   "topic": "spacex",
+   "published": "2026-12-21T07:44:00Z",
+   "fetchedAt": "2026-12-21T16:05:21Z",
+   "summary": "Das Wachstum von SpaceX kommt aus dem KI-Geschäft, nicht von den Raketen. Die hohen Erwartungen für das nächste Jahr hängen an Rechenzentren und zahlenden Kunden.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship",
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.2PV-R7O4Hlw40ykDshPBkw&pid=News"
+  },
+  {
    "id": "9dd9c00ef78215bc",
    "title": "Börse: Dax auf Erholungskurs, US-Tech-Rallye stützt, Infineon-Aktie im Blick",
    "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-auf-erholungskurs-us-tech-rallye-stuetzt-infineon-aktie-im-blick-a-53d08dbe-412c-455c-9e3d-ea2b2c352ed4#ref=rss",
@@ -173,6 +203,53 @@
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   },
   {
+   "id": "0635f730057b5eeb",
+   "title": "Jetzt ist Teslas neuer Assistent auch in der Schweiz zugelassen",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/jetzt-ist-teslas-neuer-assistent-auch-in-der-schweiz-zugelassen/ar-AA2k41n2",
+   "source": "Blick via MSN",
+   "topic": "tesla",
+   "published": "2026-12-21T07:30:07Z",
+   "fetchedAt": "2026-12-21T16:05:21Z",
+   "summary": "Tesla hat in der Schweiz die Zulassung für sein Assistenzsystem «Tesla Assisted Driving» erhalten. Es kann unter anderem lenken und die Spur wechseln. Fahrer oder Fahrerin müssen aber jederzeit eingre ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "23b8bdf7b5bf5ae5",
+   "title": "Ethereum: Wie viel Rückenwind gibt ein 174-Millionen-Kauf wirklich?",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70440625-ethereum-wie-viel-rueckenwind-gibt-ein-174-millionen-kauf-wirklich-486.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "crypto",
+   "published": "2026-12-21T07:10:00Z",
+   "fetchedAt": "2026-12-21T16:05:21Z",
+   "summary": "Nach dem Tief bei rund 1.310,00 US$ am 17. Dezember pendelt die zweitgrößte Kryptowährung wieder um die Marke von 1.500,00 US$. Jetzt meldet die Analyseplattform Lookonchain einen Käufer, der sich bin ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.finanznachrichten.de/content/g/fb.png",
+   "imgTried": true
+  },
+  {
+   "id": "7411c43849e0a1a3",
+   "title": "WoW: In Patch 12.2 bekommt ihr eine neue Art von Blutelfen",
+   "url": "https://mein-mmo.de/wow-blutelfen-neue-art-neue-augen/",
+   "source": "Mein-MMO.de",
+   "topic": "wow",
+   "published": "2026-12-21T07:01:00Z",
+   "fetchedAt": "2026-12-21T16:05:21Z",
+   "summary": "In Patch 12.2 gibt es eine neue Quest rund um Astalor und die Qual, die er in den letzten Monaten gesammelt hat. Am Ende der Reihe muss man die gesammelte Qual nutzen, um verwundete Blutritter zu ...",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.NXY3lZ92-h3x1YZJh9accw&pid=News"
+  },
+  {
    "id": "99060f54cdaaa269",
    "title": "Marktbericht: Letzte Chance für DAX-Endspurt",
    "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
@@ -182,7 +259,9 @@
    "fetchedAt": "2026-12-21T07:05:19Z",
    "summary": "Dank starker US-Börsen dürfte der DAX seine Erholung zu Wochenbeginn zunächst fortsetzen. Doch wie nachhaltig die Gewinne sind, wird sich zeigen. Denn am Mittwoch stehen neue US-Inflationsdaten an.",
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
+   "matched": [
+    "DAX"
+   ],
    "image": "https://images.tagesschau.de/image/dbf6824c-6636-4bc6-8d94-3f8affb3b5fc/AAABlgxm1Pw/AAABnSSvrFg/16x9-big/boerse-frankfurt-marktbericht-115.jpg?width=1920"
   },
   {
@@ -501,6 +580,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg"
   },
   {
+   "id": "8718bb71e2fe6042",
+   "title": "IG DAX – Trading auf den DAX bei IG",
+   "url": "https://www.n-tv.de/broker-vergleich/ig-com/dax/",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-21T01:15:00Z",
+   "fetchedAt": "2026-12-21T16:05:21Z",
+   "summary": "IG DAX 2026 ▶ Was verbirgt sich hinter dem IG DAX 40? ✓ Detaillierte Informationen zum IG DAX 40 ↪ Jetzt hier informieren & ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.aKAZJ_CNUDKZcxvhDQkHFg&pid=News"
+  },
+  {
    "id": "a1427edd567959e1",
    "title": "DAX - Bullen legen Basis für weiteren Aufwärtsschub!",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70436219-dax-bullen-legen-basis-fuer-weiteren-aufwaertsschub-271.htm",
@@ -619,6 +713,22 @@
     "SpaceX Starship"
    ],
    "image": "https://www.finanztrends.de/wp-content/uploads/2026/12/SpaceX-2385675-2026-12-21-07-26-06.webp",
+   "imgTried": true
+  },
+  {
+   "id": "15c74d411aaf5a9a",
+   "title": "DAX-FLASH: Leichte Gewinne zum Auftakt der Weihnachtswoche",
+   "url": "https://www.t-online.de/finanzen/boerse/ticker/dax-flash-leichte-gewinne-zum-auftakt-der-weihnachtswoche/0DBB2A005E464350/",
+   "source": "t-online.de",
+   "topic": "aktien",
+   "published": "2026-12-20T23:18:00Z",
+   "fetchedAt": "2026-12-21T16:05:21Z",
+   "summary": "FRANKFURT (dpa-AFX) - Der Dax dürfte am Montag mit einem knappen Plus in die verkürzte Weihnachtswoche starten. Mit Kursgewinnen in Asien und positiven US-Tech-Indikationen im Rücken taxierte der Brok ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "",
    "imgTried": true
   },
   {
@@ -9131,6 +9241,21 @@
    "image": "https://www.bing.com/th?id=ONUT.TtxMNNlKZooToyXarFtEhw&pid=News"
   },
   {
+   "id": "44c9dffcf6e9b38b",
+   "title": "World of Warcraft: Midnight 'Eclipse' Delayed to Mid-February",
+   "url": "https://www.invenglobal.com/articles/29987/world-of-warcraft-midnight-eclipse-delayed-to-mid-february",
+   "source": "Inven Global",
+   "topic": "wow",
+   "published": "2026-12-14T16:00:00Z",
+   "fetchedAt": "2026-12-21T16:05:21Z",
+   "summary": "Blizzard has delayed Patch 12.2 'Eclipse,' the next major patch for the World of Warcraft (WoW) expansion 'Midnight,' from late January to mid-February.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7wE8OqGL7upG2p1IvKIl1g&pid=News"
+  },
+  {
    "id": "64f78fadf093f853",
    "title": "Tesla Assisted Driving: EU-Zulassung für Fahrassistenzsystem – bald auch in Deutschland",
    "url": "https://www.sueddeutsche.de/wirtschaft/tesla-fahrassistenzsystem-eu-zulassung-autonomes-fahren-deutschland-li.3596667",
@@ -11425,128 +11550,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.QRxRO2r2iQ2E-mxC92-htg&pid=News"
-  },
-  {
-   "id": "ff274c19bf2dae4a",
-   "title": "S&P 500 Chart",
-   "url": "https://www.onvista.de/index/chart/S-P-500-Index-4359526",
-   "source": "OnVista",
-   "topic": "aktien",
-   "published": "2026-12-11T05:39:00Z",
-   "fetchedAt": "2026-12-14T12:05:15Z",
-   "summary": "Hinweis: Im Durchschnitt erleiden 7 von 10 Kleinanlegern Verluste beim Handel mit Turbo-Zertifikaten. Turbo-Zertifikate sind hoch ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.onvista.de/api/og/US78378X1072.png",
-   "imgTried": true
-  },
-  {
-   "id": "cf3bca68e4f576ca",
-   "title": "Anthropic warns it may be unable to stop AI from deploying itself",
-   "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-11T03:51:23Z",
-   "fetchedAt": "2026-12-11T04:05:20Z",
-   "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2G1M9RG81KG7CSFP69XNX5A/hi-what-is-chaosgpt-an-ai-tool-that-wants-to-destroy-humanity.jpg"
-  },
-  {
-   "id": "1348b39880cbad82",
-   "title": "World of Warcraft Coming to Secret Level Season 2 on Prime Video",
-   "url": "https://www.wowhead.com/news=384193/world-of-warcraft-coming-to-secret-level-season-2-on-prime-video",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-11T03:50:58Z",
-   "fetchedAt": "2026-12-11T04:05:20Z",
-   "summary": "Announced at the Game Awards, World of Warcraft is coming to Season 2 of Secret Level on Prime Video! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56440-world-of-warcraft-coming-to-secret-level-season-2-on-prime-video.png"
-  },
-  {
-   "id": "8abb30aa24d3f427",
-   "title": "Kursrutsch an der Börse: Dax setzt Talfahrt fort, US-Zinsängste belasten",
-   "url": "https://www.msn.com/de-at/finanzen/wirtschaft/kursrutsch-an-der-b%C3%B6rse-dax-setzt-talfahrt-fort-us-zins%C3%A4ngste-belasten/ar-AA2jkjL7",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-12-11T03:32:04Z",
-   "fetchedAt": "2026-12-11T13:05:20Z",
-   "summary": "Im Sog der US-Börsen setzt der Dax seine am Vortag begonnen Talfahrt fort, allerdings reduzieren sich die Verluste im Tagesverlauf etwas. In den USA wie auch hierzulande macht sich Zinsangst breit.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.9pHvH1QTiir-84dwtKa0SQ&pid=News"
-  },
-  {
-   "id": "41de580705f56078",
-   "title": "Tesla bereitet in Grünheide Bau neuer Halle für Cybercabs vor",
-   "url": "https://www.finanzen.net/nachricht/aktien/tesla-bereitet-in-gruenheide-bau-neuer-halle-fuer-cybercabs-vor-16114083",
-   "source": "finanzen.net",
-   "topic": "tesla",
-   "published": "2026-12-11T03:12:00Z",
-   "fetchedAt": "2026-12-11T16:05:20Z",
-   "summary": "Kaufen und verkaufen direkt aus News, Analysen und Kurslisten. Alle Handelsfunktionen von Finanzen invest sind bei Finanzen.net integriert.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Aktie",
-    "Tesla Cybercab"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "d24f7bd5eec2f989",
-   "title": "Tesla Aktie News: Anleger greifen bei Tesla am Abend zu",
-   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-09-11-2026-14752043",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-12-11T03:12:00Z",
-   "fetchedAt": "2026-12-11T23:05:20Z",
-   "summary": "Die Aktie von Tesla gehört am Donnerstagabend zu den Verlustbringern des Tages. Die Tesla-Aktie notierte zuletzt im NASDAQ ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "1babde3be72c3981",
-   "title": "19:47 Finanzen.net Tops & Flops KW 50 am Kryptomarkt: So haben Bitcoin, Ether & Co. in der vergangenen Woche performt",
-   "url": "https://www.finanzen.net/nachrichten/devisen/bitcoin-euro-kurs",
-   "source": "Finanzen",
-   "topic": "crypto",
-   "published": "2026-12-11T03:12:00Z",
-   "fetchedAt": "2026-12-12T21:05:20Z",
-   "summary": "11.12.26 Finanzen.net Krypto-Marktbericht Bitcoin, Ether & Co: So schlagen sich die Kryptowährungen am Freitagvormittag ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "87dd10a4aad357e8",
-   "title": "Fidelity S&P 500 Index Fund P Fonds",
-   "url": "https://www.finanzen.net/fonds/fidelity-sp-500-index-fund-p-ie00byx5mx67",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-12-11T03:12:00Z",
-   "fetchedAt": "2026-12-14T08:05:17Z",
-   "summary": "So investiert der Fidelity S&P 500 Index Fund EUR P Acc Fonds: Ziel des Fonds ist es, den Anlegern eine Gesamtrendite unter ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
