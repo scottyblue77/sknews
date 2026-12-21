@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-21T19:05:19Z",
+ "generatedAt": "2026-12-21T20:05:18Z",
  "articles": [
+  {
+   "id": "c55d2f8dbe818953",
+   "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+   "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-21T19:25:26Z",
+   "fetchedAt": "2026-12-21T20:05:18Z",
+   "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACSHJFDVRYBHBTFJS867YJJ/ethereum-sign-removed.jpeg"
+  },
   {
    "id": "7aa48024bdfa544e",
    "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
@@ -198,6 +211,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png"
+  },
+  {
+   "id": "772055f90811e5ce",
+   "title": "Ethereum Classic: So viel hätten Anleger mit einem Investment von vor 3 Jahren verloren",
+   "url": "https://www.msn.com/de-de/nachrichten/other/ethereum-classic-so-viel-h%C3%A4tten-anleger-mit-einem-investment-von-vor-3-jahren-verloren/ar-AA2k4ppc",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-21T10:43:04Z",
+   "fetchedAt": "2026-12-21T20:05:18Z",
+   "summary": "Bei einem frühen Engagement in Ethereum Classic hätten Anleger so viel Verlust gemacht.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "9ca025e564039742",
@@ -856,6 +885,21 @@
    "image": "https://www.bing.com/th?id=ONUT.aKAZJ_CNUDKZcxvhDQkHFg&pid=News"
   },
   {
+   "id": "3929dc6562e6504f",
+   "title": "Bitcoin unter 46.000 US-Dollar: ETF-Abflüsse belasten Kryptomarkt vor Weihnachten",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/bitcoin-unter-46-000-us-dollar-etf-abfl%C3%BCsse-belasten-kryptomarkt-vor-weihnachten/ar-AA2k2lZx",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-21T01:15:00Z",
+   "fetchedAt": "2026-12-21T20:05:18Z",
+   "summary": "Der Kryptomarkt startet mit Verlusten in die Weihnachtswoche. Bitcoin fällt unter 46.000 US-Dollar, während ETF-Abflüsse in Millionenhöhe und die US-Inflationsdaten am Mittwoch im Fokus stehen.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.sQqgOv8yPQ884tgALr-WDw&pid=News"
+  },
+  {
    "id": "a1427edd567959e1",
    "title": "DAX - Bullen legen Basis für weiteren Aufwärtsschub!",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70436219-dax-bullen-legen-basis-fuer-weiteren-aufwaertsschub-271.htm",
@@ -1068,6 +1112,21 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ir6k-1YBKzUOqJ6mtFG7OQ&pid=News"
+  },
+  {
+   "id": "65383279361d6727",
+   "title": "Riesenrakete von SpaceX steht erstmals auf der Startrampe von Apollo 11",
+   "url": "https://www.forschung-und-wissen.de/nachrichten/astronomie/riesenrakete-von-spacex-steht-erstmals-auf-der-startrampe-von-apollo-11-133717858",
+   "source": "Forschung und Wissen",
+   "topic": "spacex",
+   "published": "2026-12-20T22:30:00Z",
+   "fetchedAt": "2026-12-21T20:05:18Z",
+   "summary": "Erstmals steht ein Starship-Booster auf Pad 39A am Kennedy Space Center, von wo Apollo 11 zum Mond startete. Was SpaceX dort jetzt testet.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.V3VXLkr3kYVk8Rf99zILbQ&pid=News"
   },
   {
    "id": "0f45e7f3cb346c5f",
@@ -11503,62 +11562,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png"
-  },
-  {
-   "id": "e93ed58798dac607",
-   "title": "Isar Aerospace: So sieht Europas Antwort auf SpaceX aus",
-   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/isar-aerospace-so-sieht-europas-antwort-auf-spacex-aus-201732068.html",
-   "source": "FAZ.NET",
-   "topic": "spacex",
-   "published": "2026-12-11T11:28:00Z",
-   "fetchedAt": "2026-12-14T13:05:20Z",
-   "summary": "Daniel Metzler hat mit seinem Unternehmen Isar Aerospace die erste privat gebaute Rakete aus Europa in den Orbit befördert. Das soll erst der Anfang sein.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.jLIw4gZpTcYCctATSP1Pig&pid=News"
-  },
-  {
-   "id": "f77953eaa6181474",
-   "title": "Isar Aerospace: Rocket Man",
-   "url": "https://www.msn.com/de-de/nachrichten/other/isar-aerospace-rocket-man/ar-AA2jmxEE",
-   "source": "Frankfurter Allgemeine Zeitung via MSN",
-   "topic": "spacex",
-   "published": "2026-12-11T11:28:00Z",
-   "fetchedAt": "2026-12-18T15:05:17Z",
-   "summary": "Daniel Metzler hat mit seinem Unternehmen Isar Aerospace die erste privat gebaute Rakete aus Europa in den Orbit befördert. Das soll erst der Anfang sein.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.giN8d_JGDRT_W-ydNJhPkg&pid=News"
-  },
-  {
-   "id": "80e598c9a0b48933",
-   "title": "THORChain proposal offers nodes a way to turn away illicit funds",
-   "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-11T11:08:00Z",
-   "fetchedAt": "2026-12-11T12:05:19Z",
-   "summary": "THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg"
-  },
-  {
-   "id": "b52af5c18ba86700",
-   "title": "Andrij Pyschnyj: Ukrainischer Zentralbank-Chef tritt wegen Differenzen mit Selenskyj zurück",
-   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/andrij-pyschnyj-tritt-zurueck-ukrainas-zentralbankchef-nennt-differenzen-mit-selenskyj-als-grund-accg-201766291.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-11T10:22:02Z",
-   "fetchedAt": "2026-12-11T11:05:22Z",
-   "summary": "Der Zentralbankchef der Ukraine hebt hervor, die Unabhängigkeit einer Notenbank sei von zentraler Bedeutung. Im Gespräch mit der F.A.Z. hatte er gerade seine Position in der Bekämpfung der hohen Inflation bekräftigt.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/bbdead8d46dc/w3464h1948x0y180/a019b383-9202-4bbc-a7b4-dcaaf904e940-AndrijPyschnyj-1750020.jpg/andrij-pyschnyj-im-f-a-z-tower.webp"
   }
  ]
 }
