@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-21T10:05:21Z",
+ "generatedAt": "2026-12-21T11:05:19Z",
  "articles": [
+  {
+   "id": "9ca025e564039742",
+   "title": "US Senate confirms four new SEC, CFTC commissioners",
+   "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-21T10:32:11Z",
+   "fetchedAt": "2026-12-21T11:05:19Z",
+   "summary": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC1TDWV2NV6KZ3D60FSTWR9/hi-better-know-a-crypto-candidate2.jpg"
+  },
+  {
+   "id": "2e846475b4606d09",
+   "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+   "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-21T10:22:30Z",
+   "fetchedAt": "2026-12-21T11:05:19Z",
+   "summary": "A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABZ4N1TJ1YDK484RK0PT7DV/judge-law-court3.jpg"
+  },
+  {
+   "id": "f65e2a1922672741",
+   "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+   "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-21T10:08:20Z",
+   "fetchedAt": "2026-12-21T11:05:19Z",
+   "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg"
+  },
   {
    "id": "7867b8eb8f93d9dd",
    "title": "Bitget secures MiCA license in Austria, eyes European expansion",
@@ -67,6 +106,51 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg"
+  },
+  {
+   "id": "796d34f1eb21180e",
+   "title": "Endlich Weihnachtsrally: Diese DAX-Aktien legen jetzt zu",
+   "url": "https://www.boerse-online.de/nachrichten/aktien/endlich-weihnachtsrally-diese-dax-aktien-legen-jetzt-zu-20476634.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "aktien",
+   "published": "2026-12-21T03:00:00Z",
+   "fetchedAt": "2026-12-21T11:05:19Z",
+   "summary": "Der Dax legt zum Start der verkürzten Weihnachtswoche zu. Der KI-Trade stabilisiert sich – und in MDax und SDax wird kräftig umgeschichtet.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wsErqwdxwgOZPi8WpwVsZw&pid=News"
+  },
+  {
+   "id": "d12d1df61ce09db3",
+   "title": "Tesla entdeckt den Wert seiner Autos wieder",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70437541-tesla-entdeckt-den-wert-seiner-autos-wieder-665.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "aktien",
+   "published": "2026-12-21T02:52:00Z",
+   "fetchedAt": "2026-12-21T11:05:19Z",
+   "summary": "Ausgerechnet das klassische Automobilgeschäft liefert Tesla kurz vor Weihnachten ein Argument für seine technologische Zukunft. Die europäische Freigabe der Fahrassistenzsoftware eröffnet dem Konzern ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.zVw7vFYKpwJ5iSmYsLwPgQ&pid=News"
+  },
+  {
+   "id": "64dc69c387e4aff0",
+   "title": "Die Schwäche von Gold und Bitcoin sollte Anlegern zu denken geben",
+   "url": "https://www.msn.com/de-de/nachrichten/other/die-schw%C3%A4che-von-gold-und-bitcoin-sollte-anlegern-zu-denken-geben/ar-AA2jRRSW",
+   "source": "WirtschaftsWoche via MSN",
+   "topic": "crypto",
+   "published": "2026-12-21T02:40:00Z",
+   "fetchedAt": "2026-12-21T11:05:19Z",
+   "summary": "Die Schwäche von Gold und Bitcoin sollte Anlegern zu denken geben ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.8HbOXjEZ_JUWHXokzbzfig&pid=News"
   },
   {
    "id": "ff16b210de3e6c31",
@@ -218,6 +302,21 @@
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg"
   },
   {
+   "id": "d3d075c624c272fb",
+   "title": "DAX-Check LIVE: SDAX-Jahresrückblick - Die größten Gewinner & Verlierer des Jahres 2026",
+   "url": "https://www.deraktionaer.de/videos/dax-checklive/dax-check-live-sdax-jahresrueckblick-die-groessten-gewinner-verlierer-des-jahres-2026-20476501.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-20T23:37:00Z",
+   "fetchedAt": "2026-12-21T11:05:19Z",
+   "summary": "DAX steigt um 200 Punkte auf 25.660 Zähler, angeführt von Daimler Truck und Infineon. OHB führt die Gewinner des Jahres mit 80 Prozent an.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.49HFv8Y1zIOcDs1gxtk2iQ&pid=News"
+  },
+  {
    "id": "6625f0d48c2e1a85",
    "title": "SpaceX Aktie: Booster 24 hat zum ersten Mal getankt",
    "url": "https://www.finanztrends.de/news/spacex-aktie-booster-24-hat-zum-ersten-mal-getankt/",
@@ -232,6 +331,21 @@
    ],
    "image": "https://www.finanztrends.de/wp-content/uploads/2026/12/SpaceX-2385675-2026-12-21-07-26-06.webp",
    "imgTried": true
+  },
+  {
+   "id": "f45409501aa3054a",
+   "title": "Bayer-Aktie: Wie viel Kurspotenzial hat der Dax-Gewinner 2027?",
+   "url": "https://www.capital.de/wirtschaft-politik/bayer-aktie--wie-viel-kurspotenzial-hat-der-dax-gewinner-2027--38717404.html",
+   "source": "Capital",
+   "topic": "aktien",
+   "published": "2026-12-20T23:00:00Z",
+   "fetchedAt": "2026-12-21T11:05:19Z",
+   "summary": "Die Bayer-Aktie hat 2026 mehr als 50 Prozent zugelegt. Doch trotz der Entspannung im Glyphosat-Streit bleiben viele Probleme ungelöst.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.RmO6OUZU1oD12Fb9_b33Tw&pid=News"
   },
   {
    "id": "359b2b9fbe0dd5d0",
@@ -425,6 +539,21 @@
    "image": "https://www.bing.com/th?id=ONUT.vHosglRmd_gDUxhpwOiTNQ&pid=News"
   },
   {
+   "id": "c074492105bfff84",
+   "title": "Dax steigt klar - Chancen auf kleine Weihnachtsrally",
+   "url": "https://www.onvista.de/news/2026/12-21-dax-steigt-klar-chancen-auf-kleine-weihnachtsrally-41121301-19-26595315",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-20T16:59:00Z",
+   "fetchedAt": "2026-12-21T11:05:19Z",
+   "summary": "Der Dax hat zu Beginn der verkürzten Weihnachtswoche weiter klar zugelegt. Profis ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.bIob-shh7rRT3KVoqW9bxg&pid=News"
+  },
+  {
    "id": "58e3ecbff4d96fc4",
    "title": "Tesla Car Showrooms in India (8 Dealers, 8 Cities)",
    "url": "https://www.zigwheels.com/dealers/tesla",
@@ -599,6 +728,21 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.YozFKOQ3-y9OFrqpMoiqhA&pid=News"
+  },
+  {
+   "id": "c5cfe13b676524ae",
+   "title": "DAX dank Infineon, Daimler Truck und MTU vor Weihnachts‑Rally",
+   "url": "https://www.deraktionaer.de/artikel/aktien/dax-dank-infineon-daimler-truck-und-mtu-vor-weihnachts-rally-20476748.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-20T13:37:00Z",
+   "fetchedAt": "2026-12-21T11:05:19Z",
+   "summary": "DAX legt um 0,88 % zu, angeführt von Infineon und Thyssenkrupp. KWS Saat fällt stark nach Prognosesenkung. Änderungen in MDAX und SDAX stehen bevor.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.RsxIRZw00oT-Up1XUZsQWw&pid=News"
   },
   {
    "id": "5c0951d502093f20",
@@ -11401,144 +11545,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GWWANH462W2XP478R2WN1V/hi-law-on-promotion-of-crypto-us2-2.jpg"
-  },
-  {
-   "id": "07914134a2aae50c",
-   "title": "Ethereum considers consensus overhaul in race against quantum threats",
-   "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-10T20:52:35Z",
-   "fetchedAt": "2026-12-10T21:05:17Z",
-   "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GKD3EWT2T5H3P2GJEKG8JE/hi-what-is-the-ethereum-price-testnet-a-beginners-guide.png"
-  },
-  {
-   "id": "a7e8617d5849afa4",
-   "title": "SpaceX-Aktie muss davonziehen: Morgan Stanley nennt irre Hürde für Tesla-Fusion",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTjF4QTVNM1BsVmh3RFNyOG1wWHNLZUxwYjlwOTdJUU1lVGJxazNxeTV1THA3Q1B4UE8wRlIzWTJHNTBtNERGT0ZVT21jY25pR3hkZUU1a3lpZmFsSHZjb0phckdRS3RuUW9HaVlqTHdrNVRZV2VRU0c5OVBGYklXc3B2WDRUQTZsQ1lYbGVjYndDb2FSYXJZOE80ME5xUWNiWFpqS3NCa2l0Nm45bXFFUFBQeE5zenZLVEVZTDk4WFZvQVJZRERtUE5UdnBrTlhQQVI3SUVaanNDdkFVMnNuYUQxTjVFMHdVcEF6c2o3ek5yd1E4UjB2aQ?oc=5",
-   "source": "Finanzen.net",
-   "topic": "aktien",
-   "published": "2026-12-10T20:02:00Z",
-   "fetchedAt": "2026-12-13T16:05:22Z",
-   "summary": "",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": ""
-  },
-  {
-   "id": "13485f88d26c6789",
-   "title": "Der Börsen-TagDax hat eine rote Woche hinter sich",
-   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-hat-eine-rote-Woche-hinter-sich-id31635125.html",
-   "source": "n-tv",
-   "topic": "aktien",
-   "published": "2026-12-10T19:38:00Z",
-   "fetchedAt": "2026-12-11T17:05:20Z",
-   "summary": "Zinsängste und Finanzierungssorgen im KI-Sektor haben den deutschen Aktienindizes zum Wochenausklang kräftig zugesetzt. Der Dax fiel bis auf 24.891 Punkte runter, konnte sich dann aber auf deutlich ni ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.m8RofABnwtW9RgpuNLDm0A&pid=News"
-  },
-  {
-   "id": "59f2cedc611a9c30",
-   "title": "Eluvi'tor the Dawn Waker Restored by the Secret Finding Community",
-   "url": "https://www.mmo-champion.com/content/14775-Eluvi-tor-the-Dawn-Waker-Restored-by-the-Secret-Finding-Community",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-10T19:25:00Z",
-   "fetchedAt": "2026-12-10T20:05:17Z",
-   "summary": "Eluvi'tor the Dawn Waker Restored by the Secret Finding Community With the World of Warcraft: Forever Raids now live, one member from the secret finding community forged Quel'Serrar by defeating Onyxia and used it alongside Eluvi'ana and the Ancient Hilt to restore Eluvi'tor the ",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/Eluvitor.webp"
-  },
-  {
-   "id": "5e4372f3b487bacf",
-   "title": "Tesla-Werk Grünheide: Milliarden-Ausbau für Robotaxi-Produktion startet",
-   "url": "https://ostdeutscheallgemeine.com/article/tesla-werk-gruenheide-milliarden-ausbau-fuer-robotaxi-produktion-startet-10692692",
-   "source": "ostdeutscheallgemeine",
-   "topic": "tesla",
-   "published": "2026-12-10T19:17:00Z",
-   "fetchedAt": "2026-12-11T17:05:20Z",
-   "summary": "Tesla will die neue Werkshalle in Grünheide zügig vorbereiten und das Baufeld bis Ende Februar räumen. Ab 2029 sollen dort autonome Robotaxis vom Band laufen.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.o2XDu3I7nzqN7w4UnuDZTQ&pid=News"
-  },
-  {
-   "id": "e74e3abdc3f8df19",
-   "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-   "url": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-10T19:01:26Z",
-   "fetchedAt": "2026-12-10T20:05:17Z",
-   "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg"
-  },
-  {
-   "id": "06139483f5256ea5",
-   "title": "Keine DAX-Aktie entwickelt sich 2026 schlechter als Rheinmetall",
-   "url": "https://www.msn.com/de-de/nachrichten/other/keine-dax-aktie-entwickelt-sich-2026-schlechter-als-rheinmetall/ar-AA2jjgBt",
-   "source": "Handelsblatt via MSN",
-   "topic": "aktien",
-   "published": "2026-12-10T19:00:00Z",
-   "fetchedAt": "2026-12-11T03:27:52Z",
-   "summary": "Keine Dax-Aktie entwickelt sich 2026 schlechter als Rheinmetall ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.-6a-QVOV2C8ExfFr3P4JqA&pid=News"
-  },
-  {
-   "id": "70d962232b0c284d",
-   "title": "Patch 12.2 PTR Class Tuning for December 10th - Buffs to Balance Druids and Shadow Priests",
-   "url": "https://www.wowhead.com/news=384186/patch-12-2-ptr-class-tuning-for-december-10th-buffs-to-balance-druids-and-shadow",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-10T18:06:40Z",
-   "fetchedAt": "2026-12-10T19:05:24Z",
-   "summary": "Blizzard has announced class tuning for the Patch 12.2 PTR today, buffing Balance Druids and Shadow Priests! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56431-patch-12-2-ptr-class-tuning-for-december-10th-buffs-to-balance-druids-and-shadow.jpg"
-  },
-  {
-   "id": "672a0e5638788ede",
-   "title": "Watch how Cybercab Unsupervised FSD avoids an accident, but a human driver fails",
-   "url": "https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/",
-   "source": "teslaoracle.com",
-   "topic": "tesla",
-   "published": "2026-12-10T17:58:50Z",
-   "fetchedAt": "2026-12-10T18:05:16Z",
-   "summary": "As Tesla’s Robotaxi Service expands across the United States, users and even onlookers are reporting interesting scenarios. The autonomous self-driving AI is rapidly learning the human driving space. Both Model Y Robotaxis and the Cybercab use Tesla’s Unsupervised Full Self-Drivi",
-   "via": "https://www.teslaoracle.com/feed/",
-   "matched": [],
-   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Tesla-Cybercab-vs-Human-Driver-Green-Light-Video-1024x576.jpg"
-  },
-  {
-   "id": "02a721a5bc104c3d",
-   "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
-   "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-10T17:56:41Z",
-   "fetchedAt": "2026-12-10T19:05:24Z",
-   "summary": "The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GFTTJ6M9FYG90MY5QXWYEZ/hi-crypto-goes-for-nasdaq.png"
   }
  ]
 }
