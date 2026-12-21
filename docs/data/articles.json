@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T02:04:34Z",
+ "generatedAt": "2026-12-21T02:05:18Z",
  "articles": [
   {
    "id": "e594aaed280c3127",
@@ -81,6 +81,21 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.QBxYkmS44cU9dqVq9zRLfw&pid=News"
+  },
+  {
+   "id": "58e3ecbff4d96fc4",
+   "title": "Tesla Car Showrooms in India (8 Dealers, 8 Cities)",
+   "url": "https://www.zigwheels.com/dealers/tesla",
+   "source": "ZigWheels",
+   "topic": "tesla",
+   "published": "2026-12-20T16:00:00Z",
+   "fetchedAt": "2026-12-21T02:05:18Z",
+   "summary": "Tesla car showrooms in 8 cities across India - search by city for the address, phone number and directions of every dealer.",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.m2YhU4yX9i2u-Z-KR9PE3A&pid=News"
   },
   {
    "id": "93d7ced426f3c42a",
@@ -297,6 +312,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg"
+  },
+  {
+   "id": "0b4d8a9ab1c81854",
+   "title": "SpaceX: Warum das wahre Gewinnpotenzial noch weit größer sein könnte als gedacht",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70433166-spacex-warum-das-wahre-gewinnpotenzial-noch-weit-groesser-sein-koennte-als-gedacht-013.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "spacex",
+   "published": "2026-12-20T08:11:00Z",
+   "fetchedAt": "2026-12-21T02:05:18Z",
+   "summary": "SpaceX könnte sich als deutlich wertvoller erweisen, als viele bisher annehmen. Eine Analyse auf Seeking Alpha argumentiert, dass Anleger die langfristigen Ertragsquellen von Starlink und dem Starship ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Wt8uH7pXTwyQV21Dzn6sDA&pid=News"
   },
   {
    "id": "0333d54c21f84613",
@@ -11472,34 +11502,6 @@
     "Tesla Aktie"
    ],
    "image": ""
-  },
-  {
-   "id": "d8adebec362f6c98",
-   "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
-   "url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-10T10:26:36Z",
-   "fetchedAt": "2026-12-10T12:05:17Z",
-   "summary": "DeepSeek could list in Shanghai by mid-2027 at nearly three times its October valuation as it seeks to boost revenue through higher AI model prices.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FNXWQCNNFSY16D8KQK0GJJ/16codemonitor-deepseek.jpg"
-  },
-  {
-   "id": "150f1f86be0136c6",
-   "title": "DAX fällt wieder zurück Anleger scheuen weitere Risiken",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-10T10:10:00Z",
-   "fetchedAt": "2026-12-20T22:23:52Z",
-   "summary": "Die US-Notenbank hat wie erwartet den Leitzins angehoben. Während die Wall Street gelassen reagierte, dürfte der DAX zum Handelsstart nachgeben - trotz starker Zahlen des Chipherstellers Broadcom.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.di2BE35NhiuuAuiGF7ea6g&pid=News"
   }
  ]
 }
