@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T18:57:27Z",
+ "generatedAt": "2026-12-21T19:05:19Z",
  "articles": [
   {
    "id": "7aa48024bdfa544e",
@@ -268,6 +268,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "3b0e77ba9c858ecc",
+   "title": "Der Börsen-TagDax nähert sich 26.000er Marke",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-naehert-sich-26-000er-Marke-id31669173.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-21T09:38:00Z",
+   "fetchedAt": "2026-12-21T19:05:19Z",
+   "summary": "Am deutschen Aktienmarkt ist es heute weiter kräftig nach oben gegangen. Nach dem Großen Verfalltag am Freitag und mit den entscheidenden Zinssitzungen von EZB und Fed im Rücken betrachten die meisten ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.zgdmE0gJkcRXtWfqiR3tqg&pid=News"
   },
   {
    "id": "0b815279167ceaa5",
@@ -720,6 +735,21 @@
    "image": "https://www.bing.com/th?id=ONUT.8HbOXjEZ_JUWHXokzbzfig&pid=News"
   },
   {
+   "id": "2cfa59841b4d70ab",
+   "title": "Tesla: Die Robotaxi-Offensive crasht",
+   "url": "https://www.msn.com/de-de/nachrichten/other/tesla-die-robotaxi-offensive-crasht/ar-AA2k2mHs",
+   "source": "Business Punk via MSN",
+   "topic": "tesla",
+   "published": "2026-12-21T02:19:00Z",
+   "fetchedAt": "2026-12-21T19:05:19Z",
+   "summary": "Ein autonomes Tesla Cybercab kracht in Texas gegen einen Anpralldämpfer – ausgerechnet während Elon Musk seine Robotaxi-Flotte massiv ausbaut. Weitere Vorfälle und laufende Untersuchungen der US-Verke ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.5xW5uZePFz1vCQ2O6LrP3Q&pid=News"
+  },
+  {
    "id": "747efd206a840408",
    "title": "Wie viel Verlust eine Investition in Ethereum von vor 3 Jahren bedeutet hätte",
    "url": "https://www.msn.com/de-de/nachrichten/other/wie-viel-verlust-eine-investition-in-ethereum-von-vor-3-jahren-bedeutet-h%C3%A4tte/ar-AA2k1ERY",
@@ -1068,6 +1098,21 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.t-x2xmrQP9_pa-jhe9QdDg&pid=News"
+  },
+  {
+   "id": "45e7573eedf2548e",
+   "title": "SpaceX bricht Starship-Start nach einem Treibstoffleck ab",
+   "url": "https://winfuture.de/news,163469.html",
+   "source": "WinFuture.de",
+   "topic": "spacex",
+   "published": "2026-12-20T21:29:00Z",
+   "fetchedAt": "2026-12-21T19:05:19Z",
+   "summary": "Der letzte für dieses Jahr geplante Testflug der Großrakete Starship musste aufgrund massiver Probleme rund 20 Minuten vor dem Abheben gestoppt werden. Doch der nächste Versuch zum Einfangen beider ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.1xe0NTVoeGj7tZDkOSAuiQ&pid=News"
   },
   {
    "id": "a3e4e138993e92d3",
@@ -11514,49 +11559,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/bbdead8d46dc/w3464h1948x0y180/a019b383-9202-4bbc-a7b4-dcaaf904e940-AndrijPyschnyj-1750020.jpg/andrij-pyschnyj-im-f-a-z-tower.webp"
-  },
-  {
-   "id": "c5677e55028b48ca",
-   "title": "Dax wieder über 25.000 Punkten",
-   "url": "https://www.welt.de/finanzen/boerse/article6b1c3dc1c7eb3296e00eb00f/dax-wieder-ueber-25-000punkten.html",
-   "source": "WELT",
-   "topic": "aktien",
-   "published": "2026-12-11T10:15:00Z",
-   "fetchedAt": "2026-12-18T12:05:16Z",
-   "summary": "Das deutsche Börsenbarometer sank heute zeitweise bis auf 24.890,77 Punkte und verschlechterte sich bis zum Ende des Handelstages um insgesamt 1,13 Prozent gegenüber dem vorherigen Handelstag.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.PLVVNt8AFsHhaZOYR6inaw&pid=News"
-  },
-  {
-   "id": "7fe71f519983d947",
-   "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-   "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-11T10:02:35Z",
-   "fetchedAt": "2026-12-11T11:05:22Z",
-   "summary": "Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6RFZC8EDJXT26642DWHC0EV/hi-the-crypto-act-explained-nigeria-1.jpg"
-  },
-  {
-   "id": "39a2756e4038adc9",
-   "title": "Börse aktuell: Dax verliert fast drei Prozent – Ölpreis stürzt ab",
-   "url": "https://www.capital.de/geld-versicherungen/boerse-aktuell--dax-verliert-fast-drei-prozent---oelpreis-stuerzt-ab-38686200.html",
-   "source": "Capital",
-   "topic": "aktien",
-   "published": "2026-12-11T10:01:00Z",
-   "fetchedAt": "2026-12-13T18:05:15Z",
-   "summary": "Die Angst vor weiter steigenden Zinsen und die Zweifel am KI-Boom setzen die Börsen unter Druck. Der Dax gibt deutlich nach ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.SCtlUmH9jYswv3MitKVjBw&pid=News"
   }
  ]
 }
