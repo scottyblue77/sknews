@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T08:53:53Z",
+ "generatedAt": "2026-12-22T09:05:37Z",
  "articles": [
   {
    "id": "2771f2f4e4f73b8f",
@@ -498,6 +498,21 @@
    "image": "https://www.bing.com/th?id=ONUT.xXCx9TZXwP_2e19AylZNpg&pid=News"
   },
   {
+   "id": "110574d3c3ea2969",
+   "title": "SpaceX testet Riesen-Rakete - Greifarm fängt abgetrennten Booster erfolgreich auf",
+   "url": "https://www.srf.ch/news/international/spacex-testet-riesen-rakete-greifarm-faengt-abgetrennten-booster-erfolgreich-auf",
+   "source": "Schweizer Radio und Fernsehen (SRF)",
+   "topic": "spacex",
+   "published": "2026-12-21T17:00:00Z",
+   "fetchedAt": "2026-12-22T09:05:37Z",
+   "summary": "Die Rakete Starship trennte sich nach dem Start erfolgreich von ihrem Booster und soll nun 14 Mal um die Erde kreisen.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.rJZTOMKIXqDqm7m_6JNm-Q&pid=News"
+  },
+  {
    "id": "a00a0cf4b8537bef",
    "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
    "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -625,6 +640,22 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.x9z-zj8rQ5RW7qYIHwjQuA&pid=News"
+  },
+  {
+   "id": "eea3abaf35f3f52c",
+   "title": "Fangversuch bei Starship-Testflug gelungen",
+   "url": "https://www.t-online.de/digital/aktuelles/id_101586652/fangversuch-bei-starship-testflug-gelungen.html",
+   "source": "t-online.de",
+   "topic": "spacex",
+   "published": "2026-12-21T15:04:00Z",
+   "fetchedAt": "2026-12-22T09:05:37Z",
+   "summary": "Elon Musk will den Mars erschließen. Jetzt ist das Starship erneut zu einem Testflug aufgebrochen - es gibt einen ersten Erfolg.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://images.t-online.de/2026/12/7pBFjzO0X818/0x209:4000x2250/fit-in/1200x0/the-spacex-starship-flight-16-super-heavy-booster-returns-for-capture-minutes-after-launch-on-complex-2-at-starbase-texas-on-monday-december-21-2026-the-super-heavy-booster-launched-the-starship-spacecraft-into-orbit-where-it-will-deploy-24-starlink-v3-satellites-in-addition-to-the-booster-spacex-plans-to-conduct-a-capture-of-the-spacecraft-as-it-returns-to-the-launch-site-after-nearly-24-hours-in-space-publicationxnotxinxusa-stp20261221019-joexmarino.jpg",
+   "imgTried": true
   },
   {
    "id": "ca20d6cf637534a4",
@@ -11571,36 +11602,6 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-downtown-miami-1000x600.jpg",
    "imgTried": true
-  },
-  {
-   "id": "6827b1405fcae499",
-   "title": "Tesla FSD v15.1 wächst über das Model Y hinaus",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-1-model-3-cybertruck-test",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-12-13T02:18:00Z",
-   "fetchedAt": "2026-12-13T11:05:21Z",
-   "summary": "Tesla erprobt FSD v15.1 offenbar erstmals im Model 3 und Cybertruck. Mitarbeiter-Builds verbinden die neue Fahrsoftware mit dem Holiday Update ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.2jLundp_22n_Q2UBYxf8JA&pid=News"
-  },
-  {
-   "id": "a952f8de463658d1",
-   "title": "Das erste Starship, das nicht explodiert ist - Spektakuläre Flug 13 Analyse",
-   "url": "https://www.msn.com/de-de/wissenschaft/allgemein/das-erste-starship-das-nicht-explodiert-ist-spektakul%C3%A4re-flug-13-analyse/vi-AA2jrqSp",
-   "source": "YouTube via MSN",
-   "topic": "spacex",
-   "published": "2026-12-12T22:00:00Z",
-   "fetchedAt": "2026-12-13T07:05:28Z",
-   "summary": "Zum ersten Mal in der Geschichte hat ein Starship einen kompletten Flug überstanden und ist heil im Ozean gelandet. Es ist nicht explodiert, es hat nicht einmal aufgehört zu senden. Flug 13 lieferte d ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ntQ-H_Vnu-D_AnVKI8FAyA&pid=News"
   }
  ]
 }
