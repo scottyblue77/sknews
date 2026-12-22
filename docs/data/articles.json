@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-22T14:05:43Z",
+ "generatedAt": "2026-12-22T15:05:21Z",
  "articles": [
+  {
+   "id": "4bf351c09fd6e25c",
+   "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+   "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-22T14:04:58Z",
+   "fetchedAt": "2026-12-22T15:05:21Z",
+   "summary": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png"
+  },
   {
    "id": "7480300c386ee104",
    "title": "A Very Strong Throwback: Restoration Shaman Tier Set Review for Patch 12.2",
@@ -254,6 +267,21 @@
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   },
   {
+   "id": "93821a9673206fef",
+   "title": "US-Börsen öffnen im Minus – Gewinnserie bei Chipwerten unterbrochen",
+   "url": "https://www.msn.com/de-de/nachrichten/other/us-b%C3%B6rsen-%C3%B6ffnen-im-minus-gewinnserie-bei-chipwerten-unterbrochen/ar-AA2k7MMB",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-22T06:42:26Z",
+   "fetchedAt": "2026-12-22T15:05:21Z",
+   "summary": "US-Börsen öffnen im Minus – Gewinnserie bei Chipwerten unterbrochen ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ZIn-Rd-OlQyMu2B-DfqN7w&pid=News"
+  },
+  {
    "id": "70e760b02d636818",
    "title": "EU-Neuemissionen: Europas kleine Börsenneulinge",
    "url": "https://www.faz.net/premium/meine-finanzen/aktien/boersengaenge-in-der-eu-welche-kleinunternehmen-einen-blick-wert-sind-accg-201796692.html",
@@ -291,6 +319,22 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/67a339118c28/w6144h3456x0y93/202603/43601.0.1848441698/deutsche-staatsanleihen-gelten.webp"
+  },
+  {
+   "id": "24503671310d7e76",
+   "title": "DAX Performance-Index",
+   "url": "https://www.finanzen100.de/index/dax-performance-index_H877766596_20735/",
+   "source": "Finanzen100",
+   "topic": "aktien",
+   "published": "2026-12-22T05:57:00Z",
+   "fetchedAt": "2026-12-22T15:05:21Z",
+   "summary": "www.finanznachrichten.de 21. Dez.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "8af044e30b988f95",
@@ -425,6 +469,23 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.TE0HXTe2jY9dgoXXrQKA3g&pid=News"
+  },
+  {
+   "id": "bb212e59a4c75b59",
+   "title": "Bitcoin 2027: Wende oder nächster Rückschlag?",
+   "url": "https://www.deraktionaer.de/artikel/krypto/bitcoin-2027-wende-oder-naechster-rueckschlag-20477688.html",
+   "source": "DER AKTIONÄR",
+   "topic": "crypto",
+   "published": "2026-12-22T02:29:00Z",
+   "fetchedAt": "2026-12-22T15:05:21Z",
+   "summary": "Bitcoin halbiert: Von 90.000 auf 45.000 Dollar. Was kommt 2027? Johanna Krämer und Oliver Michel ordnen die Lage im Interview ein.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "image": "https://images.boersenmedien.com/images/609e9c7a-2dd3-45a1-862c-83f65c9cd57c.jpg?w=1280",
+   "imgTried": true
   },
   {
    "id": "629751777b468843",
@@ -3014,6 +3075,21 @@
    "image": "https://www.bing.com/th?id=ONUT.RsxIRZw00oT-Up1XUZsQWw&pid=News"
   },
   {
+   "id": "5d1725ea5882c542",
+   "title": "SpaceX Aktie: Tesla-Fusion ist vom Tisch",
+   "url": "https://trading-treff.de/aktien/spacex-aktie-tesla-fusion-ist-vom-tisch-2",
+   "source": "trading-treff",
+   "topic": "aktien",
+   "published": "2026-12-20T12:59:00Z",
+   "fetchedAt": "2026-12-22T15:05:21Z",
+   "summary": "Nach dem Falcon-9-Start für Amazon verfolgt SpaceX seine eigene Strategie; ein Zusammenschluss mit Tesla kam nicht zustande.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dErKW199e0SivKN9jtWJaQ&pid=News"
+  },
+  {
    "id": "5c0951d502093f20",
    "title": "Die wichtigsten Kryptos: Bitcoin, Dogecoin, Ethereum am Sonntagnachmittag",
    "url": "https://www.finanzen.net/nachricht/devisen/bitcoinkurs-co-aktuell-so-steht-es-am-sonntagnachmittag-um-die-kurse-der-digitalwaehrungen-16126465",
@@ -3100,6 +3176,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/f978258029d7/w5568h3132x0y290/202612/5e469a00-e4b1-4765-9cd6-9ffc5da88b72/das-euro-symbol-in-der.webp"
+  },
+  {
+   "id": "1cdc460860805fdc",
+   "title": "Tesla Aktie: EU-Länder sagen Ja zur Fahrhilfe!",
+   "url": "https://www.boerse-express.com/news/articles/tesla-aktie-eu-laender-sagen-ja-zur-fahrhilfe-973430",
+   "source": "Börse Express",
+   "topic": "aktien",
+   "published": "2026-12-20T11:03:00Z",
+   "fetchedAt": "2026-12-22T15:05:21Z",
+   "summary": "Seaport Global hob sein Tesla-Kursziel an; Stifel reduzierte seine Bewertung, hielt aber an der Kaufempfehlung fest.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.T5hQIkSJPDpAJras11nj9g&pid=News"
   },
   {
    "id": "c074187d10fa50ab",
@@ -11531,89 +11622,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ORMS.bf1b6fdb7f64b753016268f8fee1e0b7&pid=News"
-  },
-  {
-   "id": "b30856adfbfabf49",
-   "title": "Tesla starts the rollout of the 2026 Holiday Update with FSD v15.1.1 to HW4/AI4 cars (first impressions, release notes)",
-   "url": "https://www.teslaoracle.com/2026/12/14/tesla-starts-the-rollout-of-the-2026-holiday-update-with-fsd-v15-1-1-to-hw4-ai4-cars-first-impressions-release-notes/",
-   "source": "teslaoracle.com",
-   "topic": "tesla",
-   "published": "2026-12-14T08:08:53Z",
-   "fetchedAt": "2026-12-14T09:05:15Z",
-   "summary": "Tesla (TSLA) has started rolling out the 2026 Holiday Update. However, the initial rollout is limited to the new-generation Hardware 4 (HW4/AI4). The initial rollout to HW4 vehicles is due to the Holiday Update’s integration with FSD v15. The firmware version for the Holiday Upda",
-   "via": "https://www.teslaoracle.com/feed/",
-   "matched": [],
-   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Tesla-Holiday-Update-FSD-v15-HW4_2-1024x768.jpg"
-  },
-  {
-   "id": "cd9bbfaec375b584",
-   "title": "Börse: Dax mit leichtem Plus erwartet – Puma-Aktien brechen ein",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-mit-leichtem-plus-erwartet-puma-aktien-brechen-ein-a-89920f78-4bb0-408b-980f-99bb760d774d#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-14T07:54:00Z",
-   "fetchedAt": "2026-12-14T08:05:17Z",
-   "summary": "Nachdem der Dax zum Wochenausklang kurz unter die 25.000-Punkte-Marke gerutscht war, stabilisiert er sich weiter. Die Puma-Papiere brechen ein, der Sportartikelhersteller verfehlt seine Ziele und erwartet höhere Verluste.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "2e64eb2749037376",
-   "title": "Was Krankentransporte kosten: Die teuersten Fahrten der Republik",
-   "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/wie-das-gesundheitssystem-milliarden-bei-krankentransporten-sparen-koennte-accg-201755818.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-14T07:47:54Z",
-   "fetchedAt": "2026-12-20T09:05:19Z",
-   "summary": "Die Kosten für Rettungs- und Krankenfahrten haben sich zuletzt mehr als verdoppelt. Dabei lässt sich hier mit einfachen Mitteln viel Geld sparen.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/7f95afadbdc8/w6048h3402x0y622/202404/43601.0.801346299/zwei-rettungssanitaeter.webp"
-  },
-  {
-   "id": "d1bb6ac6e14346e4",
-   "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "url": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-14T07:36:02Z",
-   "fetchedAt": "2026-12-14T07:54:04Z",
-   "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SNMB5YVF5RDY8PGH6CXG0Y/huge-bitcoin-walks-the-city.jpg"
-  },
-  {
-   "id": "d1f077791ef544c0",
-   "title": "Bitcoin: 30’000 oder 130’000 Dollar nach KI-Schock?",
-   "url": "https://www.tagesanzeiger.ch/bitcoin-30000-oder-130000-dollar-nach-ki-schock-728438846132",
-   "source": "Tages-Anzeiger",
-   "topic": "crypto",
-   "published": "2026-12-14T07:11:00Z",
-   "fetchedAt": "2026-12-15T11:05:27Z",
-   "summary": "Krypto-Investor Ha Duong sieht zwei mögliche Wege für die Digitalwährung. Entscheidend ist der Wettlauf gegen die Technik.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "613b313da7fde953",
-   "title": "Für ein Kaufsignal fehlt noch eine Bedingung",
-   "url": "https://www.msn.com/de-de/finanzen/top-aktien/f%C3%BCr-ein-kaufsignal-fehlt-noch-eine-bedingung/ar-AA2jwDDQ",
-   "source": "Handelsblatt via MSN",
-   "topic": "aktien",
-   "published": "2026-12-14T07:07:00Z",
-   "fetchedAt": "2026-12-14T19:05:25Z",
-   "summary": "Für ein Kaufsignal fehlt noch eine Bedingung ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.QZ7T5uBM4zpvp9aB5vYW0Q&pid=News"
   }
  ]
 }
