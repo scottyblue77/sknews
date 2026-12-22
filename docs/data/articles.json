@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-22T12:05:23Z",
+ "generatedAt": "2026-12-22T13:05:20Z",
  "articles": [
+  {
+   "id": "199d36fb3eadc144",
+   "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+   "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-22T13:00:00Z",
+   "fetchedAt": "2026-12-22T13:05:20Z",
+   "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBK3F7ZWPJDR2NN6MFN02A/fireblocks-shaulov-magazine.png"
+  },
+  {
+   "id": "48268194e3b71271",
+   "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+   "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-22T12:21:50Z",
+   "fetchedAt": "2026-12-22T13:05:20Z",
+   "summary": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAERTQ0ZMD1FWRMQTAWJK8B7/hi-crypto-mining-offers-russia-no-way-out-from-western-sanctions.jpg"
+  },
+  {
+   "id": "3d22b46bc2688c64",
+   "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+   "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-22T12:01:57Z",
+   "fetchedAt": "2026-12-22T13:05:20Z",
+   "summary": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4A5ARWYH7C24N91EZN6F03/hi-traditional-banks-are-headed-towards-failure.jpg"
+  },
   {
    "id": "3dab815f5e931ab2",
    "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
@@ -202,6 +241,21 @@
    "image": "https://media0.faz.net/image/67a339118c28/w6144h3456x0y93/202603/43601.0.1848441698/deutsche-staatsanleihen-gelten.webp"
   },
   {
+   "id": "40fd1e4190b67359",
+   "title": "Bitcoin, Dogecoin, Ethereum & Co. am Dienstagmittag",
+   "url": "https://www.msn.com/de-de/finanzen/allgemein/bitcoin-dogecoin-ethereum-co-am-dienstagmittag/ar-AA2k7NyM",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-22T03:43:07Z",
+   "fetchedAt": "2026-12-22T13:05:20Z",
+   "summary": "So entwickeln sich Bitcoin, Ripple & Co am Mittag am Kryptomarkt.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dE0XASjOtIvaB2QHfsgAjA&pid=News"
+  },
+  {
    "id": "451a5187447d58b8",
    "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
    "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -395,6 +449,21 @@
    "image": "https://www.bing.com/th?id=ONUT.ITw229scIoAVmYoKwrdOlw&pid=News"
   },
   {
+   "id": "c043b574137db3b0",
+   "title": "Dax setzt Gewinnserie fort – und notiert über 26.000 Punkten",
+   "url": "https://www.msn.com/de-de/finanzen/allgemein/dax-setzt-gewinnserie-fort-und-startet-%C3%BCber-26-000-punkten/ar-AA2k6LeU",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-22T00:26:56Z",
+   "fetchedAt": "2026-12-22T13:05:20Z",
+   "summary": "Dax setzt Gewinnserie fort – und startet über 26.000 Punkten ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ITw229scIoAVmYoKwrdOlw&pid=News"
+  },
+  {
    "id": "d9f25cf0c0734220",
    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -406,6 +475,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADJ24K29YG064ZFWMHPBFDJ/hi-irs-letter-on-crypto-reporting-is-wakeup-call-even-if-you-dont-receive-one.jpg"
+  },
+  {
+   "id": "663e77582a5d9502",
+   "title": "JPMORGAN stuft Tesla auf 'Neutral'",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70445653-jpmorgan-stuft-tesla-auf-neutral-322.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "aktien",
+   "published": "2026-12-22T00:12:00Z",
+   "fetchedAt": "2026-12-22T13:05:20Z",
+   "summary": "NEW YORK (dpa-AFX Analyser) - Die US-Bank JPMorgan hat das Kursziel für Tesla von 380 auf 385 US-Dollar angehoben, aber die Einstufung auf \"Neutral\" belassen. Er habe seine Absatz- und Gewinnschätzung ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.klm6GkWY5IZzKAuKs_0LKw&pid=News"
   },
   {
    "id": "993cdeb2ccebd97b",
@@ -479,6 +563,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png"
+  },
+  {
+   "id": "0f33581cb5ef987f",
+   "title": "ANALYSE-FLASH: JPMorgan hebt Ziel für",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70445851-analyse-flash-jpmorgan-hebt-ziel-fuer-tesla-auf-385-dollar-neutral-016.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "aktien",
+   "published": "2026-12-21T23:05:00Z",
+   "fetchedAt": "2026-12-22T13:05:20Z",
+   "summary": "NEW YORK (dpa-AFX) - Die US-Bank JPMorgan hat das Kursziel für Tesla von 380 auf 385 US-Dollar angehoben, aber die Einstufung auf \"Neutral\" belassen. Er habe seine Absatz- und Gewinnschätzungen für da ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.acJDr68cYVcu8LcY0zXuJw&pid=News"
   },
   {
    "id": "77d4cc45ba00d15a",
@@ -661,6 +760,21 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.BjK1LqsVAnqzoaO4QRaMQA&pid=News"
+  },
+  {
+   "id": "27509ba10b084e31",
+   "title": "Dax nahe Monatshoch - hier entscheidet sich der Trend",
+   "url": "https://www.onvista.de/news/2026/12-22-dax-nahe-monatshoch-hier-entscheidet-sich-der-trend-41123281-19-26595918",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-21T18:20:00Z",
+   "fetchedAt": "2026-12-22T13:05:20Z",
+   "summary": "Der Dax nähert sich mit dem dritten Aufwärtsgap in Folge dem bisherigen Monatshoch. Dieses Niveau bei 26.079 Punkten ist vor Weihnachten die Entscheidungsmarke.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.sKzUrElvbzkCgIetorswYQ&pid=News"
   },
   {
    "id": "8e4bf01dcc785902",
@@ -1492,6 +1606,7 @@
    "summary": "Krypto News: Nachrichten zu Kryptowährungen ► Was ist heute mit dem Kryptomarkt los? Kursentwicklung Bitcoin ✓ Ethereum ✓ Dogecoin & Co ► Überblick beim Handelsblatt ...",
    "via": "Suche: Ethereum",
    "matched": [
+    "Bitcoin",
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Xc75RuFfdvkJKdM6JJ7a-g&pid=News"
@@ -10971,6 +11086,21 @@
    "image": "https://media0.faz.net/image/60312a77f6fd/w7582h4265x0y0/202612/a8c00e3b-6e74-47ef-9c20-913e1b5e9d15/festtagsstimmung-an-der-boerse.webp"
   },
   {
+   "id": "52478d1c079fb72c",
+   "title": "WoW Midnight: Patch 12.2 „Finsternis“ kommt erst Mitte Februar",
+   "url": "https://www.gameforest.de/game-news/wow-midnight-patch-12-2-finsternis-verschoben/",
+   "source": "Gameforest",
+   "topic": "wow",
+   "published": "2026-12-14T13:33:00Z",
+   "fetchedAt": "2026-12-22T13:05:20Z",
+   "summary": "Der Acht-Wochen-Takt war nie zugesagt, sagt Ion Hazzikostas. Einen neuen festen Abstand legt Blizzard für die Zeit nach „Finsternis“ nicht fest.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.5XHDNnXuwWpkRgXSolYmyw&pid=News"
+  },
+  {
    "id": "5e681f700b7bcd25",
    "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
    "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11487,138 +11617,6 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pWX-62WrnkBcUY8OatwPRA&pid=News"
-  },
-  {
-   "id": "b170107300fc205d",
-   "title": "Starship Flug 16: Eine Sekunde soll den Booster retten",
-   "url": "https://www.msn.com/de-de/nachrichten/other/starship-flug-16-eine-sekunde-soll-den-booster-retten/vi-AA2jvDAt",
-   "source": "YouTube via MSN",
-   "topic": "spacex",
-   "published": "2026-12-14T02:02:17Z",
-   "fetchedAt": "2026-12-14T12:05:15Z",
-   "summary": "🚀 Unser Start-Cockpit zu Flug 16: Missionsuhr, Flug-Timeline, Flugbahn-Globus, Startwetter und alle bisherigen Flüge mit unserer Einordnung, dein zweiter Bildschirm neben dem Stream. Einmal 9,60 Euro ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.GAuPQE2Pwkg70vMzu1pt6w&pid=News"
-  },
-  {
-   "id": "e1dbec27ec71f154",
-   "title": "Bitcoin eher der Kaviar: Wie Investmentpunk Gerald Hörhan sein Vermögen aufbaut",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/bitcoin-eher-der-kaviar-wie-investmentpunk-gerald-h%C3%B6rhan-sein-verm%C3%B6gen-aufbaut/ar-AA2jvtt4",
-   "source": "BTC-ECHO via MSN",
-   "topic": "crypto",
-   "published": "2026-12-14T02:00:00Z",
-   "fetchedAt": "2026-12-14T13:05:20Z",
-   "summary": "Bitcoin ist für ihn eine Ergänzung, das Fundament seines Vermögens sind Immobilien. Im exklusiven Interview mit BTC-ECHO erklärt Investmentpunk Gerald Hörhan, warum er Bitcoin trotz Überzeugung nicht ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "46e3a76aa1fbd6bd",
-   "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
-   "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-   "source": "spaceflightnow.com",
-   "topic": "spacex",
-   "published": "2026-12-14T01:15:02Z",
-   "fetchedAt": "2026-12-14T02:05:14Z",
-   "summary": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
-   "via": "https://spaceflightnow.com/feed/",
-   "matched": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213_USSF_321_Vertical.jpg"
-  },
-  {
-   "id": "f52f2c0d889e5167",
-   "title": "DAX‑Check: So startet der Leitindex in die neue Woche",
-   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/dax-check-so-startet-der-leitindex-in-die-neue-woche-20469816.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-14T01:00:00Z",
-   "fetchedAt": "2026-12-14T09:05:15Z",
-   "summary": "Der DAX fiel zeitweise unter 25.000 Punkte, erholte sich jedoch und schloss bei 25.315 Punkten. Unternehmensmeldungen beeinflussten die Stimmung.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.XBObXULARF1Rgbh0hi3Qdw&pid=News"
-  },
-  {
-   "id": "eea46c84f9a04547",
-   "title": "Cathie Wood schlägt wieder zu: Diese Aktien stehen auf ihrer Kaufliste",
-   "url": "https://www.boerse-online.de/nachrichten/aktien/cathie-wood-schlaegt-wieder-zu-diese-aktien-stehen-auf-ihrer-kaufliste-20469698.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "crypto",
-   "published": "2026-12-14T01:00:00Z",
-   "fetchedAt": "2026-12-14T16:05:15Z",
-   "summary": "Cathie Wood hat in der ersten Dezemberwoche 2026 vor allem in Chipwerte und Biotech investiert, während sie sich von Software- und Krypto-Assets trennte.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.GvCgfbtWmBuVeAKOlwuo-g&pid=News"
-  },
-  {
-   "id": "7e1b3f2755856e5f",
-   "title": "Dax schließt knapp im Plus – Puma-Aktie stürzt ein",
-   "url": "https://www.onvista.de/news/2026/12-14-dax-schliesst-knapp-im-plus-puma-aktie-stuerzt-ein-41121301-19-26592000",
-   "source": "onvista",
-   "topic": "aktien",
-   "published": "2026-12-14T00:53:00Z",
-   "fetchedAt": "2026-12-14T22:05:24Z",
-   "summary": "Zum Börsenschluss stand der Dax noch 0,17 Prozent im Plus bei 25.358 Punkten. Er festigte damit die 25.000-Punkte-Marke, unter die er am Freitag zeitweise gefallen war.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ELrYWMZ1HDW3uEEzJQew2A&pid=News"
-  },
-  {
-   "id": "86d302a8b90f5b2b",
-   "title": "Tesla bereitet Cybercab-Fertigung in Grünheide vor",
-   "url": "https://www.electrive.net/2026/12/14/tesla-bereitet-cybercab-fertigung-in-gruenheide-vor/",
-   "source": "electrive",
-   "topic": "tesla",
-   "published": "2026-12-14T00:27:00Z",
-   "fetchedAt": "2026-12-14T09:05:15Z",
-   "summary": "Tesla hat einen weiteren Teilantrag für den Ausbau seiner Fabrik in Grünheide gestellt. Der Antrag umfasst die Vorbereitung einer Fläche im Norden des ...",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ylvBI21Y_gRhLj1J-QbP1w&pid=News"
-  },
-  {
-   "id": "da12c284c6d7d142",
-   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-   "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-14T00:02:43Z",
-   "fetchedAt": "2026-12-14T01:05:15Z",
-   "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RS9Y0FQVP5B4T3PRP2V3CE/hi-btc-price-recovery-is-slower-than-expected.jpg"
-  },
-  {
-   "id": "44731f774b3e1e58",
-   "title": "Börse: Dax mit leichtem Plus, Puma-Aktie bricht nach Zielverfehlung ein",
-   "url": "https://www.msn.com/de-de/finanzen/top-aktien/b%C3%B6rse-dax-mit-leichtem-plus-erwartet-puma-aktien-brechen-ein/ar-AA2jvwLc",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-12-13T23:54:00Z",
-   "fetchedAt": "2026-12-14T11:05:15Z",
-   "summary": "Nachdem der Dax zum Wochenausklang kurz unter die 25.000-Punkte-Marke gerutscht war, stabilisiert er sich weiter. Die Puma-Papiere brechen ein, der Sportartikelhersteller verfehlt seine Ziele und erwa ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.kqQqc4qzXDqOrPafSGg0RA&pid=News"
   }
  ]
 }
