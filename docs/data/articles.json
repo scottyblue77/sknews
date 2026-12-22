@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-22T00:05:25Z",
+ "generatedAt": "2026-12-22T01:05:21Z",
  "articles": [
+  {
+   "id": "d9f25cf0c0734220",
+   "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-22T00:25:54Z",
+   "fetchedAt": "2026-12-22T01:05:21Z",
+   "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADJ24K29YG064ZFWMHPBFDJ/hi-irs-letter-on-crypto-reporting-is-wakeup-call-even-if-you-dont-receive-one.jpg"
+  },
   {
    "id": "50810a679249d8d8",
    "title": "Bangladesh banks begin restoring online services after cyberattack fears",
@@ -5720,6 +5733,22 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.i69KlIXB5YEY4mMNtCb5DA&pid=News"
+  },
+  {
+   "id": "c9eb1544f728d4e3",
+   "title": "Ethereum führt im S&P-Blockchain-Risikotest, zwei wichtige Netzwerke verlieren an Boden",
+   "url": "https://de.finance.yahoo.com/nachrichten/ethereum-f%C3%BChrt-s-p-blockchain-171135355.html",
+   "source": "Yahoo Finanzen",
+   "topic": "crypto",
+   "published": "2026-12-17T04:12:00Z",
+   "fetchedAt": "2026-12-22T01:05:21Z",
+   "summary": "Ethereum erreichte im Blockchain-Test von S&P Global den niedrigsten Risikowert, vor Solana, Arbitrum und Base.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://s.yimg.com/lo/mysterio/api/459f8563f1a39d116d132d98024048ec8aff18162229d6798cf2cc9701812b49/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fde%2Fbeincrypto_de_565%2F2df3d68ad1a91014e5b36ba902304241.png",
+   "imgTried": true
   },
   {
    "id": "370556361d2b07b3",
@@ -11561,32 +11590,6 @@
    "matched": [],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "84812acad3555001",
-   "title": "Arbeitsplätze verschwinden: Was bleibt übrig von der deutschen Autoindustrie?",
-   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/was-bleibt-uebrig-von-der-deutschen-autoindustrie-201755400.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-11T20:29:54Z",
-   "fetchedAt": "2026-12-12T16:05:27Z",
-   "summary": "Deutschland muss lernen, besser mit der Jahrhundertkrise seiner größten Industriebranche umzugehen. Erste Hoffnungszeichen gibt es.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/fa40016a5955/w3452h1942x0y180/202609/43601.0.2519642992/neuwagen-in-einem.webp"
-  },
-  {
-   "id": "65684cc501b5cea9",
-   "title": "Ledger finds seven more apps affected by private key vulnerability",
-   "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-11T19:59:39Z",
-   "fetchedAt": "2026-12-11T20:05:19Z",
-   "summary": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png"
   }
  ]
 }
