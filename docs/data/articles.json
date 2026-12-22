@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T02:05:36Z",
+ "generatedAt": "2026-12-22T03:05:22Z",
  "articles": [
   {
    "id": "1e208be3457425a5",
@@ -792,7 +792,8 @@
    "summary": "Der Verkaufsdruck am Kryptomarkt hält zum Wochenstart an. Unterdessen baut Strategy seinen Bitcoin-Bestand weiter aus, während Anleger auf die PCE-Inflationsdaten am Mittwoch blicken.",
    "via": "Suche: Bitcoin",
    "matched": [
-    "Bitcoin"
+    "Bitcoin",
+    "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.m44yZJgAVY75i7kP2mv-sw&pid=News"
   },
@@ -1220,6 +1221,21 @@
    ],
    "image": "https://www-kapitalmarktexperten-de.b-cdn.net/wp-content/uploads/2026/11/kapitalmarktexperten-social.png",
    "imgTried": true
+  },
+  {
+   "id": "bcbbb7776bcaf817",
+   "title": "Noch nie hat das Ethereum-Netzwerk so viele Transaktionen abgewickelt und doch sinkt der Kurs. Warum Banken mit einer Verdopplung rechnen.",
+   "url": "https://www.btc-echo.de/kategorie/kryptowaehrungen/ethereum/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-21T02:00:00Z",
+   "fetchedAt": "2026-12-22T03:05:22Z",
+   "summary": "Lies jetzt die wichtigsten und aktuellsten Ethereum Nachrichten bei BTC-ECHO und erfahre, was heute für die Kryptowährung ETH wichtig wird!",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.pG2VbpzITn6bPOQTsD-Vag&pid=News"
   },
   {
    "id": "ff16b210de3e6c31",
@@ -11579,21 +11595,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MFR9GHPC6KJ8BKNK83SWC2/hi-digitized-europe-the-shift-to-a-cashless-world-2.jpg"
-  },
-  {
-   "id": "4167c687c908794b",
-   "title": "EtherHiding: Angreifer steuern IIS-Server über Ethereum-Smart-Contracts",
-   "url": "https://borncity.com/news/etherhiding-angreifer-steuern-iis-server-ueber-ethereum-smart-contracts/",
-   "source": "borncity",
-   "topic": "crypto",
-   "published": "2026-12-12T05:08:00Z",
-   "fetchedAt": "2026-12-15T08:05:27Z",
-   "summary": "Huntress meldet 3.247 kompromittierte IIS-Server; Angreifer nutzen Ethereum-Smart-Contracts zur Steuerung infizierter Systeme.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.VlGgfCt7sOCdzz4mnyH-bA&pid=News"
   }
  ]
 }
