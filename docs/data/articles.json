@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T04:05:20Z",
+ "generatedAt": "2026-12-22T05:05:22Z",
  "articles": [
   {
    "id": "451a5187447d58b8",
@@ -385,6 +385,22 @@
    "image": "https://www.bing.com/th?id=ONUT.89oDODzmHbrvqme6kAbwAw&pid=News"
   },
   {
+   "id": "5211f7ee3d3a908b",
+   "title": "S&P 500-ETFs",
+   "url": "https://www.finanzen100.de/etf/benchmark/sp-500-etf/",
+   "source": "Finanzen100",
+   "topic": "aktien",
+   "published": "2026-12-21T14:35:00Z",
+   "fetchedAt": "2026-12-22T05:05:22Z",
+   "summary": "Der Aktienindex S&P 500 umfasst die Aktien der 500 größten börsennotierten US-Unternehmen. Er wird von der Ratingagentur ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
    "id": "86180b106f32d40b",
    "title": "Nachrichten»Tesla-Aktie: Deutsche Bank sieht steigende Q4-Auslieferungen",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70443598-tesla-aktie-deutsche-bank-sieht-steigende-q4-auslieferungen-046.htm",
@@ -415,6 +431,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "fe64a3739e0bbf4f",
+   "title": "Tesla erhält Schweizer Zulassung für Fahrassistenten",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70441300-tesla-erhaelt-schweizer-zulassung-fuer-fahrassistenten-095.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "aktien",
+   "published": "2026-12-21T13:59:00Z",
+   "fetchedAt": "2026-12-22T05:05:22Z",
+   "summary": "Bern - Der US-Autobauer Tesla kann das Fahrassistenzsystem Tesla Assisted Driving in der Schweiz einführen. Nach der behördlichen Genehmigung soll die Funktion bald für jene Tesla-Fahrerinnen und -Fah ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.acJDr68cYVcu8LcY0zXuJw&pid=News"
   },
   {
    "id": "2ee4e45dd34d814a",
@@ -11569,32 +11600,6 @@
    "matched": [],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "305f1e9a0b55ea68",
-   "title": "Was der digitale Euro bringen soll",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-12T06:48:12Z",
-   "fetchedAt": "2026-12-12T07:05:20Z",
-   "summary": "Die EU hat beschlossen, den digitalen Euro im Jahr 2029 einzuführen. Für die Umsetzung ist die EZB zuständig, die schon in den Startlöchern sitzt. Doch am Erfolg des Projektes gibt es auch Zweifel. Von Klaus-Rainer Jackisch.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/2af8e763-9b78-4b4d-98d0-4adf968a7245/AAABmhWmX2w/AAABnSSvrFg/16x9-big/bargeldlos-108.jpg?width=1920"
-  },
-  {
-   "id": "7bc675cadcadc5f2",
-   "title": "Geldanlage: KI-Aktien sind gar nicht so gefährlich",
-   "url": "https://www.faz.net/aktuell/finanzen/ki-blase-an-der-boerse-ist-die-angst-vor-ki-aktien-uebertrieben-201764622.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-12T06:47:05Z",
-   "fetchedAt": "2026-12-12T07:05:20Z",
-   "summary": "Kaum eine Gefahr wird so oft beschworen wie die KI-Blase. Doch wird die Angst selbst zur Blase?",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/f435729c2970/w6144h3456x0y320/202607/43601.0.2357057865/in-einem-rechenzentrum-in.webp"
   }
  ]
 }
