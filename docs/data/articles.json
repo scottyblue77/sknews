@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-22T21:05:28Z",
+ "generatedAt": "2026-12-22T21:57:45Z",
  "articles": [
+  {
+   "id": "14e3357c51d2dec7",
+   "title": "The holy grail of rocketry: SpaceX recovers both Starship stages in historic Flight 16 mission",
+   "url": "https://www.teslaoracle.com/2026/12/22/the-holy-grail-of-rocketry-spacex-recovers-both-starship-stages-in-flight-16-first-time-in-aerospace-history/",
+   "source": "teslaoracle.com",
+   "topic": "tesla",
+   "published": "2026-12-22T21:18:34Z",
+   "fetchedAt": "2026-12-22T21:57:45Z",
+   "summary": "SpaceX Flight 16 webcast live-stream host Kate Tice called it the “holy grail” with a burst of emotion as the Flight 16 Starship upper stage (Ship 43) was caught by the Mechazilla Chopstick arms. “It couldn’t be more perfect,” she uttered as Starship settled in the arms of the la",
+   "via": "https://www.teslaoracle.com/feed/",
+   "matched": [],
+   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Flight-Starship-16-Catches-Mechazilla-Chopsticks-150x150.jpg"
+  },
+  {
+   "id": "04f59ca935b48cf2",
+   "title": "All Very Rare Items Drop at Myth 9/6 in Mythic Worldcore Raid",
+   "url": "https://www.wowhead.com/news=384337/all-very-rare-items-drop-at-myth-9-6-in-mythic-worldcore-raid",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-22T21:00:16Z",
+   "fetchedAt": "2026-12-22T21:57:45Z",
+   "summary": "Myth 9/6 items drop outside of the last two bosses in the Mythic Worldcore raid, being applied to Very Rare items from the 3rd and 6th bosses. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56580-all-very-rare-items-drop-at-myth-9-6-in-mythic-worldcore-raid.jpg"
+  },
   {
    "id": "384226fffbb597b2",
    "title": "Gemini expands prediction market business as crypto trading slows",
@@ -237,6 +263,22 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56560-a-very-strong-throwback-restoration-shaman-tier-set-review-for-patch-12-2.jpg"
+  },
+  {
+   "id": "83d324e3202fa27a",
+   "title": "Währungsrechner: Bitcoin Schweizer Franken (BTC in CHF)",
+   "url": "https://www.finanzen.net/devisen/bitcoin-franken-kurs",
+   "source": "Finanzen",
+   "topic": "crypto",
+   "published": "2026-12-22T13:51:00Z",
+   "fetchedAt": "2026-12-22T21:57:45Z",
+   "summary": "Aktueller Marktbericht zu Bitcoin & Co. Der Bitcoin-Kurs ist am Nachmittag gestiegen. So gewann Bitcoin um 17:11 0,75 Prozent auf ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "01b428a19d15fbe3",
@@ -1056,6 +1098,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADJ24K29YG064ZFWMHPBFDJ/hi-irs-letter-on-crypto-reporting-is-wakeup-call-even-if-you-dont-receive-one.jpg"
+  },
+  {
+   "id": "b04b1c46599c5cf1",
+   "title": "SpaceX fängt erstmals beide Stufen der Starship-Rakete wieder auf",
+   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-faengt-erstmals-beide-stufen-der-starship-rakete-wieder-auf-201800539.html",
+   "source": "FAZ.NET",
+   "topic": "spacex",
+   "published": "2026-12-22T00:16:00Z",
+   "fetchedAt": "2026-12-22T21:57:45Z",
+   "summary": "SpaceX hat bei einem Testflug erstmals beide Stufen der Starship-Rakete wieder eingefangen. Elon Musk spricht von einem „Durchbruch“.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.D32vkmFGEKm4HjsVkIhMQg&pid=News"
   },
   {
    "id": "663e77582a5d9502",
@@ -11393,6 +11450,21 @@
    "image": "https://www.bing.com/th?id=ONUT.FnO0q_8Eu3pN2AJrVlfEYQ&pid=News"
   },
   {
+   "id": "122898bdd9b34185",
+   "title": "WoW verschiebt neuen Patch, will es endlich besser machen",
+   "url": "https://mein-mmo.de/wow-verschiebt-patch-will-es-besser-machen/",
+   "source": "Mein-MMO.de",
+   "topic": "wow",
+   "published": "2026-12-14T20:31:00Z",
+   "fetchedAt": "2026-12-22T21:57:45Z",
+   "summary": "Der nächste Patch für World of Warcraft Midnight wird verschoben. Der Grund: Die Qualität soll stimmen, denn das tat sie oft nicht.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.zSbZwZ00H4kGdJtBuEudRA&pid=News"
+  },
+  {
    "id": "6c702d41cc09cdd4",
    "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
    "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11543,74 +11615,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TKQBJ2KWSEVWP3KHXG2MJC/hi-who-will-launch-altcoins-futures-not-cme-nft.png"
-  },
-  {
-   "id": "730ba41b0fa667c6",
-   "title": "Midnight Patch 12.2 Delayed to Ensure Polished Experience & Breaking Eight Week Patch Cadence",
-   "url": "https://www.wowhead.com/news=384222/midnight-patch-12-2-delayed-to-ensure-polished-experience-breaking-eight-week",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-14T18:02:00Z",
-   "fetchedAt": "2026-12-14T18:05:15Z",
-   "summary": "Blizzard has announced that Midnight Patch 12.2 will be delayed by a couple weeks to ensure a polished experience. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56466-midnight-patch-12-2-delayed-to-ensure-polished-experience-breaking-eight-week.jpg"
-  },
-  {
-   "id": "031216f8885795f2",
-   "title": "Eclipse and the Road Ahead for The Worldsoul Saga",
-   "url": "https://www.mmo-champion.com/content/14784-Eclipse-and-the-Road-Ahead-for-The-Worldsoul-Saga",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-14T18:02:00Z",
-   "fetchedAt": "2026-12-14T18:05:15Z",
-   "summary": "Eclipse and the Road Ahead for The Worldsoul Saga Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Hi all, It's been an eventful 2026 for World of Warcraft, from Burning Crusade Anniversary and the launch of Midnight at the start of the year, to our first major Mi",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "4b21db1d4b332b8d",
-   "title": "Dow, S&P 500, Nasdaq: Wall Street erholt sich nach positiven KI-Zahlen",
-   "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-erholt-sich-nach-positiven-ki-zahlen/100277990.html",
-   "source": "Handelsblatt",
-   "topic": "aktien",
-   "published": "2026-12-14T17:40:00Z",
-   "fetchedAt": "2026-12-15T15:05:15Z",
-   "summary": "Sorgen um die KI-Branche haben die US-Börsen in den vergangenen Wochen immer wieder beschäftigt. Überraschend gute Zahlen eines Softwareunternehmens entlasten die Anleger.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.qXxXAr2IDFTtlKUlbm3lYQ&pid=News"
-  },
-  {
-   "id": "1bfbcedd88fa78d5",
-   "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "url": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-14T17:27:42Z",
-   "fetchedAt": "2026-12-14T18:05:15Z",
-   "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M79N7DA5EN5QTEX2W50DFFNH/hi-so-what-is-happening-to-bitcoin-bear-market-1.jpg"
-  },
-  {
-   "id": "052e39c0d7f7a307",
-   "title": "Banknoten: Vögel zieren künftig neue Euro-Geldscheine",
-   "url": "https://www.faz.net/aktuell/finanzen/ezb-praesidentin-christine-lagarde-praesentiert-neue-banknoten-voegel-zieren-kuenftig-neue-euro-geldscheine-201775712.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-14T16:52:06Z",
-   "fetchedAt": "2026-12-14T17:05:16Z",
-   "summary": "Die Euro-Banknoten bekommen ein neues Design: Bald findet sich die bunte Vogelwelt auf den Geldscheinen. Welche Arten zu sehen sind - und wann die Scheine in Umlauf kommen sollen.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/87b895d6eec8/w8096h4554x0y422/202612/3da24349-92fa-4919-b679-8d2e37c8edf5/christine-lagarde-bei-der.webp"
   }
  ]
 }
