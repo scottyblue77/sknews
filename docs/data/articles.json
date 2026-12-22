@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-21T23:05:18Z",
+ "generatedAt": "2026-12-22T00:05:25Z",
  "articles": [
+  {
+   "id": "50810a679249d8d8",
+   "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+   "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-21T23:56:36Z",
+   "fetchedAt": "2026-12-22T00:05:25Z",
+   "summary": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADFFNJ9PER53VPX2VNXTV95/bank-1.jpg"
+  },
+  {
+   "id": "b9f3e5a20457ceac",
+   "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+   "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-21T23:08:15Z",
+   "fetchedAt": "2026-12-22T00:05:25Z",
+   "summary": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png"
+  },
   {
    "id": "957ef5a31a7db9d0",
    "title": "SpaceX completes Starship booster catch on Flight 16 as Ship 43 reaches orbit",
@@ -284,6 +310,22 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/49cbe0d7-0885-4b36-982d-f2feae967104/AAABopgNFU0/AAABnSSvrFg/16x9-big/telekom-248.jpg?width=1920"
+  },
+  {
+   "id": "e923fbde4c4644e1",
+   "title": "Michael Saylor stellt vor Weihnachten weiteren Bitcoin-Kauf in Aussicht",
+   "url": "https://news.bitcoin.com/de/",
+   "source": "Bitcoin.com",
+   "topic": "crypto",
+   "published": "2026-12-21T13:30:00Z",
+   "fetchedAt": "2026-12-22T00:05:25Z",
+   "summary": "Laden Sie die Bitcoin.com-App herunter und verwalten Sie Ihre Finanzen.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://static.news.bitcoin.com/wp-content/uploads/2025/05/bitcoincom_news_meta_new-1024x514.png",
+   "imgTried": true
   },
   {
    "id": "6e9f4a22ee07e281",
@@ -11545,48 +11587,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png"
-  },
-  {
-   "id": "6d37b8efbb477626",
-   "title": "Tesla Cybercab deliveries are nearing, here’s what the fine print says",
-   "url": "https://www.teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-11T19:57:15Z",
-   "fetchedAt": "2026-12-11T20:05:19Z",
-   "summary": "Tesla is gearing up for the first deliveries of the Cybercab, and now that some owners are getting VINs and receiving paperwork, some of the fine print is revealing some of the things owners are going to put up with in order to have possession of the two-seat, ride-hailing vehicl",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/04/tesla-cybercab-production-line-gigafactory-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "ad7e419484e691ab",
-   "title": "Tesla will bei Berlin Cybercabs bauen – jetzt drängt die Zeit",
-   "url": "https://berlin.t-online.de/region/berlin/id_101573284/tesla-will-bei-berlin-cybercabs-bauen-jetzt-draengt-die-zeit.html",
-   "source": "berlin.t-online",
-   "topic": "tesla",
-   "published": "2026-12-11T18:26:00Z",
-   "fetchedAt": "2026-12-12T16:05:27Z",
-   "summary": "Der US-Elektroautobauer will seine Produktion im deutschen Werk in Grünheide in Brandenburg ausbauen. Für die Vorbereitungen hat Tesla nur wenige Wochen Zeit.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.EZoFN-xV5VexHZ4QBRk_2Q&pid=News"
-  },
-  {
-   "id": "53997be37358d90a",
-   "title": "WoW: Forever Raids, Forever Podcast, Midnight Season 3 Delves - WoW Weekly",
-   "url": "https://www.wowhead.com/news=384197/wow-forever-raids-forever-podcast-midnight-season-3-delves-wow-weekly",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-11T18:19:48Z",
-   "fetchedAt": "2026-12-11T19:05:19Z",
-   "summary": "Blizzard has released a recap of the biggest WoW news this week, which includes the WoW: Forever raids, a new WoW: Forever podcast, and details about Midnight Season 3 delves. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56443-wow-forever-raids-forever-podcast-midnight-season-3-delves-wow-weekly.jpg"
   }
  ]
 }
