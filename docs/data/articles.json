@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-22T09:05:37Z",
+ "generatedAt": "2026-12-22T10:05:21Z",
  "articles": [
+  {
+   "id": "dca92e29d827f3c3",
+   "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+   "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-22T09:27:56Z",
+   "fetchedAt": "2026-12-22T10:05:21Z",
+   "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEE08YZZ56H31EAGKZC363B/eth-etf-waiting-21.jpg"
+  },
   {
    "id": "2771f2f4e4f73b8f",
    "title": "WoW Hotfixes - December 21, 2026",
@@ -148,6 +161,37 @@
    "image": "https://wow.zamimg.com/uploads/blog/images/56558-bonus-rolls-from-talebound-fix-patch-12-1-7-hotfixes-for-december-21st.jpg"
   },
   {
+   "id": "28544d07909d22c1",
+   "title": "Märkte-Analysten: Bitcoin dürfte auch 2027 unter Druck bleiben",
+   "url": "https://www.msn.com/de-de/finanzen/allgemein/m%C3%A4rkte-analysten-bitcoin-d%C3%BCrfte-auch-2027-unter-druck-bleiben/ar-AA2k70Qu",
+   "source": "Reuters via MSN",
+   "topic": "crypto",
+   "published": "2026-12-22T00:56:55Z",
+   "fetchedAt": "2026-12-22T10:05:21Z",
+   "summary": "* Zins- und Sicherheitssorgen haben den Bitcoin-Kurs 2026 halbiert * Erholung erwartet - Banken senken trotzdem Kursziel * Experten: Weitere Rückgänge möglich - aber kein Einbruch New York/Paris/Hongk ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.XbaRpiB0POVhtHbj8CCHmA&pid=News"
+  },
+  {
+   "id": "48ce1b0c8e4687b1",
+   "title": "Bitcoin, Dogecoin, Ethereum & Co. am Vormittag",
+   "url": "https://www.msn.com/de-de/nachrichten/other/bitcoin-dogecoin-ethereum-co-am-vormittag/ar-AA2k6ka0",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-22T00:48:20Z",
+   "fetchedAt": "2026-12-22T10:05:21Z",
+   "summary": "So entwickeln sich Bitcoin, Ripple & Co am Vormittag am Kryptomarkt.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
    "id": "aba9677c6d1dfc7c",
    "title": "DAX-Check LIVE: MDAX-Jahresrückblick - Die größten Gewinner & Verlierer des Jahres 2026",
    "url": "https://www.deraktionaer.de/videos/dax-checklive/dax-check-live-mdax-jahresrueckblick-die-groessten-gewinner-verlierer-des-jahres-2026-20477557.html",
@@ -247,6 +291,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png"
+  },
+  {
+   "id": "77d4cc45ba00d15a",
+   "title": "JPMorgan hebt Ziel für Tesla auf 385 Dollar - 'Neutral'",
+   "url": "https://www.t-online.de/finanzen/boerse/boerse-analysen/us88160r1014/jpmorgan-hebt-ziel-fuer-tesla-auf-385-dollar-neutral-/20261222591599/",
+   "source": "t-online.de",
+   "topic": "aktien",
+   "published": "2026-12-21T22:58:00Z",
+   "fetchedAt": "2026-12-22T10:05:21Z",
+   "summary": "NEW YORK (dpa-AFX Analyser) - Die US-Bank JPMorgan hat das Kursziel für Tesla von 380 auf 385 US-Dollar angehoben, aber die Einstufung auf \"Neutral\" belassen. Er habe seine Absatz- und Gewinnschätzung ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "02fa34db04fe8c1a",
@@ -877,6 +937,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg"
   },
   {
+   "id": "1979fa2215787fa3",
+   "title": "Aktien: Was Strategen 2027 für den Dax erwarten",
+   "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/aktien-was-strategen-2027-fuer-den-dax-erwarten/100274059.html",
+   "source": "Handelsblatt",
+   "topic": "aktien",
+   "published": "2026-12-21T12:47:00Z",
+   "fetchedAt": "2026-12-22T10:05:21Z",
+   "summary": "19 von 20 Banken und Fondshäusern rechnen 2027 damit, dass der deutsche Leitindex steigt. Dennoch gibt es nicht nur Optimismus für den Dax – eine Bank erwartet einen Absturz von rund 14 Prozent.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.AluBCeISFIyPfSxZ1ZBbTg&pid=News"
+  },
+  {
    "id": "f3ba88883291d336",
    "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
    "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1399,6 +1474,21 @@
    ],
    "image": "https://www.okx.com/cdn/assets/imgs/778/CACC5AC2797F48E5A126C1DF834D970F.jpg",
    "imgTried": true
+  },
+  {
+   "id": "3d8a1888cc73a8fb",
+   "title": "DAX - Mit Rückenwind in die kurze Weihnachtswoche!",
+   "url": "https://www.wallstreet-online.de/nachricht/21869757-dax-rueckenwind-kurze-weihnachtswoche",
+   "source": "wallstreet-online",
+   "topic": "aktien",
+   "published": "2026-12-21T04:30:00Z",
+   "fetchedAt": "2026-12-22T10:05:21Z",
+   "summary": "/* Optional: Webfont nachladen. In Outlook wird das ignoriert, dort greift der Fallback Arial. */ @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;700&display=swap'); Trend ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.6ddHiM2uspXLAZtqV9kdDA&pid=News"
   },
   {
    "id": "bfeaf1f971c61d35",
@@ -11518,90 +11608,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg"
-  },
-  {
-   "id": "9fe950ed16ff328a",
-   "title": "Bitcoin, Ethereum, Ripple & Co.: Wie sich die Kryptokurse am Sonntagnachmittag entwickeln",
-   "url": "https://www.msn.com/de-de/finanzen/allgemein/bitcoin-ethereum-ripple-co-wie-sich-die-kryptokurse-am-sonntagnachmittag-entwickeln/ar-AA2jsEoU",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-12-13T08:23:15Z",
-   "fetchedAt": "2026-12-13T19:05:13Z",
-   "summary": "Kryptokurse am Sonntagnachmittag.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.o0kKj_Xb29URX_pqQHmrBA&pid=News"
-  },
-  {
-   "id": "1a7bc5b66d256dd8",
-   "title": "Ökonomin Giorcelli: Aufgeflogen wegen ein paar Anführungszeichen",
-   "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/faelschungsskandal-wie-michela-giorcelli-wegen-eines-falschen-satzzeichens-aufflog-accg-201740562.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-13T08:20:22Z",
-   "fetchedAt": "2026-12-18T10:05:16Z",
-   "summary": "Ein Skandal um gefälschte Quellen erschüttert die Welt der Ökonomen. Herausgekommen ist der Fall um die Italienerin Michela Giorcelli wegen eines falschen Satzzeichens.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/c518dc0ca495/w2560h1440x0y414/202612/4d10e8bd-bce2-4eab-870f-b7aed94755f6/unter-verdacht-die-oekonomin.webp"
-  },
-  {
-   "id": "7eaf80cd4d7e0da0",
-   "title": "Im Todesfall: So sichern Sie Ihren Partner optimal ab",
-   "url": "https://www.faz.net/aktuell/finanzen/testament-oder-supervermaechtnis-wie-sie-den-partner-optimal-absichern-accg-201766182.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-13T08:19:02Z",
-   "fetchedAt": "2026-12-13T09:05:21Z",
-   "summary": "Wenn der Partner nach dem eigenen Tod im gemeinsamen Haus bleiben soll, ist ein Testament ratsam. Ein Supervermächtnis spart zudem oft mehr Steuern als ein klassisches Berliner Testament.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/96234f084b77/w8132h4574x0y762/202604/43601.0.2010461271/besser-nicht-verdraengen-einer.webp"
-  },
-  {
-   "id": "4c1e007d62953438",
-   "title": "SpaceX-Aktie: Größtes IPO-Risiko im Fokus, erster Starship-Booster von Elon Musk erreicht Florida",
-   "url": "https://de.finance.yahoo.com/nachrichten/spacex-aktie-gr%C3%B6%C3%9Ftes-ipo-risiko-203048741.html",
-   "source": "Yahoo Finanzen",
-   "topic": "spacex",
-   "published": "2026-12-13T07:30:00Z",
-   "fetchedAt": "2026-12-13T22:05:14Z",
-   "summary": "SpaceX' erster Starship-Booster aus Florida ist im Kennedy Space Center angekommen, doch die IPO-Anmeldung stuft Starship als größtes Risiko ein.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://s.yimg.com/lo/mysterio/api/10c11a5db4deacc6aa5a485ae4ca918963122a0393f5259f609c19cda4dd53de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fde%2Fbeincrypto_de_565%2Fde68f454924cd939d20c48272af71bc3.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "699380bba8dcd2a9",
-   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-   "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-13T07:07:00Z",
-   "fetchedAt": "2026-12-13T08:05:27Z",
-   "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg"
-  },
-  {
-   "id": "76205126b4672abd",
-   "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
-   "url": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-13T05:15:40Z",
-   "fetchedAt": "2026-12-13T06:05:21Z",
-   "summary": "Elon Musk responds after a cat refuses to move from a Tesla Cybercab in Miami. The post Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-downtown-miami-1000x600.jpg",
-   "imgTried": true
   }
  ]
 }
