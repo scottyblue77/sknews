@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T22:05:35Z",
+ "generatedAt": "2026-12-22T23:05:21Z",
  "articles": [
   {
    "id": "14e3357c51d2dec7",
@@ -265,6 +265,37 @@
    "image": "https://wow.zamimg.com/uploads/blog/images/56560-a-very-strong-throwback-restoration-shaman-tier-set-review-for-patch-12-2.jpg"
   },
   {
+   "id": "0a512b0fa531da93",
+   "title": "Raumfahrtunternehmen SpaceX Wichtiger Schritt hin zu wiederverwendbaren Raketen",
+   "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html",
+   "source": "tagesschau.de",
+   "topic": "spacex",
+   "published": "2026-12-22T13:55:00Z",
+   "fetchedAt": "2026-12-22T23:05:21Z",
+   "summary": "Das Raumfahrtunternehmen SpaceX von Tech-Milliardär Musk hat einen Erfolg erzielt. Es gelang, beide Raketenstufen einer schweren Starship-Rakete wieder zur Erde zurückfliegen zu lassen. Eine Premiere",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://images.tagesschau.de/image/e2557c83-55db-4a51-80b5-7f77a8e7a357/AAABop9pUuU/AAABnSSvrFg/16x9-big/spacex-334.jpg?width=1280",
+   "imgTried": true
+  },
+  {
+   "id": "71a482fcb7e5d98c",
+   "title": "Aktien»Analysen»TESLA AKTIE»RBC stuft Tesla auf 'Outperform'",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70453426-rbc-stuft-tesla-auf-outperform-322.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "aktien",
+   "published": "2026-12-22T13:54:00Z",
+   "fetchedAt": "2026-12-22T23:05:21Z",
+   "summary": "NEW YORK (dpa-AFX Analyser) - Die kanadische Bank RBC hat die Einstufung für Tesla auf \"Outperform\" mit einem Kursziel von 480 US-Dollar belassen. Der E-Autobauer dürfte im vierten Quartal 494.000 Fah ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.klm6GkWY5IZzKAuKs_0LKw&pid=News"
+  },
+  {
    "id": "89fa1b86a8003f11",
    "title": "Raumfahrt: SpaceX fängt erstmals beide Stufen von Starship-Rakete ein",
    "url": "https://www.msn.com/de-de/nachrichten/other/raumfahrt-spacex-f%C3%A4ngt-erstmals-beide-stufen-von-starship-rakete-ein/ar-AA2k8XzD",
@@ -322,6 +353,21 @@
    "image": "https://media0.faz.net/image/54edff4b3364/w6144h3456x0y190/202611/190e2d20-3772-4e56-b41a-baabe642bf35/zahlreiche-banken-und.webp"
   },
   {
+   "id": "3dac78418cf20643",
+   "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+   "url": "https://www.usatoday.com/story/business/2026/12/22/sp-500-nasdaq-set-for-lower-open-as-chip-export-control-bill-hits-ai-trade/93345918007/",
+   "source": "USA TODAY",
+   "topic": "aktien",
+   "published": "2026-12-22T13:22:00Z",
+   "fetchedAt": "2026-12-22T23:05:21Z",
+   "summary": "The S&P 500 and the Nasdaq were poised for a lower open on Tuesday after the House restricted China's access to advanced technology.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.rW76ddbb2_RR7HexjBJzRg&pid=News"
+  },
+  {
    "id": "2f15469955dd91eb",
    "title": "Marktbericht: US-Exportkontrollen sollen auch Europäer treffen",
    "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html",
@@ -359,6 +405,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBK3F7ZWPJDR2NN6MFN02A/fireblocks-shaulov-magazine.png"
+  },
+  {
+   "id": "4b646e6d58e3a679",
+   "title": "SpaceX gelingt historische Doppel-Bergung von Starship und Booster",
+   "url": "https://www.msn.com/de-de/nachrichten/other/spacex-gelingt-historische-doppel-bergung-von-starship-und-booster/ar-AA2k9oZV",
+   "source": "Euronews Deutsch via MSN",
+   "topic": "spacex",
+   "published": "2026-12-22T12:52:56Z",
+   "fetchedAt": "2026-12-22T23:05:21Z",
+   "summary": "„Heute ist es erstmals in der Geschichte gelungen, eine Orbitalrakete vollständig zu bergen!“ schrieb SpaceX-Chef Elon Musk am Dienstag auf X. Er lobte dabei sein „unglaubliches“ Team. View on euronew",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dUpzRVEjl0NF9c8UsFoFRw&pid=News"
   },
   {
    "id": "7333aaedcd556cbd",
@@ -11565,62 +11626,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/9e08fbc08e5b/w4288h2412x0y0/202612/87a69509-279d-43a6-8d5f-76f18644e09a/ein-geldautomat-auf-dem.webp"
-  },
-  {
-   "id": "379fafa2a348859b",
-   "title": "Merkur braucht Hilfe: Ein erster Warnschuss für Banken im Immobiliengeschäft",
-   "url": "https://www.faz.net/aktuell/finanzen/merkur-privatbank-braucht-hilfe-einlagensicherungsfonds-stuetzt-mit-175-millionen-euro-201773486.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-14T19:28:42Z",
-   "fetchedAt": "2026-12-14T20:05:16Z",
-   "summary": "Die Merkur Privatbank muss vom Einlagensicherungsfonds mit 175 Millionen Euro gestützt werden. Auch die Aktionäre schießen frisches Geld nach. Auf dem Immobilienmarkt werden Probleme offenkundig.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/a04a3975aafa/w5823h3275x0y303/202609/43601.0.2535939230/hier-geht-es-aktuell-nicht.webp"
-  },
-  {
-   "id": "5ca036bb5ba0bca5",
-   "title": "Da muss mehr gehen: Ein trauriges Dutzend Börsengänge",
-   "url": "https://www.faz.net/aktuell/finanzen/ipo-bilanz-2026-da-muss-mehr-gehen-als-ein-knappes-dutzend-201774561.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-14T19:17:28Z",
-   "fetchedAt": "2026-12-14T20:05:16Z",
-   "summary": "Deutschland braucht mehr Börsengänge. Das Potential ist da, aber der Mut fehlt. Nicht nur aufseiten der Investoren.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/f398c1dd5c9e/w6144h3456x0y321/202611/3b8b9554-4396-41ac-8d66-07896d4eb0c7/von-der-wall-street.webp"
-  },
-  {
-   "id": "b18f9d9742abf42a",
-   "title": "WoW: Midnight Survey Available for Some Players on Battle.net Launcher",
-   "url": "https://www.wowhead.com/news=384219/wow-midnight-survey-available-for-some-players-on-battle-net-launcher",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-14T19:09:46Z",
-   "fetchedAt": "2026-12-14T20:05:16Z",
-   "summary": "If you want to give your feedback on Midnight, look for a new survey in the Battle.net launcher. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56464-wow-midnight-survey-available-for-some-players-on-battle-net-launcher.jpg"
-  },
-  {
-   "id": "c171478d0ac5158b",
-   "title": "Tesla: Grünes Licht aus Brüssel ‑ geht es jetzt weiter aufwärts?",
-   "url": "https://www.deraktionaer.de/artikel/aktien/tesla-gruenes-licht-aus-bruessel-geht-es-jetzt-weiter-aufwaerts-20471794.html",
-   "source": "DER AKTIONÄR",
-   "topic": "tesla",
-   "published": "2026-12-14T19:08:00Z",
-   "fetchedAt": "2026-12-15T17:05:09Z",
-   "summary": "Ein EU-Fachausschuss befürwortet die Typgenehmigung für Tesla Assisted Driving. Die EU-Kommission muss noch zustimmen ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla Aktie",
-    "Tesla FSD",
-    "Tesla Roadster"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.wrNrhLl3FREMdz43XfsGbQ&pid=News"
   }
  ]
 }
