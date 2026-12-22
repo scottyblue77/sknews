@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-22T18:05:38Z",
+ "generatedAt": "2026-12-22T19:05:21Z",
  "articles": [
+  {
+   "id": "6bf2b76709f0d0a4",
+   "title": "„Trump Accounts“: Musk spendet Aktien für Trump-Konten",
+   "url": "https://www.faz.net/aktuell/finanzen/elon-musk-verschenkt-spacex-aktien-an-amerikanische-kinder-201799451.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-22T18:44:56Z",
+   "fetchedAt": "2026-12-22T19:05:21Z",
+   "summary": "Der reichste Mensch der Welt macht ein Versprechen wahr und verschenkt Aktien an amerikanische Kinder. Davon kann er sich einige Vorteile erhoffen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/67c61b853cb2/w6144h3456x0y320/202610/43601.0.2643228681/ein-sehr-spektakulaerer-mann.webp"
+  },
+  {
+   "id": "03f4d9266d93ae29",
+   "title": "Singulus: Wie Musk einer deutschen Aktie zu einem Kursplus von 3300 Prozent verhalf",
+   "url": "https://www.faz.net/aktuell/finanzen/singulus-technologies-wie-elon-musk-eine-deutsche-aktie-um-3300-prozent-trieb-201798618.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-22T17:56:02Z",
+   "fetchedAt": "2026-12-22T19:05:21Z",
+   "summary": "Elon Musks SpaceX bestellt bei Singulus Solarzellen, gibt Kredite und könnte bald Aktionär werden. Wohl keine deutsche Aktie ist besser gelaufen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/cfc9a3828db6/w7389h4156x0y386/202612/502d0ffc-2983-417e-8a66-737a888ade16/start-einer-starship-am-montag.webp"
+  },
   {
    "id": "0557c6eccea7f1cb",
    "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
@@ -325,6 +351,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.UjuMlEht9qx2NLC1ifYu5Q&pid=News"
+  },
+  {
+   "id": "00e8460a69d44842",
+   "title": "Bitcoin hält sich über 45.000 US-Dollar: PCE-Daten und milliardenschwerer Optionsverfall im Fokus",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/bitcoin-h%C3%A4lt-sich-%C3%BCber-45-000-us-dollar-pce-daten-und-milliardenschwerer-optionsverfall-im-fokus/ar-AA2k8Jbj",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-22T08:30:00Z",
+   "fetchedAt": "2026-12-22T19:05:21Z",
+   "summary": "Der Kryptomarkt zeigt sich am Dienstag uneinheitlich, während erneute Bitcoin-ETF-Abflüsse, die US-Inflationsdaten am Mittwoch und der milliardenschwere Optionsverfall an Weihnachten im Fokus stehen.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dcJ2TPGMRSpYxU4bXzvmBw&pid=News"
   },
   {
    "id": "e75f66d53b9917a0",
@@ -10541,6 +10582,21 @@
    "image": "https://www.bing.com/th?id=ONUT.kvNMoNnQaiLJZaKoq_UMdg&pid=News"
   },
   {
+   "id": "f78f18224474a5dd",
+   "title": "World of Warcraft: Blizzard will künftig mehr Wert auf die Qualität der Updates legen",
+   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Updates-Finsternis-Patch-Midnight-Titan-Termin-1562573/",
+   "source": "PC Games",
+   "topic": "wow",
+   "published": "2026-12-15T04:16:00Z",
+   "fetchedAt": "2026-12-22T19:05:21Z",
+   "summary": "Mehr Qualität, weniger Quantität: Blizzard ist mit der bisherigen Update-Strategie unzufrieden. Nun kündigen die Entwickler Änderungen an.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.edEW0sWgrVdndJW0Vo2yew&pid=News"
+  },
+  {
    "id": "6c5f730c2ed06084",
    "title": "KI-Sorgen drücken Dax ins Minus – Ölpreis sinkt",
    "url": "https://www.msn.com/de-de/finanzen/top-aktien/ki-sorgen-dr%C3%BCcken-dax-ins-minus-%C3%B6lpreis-sinkt/ar-AA2jzZAG",
@@ -11566,65 +11622,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56462-duplicates-for-days-augmentation-evoker-patch-12-2-tier-set-review.jpg"
-  },
-  {
-   "id": "040eefeb15a23fa6",
-   "title": "Tesla Aktie: EU-Staaten billigen FSD Start wartet auf Brüssel",
-   "url": "https://aktiencheck.de/artikel/tesla-aktie-fsd-eu-zulassung",
-   "source": "aktiencheck.de",
-   "topic": "tesla",
-   "published": "2026-12-14T14:43:00Z",
-   "fetchedAt": "2026-12-15T12:05:09Z",
-   "summary": "Tesla FSD in der EU: Die Mitgliedstaaten billigen Tesla Assisted Driving für die ganze Union. Was das für Fahrer und die Tesla Aktie bedeutet und was noch fehlt.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla Aktie",
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Iae75nC1TkE-zKjJ1qXKyA&pid=News"
-  },
-  {
-   "id": "074bc87a6443bfa6",
-   "title": "Elon Musk says when Tesla Full Self-Driving v15.1 will release wide",
-   "url": "https://www.teslarati.com/elon-musk-says-when-tesla-full-self-driving-v15-1-will-release-wide/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-14T14:31:13Z",
-   "fetchedAt": "2026-12-14T15:05:15Z",
-   "summary": "Tesla CEO Elon Musk has indicated that Full Self-Driving (Supervised) v15.1 is close to a wider rollout, noting in response to early positive feedback that the software needs “just a bit more polishing.” The comment followed reports from early users describing v15.1.1 as signific",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/07/tesla-model-y-l-interior-1000x600.jpeg",
-   "imgTried": true
-  },
-  {
-   "id": "26d9c18cf5d3d8bf",
-   "title": "BörseDax-Aufsichtsräte verdienen mehr - VW und Deutsche Bank vorn",
-   "url": "https://www.sueddeutsche.de/wirtschaft/boerse-dax-aufsichtsraete-verdienen-mehr-vw-und-deutsche-bank-vorn-dpa.urn-newsml-dpa-com-20090101-261215-930-151058",
-   "source": "Süddeutsche Zeitung",
-   "topic": "aktien",
-   "published": "2026-12-14T14:22:00Z",
-   "fetchedAt": "2026-12-15T12:05:09Z",
-   "summary": "Spitzenreiter unter den Aufsichtsratschefs war erneut Alexander Wynaendt von der Deutschen Bank mit 950.000 Euro. Es folgen Michael Diekmann von der Allianz mit 758.000 Euro. Auf Platz drei liegt Hans ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.WbeAjjY0-yDQEdPosM6EIA&pid=News"
-  },
-  {
-   "id": "428af026a2e21058",
-   "title": "Tesla opens two Robotaxi-only Superchargers in Austin totaling 120 stalls",
-   "url": "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-14T14:20:09Z",
-   "fetchedAt": "2026-12-14T15:05:15Z",
-   "summary": "Tesla has brought online two private Supercharger sites in Austin, Texas, reserved exclusively for its Robotaxi fleet, with one featuring 96 stalls and the other 24 stalls for a combined 120 dedicated chargers. The company announced the installations on December 14 via its Tesla ",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/07/tesla-v4-supercharger-5-1000x600.jpg",
-   "imgTried": true
   }
  ]
 }
