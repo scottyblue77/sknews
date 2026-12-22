@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T21:57:45Z",
+ "generatedAt": "2026-12-22T22:05:35Z",
  "articles": [
   {
    "id": "14e3357c51d2dec7",
@@ -265,6 +265,21 @@
    "image": "https://wow.zamimg.com/uploads/blog/images/56560-a-very-strong-throwback-restoration-shaman-tier-set-review-for-patch-12-2.jpg"
   },
   {
+   "id": "89fa1b86a8003f11",
+   "title": "Raumfahrt: SpaceX fängt erstmals beide Stufen von Starship-Rakete ein",
+   "url": "https://www.msn.com/de-de/nachrichten/other/raumfahrt-spacex-f%C3%A4ngt-erstmals-beide-stufen-von-starship-rakete-ein/ar-AA2k8XzD",
+   "source": "ZEIT ONLINE via MSN",
+   "topic": "spacex",
+   "published": "2026-12-22T13:52:00Z",
+   "fetchedAt": "2026-12-22T22:05:35Z",
+   "summary": "Mit dem Einfangen beider Stufen einer Starship-Rakete verzeichnet SpaceX einen Meilenstein. Die Rakete landete planmäßig am Weltraumstützpunkt in Texas.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ORMS.ae154cdaee7a675434165fc669fbddd1&pid=News"
+  },
+  {
    "id": "83d324e3202fa27a",
    "title": "Währungsrechner: Bitcoin Schweizer Franken (BTC in CHF)",
    "url": "https://www.finanzen.net/devisen/bitcoin-franken-kurs",
@@ -413,6 +428,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png"
+  },
+  {
+   "id": "a6d4fd2dc2fe21f1",
+   "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html",
+   "source": "Yahoo Finance",
+   "topic": "aktien",
+   "published": "2026-12-22T11:04:00Z",
+   "fetchedAt": "2026-12-22T22:05:35Z",
+   "summary": "Hindsight is 20/20, and it’s clear now that the runaway bull market of recent years is slowing down. The S&P 500 index is down from its peak, and the Fed is turning hawkish; the FOMC this month ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://s.yimg.com/lo/mysterio/api/264be49692dae4d14a8812b31298fca6c42e46fc48b6f91972fb41046fc2177c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftipranks_452%2Fe1043f7673f8261d183089e1f32bc19f.png_up.jpg",
+   "imgTried": true
   },
   {
    "id": "b5e85d9aaa4ce170",
@@ -873,6 +904,22 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ORMS.a78c5aed85d3f2b3a222c32a5a787a6c&pid=News"
+  },
+  {
+   "id": "5097938c16278ae2",
+   "title": "Bitcoin kaufen 2026: Die Top Anbieter im Test",
+   "url": "https://blockchainwelt.de/bitcoin-kaufen/",
+   "source": "Blockchainwelt.de",
+   "topic": "crypto",
+   "published": "2026-12-22T03:33:00Z",
+   "fetchedAt": "2026-12-22T22:05:35Z",
+   "summary": "Die Redaktion von Blockchainwelt.de ist unabhängig und objektiv. Um unsere Berichterstattung zu unterstützen und um unseren ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://blockchainwelt.de/wp-content/uploads/2022/06/bitcoin-kaufen.png",
+   "imgTried": true
   },
   {
    "id": "2e79984d08ccc0b3",
@@ -11574,47 +11621,6 @@
     "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.wrNrhLl3FREMdz43XfsGbQ&pid=News"
-  },
-  {
-   "id": "c8792ec3f83ac582",
-   "title": "Flaute an der Börse: Zu wenig frische Aktien für deutsche Anleger",
-   "url": "https://www.faz.net/aktuell/finanzen/boersengaenge-die-grosse-enttaeuschung-auf-dem-parkett-201742857.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-14T18:59:01Z",
-   "fetchedAt": "2026-12-14T20:05:16Z",
-   "summary": "Die Zahl der hiesigen Börsengänge ist enttäuschend. Das liegt nicht allein an den Unternehmen. Bringt das Altersvorsorgedepot mehr Schwung in die zähe deutsche IPO-Landschaft?",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/c4a593928d51/w4773h2685x148y849/202601/43601.0.1642971102/dax-im-zwielicht-trotz.webp"
-  },
-  {
-   "id": "5a9d9379064c353c",
-   "title": "SpaceX-Aktie im Blick: Warum der 16. Dezember für Starship zum Härtetest werden kann",
-   "url": "https://www.msn.com/de-de/nachrichten/other/spacex-aktie-im-blick-warum-der-16-dezember-f%C3%BCr-starship-zum-h%C3%A4rtetest-werden-kann/ar-AA2jyFiS",
-   "source": "finanzen.net via MSN",
-   "topic": "spacex",
-   "published": "2026-12-14T18:42:47Z",
-   "fetchedAt": "2026-12-15T03:05:16Z",
-   "summary": "Beim letzten Starship-Flug landete die Oberstufe erstmals im Startturm, der Booster dagegen im Golf, und nun steht ein Termin im Raum, der Anlegern mehr verrät als ein Technikdetail.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.u1X9WpNet0vFH1tmAlh57Q&pid=News"
-  },
-  {
-   "id": "0ac18694c29e36c4",
-   "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
-   "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-14T18:18:19Z",
-   "fetchedAt": "2026-12-14T19:05:25Z",
-   "summary": "The decentralized exchange, relaunched as Velocity, is shutting down after failing to generate enough trading revenue to unlock recovery funding from Tether and other partners.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TKQBJ2KWSEVWP3KHXG2MJC/hi-who-will-launch-altcoins-futures-not-cme-nft.png"
   }
  ]
 }
