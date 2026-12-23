@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T02:20:16Z",
+ "generatedAt": "2026-12-23T03:05:23Z",
  "articles": [
   {
    "id": "7187d67dc477f5cb",
@@ -320,6 +320,21 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2025/04/tesla-model-3-interior-1000x600.jpg",
    "imgTried": true
+  },
+  {
+   "id": "4c4f8650b6ddad6f",
+   "title": "Statt Weltraumschrott: SpaceX Starship landet erstmals beide Raketenstufen auf der Erde",
+   "url": "https://www.rtl.de/news/statt-weltraumschrott-spacex-starship-landet-erstmals-beide-raketenstufen-auf-der-erde-id31673647.html",
+   "source": "RTL",
+   "topic": "spacex",
+   "published": "2026-12-22T16:02:00Z",
+   "fetchedAt": "2026-12-23T03:05:23Z",
+   "summary": "Raumfahrtunternehmen SpaceX feiert einen spektakulären Erfolg. Erstmals landen Booster und obere Stufe einer Starship-Rakete wieder sicher auf der Erde.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.jci1uOMmrK6x-TkzfVMucw&pid=News"
   },
   {
    "id": "a63d648f271cce3c",
@@ -11607,21 +11622,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V6A6WY314T41SDT4DS9WB6/hi-the-defi-stack-stablecoins-exchanges-synthetics-money-markets-and-insurance-spain.jpg"
-  },
-  {
-   "id": "a073d5da65381f61",
-   "title": "DAX-Aktie zieht an und erreicht entscheidende Marke: Geht es jetzt erst richtig los?",
-   "url": "https://www.boerse-online.de/nachrichten/aktien/dax-aktie-zieht-an-und-erreicht-entscheidende-marke-geht-es-jetzt-erst-richtig-los-20470028.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "aktien",
-   "published": "2026-12-14T21:35:00Z",
-   "fetchedAt": "2026-12-21T22:05:21Z",
-   "summary": "Continental-Aktie steigt dank Jefferies-Analyse auf bis zu 2,8 %. Kursziel von 89 Euro und vorteilhafte Ausschüttungen machen sie zum Favoriten für 2027.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Uexp21NwE0bFyuF8vlT9Qg&pid=News"
   }
  ]
 }
