@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T09:59:21Z",
+ "generatedAt": "2026-12-23T10:05:21Z",
  "articles": [
   {
    "id": "d7233380a021c971",
@@ -150,6 +150,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg"
+  },
+  {
+   "id": "8334ed12379b58ac",
+   "title": "SpaceX gelingt Premiere: Starship-Rakete landet mit beiden Stufen",
+   "url": "https://www.msn.com/de-at/nachrichten/other/spacex-gelingt-premiere-starship-rakete-landet-mit-beiden-stufen/vi-AA2kbAb9",
+   "source": "Euronews Deutsch via MSN",
+   "topic": "spacex",
+   "published": "2026-12-23T00:49:46Z",
+   "fetchedAt": "2026-12-23T10:05:21Z",
+   "summary": "SpaceXs Mega-Rakete Starship startet zu einem Testflug von Starbase in Texas am Montag, 21. Dezember 2026.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.CEi627sBuoxW-40ULH0LQA&pid=News"
   },
   {
    "id": "d9c8fbed95bb5b8a",
@@ -940,6 +955,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "55946ca1e58db7be",
+   "title": "Greifarme fangen RaketenstufenSpaceX gelingt beim 16. Starship-Testflug Meilenstein",
+   "url": "https://www.n-tv.de/wissen/SpaceX-gelingt-beim-16-Starship-Testflug-Meilenstein-id31673582.html",
+   "source": "n-tv",
+   "topic": "spacex",
+   "published": "2026-12-22T14:12:00Z",
+   "fetchedAt": "2026-12-23T10:05:21Z",
+   "summary": "Raumfahrtunternehmen SpaceX feiert einen spektakulären Erfolg. Erstmals landen Booster und obere Stufe einer Starship-Rakete wieder sicher am Startturm. Elon Musk spricht von einem \"Durchbruch\".",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.q0xiYIQ2U6WBQPn2qGmXIQ&pid=News"
   },
   {
    "id": "4bf351c09fd6e25c",
@@ -11592,35 +11622,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/ece2c5ce981c/w4480h2520x1160y603/202611/55ea52cc-d5f4-48f3-83b1-8cf14729faab/auf-staatsanleihen-gibt-es.webp"
-  },
-  {
-   "id": "b859c432f755c696",
-   "title": "Trotz höherer Zinsen: Der Anleihen-Boom geht weiter",
-   "url": "https://www.faz.net/premium/meine-finanzen/zinsen/rekordemissionen-der-anleihen-boom-geht-weiter-accg-201773699.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-15T06:38:12Z",
-   "fetchedAt": "2026-12-15T07:05:27Z",
-   "summary": "Trotz höherer Zinsen haben Unternehmen 2026 so viele Euro-Anleihen platziert wie nie. Vor allem US-Konzerne finanzieren sich zunehmend in Europa. Dank hoher Renditen dürften sie weiter gefragt bleiben.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/7cd6b7e7eecb/w6144h3456x0y0/202604/43601.0.1941428684/amprion-gehoerte-2026-zu-den.webp"
-  },
-  {
-   "id": "8f21cbb16731e5cf",
-   "title": "Ethereum-Prognose aktuell: Ausblick für heute, morgen & diese Woche",
-   "url": "https://www.n-tv.de/broker-vergleich/kursprognosen/krypto/ethereum/",
-   "source": "n-tv Nachrichten",
-   "topic": "crypto",
-   "published": "2026-12-15T06:30:00Z",
-   "fetchedAt": "2026-12-15T23:05:09Z",
-   "summary": "Der Dauerdruck auf Ethereum lässt nicht nach. Am Wochenende verlor die Kryptowährung nach einem weiteren Ausverkauf eine ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
