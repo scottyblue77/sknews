@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-23T12:05:21Z",
+ "generatedAt": "2026-12-23T13:05:22Z",
  "articles": [
+  {
+   "id": "19d763c41bf8657c",
+   "title": "Marktbericht: Niedrigere Ölpreise - mit Folgen an der Tankstelle",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-23T13:00:29Z",
+   "fetchedAt": "2026-12-23T13:05:22Z",
+   "summary": "Nachdem die Ölpreise auf dem Weltmarkt fünf Tage in Folge gestiegen waren, entspannen sie sich nun leicht. Davon profitieren vor Weihnachten auch Autofahrer. Der Aktienmarkt reagiert ebenfalls positiv.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/458fa77a-b8db-40cb-989d-e4966feb0d7f/AAABoqKBU3I/AAABnSSvrFg/16x9-big/tankstelle-440.jpg?width=1920"
+  },
+  {
+   "id": "37c3332726c7a74f",
+   "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+   "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-23T12:54:54Z",
+   "fetchedAt": "2026-12-23T13:05:22Z",
+   "summary": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg"
+  },
+  {
+   "id": "7f845f8cbb8c5815",
+   "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+   "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-23T12:30:44Z",
+   "fetchedAt": "2026-12-23T13:05:22Z",
+   "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg"
+  },
   {
    "id": "f106f535d8c206c9",
    "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
@@ -37,7 +76,9 @@
    "fetchedAt": "2026-12-23T12:05:21Z",
    "summary": "Trotz mauer Wirtschaftslage in Deutschland werden die 90 Unternehmen aus Dax und MDax für das Jahr 2026 mit rund 66 Milliarden Euro wohl so viel Dividende ausschütten wie nie zuvor. Doch Dividendenjäger sollten einiges beachten.",
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
+   "matched": [
+    "DAX"
+   ],
    "image": "https://cdn.prod.www.manager-magazin.de/images/c782fe34-f299-49aa-9b91-068e6be003c6_w520_r2.08_fpx37.33_fpy50.jpg"
   },
   {
@@ -161,6 +202,37 @@
    "imgTried": true
   },
   {
+   "id": "b45d90ccd611d0d1",
+   "title": "Weihnachtsrally beim Dax in voller Fahrt - Warten auf US-Daten",
+   "url": "https://www.msn.com/de-de/nachrichten/other/weihnachtsrally-beim-dax-in-voller-fahrt-warten-auf-us-daten/ar-AA2kcxVZ",
+   "source": "Reuters via MSN",
+   "topic": "aktien",
+   "published": "2026-12-23T04:25:57Z",
+   "fetchedAt": "2026-12-23T13:05:22Z",
+   "summary": "Frankfurt, 23. Dez (Reuters) - Am letzten Handelstag vor Weihnachten haben die europäischen Börsen ihren Aufwärtskurs fortgesetzt. Der Dax notierte am Mittwoch gegen Mittag fast 1,5 Prozent höher bei ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "c33b5d844be2b082",
+   "title": "USA: SpaceX fängt erstmals beide Starship-Stufen bei einer Mission auf",
+   "url": "https://www.faz.net/video/spacex-faengt-erstmals-beide-starship-stufen-bei-einer-mission-auf-201802127.html",
+   "source": "FAZ.NET",
+   "topic": "spacex",
+   "published": "2026-12-23T04:19:00Z",
+   "fetchedAt": "2026-12-23T13:05:22Z",
+   "summary": "SpaceX wollte erstmals eine komplette Rakete für Flüge in die Erdumlaufbahn zum Startturm zurückbringen. Die Antriebsstufe machte den Anfang: Nach der Trennung flog sie zum Startturm zurück. Riesige A",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.tmZyDK9PxlIjlxRBbe0vDg&pid=News"
+  },
+  {
    "id": "eafc264ce1e8e714",
    "title": "Governments take services offline as AI hackers threaten Christmas",
    "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -187,6 +259,37 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.vrYayRUkc-IGb-7ZZKALUw&pid=News"
+  },
+  {
+   "id": "6da6e6c71cb3f3f3",
+   "title": "Lufthansa startet mit Starlink High Speed Wifi auf der Langstrecke | 50 Langstreckenflugzeug sollen bis Ende 2027 umgebaut sein!",
+   "url": "https://frankfurtflyer.de/lufthansa-starlink-langstrecke-kostenloses-internet/",
+   "source": "Frankfurtflyer.de",
+   "topic": "spacex",
+   "published": "2026-12-23T04:00:00Z",
+   "fetchedAt": "2026-12-23T13:05:22Z",
+   "summary": "✈️ Lufthansa bringt Starlink auf die Langstrecke: Kostenloses Highspeed-WLAN mit Travel ID, rund 50 Airbus A350 und A330 bis Ende 2027.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.TUbqjlEUnpQdv0zb-U3f9g&pid=News"
+  },
+  {
+   "id": "389098d838461742",
+   "title": "Bitcoin-Prognose aktuell: Ausblick für heute, morgen & diese Woche",
+   "url": "https://www.n-tv.de/broker-vergleich/kursprognosen/krypto/bitcoin/",
+   "source": "n-tv Nachrichten",
+   "topic": "crypto",
+   "published": "2026-12-23T04:00:00Z",
+   "fetchedAt": "2026-12-23T13:05:22Z",
+   "summary": "Gegenbewegung oder Trendwende: Welche Signale zählen? Ein kräftiger Kursanstieg nach einem Ausverkauf bedeutet nicht ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.n-tv.de/broker-vergleich/wp-content/uploads/sites/3/2026/09/Bitcoin-Prognose-aktuell.jpg.webp",
+   "imgTried": true
   },
   {
    "id": "a0d7f33e391581c6",
@@ -278,6 +381,22 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.kqQqc4qzXDqOrPafSGg0RA&pid=News"
+  },
+  {
+   "id": "3fa5a935738bcab7",
+   "title": "Rocket Lab greift Starlink an: Wie ein neuer Satellitendienst das Geschäftsmodell transformieren könnte",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70456549-rocket-lab-greift-starlink-an-wie-ein-neuer-satellitendienst-das-geschaeftsmodell-transformieren-koennte-013.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "spacex",
+   "published": "2026-12-23T02:11:00Z",
+   "fetchedAt": "2026-12-23T13:05:22Z",
+   "summary": "Rocket Lab steht vor einem möglichen strategischen Wendepunkt: Das Unternehmen könnte nicht mehr nur als reiner Launcher agieren, sondern als vertikal integrierter Anbieter von Satellitenkonnektivität ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.finanznachrichten.de/content/g/fb.png",
+   "imgTried": true
   },
   {
    "id": "c71a8cdd57890c5c",
@@ -440,6 +559,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ITw229scIoAVmYoKwrdOlw&pid=News"
+  },
+  {
+   "id": "f897550c39aad517",
+   "title": "Starlink: Neuigkeiten zum Satelliten-Internetdienst von SpaceX",
+   "url": "https://winfuture.de/special/starlink/",
+   "source": "WinFuture.de",
+   "topic": "spacex",
+   "published": "2026-12-23T00:23:00Z",
+   "fetchedAt": "2026-12-23T13:05:22Z",
+   "summary": "Starlink ist ein Satelliteninternetdienst, der von SpaceX entwickelt wurde. Das Ziel von Starlink ist es, weltweit schnelles Internet bereitzustellen, insbesondere in abgelegenen oder schlecht angebun ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.pgZEo1d94MZX96MrlLyFSQ&pid=News"
   },
   {
    "id": "0db9eb2ddf3d50eb",
@@ -923,6 +1057,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/67c61b853cb2/w6144h3456x0y320/202610/43601.0.2643228681/ein-sehr-spektakulaerer-mann.webp"
+  },
+  {
+   "id": "29508888b6b2de53",
+   "title": "Dax auf Monatshoch – doch offene Lücken mahnen zur Vorsicht",
+   "url": "https://www.onvista.de/news/2026/12-23-dax-auf-monatshoch-doch-offene-luecken-mahnen-zur-vorsicht-41123281-19-26596340",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-22T18:03:00Z",
+   "fetchedAt": "2026-12-23T13:05:22Z",
+   "summary": "Der Dax erreicht mit dem vierten Aufwärtsgap in Folge ein neues Monatshoch. Der stabile Aufwärtstrend unterstützt die Jahresendrally unmittelbar vor Weihnachten.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.sKzUrElvbzkCgIetorswYQ&pid=News"
   },
   {
    "id": "03f4d9266d93ae29",
@@ -11148,6 +11297,19 @@
    "imgTried": true
   },
   {
+   "id": "008546d3a445c898",
+   "title": "Börse: Dax rutscht weiter ab, Gerresheimer mit Kurssprung, Nasdaq steigt",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-schwaecher-nach-us-verlusten-puma-aktie-unter-druck-bitcoin-gibt-deutlich-nach-a-e59da6f4-2207-4f0c-a687-bb9328988745#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-15T15:05:00Z",
+   "fetchedAt": "2026-12-23T13:05:22Z",
+   "summary": "Der deutsche Leitindex gibt am Dienstag nach. Gefragt sind die Aktien von Gerresheimer, zudem sorgen die Geschäftszahlen von Oracle für etwas Erleichterung an den Märkten. Auch der Nasdaq steigt in dem Zuge.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
    "id": "b51ea8b46aa81f7f",
    "title": "Ein Gespräch mit den Künstlern: EU-Bürger zahlen bald mit Kunst aus Regensburg",
    "url": "https://www.faz.net/aktuell/finanzen/neue-euroscheinen-mit-voegeln-regensburger-kuenstlerpaar-gewinnt-ezb-wettbewerb-201777945.html",
@@ -11463,164 +11625,6 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.YBpbvDj34Ll1aziioOKzAg&pid=News"
-  },
-  {
-   "id": "a783941355c0dc1e",
-   "title": "EU regulator urges crypto users to avoid unauthorized providers",
-   "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-15T10:57:55Z",
-   "fetchedAt": "2026-12-15T11:05:27Z",
-   "summary": "The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2.jpg"
-  },
-  {
-   "id": "b11ca06100c62608",
-   "title": "Gewerbeimmobilien: Markt dürfte auch 2027 schrumpfen",
-   "url": "https://www.manager-magazin.de/finanzen/immobilien/gewerbeimmobilien-markt-duerfte-auch-2027-schrumpfen-a-9d87b23d-ecf1-49a0-ab2f-12cce51f2633#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-15T10:54:00Z",
-   "fetchedAt": "2026-12-15T11:05:27Z",
-   "summary": "Die Krise auf dem Markt für Gewerbeimmobilien findet kein Ende. Auch im kommenden Jahr dürften die Verkaufsvolumina um weitere 10 Prozent zurückgehen, prognostiziert das Beratungsunternehmen JLL.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/79ff0275-17ff-4a3a-86c8-f9a38cde25d3_w520_r2.08_fpx56.67_fpy44.99.jpg"
-  },
-  {
-   "id": "8e4c40e21fa74a64",
-   "title": "Regierungskommission: So soll das Gesundheitssystem radikal reformiert werden",
-   "url": "https://www.faz.net/aktuell/wirtschaft/gesundheitsreform-so-soll-das-gesundheitssystem-radikal-reformiert-werden-accg-201776971.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-15T10:35:46Z",
-   "fetchedAt": "2026-12-19T14:05:21Z",
-   "summary": "80 Milliarden Euro fehlen dem Gesundheitswesen im Jahr 2040, erwartet die Reformkommission der Bundesregierung. Feste Bindung an den Hausarzt, persönliche Gesundheitsdepots und harte Maßnahmen gegen Alkohol und Tabak sollen gegensteuern.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/bc299ce22f8f/w3000h1687x0y14/202008/43601.0.1245254247/auch-mit-bier-fuer.webp"
-  },
-  {
-   "id": "ff3adadd002e4a71",
-   "title": "Ethereum-Prognose: Darum steht die Kurserholung auf wackeligen Beinen",
-   "url": "https://www.msn.com/de-de/nachrichten/other/ethereum-prognose-darum-steht-die-kurserholung-auf-wackeligen-beinen/ar-AA2jCo0h",
-   "source": "BTC-ECHO via MSN",
-   "topic": "crypto",
-   "published": "2026-12-15T10:00:00Z",
-   "fetchedAt": "2026-12-15T23:05:09Z",
-   "summary": "Die Kryptowährung Ethereum (ETH) zeigt erste Bodenbildungstendenzen. Welche Kursmarken für eine nachhaltige Umkehrbewegung überwunden werden müssten, verrät die neueste Ethereum-Kursanalyse.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.gLBnmXEaeuFMx4H9MKqz8Q&pid=News"
-  },
-  {
-   "id": "9b34eb2a46246fc7",
-   "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
-   "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-15T09:48:27Z",
-   "fetchedAt": "2026-12-15T10:05:28Z",
-   "summary": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg"
-  },
-  {
-   "id": "c8a77a019d63f61b",
-   "title": "JPMorgan belässt Tesla auf 'Neutral' - Ziel 380 Dollar",
-   "url": "https://www.t-online.de/finanzen/boerse/boerse-analysen/us88160r1014/jpmorgan-belaesst-tesla-auf-neutral-ziel-380-dollar/20261215591427/",
-   "source": "t-online.de",
-   "topic": "aktien",
-   "published": "2026-12-15T09:44:00Z",
-   "fetchedAt": "2026-12-15T21:05:10Z",
-   "summary": "NEW YORK (dpa-AFX Analyser) - Die US-Bank JPMorgan hat Tesla auf \"Neutral\" mit einem Kursziel von 380 US-Dollar belassen. Mit der EU-Zulassung für sein verbessertes Fahrassistenzsystem habe der Elektr ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "cdffb22bb4644359",
-   "title": "DAX vor der 30.000?: Heiko Thieme warnt vor Nvidia und setzt auf diese 5 unterschätzten Aktien",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70395090-dax-vor-der-30-000-heiko-thieme-warnt-vor-nvidia-und-setzt-auf-diese-5-unterschaetzten-aktien-049.htm",
-   "source": "FinanzNachrichten.de",
-   "topic": "aktien",
-   "published": "2026-12-15T09:35:00Z",
-   "fetchedAt": "2026-12-15T19:05:08Z",
-   "summary": "© Foto: Hannes P Albert - dpaSein DAX-Ziel für 2026 wird Heiko Thieme verfehlen. Der Börsenveteran bleibt trotzdem Optimist und setzt auf 2027. Rückenwind erwartet er aus Washington, vor Nvidia warnt ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.W0mWByicrRzWt7pLSho5sQ&pid=News"
-  },
-  {
-   "id": "6426215fb65e1d81",
-   "title": "Dax schließt nach schwachen Konjunkturdaten im Minus",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/dax-schlie%C3%9Ft-nach-schwachen-konjunkturdaten-im-minus/ar-AA2jzZAG",
-   "source": "Handelsblatt via MSN",
-   "topic": "aktien",
-   "published": "2026-12-15T09:13:00Z",
-   "fetchedAt": "2026-12-15T20:05:10Z",
-   "summary": "Dax schließt nach schwachen Konjunkturdaten im Minus ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.wDARceEqAzdcBu_gQSLSOw&pid=News"
-  },
-  {
-   "id": "69b82f1732a5e425",
-   "title": "Krass günstig? Bei diesen Tech-Riesen sieht eine Großbank massives Aufholpotenzial",
-   "url": "https://www.boerse-online.de/nachrichten/aktien/krass-guenstig-bei-diesen-tech-riesen-sieht-eine-grossbank-massives-aufholpotenzial-20471112.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "aktien",
-   "published": "2026-12-15T09:13:00Z",
-   "fetchedAt": "2026-12-16T16:05:14Z",
-   "summary": "HSBC prognostiziert für den S&P 500 bis Ende 2027 ein Kursziel von 8.500 Punkten, gestützt auf Gewinnwachstum und Chancen für Hyperscaler.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.8UXzm049P6UNOE4SCci0gA&pid=News"
-  },
-  {
-   "id": "bc99cd5596b14fbd",
-   "title": "Deutsche Bank: Alexander Wynaendt ist bestbezahlter Dax-Aufsichtsrat",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/deutsche-bank-alexander-wynaendt-ist-bestbezahlter-dax-aufsichtsrat/ar-AA2jCF06",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-12-15T09:11:00Z",
-   "fetchedAt": "2026-12-15T19:05:08Z",
-   "summary": "Das Gehalt der Kontrolleure im Leitindex steigt. Volkswagen bezahlt seine Aufseher am großzügigsten, auch die obersten Gremienmitglieder der Deutschen Bank verdienen gut.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.iZBElNs3Jise-5BaYk2v8A&pid=News"
-  },
-  {
-   "id": "252a5a498a07fe24",
-   "title": "Bitcoin Suisse sieht 2027 Erholung des Bitcoin über 100'000 Dollar",
-   "url": "https://www.bluewin.ch/de/news/wirtschaft/bitcoin-suisse-sieht-2027-erholung-des-bitcoin-ueber-100-000-dollar-li.3712756",
-   "source": "bluewin",
-   "topic": "crypto",
-   "published": "2026-12-15T09:06:00Z",
-   "fetchedAt": "2026-12-15T18:05:08Z",
-   "summary": "Trotz der derzeitigen Mehrjahres-Tiefwerte des Bitcoin bleibt der Kryptoanbieter Bitcoin Suisse optimistisch. Im kommenden Jahr werde der Bitcoin-Kurs wieder über die Marke von 100'000 Dollar steigen.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.apIb-7qPlSKR_gNDSOAPQQ&pid=News"
   }
  ]
 }
