@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T21:05:22Z",
+ "generatedAt": "2026-12-23T21:59:18Z",
  "articles": [
   {
    "id": "3ba5d45dfa09f4f8",
@@ -131,6 +131,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56581-less-reliable-aoe-more-waiting-for-fun-arcane-mage-tier-set-review-for-patch-12.jpg"
+  },
+  {
+   "id": "1ac2e768cc75f370",
+   "title": "Ukraine und SpaceX streiten wieder über Starlink",
+   "url": "https://www.msn.com/de-at/technik/technologieunternehmen/ukraine-und-spacex-streiten-wieder-%C3%BCber-starlink/ar-AA2kebtw",
+   "source": "Kronen Zeitung via MSN",
+   "topic": "spacex",
+   "published": "2026-12-23T13:50:54Z",
+   "fetchedAt": "2026-12-23T21:59:18Z",
+   "summary": "Der Streit zwischen der ukrainischen Regierung und dem US- Raumfahrtunternehmen SpaceX über die Nutzung des Satellitennetzwerks Starlink geht in die nächste Runde. In der Ukraine würden in großem Umfa ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.353Jmgtww5lwH2gSqpA8LA&pid=News"
   },
   {
    "id": "41980eedd0e9b1ad",
@@ -325,6 +340,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M45MNAH6T9X0V6SRTWP10EC6/bitcoin-lazer-eyes-and-bull-run-graph-6.jpg"
+  },
+  {
+   "id": "7a820e440c4d783d",
+   "title": "DAX legt vor Weihnachten kräftig zu und nähert sich seinem Rekordhoch",
+   "url": "https://ms-aktuell.de/welt/dax-weihnachtsrally-23-12-2026/",
+   "source": "ms-aktuell",
+   "topic": "aktien",
+   "published": "2026-12-23T09:35:00Z",
+   "fetchedAt": "2026-12-23T21:59:18Z",
+   "summary": "Vor Heiligabend steigt der Leitindex um 1,41 Prozent auf 26.305,62 Punkte. Rheinmetall führt die Gewinner an, Zalando verliert als einziger DAX-Wert.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.6OMUqNg-qKfPVZtT3nkGzw&pid=News"
   },
   {
    "id": "02faeb796f6b0516",
@@ -11640,34 +11670,6 @@
    "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
    "matched": [],
    "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/midnightEclipsePtrDevelopment00.png"
-  },
-  {
-   "id": "9387f8239dc1b96f",
-   "title": "Play Radiant Screams with the World of Warcraft Team Tomorrow on 12.2 PTR",
-   "url": "https://www.wowhead.com/news=384251/play-radiant-screams-with-the-world-of-warcraft-team-tomorrow-on-12-2-ptr",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-15T22:44:39Z",
-   "fetchedAt": "2026-12-15T23:05:09Z",
-   "summary": "Blizzard has announced a \"Play with the Blues\" session, where you can play Radiant Screams on the 12.2 PTR with the World of Warcraft team tomorrow! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56497-play-radiant-screams-with-the-world-of-warcraft-team-tomorrow-on-12-2-ptr.jpg"
-  },
-  {
-   "id": "baa51db323a4be00",
-   "title": "DAX‑Prognose: Schwächer – Rheinmetall, Bayer, VW, Nvidia, Gerresheimer, Thyssenkrupp Nucera im Fokus",
-   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-schwaecher-rheinmetall-bayer-vw-nvidia-gerresheimer-thyssenkrupp-nucera-im-fokus-20472192.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-15T22:42:00Z",
-   "fetchedAt": "2026-12-16T08:05:09Z",
-   "summary": "DAX und Wall Street fallen nach schwachem ZEW-Index und Fed-Aussagen. Öl, Gold und Bitcoin zeigen sich stabil. Wichtige Wirtschaftsdaten stehen an.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
   }
  ]
 }
