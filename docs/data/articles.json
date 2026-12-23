@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T22:05:22Z",
+ "generatedAt": "2026-12-23T23:05:22Z",
  "articles": [
   {
    "id": "3ba5d45dfa09f4f8",
@@ -146,6 +146,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.353Jmgtww5lwH2gSqpA8LA&pid=News"
+  },
+  {
+   "id": "95f96c5e7cf798a0",
+   "title": "Ukraine News: SpaceX: Drohnen in der Ukraine nutzen Starlink unerlaubt",
+   "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-starlink-ukraine-drohnen-li.3597521",
+   "source": "Süddeutsche Zeitung",
+   "topic": "spacex",
+   "published": "2026-12-23T13:25:00Z",
+   "fetchedAt": "2026-12-23T23:05:22Z",
+   "summary": "Dafür würden größtenteils im Einzelhandel gekaufte Starlink-„Minis“ genutzt, statt der vertraglich genehmigten Terminals.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.mvEJh9RjKFynNsa2oy_TJw&pid=News"
   },
   {
    "id": "41980eedd0e9b1ad",
@@ -311,6 +326,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.yMBtZxpFzom_h35G_ilNlg&pid=News"
+  },
+  {
+   "id": "9a6c6e7e407ae50e",
+   "title": "Der Börsen-TagDer Dax legt deutlich zu",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Dax-legt-deutlich-zu-id31676459.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-23T09:49:00Z",
+   "fetchedAt": "2026-12-23T23:05:22Z",
+   "summary": "Der Dax setzt am letzten Handelstag vor Weihnachten seinen Aufwärtskurs fort und gewinnt 1,4 Prozent auf 26.305 Punkte. \"Der deutsche Leitindex hat doch noch eine Weihnachtsrally aufs Börsenparkett ge ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.1czQo7lKCa6vhl8nqrqFcw&pid=News"
   },
   {
    "id": "b5b0e35a0865c768",
@@ -830,6 +860,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.qv2l8nRteZNxgNgAnOPOug&pid=News"
+  },
+  {
+   "id": "16fd6d51926cd285",
+   "title": "Tesla: Verkehrsministerium lässt Fahrassistenzsystem auf die Straße",
+   "url": "https://www.spiegel.de/mobilitaet/auto/tesla-verkehrsministerium-laesst-fahrassistenzsystem-auf-die-strasse-a-16dd5491-16f6-4e9b-b2e5-c5f0515e9cdb",
+   "source": "DER SPIEGEL",
+   "topic": "tesla",
+   "published": "2026-12-23T02:57:00Z",
+   "fetchedAt": "2026-12-23T23:05:22Z",
+   "summary": "An Tesla Assisted Driving haben Kritiker einiges auszusetzen, trotzdem gab die EU zuletzt grünes Licht. Nun zieht das Bundesverkehrsministerium nach.",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.QDtvXC-U8LJXhApaboWXqg&pid=News"
   },
   {
    "id": "cdaad018f0a8e1c1",
@@ -2429,6 +2474,21 @@
    "via": "https://www.teslaoracle.com/feed/",
    "matched": [],
    "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Starship-Flight-16-Lift-Off-Starbase-1024x683.jpg"
+  },
+  {
+   "id": "a59a3dedd9f969e4",
+   "title": "Dax mit Gewinnen",
+   "url": "https://www.welt.de/finanzen/boerse/article6b2abe4225b94238ad839110/dax-mit-gewinnen.html",
+   "source": "WELT",
+   "topic": "aktien",
+   "published": "2026-12-22T10:15:00Z",
+   "fetchedAt": "2026-12-23T23:05:22Z",
+   "summary": "Das deutsche Börsenbarometer stieg heute zeitweise bis auf 26.069,00 Punkte und verbesserte sich bis zum Ende des Handelstages um insgesamt 0,59 Prozent gegenüber dem vorherigen Handelstag.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.lnRMXQzLwaYHRBleh5oPQA&pid=News"
   },
   {
    "id": "e55e96b7477cb91b",
@@ -11615,65 +11675,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.dcJ2TPGMRSpYxU4bXzvmBw&pid=News"
-  },
-  {
-   "id": "ba878d19797cd1d4",
-   "title": "DAX-Aktien in der Zinsfalle? Was die dritte EZB-Leitzinserhöhung für SAP, Vonovia, Commerzbank & Co. bedeutet",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/dax-aktien-in-der-zinsfalle-was-die-dritte-ezb-leitzinserh%C3%B6hung-f%C3%BCr-sap-vonovia-commerzbank-co-bedeutet/ar-AA2jEhPq",
-   "source": "finanzen.net via MSN",
-   "topic": "aktien",
-   "published": "2026-12-15T23:43:00Z",
-   "fetchedAt": "2026-12-16T13:05:19Z",
-   "summary": "Die EZB steht vor einer weiteren Zinserhöhung – und damit vor einer Weichenstellung für zahlreiche Branchen. Wer profitieren und wer unter Druck geraten dürfte.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.62gQyUAaogq9bICQyXig_A&pid=News"
-  },
-  {
-   "id": "8294ff868295d773",
-   "title": "Der FuW-Morgen-Report vom 16. Dezember 2026: Was Sie für den heutigen Börsentag wissen müssen",
-   "url": "https://www.fuw.ch/der-fuw-morgen-report-vom-16-dezember-2026-was-sie-fuer-den-heutigen-boersentag-wissen-muessen-742218937660",
-   "source": "Finanz und Wirtschaft",
-   "topic": "aktien",
-   "published": "2026-12-15T23:43:00Z",
-   "fetchedAt": "2026-12-18T12:05:16Z",
-   "summary": "Vorbörsen-News zu Stadler, DocMorris, Centiel und anderen Unternehmen sowie die Entwicklung der Märkte in den USA und Asien.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.wuIHthh1c0vrunJWddFPvg&pid=News"
-  },
-  {
-   "id": "16251242b0a1d3f7",
-   "title": "WoW: Midnight Hotfixes - December 15, 2026",
-   "url": "https://www.mmo-champion.com/content/14790-WoW-Midnight-Hotfixes-December-15-2026",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-15T23:27:00Z",
-   "fetchedAt": "2026-12-16T00:05:18Z",
-   "summary": "WoW: Midnight Hotfixes - December 15, 2026 Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Items Shadowbound Storybook can no longer be ridden while indoors. Omnium Folio Damage and healing runes increased by 200%. Rune of Empowerment's effect increased to 50% (w",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "7ea6e91f8d4020ab",
-   "title": "Schwache US-Börsen: Dax vor Xetra-Start unter 25.000",
-   "url": "https://www.onvista.de/news/2026/12-16-schwache-us-boersen-dax-vor-xetra-start-unter-25-000-41121301-19-26592911",
-   "source": "onvista",
-   "topic": "aktien",
-   "published": "2026-12-15T23:08:00Z",
-   "fetchedAt": "2026-12-16T12:05:22Z",
-   "summary": "Der XDax signalisiert für den deutschen Leitindex eine Stunde vor dem Xetra-Start eine Eröffnung rund ein Prozent tiefer auf 24.925 Punkte.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.3RtmsCpI4e7xcrkUY4z45w&pid=News"
   }
  ]
 }
