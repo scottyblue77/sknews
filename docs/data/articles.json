@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-23T14:05:21Z",
+ "generatedAt": "2026-12-23T15:05:24Z",
  "articles": [
+  {
+   "id": "8656b9b80036c0a1",
+   "title": "WoW: China Announces Recent Action Taken Against Private Servers with 40 People Arrested",
+   "url": "https://www.wowhead.com/news=384336/wow-china-announces-recent-action-taken-against-private-servers-with-40-people",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-23T15:00:00Z",
+   "fetchedAt": "2026-12-23T15:05:24Z",
+   "summary": "In a recent announcement, WoW: China has announced recent action against private servers. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56578-wow-china-announces-recent-action-taken-against-private-servers-with-40-people.jpg"
+  },
   {
    "id": "fe66ac0b33858ed4",
    "title": "Less Reliable AoE, More Waiting for Fun: Arcane Mage Tier Set Review for Patch 12.2",
@@ -214,6 +227,52 @@
    "image": "https://images.tagesschau.de/image/ab0cc99f-d57a-49ec-98b4-d751e751f9fd/AAABocSGZAk/AAABnSSvrFg/16x9-big/boerse-560.jpg?width=1920"
   },
   {
+   "id": "d15690138b3d7e3f",
+   "title": "Tesla-Fahrassistent Assisted Driving: Was es kostet",
+   "url": "https://www.autobild.de/artikel/tesla-fahrassistent-assisted-driving-was-es-kostet-17946b3-28686103.html",
+   "source": "Auto Bild",
+   "topic": "tesla",
+   "published": "2026-12-23T05:44:00Z",
+   "fetchedAt": "2026-12-23T15:05:24Z",
+   "summary": "Deutschland gibt Tesla die Freigabe für sein System des automatisierten Fahrens (TAD). Wer kann das System abonnieren – und was kostet es? Alle Infos!",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.KrZFLZPGo8WflAe_KhUTFQ&pid=News"
+  },
+  {
+   "id": "4f662cce28a6f3bb",
+   "title": "E-Auto-Aktien: So könnte Rivian Tesla attackieren",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70459531-e-auto-aktien-so-koennte-rivian-tesla-attackieren-486.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "aktien",
+   "published": "2026-12-23T05:34:00Z",
+   "fetchedAt": "2026-12-23T15:05:24Z",
+   "summary": "Der US-Elektroautohersteller Rivian steht vor einer entscheidenden Phase seiner Unternehmensentwicklung. Während Tesla den Weg zur nachhaltigen Profitabilität vorgemacht hat, kämpft die Konkurrenz mit ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.JPAqdZ-yi7xyTg_DP7XggQ&pid=News"
+  },
+  {
+   "id": "ebbe9019dd4ae29b",
+   "title": "Tesla Aktie Prognose 2027 & Kursziel",
+   "url": "https://www.boerse-express.com/analyse/tesla-aktie-kaufen-oder-verkaufen",
+   "source": "Börse Express",
+   "topic": "aktien",
+   "published": "2026-12-23T05:23:00Z",
+   "fetchedAt": "2026-12-23T15:05:24Z",
+   "summary": "Tesla Aktie kaufen, halten oder verkaufen? Aktuelle Analyse mit Analysten-Kurszielen, Pro & Contra, Bewertung und Prognose – laufend aktualisiert.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.boerse-express.com/assets/evergreen-covers/887801c89c/evergreen_US88160R1014_16x9_3e2a36e0__FillWzE5MjAsMTA4MF0.jpg",
+   "imgTried": true
+  },
+  {
    "id": "bf55bd63d35dda62",
    "title": "Was Teslas assistiertes Fahren in Deutschland kostet",
    "url": "https://www.msn.com/de-de/auto/selbstfahrende-autos/was-teslas-assistiertes-fahren-in-deutschland-kostet/ar-AA25moOn",
@@ -257,6 +316,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "b1c76d01f9ebdd65",
+   "title": "Fokus 1-Weihnachtsrally beim DAX in voller Fahrt - Warten auf US-Daten",
+   "url": "https://www.msn.com/de-de/nachrichten/other/fokus-1-weihnachtsrally-beim-dax-in-voller-fahrt-warten-auf-us-daten/ar-AA2kcjpk",
+   "source": "Reuters via MSN",
+   "topic": "aktien",
+   "published": "2026-12-23T04:24:26Z",
+   "fetchedAt": "2026-12-23T15:05:24Z",
+   "summary": "* Mögliche US-Exportbeschränkungen belasten weiter die Wall Street * Trump-Äußerungen zum Iran drücken Ölpreise - Airlines im Aufwind * Freenet nach Prognoseerhöhung gefragt (Neu: Europäische Börsen, ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.1fECIN1F8gy6RYgcsJImFQ&pid=News"
   },
   {
    "id": "c33b5d844be2b082",
@@ -484,6 +558,22 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.4MLcomFpaoaori5LXpfzzQ&pid=News"
+  },
+  {
+   "id": "17207cfb2ab7d8e6",
+   "title": "DAX-Prognose 2027: Was wirklich hinter den Kurszielen der Banken steckt",
+   "url": "https://www.finanzen.net/ratgeber/news/dax-prognose-2027-was-hinter-den-banken-zielen-steckt-23-12-2026-01/",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-23T01:12:00Z",
+   "fetchedAt": "2026-12-23T15:05:24Z",
+   "summary": "Gemessen am Schlusskurs vom 30. November 2026 mit 25.373,68 Punkten im DAX und 7.344,73 Punkten im S&P 500 klingt das nach ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "bbddb88ecc00c4be",
@@ -807,6 +897,22 @@
    "image": "https://www.bing.com/th?id=ONUT.00LTDiER1_PosmW1c8q73w&pid=News"
   },
   {
+   "id": "b875d32e2a89db8e",
+   "title": "Aktien Frankfurt: Dax steuert in Weihnachtsrally auf fünften Gewinntag zu",
+   "url": "https://www.onvista.de/news/2026/12-23-aktien-frankfurt-dax-steuert-in-weihnachtsrally-auf-fuenften-gewinntag-zu-0-10-26596463",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-22T22:10:00Z",
+   "fetchedAt": "2026-12-23T15:05:24Z",
+   "summary": "FRANKFURT (dpa-AFX) - Die Weihnachtsrally am deutschen Aktienmarkt läuft weiter. Am Mittwoch vor Heiligabend und damit dem letzten Handelstag in dieser Woche sind die Anleger weiter guter Dinge. Am ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.onvista.de/og/onvista.png?v=2",
+   "imgTried": true
+  },
+  {
    "id": "d5b429322f7a27e7",
    "title": "Der Börsen-TagDer Dax, Preisdaten und die 26.000",
    "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Dax-Preisdaten-und-die-26-000-id31673979.html",
@@ -1102,6 +1208,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF61XXSSB80Y3PCJ272MCNP/hi-public-key-encryption-vs-digital-signatures-genius-act.png"
   },
   {
+   "id": "2cb376501a2e7770",
+   "title": "DAX-Prognose – Weihnachtsrallye Richtung 27.000",
+   "url": "https://www.ig.com/ch/nachrichten-und-trading-ideen/dax-prognose-weihnachtsrallye-widerstand-26600-261223",
+   "source": "IG",
+   "topic": "aktien",
+   "published": "2026-12-22T18:49:00Z",
+   "fetchedAt": "2026-12-23T15:05:24Z",
+   "summary": "Der DAX liegt seit Montagsschluss 1,84 % im Plus. Das übertrifft den Sieben-Tage-Schnitt von 1,77 % seit 1976. Bei 26.600 Punkten wartet Widerstand.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.EWMqqfa8E8qjMDmR0U185w&pid=News"
+  },
+  {
    "id": "6bf2b76709f0d0a4",
    "title": "„Trump Accounts“: Musk spendet Aktien für Trump-Konten",
    "url": "https://www.faz.net/aktuell/finanzen/elon-musk-verschenkt-spacex-aktien-an-amerikanische-kinder-201799451.html",
@@ -1141,6 +1262,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/cfc9a3828db6/w7389h4156x0y386/202612/502d0ffc-2983-417e-8a66-737a888ade16/start-einer-starship-am-montag.webp"
+  },
+  {
+   "id": "436fa0fe206db25f",
+   "title": "Teslas Fahrassistent funktioniert auf älteren Modellen nicht",
+   "url": "https://www.watson.ch/schweiz/auto/994766293-teslas-fahrassistent-funktioniert-auf-aelteren-modellen-nicht",
+   "source": "watson",
+   "topic": "tesla",
+   "published": "2026-12-22T17:17:00Z",
+   "fetchedAt": "2026-12-23T15:05:24Z",
+   "summary": "Teslas Fahrassistent ist diese Woche in der Schweiz zugelassen worden. Während Besitzer neuer Modelle jubeln, haben langjährige Kunden das Nachsehen.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.grQU5rPovprPCjsKqUYvrw&pid=News"
   },
   {
    "id": "0557c6eccea7f1cb",
@@ -5212,6 +5348,22 @@
     "Bitcoin"
    ],
    "image": "https://cryptoticker.io/api/og/charts/de/fear-greed/",
+   "imgTried": true
+  },
+  {
+   "id": "ceae2a7064e4d7bb",
+   "title": "Ethereum Prognose: Sollten Sie jetzt kaufen?",
+   "url": "https://www.finanztrends.de/news/ethereum-jetzt-kaufen/",
+   "source": "finanztrends",
+   "topic": "crypto",
+   "published": "2026-12-20T12:13:00Z",
+   "fetchedAt": "2026-12-23T15:05:24Z",
+   "summary": "Bei Ethereum klafft eine Lücke zwischen Netzwerk und Kurs: Das Netzwerk verarbeitet so viele Transaktionen wie nie, doch der ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.finanztrends.de/wp-content/uploads/2026/11/Beitragsbild-1893390-2026-11-21-05-02-10.webp",
    "imgTried": true
   },
   {
@@ -11490,140 +11642,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.iDJ9HxPQB-rZaKdTueyxzA&pid=News"
-  },
-  {
-   "id": "3960866a7393c09a",
-   "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
-   "url": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-15T13:30:00Z",
-   "fetchedAt": "2026-12-15T14:05:08Z",
-   "summary": "Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto’s slump, but AI agents could also create new demand for cryptocurrency payments.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SZ3E7WTPKQXD7DT6A8DATR/ben-zhou-bybit.png"
-  },
-  {
-   "id": "09fa071a7da289a7",
-   "title": "Bayer oder RWE? Das sind die stärksten DAX‑Aktien 2026",
-   "url": "https://www.deraktionaer.de/artikel/aktien/bayer-oder-rwe-das-sind-die-staerksten-dax-aktien-2026-20472605.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-15T13:30:00Z",
-   "fetchedAt": "2026-12-16T11:05:22Z",
-   "summary": "Mittlerweile ist das Börsenjahr 2026 fast vorbei. Zeit, eine Zwischenbilanz zu ziehen. DER AKTIONÄR zeigt auf, wer bislang die Top-Performer im DAX waren.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ZuKh3MyeyYZhMKyXGZCCrQ&pid=News"
-  },
-  {
-   "id": "ac4785694bba4a4c",
-   "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
-   "url": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-15T13:17:47Z",
-   "fetchedAt": "2026-12-15T14:05:08Z",
-   "summary": "Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9WVNVSCCY2ACP4VPD2PVWXY/coin-with-cbdc.png"
-  },
-  {
-   "id": "fcd1592b4d63d5f1",
-   "title": "Finanzstabilitätsrat: Der Kreditmarkt wird immer komplizierter",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-fsb-schattenbanken-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-15T13:14:03Z",
-   "fetchedAt": "2026-12-15T14:05:08Z",
-   "summary": "Der neue Bericht des Finanzstabilitätsrats lässt aufhorchen. Immer mehr Kredite kommen von Nichtbanken. Das macht die Finanzwelt in Zeiten hoher Kapitalnachfrage noch komplexer. Von Detlev Landmesser.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/b47a768e-3dd2-498b-bdb8-6e0434004543/AAABonlB8eI/AAABnSSvrFg/16x9-big/banken-164.jpg?width=1920"
-  },
-  {
-   "id": "7e2ed478f2b98060",
-   "title": "Gestutzter Ausblick: Die Puma-Aktie kommt nicht in den Tritt",
-   "url": "https://www.faz.net/aktuell/finanzen/puma-erwartet-nach-gewinnwarnung-noch-hoehere-verluste-accg-201777147.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-15T13:13:44Z",
-   "fetchedAt": "2026-12-15T14:05:08Z",
-   "summary": "Der Sportartikelhersteller aus Herzogenaurach verschreckt Anleger mit einer abermaligen Kürzung seiner Jahresprognose. Aber auch der Lokalrivale Adidas kann nur bedingt glänzen, Nike kämpft ebenfalls mit Problemen.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/518352ea77bf/w2699h1518x164y56/202309/43600.0.2070189400/wie-laeuft-s-schuhe-des.webp"
-  },
-  {
-   "id": "6ea5baf7d696d4c7",
-   "title": "Versicherungen: Der nächste Schritt für Trade Republic",
-   "url": "https://www.faz.net/aktuell/finanzen/trade-republic-wird-versicherer-was-das-fuer-kunden-bedeutet-201777713.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-15T12:57:51Z",
-   "fetchedAt": "2026-12-15T13:05:08Z",
-   "summary": "Trade Republic hat den Bankenmarkt aufgemischt, nun folgt die Versicherung. Die Banken haben längst reagiert. Die Kunden kann das freuen.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/81910839432d/w7195h4047x0y750/202610/43601.0.2631433167/ploetzlich-wird-die-rente-zum.webp"
-  },
-  {
-   "id": "6b20503a1fe67650",
-   "title": "Ledger traces private key vulnerability to operating system bug",
-   "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-15T12:49:58Z",
-   "fetchedAt": "2026-12-15T14:05:08Z",
-   "summary": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4GRGXKMAHZKV9E9CX9KV3TA/cover-42a2e0df9fac2bb5.jpg"
-  },
-  {
-   "id": "b431240026eb7d86",
-   "title": "Bank of England: Erhöht die Londoner Zentralbank die Zinsen?",
-   "url": "https://www.faz.net/aktuell/finanzen/bank-of-england-kommt-die-zweite-zinserhoehung-in-diesem-jahr-accg-201777764.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-15T12:30:28Z",
-   "fetchedAt": "2026-12-15T13:05:08Z",
-   "summary": "Angesichts der hohen Inflation erwarten Analysten eine Zinserhöhung der Bank of England. Doch die Entscheidung könnte knapp ausfallen.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/56ec19f3624a/w5398h3036x0y153/202611/73fe795f-5b19-44b0-91ae-50a7e1c5971b/notenbank-gouverneur-andrew.webp"
-  },
-  {
-   "id": "40e7aa56906fdbeb",
-   "title": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year.",
-   "url": "https://www.fool.com/investing/2026/12/15/can-stocks-bounce-back-in-2027-here-s-where-wall-street-sees-the-s-and-p-500-in-a-year/",
-   "source": "The Motley Fool",
-   "topic": "aktien",
-   "published": "2026-12-15T12:17:00Z",
-   "fetchedAt": "2026-12-16T02:05:11Z",
-   "summary": "To be sure, sell-side analysts are an optimistic bunch. Late last year, analysts expected the index to close 2026 above 8,000. While it was on pace to do that in early October, the drop since then has ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.yU-pAUjLvzn3Du47yHFFKg&pid=News"
-  },
-  {
-   "id": "7d72547c2ad8b055",
-   "title": "Tesla Holiday Update 2026.44.25 goes wide release for legacy HW3 and non-FSD HW4 cars globally",
-   "url": "https://www.teslaoracle.com/2026/12/15/tesla-holiday-update-2026-44-25-goes-wide-release-for-legacy-hw3-and-non-fsd-hw4-cars-globally/",
-   "source": "teslaoracle.com",
-   "topic": "tesla",
-   "published": "2026-12-15T11:44:24Z",
-   "fetchedAt": "2026-12-15T12:05:09Z",
-   "summary": "The wait is over for Tesla EV owners for this year’s Holiday Season software update. Tesla has started the wide release of the 2026 Holiday Update to its global fleet of customer cars. The general firmware version of the 2026 Holiday Update is 2026.44.25. This point-release build",
-   "via": "https://www.teslaoracle.com/feed/",
-   "matched": [],
-   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/2026-Tesla-Holiday-Update-HW3-1024x625.jpg"
   }
  ]
 }
