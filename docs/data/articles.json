@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T20:05:23Z",
+ "generatedAt": "2026-12-23T21:05:22Z",
  "articles": [
   {
    "id": "3ba5d45dfa09f4f8",
@@ -296,6 +296,22 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.yMBtZxpFzom_h35G_ilNlg&pid=News"
+  },
+  {
+   "id": "b5b0e35a0865c768",
+   "title": "Bitcoin Kurs Dollar (BTC/USD) - Kurs & Rechner",
+   "url": "https://coinmarketcap.com/de/converter/bitcoin/usd/",
+   "source": "coinmarketcap",
+   "topic": "crypto",
+   "published": "2026-12-23T09:39:00Z",
+   "fetchedAt": "2026-12-23T21:05:22Z",
+   "summary": "Prices on CoinMarketCap will show in USD. Change it any time in the header.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://s2.coinmarketcap.com/static/cloud/img/splash_600x315_1.png?_=2bff118",
+   "imgTried": true
   },
   {
    "id": "d7233380a021c971",
@@ -2265,6 +2281,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png"
+  },
+  {
+   "id": "1514d742df64a3b0",
+   "title": "Tesla Aktie News: Tesla am Abend mit positiven Vorzeichen",
+   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-19-10-2026-14752043",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-22T11:25:00Z",
+   "fetchedAt": "2026-12-23T21:05:22Z",
+   "summary": "Die Tesla-Aktie stand in der NASDAQ-Sitzung um 20:08 Uhr 0,4 Prozent im Plus bei 393,87 USD. Das bisherige Tageshoch markierte ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "a6d4fd2dc2fe21f1",
@@ -11026,6 +11058,21 @@
    "image": "https://media0.faz.net/image/4f32ca1e5f6d/w5399h3037x227y76/202611/cb790eeb-aef3-4c9d-9857-5fd82e4699be/festival-des-lichts-das-spiel.webp"
   },
   {
+   "id": "6fe7135ad531cdc3",
+   "title": "JPMorgan senkt S&P-500-Ziel für 2027 auf 7700 Punkte wegen KI-Risiken",
+   "url": "https://www.cash.ch/news/top-news/jpmorgan-senkt-sp-500-ziel-fur-2027-auf-7700-punkte-wegen-ki-risiken-993305",
+   "source": "cash",
+   "topic": "aktien",
+   "published": "2026-12-16T07:00:00Z",
+   "fetchedAt": "2026-12-23T21:05:22Z",
+   "summary": "Wegen Risiko rund um KI und schwierigen Finanzierungsbedingungen senkt JPMorgan das Ziel für den S&P 500. Auch andere Wall-Street-Banken setzen tiefere Prognosen.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.v55xJZXnY_PxSWU21Bh_Ew&pid=News"
+  },
+  {
    "id": "7be71ce9348e29a8",
    "title": "Für KI-Rechenzentren SpaceX darf eine Million Satelliten ins All schicken",
    "url": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-eine-million-satelliten-100.html",
@@ -11621,48 +11668,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
-  },
-  {
-   "id": "3c73b6a75a4d66ae",
-   "title": "New Class Tuning & New Gathering Reagents - Patch 12.2 PTR Development Notes",
-   "url": "https://www.wowhead.com/news=384250/new-class-tuning-and-new-gathering-reagents-patch-12-2-ptr-development-notes",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-15T22:35:00Z",
-   "fetchedAt": "2026-12-15T23:05:09Z",
-   "summary": "Blizzard has posted Patch 12.2 PTR class tuning for today and announced that new gathering reagents are coming! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56495-new-class-tuning-and-new-gathering-reagents-patch-12-2-ptr-development-notes.jpg"
-  },
-  {
-   "id": "e958cc9f422e644e",
-   "title": "Patch 12.2 PTR - Radiant Screams Play with the Blues",
-   "url": "https://www.mmo-champion.com/content/14788-Patch-12-2-PTR-Radiant-Screams-Play-with-the-Blues",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-15T22:32:00Z",
-   "fetchedAt": "2026-12-15T23:05:09Z",
-   "summary": "Patch 12.2 PTR - Radiant Screams Play with the Blues Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Come join members of the World of Warcraft team and playtest the new Radiant Screams feature being added in the Midnight: Eclipse update. Radiant Screams is the m",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "3dc097cba742806f",
-   "title": "Tesla-Aktie trotzt der Auto-Flaute: Was dahintersteckt",
-   "url": "https://www.aktiencheck.de/artikel/warum-steigt-tesla-aktie-gegen-schwachen-automarkt-eu-votum-dezember-2026",
-   "source": "aktiencheck.de",
-   "topic": "aktien",
-   "published": "2026-12-15T22:28:00Z",
-   "fetchedAt": "2026-12-16T20:05:20Z",
-   "summary": "VW, BMW und Daimler Truck fallen, Tesla hält sich: Die Tesla-Aktie hat drei Tage in Folge gewonnen. Auslöser ist ein Votum der EU-Staaten für Teslas ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.aVSaBK_yVOXnwVCuBqT4NA&pid=News"
   }
  ]
 }
