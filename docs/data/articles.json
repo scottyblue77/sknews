@@ -1,6 +1,46 @@
 {
- "generatedAt": "2026-12-23T17:17:11Z",
+ "generatedAt": "2026-12-23T18:05:22Z",
  "articles": [
+  {
+   "id": "18aca444795a39dc",
+   "title": "Tesla Cybercab drives itself to owner’s house, completing first delivery autonomously",
+   "url": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-23T17:41:19Z",
+   "fetchedAt": "2026-12-23T18:05:22Z",
+   "summary": "A Tesla Cybercab drove itself to its owner’s house today, completing the first delivery of the vehicle, and of course, it happened fully autonomously. The car arrived this morning to Matt Holm, a resident of Austin, Texas. Holm has been documenting his Cybercab delivery experienc",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-first-delivery-1200x800-1-1000x600.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "61525b8551d30956",
+   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-23T17:40:18Z",
+   "fetchedAt": "2026-12-23T18:05:22Z",
+   "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KK0Y54WJHFMWNR7WW9P8FT/hi-crypto-trading-basics-a-beginners-guide-to-cryptocurrency-order-types1-4.jpg"
+  },
+  {
+   "id": "57c2f64fc5c17459",
+   "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+   "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-23T17:14:51Z",
+   "fetchedAt": "2026-12-23T18:05:22Z",
+   "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png"
+  },
   {
    "id": "4106179d0a2088c7",
    "title": "Isabel Schnabel: „Wir haben den Inflationsdruck zu spät erkannt“",
@@ -243,6 +283,21 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.AaCzwmg0nNxBWqkOmhTatA&pid=News"
+  },
+  {
+   "id": "16b71c6b73ffac0d",
+   "title": "Bitcoin gibt nach US-Inflationsdaten nach: PCE-Kernrate steigt auf 3,4 Prozent",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/bitcoin-gibt-nach-us-inflationsdaten-nach-pce-kernrate-steigt-auf-3-4-prozent/ar-AA2kdlwM",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-23T08:30:00Z",
+   "fetchedAt": "2026-12-23T18:05:22Z",
+   "summary": "Bitcoin gibt nach den US-Inflationsdaten leicht nach, die Teuerungsrate bleibt höher als erwartet. Am Freitag steht ein milliardenschwerer Optionsverfall an.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.8xD1jGx3qR9MOaw7DXPaGw&pid=News"
   },
   {
    "id": "21e754e92be11176",
@@ -1677,6 +1732,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.6OMUqNg-qKfPVZtT3nkGzw&pid=News"
+  },
+  {
+   "id": "2aee901b9bba0cb4",
+   "title": "Aktuell: Tesla darf Teile von Emag übernehmen, Musk will in Deutschland noch mehr einkaufen",
+   "url": "https://teslamag.de/",
+   "source": "Teslamag.de",
+   "topic": "tesla",
+   "published": "2026-12-22T16:01:00Z",
+   "fetchedAt": "2026-12-23T18:05:22Z",
+   "summary": "Tesla-News & -Infos zu den Elektroautos Model 3, Model Y, Model S, Model X und Roadster. Weitere Themen wie Energie, Supercharger, Tesla Semi und vieles mehr!",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.9NZQf-JVCj4HP073LFUjmA&pid=News"
   },
   {
    "id": "a63d648f271cce3c",
@@ -11585,73 +11655,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X7YSAKQT3DAWFY0D4A6B4J/hi-others-are-making-a-push-to-build-crypto-infrastructure-as-stablecoin-expands-distribution.jpg"
-  },
-  {
-   "id": "32d8f82d7add10c8",
-   "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
-   "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-15T18:03:32Z",
-   "fetchedAt": "2026-12-15T19:05:08Z",
-   "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1Y8ZNSF5WMPGFQ1661WSGAG/hi-why-bitcoin-treasury-stocks-fall-faster-than-the-assets-they-hold-2.jpg"
-  },
-  {
-   "id": "ee5d51633512c612",
-   "title": "Omnium Folio Damage and Healing Massively Buffed with Weekly Reset",
-   "url": "https://www.wowhead.com/news=384240/omnium-folio-damage-and-healing-massively-buffed-with-weekly-reset",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-15T17:53:47Z",
-   "fetchedAt": "2026-12-15T18:05:08Z",
-   "summary": "The Omnium Folio's damage and healing effects have been massively buffed with the weekly reset. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56483-omnium-folio-damage-and-healing-massively-buffed-with-weekly-reset.jpg"
-  },
-  {
-   "id": "9c28f3c1bb9c32cd",
-   "title": "Google Cloud shuts down blockchain node services amid institutional push",
-   "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-15T17:38:26Z",
-   "fetchedAt": "2026-12-15T18:05:08Z",
-   "summary": "The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X9WDN2FSV4A3A8EFB1X4B4/google-cloud.jpg"
-  },
-  {
-   "id": "52714ad9f5f5ef8d",
-   "title": "New Mount, New Pet, and Transmogs for Winter Veil 2026",
-   "url": "https://www.wowhead.com/news=384224/new-mount-new-pet-and-transmogs-for-winter-veil-2026",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-15T17:04:59Z",
-   "fetchedAt": "2026-12-15T18:05:08Z",
-   "summary": "Winter Veil starts today with a new mount, pet, decor and transmogs for the 2026 season! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56468-new-mount-new-pet-and-transmogs-for-winter-veil-2026.jpg"
-  },
-  {
-   "id": "cc73a1e3c9b7813f",
-   "title": "Qualität statt Quantität: Blizzard zieht Konsequenzen aus fehlerhaften WoW-Updates",
-   "url": "https://www.pcgameshardware.de/World-of-Warcraft-Spiel-42971/News/Blizzard-zieht-Konsequenzen-aus-fehlerhaften-Updates-1562672/",
-   "source": "PCGH",
-   "topic": "wow",
-   "published": "2026-12-15T17:00:00Z",
-   "fetchedAt": "2026-12-16T14:05:20Z",
-   "summary": "WoW-Chefentwickler Ion Hazzikostas hat offiziell Probleme bei der Qualität vergangener WoW-Updates eingeräumt. Künftig wolle ...",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.HLLgz9ED00_EVNAGErBhJQ&pid=News"
   }
  ]
 }
