@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-23T19:05:24Z",
+ "generatedAt": "2026-12-23T20:05:23Z",
  "articles": [
+  {
+   "id": "3ba5d45dfa09f4f8",
+   "title": "All New Toys in Patch 12.2 - New Azerite Elemental Transform Toy",
+   "url": "https://www.wowhead.com/news=384315/all-new-toys-in-patch-12-2-new-azerite-elemental-transform-toy",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-23T19:17:47Z",
+   "fetchedAt": "2026-12-23T20:05:23Z",
+   "summary": "Many toys with unique effects are being added in Patch 12.2, including a toy that allows players to turn into an Azerite Elemental! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56564-all-new-toys-in-patch-12-2-new-azerite-elemental-transform-toy.jpg"
+  },
   {
    "id": "5d7b74da1a76258e",
    "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -196,6 +209,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/3d17138e87d0/w5700h3206x0y586/78ce59cf-8f0c-464c-8789-875b89ce747a-201737264-SIM-019.jpg/wendela-horz-expertin-der-zdf.webp"
+  },
+  {
+   "id": "82bf032f9ad64465",
+   "title": "Ukrainische Drohnen nutzen Starlink laut SpaceX unerlaubt",
+   "url": "https://www.msn.com/de-de/nachrichten/other/ukrainische-drohnen-nutzen-starlink-laut-spacex-unerlaubt/ar-AA2kdwNw",
+   "source": "VOL.AT via MSN",
+   "topic": "spacex",
+   "published": "2026-12-23T11:13:00Z",
+   "fetchedAt": "2026-12-23T20:05:23Z",
+   "summary": "Der Streit zwischen der Ukraine und dem Raumfahrtunternehmen SpaceX über die militärische Nutzung des Satellitennetzwerks Starlink geht in die nächste Runde. Der Konzern von Elon Musk teilte am Mittwo ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.6Jk6e_O-l4kHMLVbU5Rhzw&pid=News"
   },
   {
    "id": "93611f60df691aaa",
@@ -1170,6 +1198,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.olcImkMFbPMQy4M6yMPQYg&pid=News"
+  },
+  {
+   "id": "e18b85941ec43230",
+   "title": "Ukraine: SpaceX sieht weitreichenden Missbrauch von Starlink-Terminals",
+   "url": "https://winfuture.de/news,163515.html",
+   "source": "WinFuture.de",
+   "topic": "spacex",
+   "published": "2026-12-22T22:56:00Z",
+   "fetchedAt": "2026-12-23T20:05:23Z",
+   "summary": "Die Geräte seien tatsächlich auch oft einfach im Einzelhandel gekauft worden, um damit Drohnen aus der Ferne steuern zu können, sodass es sich nicht um die durch die US-Regierung und andere Stellen au ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.jFnPU0-i-pMStRIjxAIKNA&pid=News"
   },
   {
    "id": "31713b2bb916fb19",
@@ -11620,47 +11663,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.aVSaBK_yVOXnwVCuBqT4NA&pid=News"
-  },
-  {
-   "id": "d2043bacaa31a519",
-   "title": "S&P 500: Lesen Sie hier aktuelle News und neuste Nachrichten von heute zum Standard & Poor’s 500",
-   "url": "https://www.handelsblatt.com/themen/sundp-500",
-   "source": "Handelsblatt",
-   "topic": "aktien",
-   "published": "2026-12-15T22:15:00Z",
-   "fetchedAt": "2026-12-16T07:05:10Z",
-   "summary": "Der S&P 500 (Standard & Poor’s 500) ist ein Aktienindex. Lesen Sie hier aktuelle News und neuste Nachrichten von heute zum S&P 500.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.eaue_4Wt4QJLwYk6gf_dxQ&pid=News"
-  },
-  {
-   "id": "97be72d90bfff8db",
-   "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-15T22:02:20Z",
-   "fetchedAt": "2026-12-15T23:05:09Z",
-   "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XNW2T14TR0GZQWCXKM58TK/to-the-moon-crypto-bitcoin.jpg"
-  },
-  {
-   "id": "3262c5e239438805",
-   "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-   "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-15T21:47:40Z",
-   "fetchedAt": "2026-12-15T22:05:09Z",
-   "summary": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XG0QYEBFZGMX2DMHA0TF9W/hi-why-weisdomtree-needs-a-stablecoin-1.png"
   }
  ]
 }
