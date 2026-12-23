@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T03:05:23Z",
+ "generatedAt": "2026-12-23T04:05:20Z",
  "articles": [
   {
    "id": "7187d67dc477f5cb",
@@ -547,6 +547,21 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.dUpzRVEjl0NF9c8UsFoFRw&pid=News"
+  },
+  {
+   "id": "05ab8e3abed87240",
+   "title": "Starship-Testflug: SpaceX fängt erstmals beide Raketenstufen ein",
+   "url": "https://www.t-online.de/digital/aktuelles/id_101589430/starship-testflug-spacex-faengt-erstmals-beide-raketenstufen-ein.html",
+   "source": "t-online.de",
+   "topic": "spacex",
+   "published": "2026-12-22T12:46:00Z",
+   "fetchedAt": "2026-12-23T04:05:20Z",
+   "summary": "SpaceX ist ein wegweisender Testflug mit seiner Riesenrakete Starship gelungen. Erstmals wurden beide Raketenstufen nach dem Start wieder aufgefangen.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.UCHSaq5mgM8QP7kui_RX2w&pid=News"
   },
   {
    "id": "7333aaedcd556cbd",
@@ -11609,19 +11624,6 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.oF7-OCWH-9yYIMZj7rsjYg&pid=News"
-  },
-  {
-   "id": "3ef840b7903638ff",
-   "title": "US regulator kicks off stablecoin licensing under new federal rules",
-   "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-14T21:51:41Z",
-   "fetchedAt": "2026-12-14T22:05:24Z",
-   "summary": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V6A6WY314T41SDT4DS9WB6/hi-the-defi-stack-stablecoins-exchanges-synthetics-money-markets-and-insurance-spain.jpg"
   }
  ]
 }
