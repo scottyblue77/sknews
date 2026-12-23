@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-23T18:05:22Z",
+ "generatedAt": "2026-12-23T19:05:24Z",
  "articles": [
+  {
+   "id": "5d7b74da1a76258e",
+   "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+   "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-23T19:00:13Z",
+   "fetchedAt": "2026-12-23T19:05:24Z",
+   "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJ1EAV9XZDRVHSKFM1785MA/frustrated-expression.png"
+  },
+  {
+   "id": "dd0669ac94eab687",
+   "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+   "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-23T18:08:28Z",
+   "fetchedAt": "2026-12-23T19:05:24Z",
+   "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHXMHPPJE8GRHGXE5GPC3MS/hi-why-the-ukraine-is-one-of-the-most-crypto-friendly-countries-in-the-world.png"
+  },
   {
    "id": "18aca444795a39dc",
    "title": "Tesla Cybercab drives itself to owner’s house, completing first delivery autonomously",
@@ -213,6 +239,37 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH3WVRMCGPMA6JBS4AXJJDK/hi-france-is-taking-steps-towards-a-cbdc-pushing-for-an-eu-token2.jpg"
   },
   {
+   "id": "56a4bd1e41819eab",
+   "title": "SpaceX: Drohnen in Ukraine nutzen Starlink unerlaubt",
+   "url": "https://orf.at/stories/3451902/",
+   "source": "Österreichischer Rundfunk",
+   "topic": "spacex",
+   "published": "2026-12-23T10:23:00Z",
+   "fetchedAt": "2026-12-23T19:05:24Z",
+   "summary": "Der Streit zwischen der Ukraine und dem Raumfahrtunternehmen SpaceX über die militärische Nutzung des Satellitennetzwerks Starlink geht in die nächste Runde. Der Konzern von Elon Musk teilte heute mit ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://orf.at/mojo/1_4_1/storyserver//news/common/images/og-fallback-news.png",
+   "imgTried": true
+  },
+  {
+   "id": "b8fed432e20d61b4",
+   "title": "SpaceX: Drohnen in der Ukraine nutzen Starlink unerlaubt",
+   "url": "https://www.msn.com/de-de/nachrichten/other/spacex-drohnen-in-der-ukraine-nutzen-starlink-unerlaubt/ar-AA2kdSXc",
+   "source": "Reuters via MSN",
+   "topic": "spacex",
+   "published": "2026-12-23T10:12:25Z",
+   "fetchedAt": "2026-12-23T19:05:24Z",
+   "summary": "Bangalore, 23. Dez (Reuters) - Der Streit zwischen der Ukraine und dem Raumfahrtunternehmen SpaceX über die militärische Nutzung des Satelliten-Netzwerks Starlink geht in die nächste Runde. Der Konzer ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.yMBtZxpFzom_h35G_ilNlg&pid=News"
+  },
+  {
    "id": "d7233380a021c971",
    "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -226,6 +283,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M45MNAH6T9X0V6SRTWP10EC6/bitcoin-lazer-eyes-and-bull-run-graph-6.jpg"
   },
   {
+   "id": "02faeb796f6b0516",
+   "title": "Tesla Assisted Driving: Deutschland erteilt Genehmigung für Fahrerassistenzsystem",
+   "url": "https://www.deskmodder.de/blog/2026/12/23/tesla-assisted-driving-deutschland-erteilt-genehmigung-fuer-fahrerassistenzsystem/",
+   "source": "Deskmodder.de",
+   "topic": "tesla",
+   "published": "2026-12-23T09:32:00Z",
+   "fetchedAt": "2026-12-23T19:05:24Z",
+   "summary": "Tesla Assisted Driving ist seit dem 22. Dezember in Deutschland genehmigt. Die Freischaltung erfolgt per Software-Update für kompatible Fahrzeuge.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.KaZDt81V1IDgDe0kNEn-TA&pid=News"
+  },
+  {
    "id": "d7e3e0e53d13c9f8",
    "title": "China takes another swing at Bitcoin mining, this time targets rig production",
    "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -237,6 +309,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAGZK0BCC3GCVVZ2WZE50ZB1/hi-china-mining-ban-1.jpg"
+  },
+  {
+   "id": "d1cd68b262539cb7",
+   "title": "Dax setzt Gewinnserie fort – und schließt über 26.000-Punkte-Marke",
+   "url": "https://www.msn.com/de-de/finanzen/top-aktien/dax-setzt-gewinnserie-fort-und-schlie%C3%9Ft-%C3%BCber-26-000-punkte-marke/ar-AA2kb8rr",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-23T08:59:48Z",
+   "fetchedAt": "2026-12-23T19:05:24Z",
+   "summary": "Dax setzt Gewinnserie fort – und schließt über 26.000-Punkte-Marke ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ITw229scIoAVmYoKwrdOlw&pid=News"
   },
   {
    "id": "aa66ce761eae5563",
@@ -11574,87 +11661,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XG0QYEBFZGMX2DMHA0TF9W/hi-why-weisdomtree-needs-a-stablecoin-1.png"
-  },
-  {
-   "id": "5a39245eb49afec6",
-   "title": "Aktien Frankfurt: Dax pendelt um 25.000 Punkte - Hoffnung auf US-Erholung",
-   "url": "https://www.onvista.de/news/2026/12-16-aktien-frankfurt-dax-pendelt-um-25-000-punkte-hoffnung-auf-us-erholung-0-10-26593204",
-   "source": "onvista",
-   "topic": "aktien",
-   "published": "2026-12-15T21:20:00Z",
-   "fetchedAt": "2026-12-16T14:05:20Z",
-   "summary": "FRANKFURT (dpa-AFX) - Der Dax ist zur Wochenmitte abermals klar unter 25.000 Punkten gerutscht. Der deutsche Leitindex schaffte es in der Hoffnung auf eine Kurserholung an den US-Börsen aber bis zum ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.onvista.de/og/onvista.png?v=2",
-   "imgTried": true
-  },
-  {
-   "id": "c364cc904889cdb3",
-   "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-   "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-15T21:10:26Z",
-   "fetchedAt": "2026-12-15T22:05:09Z",
-   "summary": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg"
-  },
-  {
-   "id": "80df09b04a1ec42d",
-   "title": "Bank of England lays out final terms for sterling stablecoins",
-   "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-15T20:44:48Z",
-   "fetchedAt": "2026-12-15T21:05:10Z",
-   "summary": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XGRRP6GN64XH04RTCZYX8X/bank-of-england-backdrop.png"
-  },
-  {
-   "id": "c529723a25b5abdb",
-   "title": "New Season 3 Dungeon Testing Starts Today in 12.2 PTR",
-   "url": "https://www.wowhead.com/news=384245/new-season-3-dungeon-dungeon-testing-starts-today-in-12-2-ptr",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-15T19:10:59Z",
-   "fetchedAt": "2026-12-15T20:05:10Z",
-   "summary": "Blizzard has announced testing for the new dungeon coming in Patch 12.2, Thraegar's Stand! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56488-new-season-3-dungeon-dungeon-testing-starts-today-in-12-2-ptr.jpg"
-  },
-  {
-   "id": "36e4370004a4141b",
-   "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-   "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-15T19:10:43Z",
-   "fetchedAt": "2026-12-15T20:05:10Z",
-   "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XBHTBG27V5J82PSB79CA0S/hi-ethereums-fusaka-upgrade-set-for-november-what-you-need-to-know.jpg"
-  },
-  {
-   "id": "79945f9cb079bf17",
-   "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
-   "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-15T18:19:39Z",
-   "fetchedAt": "2026-12-15T19:05:08Z",
-   "summary": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X7YSAKQT3DAWFY0D4A6B4J/hi-others-are-making-a-push-to-build-crypto-infrastructure-as-stablecoin-expands-distribution.jpg"
   }
  ]
 }
