@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-24T20:05:23Z",
+ "generatedAt": "2026-12-24T21:05:23Z",
  "articles": [
+  {
+   "id": "8fe2bcadb6fe8e25",
+   "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
+   "url": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-24T20:41:08Z",
+   "fetchedAt": "2026-12-24T21:05:23Z",
+   "summary": "Tesla has released a new video showcasing the premier feature of Full Self-Driving (Supervised) version 15.2, which is Manual Parking Spot and Parking Orientation selection, bringing closure to perhaps one of the final complaints of the suite. Parking while using Tesla Full Self-",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-fsd-15-2-spot-selection-1000x600.jpg",
+   "imgTried": true
+  },
   {
    "id": "6128dcbd54127aca",
    "title": "Prot Paladins' Tier is Simple but Strong in Patch 12.2",
@@ -404,6 +418,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "7681246d133e65de",
+   "title": "30 Dax Unternehmen News: Aktuelle Nachrichten zur Dax-30-Liste",
+   "url": "https://www.wiwo.de/themen/die-30-dax-unternehmen",
+   "source": "WirtschaftsWoche",
+   "topic": "aktien",
+   "published": "2026-12-24T01:33:00Z",
+   "fetchedAt": "2026-12-24T21:05:23Z",
+   "summary": "Der Deutsche Aktienindex (DAX) listet die 30 bedeutendsten deutschen Börsenunternehmen auf. Zur aktuellen Dax-30-Liste gehören unter anderem Bayer, SAP, Wirecar ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.SbVeI1He2ugdCupHVJXIUQ&pid=News"
   },
   {
    "id": "bca74cce751e4243",
@@ -11649,39 +11678,6 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.NbNEdfu0UpTIc7VhRlRZzg&pid=News"
-  },
-  {
-   "id": "dd831c8001dd4b77",
-   "title": "DAX – Zurückeroberung des GD 200 im Fokus",
-   "url": "https://www.onvista.de/news/2026/12-17-dax-zurueckeroberung-des-gd-200-im-fokus-0-0-26593567",
-   "source": "onvista",
-   "topic": "aktien",
-   "published": "2026-12-16T16:00:00Z",
-   "fetchedAt": "2026-12-17T09:05:19Z",
-   "summary": "Im Durchschnitt erleiden 7 von 10 Kleinanlegern Verluste beim Handel mit Turbo-Zertifikaten. Turbo-Zertifikate sind hoch risikoreiche Produkte und nicht für langfristige Anlagestrategien geeignet. Die",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.onvista.de/og/onvista.png?v=2",
-   "imgTried": true
-  },
-  {
-   "id": "752b0d185cb68012",
-   "title": "Aktuell: Tesla Cybertruck übersteht in Bolivien Schusswaffen-Angriff – dank Extra-Panzerung?",
-   "url": "https://teslamag.de/category/news",
-   "source": "Teslamag.de",
-   "topic": "tesla",
-   "published": "2026-12-16T16:00:00Z",
-   "fetchedAt": "2026-12-19T06:05:17Z",
-   "summary": "Die Zukunft von Tesla liegt nicht in Elektroautos, ließ CEO Elon Musk bei der Hauptversammlung des Unternehmens am Donnerstag ein weiteres Mal wissen. Stattdessen werde Tesla wohl 80 Prozent seines ...",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab",
-    "Tesla FSD",
-    "Tesla Roadster"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.a3Iq5n5JxYDakalvC-CEew&pid=News"
   }
  ]
 }
