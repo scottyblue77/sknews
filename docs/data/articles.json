@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-24T18:05:24Z",
+ "generatedAt": "2026-12-24T19:05:24Z",
  "articles": [
+  {
+   "id": "1110d4d204fe4d86",
+   "title": "First Cybercab owner shares his experience in short vlogs (manual driving, software version, Tesla Reality View, frunk, more)",
+   "url": "https://www.teslaoracle.com/2026/12/24/first-cybercab-owner-shares-his-experience-in-short-vlogs-manual-driving-software-version-tesla-reality-view-frunk-more/",
+   "source": "teslaoracle.com",
+   "topic": "tesla",
+   "published": "2026-12-24T19:02:41Z",
+   "fetchedAt": "2026-12-24T19:05:24Z",
+   "summary": "Tesla (TSLA) and its CEO, Elon Musk, achieved another milestone this year, selling the fully autonomous Cybercab electric vehicle for under $30K before the end of 2026. The Tesla Cybercab has no steering wheel, accelerator, or brake pedal. The car is basically designed for autono",
+   "via": "https://www.teslaoracle.com/feed/",
+   "matched": [],
+   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Matt-Holm-Cybercab-Owner-Austin-TX-1024x680.jpg"
+  },
+  {
+   "id": "41f4b1d08989793c",
+   "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+   "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-24T18:00:00Z",
+   "fetchedAt": "2026-12-24T19:05:24Z",
+   "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg"
+  },
   {
    "id": "f625189547b7db0b",
    "title": "Neues vom Finanzplatz: Finanzaufsicht warnt Altersvorsorgesparer vor übertriebener Eile",
@@ -11657,34 +11683,6 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "79c16718c5b765ae",
-   "title": "Am Freitag: Der Hexensabbat wirbelt die Kurse durcheinander",
-   "url": "https://www.faz.net/aktuell/finanzen/hexensabbat-was-anleger-am-verfallstag-beim-dax-und-an-der-wall-street-erwartet-201780752.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-16T14:43:54Z",
-   "fetchedAt": "2026-12-16T15:05:12Z",
-   "summary": "Am Freitag ist es so weit: Der Hexensabbat steht an, dann verfallen Optionen und Kontrakte, was die Kurse bewegen wird. Ein Ausblick.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://media0.faz.net/image/7ad4df5d976a/w3000h1687x0y384/201502/431.0.35041949/alljaehrlich-feiern-die.webp"
-  },
-  {
-   "id": "4106ebd60e33c4f9",
-   "title": "Not Much to Say About Vengeance's 2-Set, but the 4-Set is Interesting in Patch 12.2",
-   "url": "https://www.wowhead.com/news=384257/not-much-to-say-about-vengeances-2-set-but-the-4-set-is-interesting-in-patch-12",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-16T14:00:00Z",
-   "fetchedAt": "2026-12-16T14:05:20Z",
-   "summary": "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Vengeance Demon Hunter expert, Itamae, dives into the details about the design and implementation of the Dance of the Shivarra. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56507-not-much-to-say-about-vengeances-2-set-but-the-4-set-is-interesting-in-patch-12.jpg"
   }
  ]
 }
