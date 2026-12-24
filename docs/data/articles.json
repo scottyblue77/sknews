@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-24T01:05:24Z",
+ "generatedAt": "2026-12-24T02:05:23Z",
  "articles": [
+  {
+   "id": "137529732cafd53e",
+   "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+   "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+   "source": "spaceflightnow.com",
+   "topic": "spacex",
+   "published": "2026-12-24T01:34:58Z",
+   "fetchedAt": "2026-12-24T02:05:23Z",
+   "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response Christmas Eve spacewalk to begin a complex pump replacement.",
+   "via": "https://spaceflightnow.com/feed/",
+   "matched": [],
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg"
+  },
+  {
+   "id": "bca74cce751e4243",
+   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+   "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-24T01:28:26Z",
+   "fetchedAt": "2026-12-24T02:05:23Z",
+   "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJTDWS015EBRKM2T5WZGG3N/not-like-before-digital-currencies-debut-amid-covid-19.jpg"
+  },
   {
    "id": "57ccf0350b107c8f",
    "title": "5 unsettling ways AI could change privacy forever",
@@ -163,6 +189,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.UIDv5_DGmJQv60HUVNPr7g&pid=News"
+  },
+  {
+   "id": "b79b755041eae895",
+   "title": "SpaceX: Starlink-Tempolimit in Ukraine teilweise aufgehoben",
+   "url": "https://www.augsburger-allgemeine.de/politik/ukraine-krieg-spacex-starlink-tempolimit-in-ukraine-teilweise-aufgehoben-115950424",
+   "source": "Augsburger Allgemeine",
+   "topic": "spacex",
+   "published": "2026-12-23T15:12:00Z",
+   "fetchedAt": "2026-12-24T02:05:23Z",
+   "summary": "Einschränkungen für das Tempo, mit dem sich Terminals des Satelliten-Internets Starlink bewegen durften, sorgte für Aufruhr in der Ukraine. Elon Musks Betreiberfirma SpaceX erklärt sich nun.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.TWUPMc3sMpNCai4fPg9hXA&pid=News"
   },
   {
    "id": "8656b9b80036c0a1",
@@ -2161,6 +2202,22 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.q0xiYIQ2U6WBQPn2qGmXIQ&pid=News"
+  },
+  {
+   "id": "31778fbc93819252",
+   "title": "Xtrackers S&P 500 Equal Weight ETF 1C",
+   "url": "https://www.finanzen.net/etf/xtrackers-sp-500-equal-weight-etf-1c-ie00blnmyc90",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-22T14:12:00Z",
+   "fetchedAt": "2026-12-24T02:05:23Z",
+   "summary": "So investiert der Xtrackers S&P 500 Equal Weight UCITS ETF 1C: Das Anlageziel besteht darin, die Wertentwicklung des S&P 500 (R ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "4bf351c09fd6e25c",
@@ -11615,66 +11672,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.gNKM7pW0BkkYQAX0v55SEg&pid=News"
-  },
-  {
-   "id": "979716bc7ddd6093",
-   "title": "„Es wird ungemütlich“: DAX kämpft um die 25.000-Punkte-Marke",
-   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/es-wird-ungemuetlich-dax-kaempft-um-die-25000-punkte-marke-20472500.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-16T01:34:00Z",
-   "fetchedAt": "2026-12-17T10:05:20Z",
-   "summary": "Der Dow Jones hat sein Jahresplus 2026 verloren. Der DAX kämpft um 25.000 Punkte und die 200-Tage-Linie. Diese Marken zählen jetzt.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.OMJ9n0U76TJ3vV3IokGvjQ&pid=News"
-  },
-  {
-   "id": "da903313e3f9d572",
-   "title": "S&P 500 2026: Alle Wall-Street-Prognosen lagen zu hoch",
-   "url": "https://www.aktiencheck.de/artikel/sp-500-2026-alle-wall-street-prognosen-lagen-zu-hoch",
-   "source": "aktiencheck.de",
-   "topic": "aktien",
-   "published": "2026-12-16T01:28:00Z",
-   "fetchedAt": "2026-12-16T23:05:25Z",
-   "summary": "Acht Großbanken gaben für den S&P 500 Jahresziele zwischen 7.100 und 8.000 Punkten aus. Zwei Wochen vor Silvester steht der Index bei 6.985 Punkten und unter ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.EscDNLil_tyv7o_TfRABiA&pid=News"
-  },
-  {
-   "id": "e4a6628e6d87ca97",
-   "title": "Der Börsen-TagDax muss kämpfen",
-   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-muss-kaempfen-id31650636.html",
-   "source": "n-tv",
-   "topic": "aktien",
-   "published": "2026-12-16T01:17:00Z",
-   "fetchedAt": "2026-12-18T13:05:16Z",
-   "summary": "Der Dax muss um die 25.000er-Marke kämpfen. Der deutsche Börsenleitindex notiert aktuell im Bereich von 25.040 Punkten, nachdem er gestern mit einem Abschlag von 0,9 Prozent und 25.142 Zählern geschlo ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.iJN3JwM9EIVJ-aC2V0XdRg&pid=News"
-  },
-  {
-   "id": "b542dce3d04a8c4d",
-   "title": "Dax sinkt trotz KI-Erholung - Rheinmetall am Indexende",
-   "url": "https://www.onvista.de/news/2026/12-16-dax-sinkt-trotz-ki-erholung-rheinmetall-am-indexende-41121301-19-26593322",
-   "source": "onvista",
-   "topic": "aktien",
-   "published": "2026-12-16T00:55:00Z",
-   "fetchedAt": "2026-12-18T03:05:11Z",
-   "summary": "Der Dax hat am Mittwoch seine Talfahrt fortgesetzt. Nachdem er schon zu Beginn unter ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.7fSSfIkwpoXXptqBSG5zGA&pid=News"
   }
  ]
 }
