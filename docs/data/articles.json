@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-24T02:38:49Z",
+ "generatedAt": "2026-12-24T03:05:22Z",
  "articles": [
+  {
+   "id": "2f18908acd4545f5",
+   "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+   "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-24T02:53:07Z",
+   "fetchedAt": "2026-12-24T03:05:22Z",
+   "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7WNFYH0FRWPZX615E3RNKNQ/sponsored-marina-bay-sand-singapore-light-water11-1.jpg"
+  },
   {
    "id": "137529732cafd53e",
    "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
@@ -763,6 +776,21 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.KrZFLZPGo8WflAe_KhUTFQ&pid=News"
+  },
+  {
+   "id": "35bdabb79850a7f3",
+   "title": "Banker rechnen für 2027 mit Dividendenzahlungen der Dax-Unternehmen in Rekordhöhe",
+   "url": "https://www.deutschlandfunk.de/banker-rechnen-fuer-2027-mit-dividendenzahlungen-der-dax-unternehmen-in-rekordhoehe-100.html",
+   "source": "Deutschlandfunk",
+   "topic": "aktien",
+   "published": "2026-12-23T05:44:00Z",
+   "fetchedAt": "2026-12-24T03:05:22Z",
+   "summary": "Aktionäre der 40 Unternehmen im Deutschen Aktienindex können einer Untersuchung zufolge im kommenden Jahr mit Dividendenzahlungen in Rekordhöhe rechnen.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.IXEuXZ8OQgtM0WthNkFkxg&pid=News"
   },
   {
    "id": "4f662cce28a6f3bb",
@@ -11644,34 +11672,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
-  },
-  {
-   "id": "f38bcd74474c0a57",
-   "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-   "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-16T01:55:33Z",
-   "fetchedAt": "2026-12-16T02:05:11Z",
-   "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Y8WRA2RA2W42RENSDEAH05/hi-dr-reichentals-digital-future-quantum-computing.jpg"
-  },
-  {
-   "id": "1da6d6948a70e3b7",
-   "title": "Dow-Jahresgewinn weg: Fällt jetzt der DAX?",
-   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/dow-jahresgewinn-weg-faellt-jetzt-der-dax-20472500.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-16T01:54:00Z",
-   "fetchedAt": "2026-12-16T10:05:14Z",
-   "summary": "Der Dow Jones hat sein Jahresplus 2026 verloren. Der DAX kämpft um 25.000 Punkte und die 200-Tage-Linie. Diese Marken zählen jetzt.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.pWrSlBXRhXUHbcUY2O_1RQ&pid=News"
   }
  ]
 }
