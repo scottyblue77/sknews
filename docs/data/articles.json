@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-24T13:05:37Z",
+ "generatedAt": "2026-12-24T14:05:22Z",
  "articles": [
+  {
+   "id": "4f016fe26f307d2d",
+   "title": "Emergency spacewalk begins to replace failed space station coolant pump",
+   "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+   "source": "spaceflightnow.com",
+   "topic": "spacex",
+   "published": "2026-12-24T13:35:32Z",
+   "fetchedAt": "2026-12-24T14:05:22Z",
+   "summary": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an ammonia pump that failed Monday, shutting down one of two coolant loops that are used to keep the lab's electronics from o",
+   "via": "https://spaceflightnow.com/feed/",
+   "matched": [],
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261224-spacewalkers.jpg"
+  },
   {
    "id": "a5f027f7b522dad9",
    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
@@ -67,6 +80,21 @@
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-downtown-dallas-row.jpg"
   },
   {
+   "id": "ebecc7bd5fa60f8d",
+   "title": "Tesla koppelt FSD-Probeabo künftig ans Update",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-probeabo-startet-nach-software-update",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-24T05:17:00Z",
+   "fetchedAt": "2026-12-24T14:05:22Z",
+   "summary": "Mit dem Softwareupdate 2026.44 hatte Tesla FSD v14.3 und v14.3 Lite bereits zum Standard für neue Abonnenten und Testnutzer gemacht. Hat ein Fahrzeug dieses Update noch nicht installiert, kann die ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.LJpIiy-KoS0wPOGEGuyRJA&pid=News"
+  },
+  {
    "id": "0f8f4416a43da896",
    "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
    "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -121,6 +149,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.xuAqFCF_BtHjeQbZjmGM1A&pid=News"
+  },
+  {
+   "id": "af8b5a5762ea55f4",
+   "title": "Tesla Assistiertes Fahren – Verkehrsministerium gibt das System frei",
+   "url": "https://www.bild.de/leben-wissen/auto/tesla-assistiertes-fahren-verkehrsministerium-gibt-das-system-frei-6b2bd076a11b8fcd31847173",
+   "source": "BILD.de",
+   "topic": "tesla",
+   "published": "2026-12-24T02:13:00Z",
+   "fetchedAt": "2026-12-24T14:05:22Z",
+   "summary": "Tesla bietet das System im Abo für 99 Euro pro Monat an. Ein Jahr Nutzung kostet somit 1188 Euro. Das Abo ist monatlich kündbar. Voraussetzung ist die vierte Generation der Auto-Hardware, auch HW4 ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.T23DxoFpLjkOp77bexG7Dg&pid=News"
   },
   {
    "id": "a622471212aaf10e",
@@ -878,7 +921,8 @@
    "summary": "Tesla Assisted Driving ist seit dem 22. Dezember in Deutschland genehmigt. Die Freischaltung erfolgt per Software-Update für kompatible Fahrzeuge.",
    "via": "Suche: Tesla FSD",
    "matched": [
-    "Tesla FSD"
+    "Tesla FSD",
+    "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.KaZDt81V1IDgDe0kNEn-TA&pid=News"
   },
@@ -1054,6 +1098,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/a22ecb9f213c/w4324h2432x0y272/202612/28e85c5c-f7da-4c95-92d7-9af2e06747d7/zupackend-unicredit-chef.webp"
+  },
+  {
+   "id": "550079599b46966a",
+   "title": "Dividenden-Rekord: Dax-Aktionäre freuen sich über hohe Ausschüttungen",
+   "url": "https://www.t-online.de/finanzen/boersen-news/id_101589886/dividenden-rekord-dax-aktionaere-freuen-sich-ueber-hohe-ausschuettungen.html",
+   "source": "t-online.de",
+   "topic": "aktien",
+   "published": "2026-12-23T07:17:00Z",
+   "fetchedAt": "2026-12-24T14:05:22Z",
+   "summary": "Die meisten Konzerne in Dax und MDax erhöhen für das Geschäftsjahr 2026 voraussichtlich die Gewinnausschüttung für ihre Anteilseigner. Doch bei einigen Unternehmen gehen Aktionäre leer aus.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.5j_JfBQZNLtFmcgw89uinQ&pid=News"
   },
   {
    "id": "618588ddff7bae48",
@@ -1401,6 +1460,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.im6w2q5EVIEIwcKnIJojBg&pid=News"
+  },
+  {
+   "id": "cdc9660b647ee8bf",
+   "title": "Startseite Wirtschaft Technologie Tesla-Fahrassistent erhält Zulassung in Deutschland",
+   "url": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
+   "source": "tagesschau.de",
+   "topic": "tesla",
+   "published": "2026-12-23T03:19:00Z",
+   "fetchedAt": "2026-12-24T14:05:22Z",
+   "summary": "E-Autos des Herstellers Tesla dürfen ab sofort auch mit dem Fahr-Assistenz-System TAD auf deutschen Straßen unterwegs sein. Es gilt als Vorstufe zu autonomem Fahren. Deutsche Autobauer sind schon eine ...",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.k6DbZSdKf-TflCsWCQw2OA&pid=News"
   },
   {
    "id": "16fd6d51926cd285",
@@ -2571,6 +2645,21 @@
    "image": "https://www.bing.com/th?id=ONUT.sPvlHfTYQtPYrIamEqGc0w&pid=News"
   },
   {
+   "id": "146904780a8eb5d8",
+   "title": "Das erste Börsenjahr 2026 brachte für Anleger Höhenflüge und Abstürze. Ein Überblick über die fünf stärksten Gewinner im DAX des Jahres 2026.",
+   "url": "https://www.wallstreet-online.de/aktien/aktienkurse",
+   "source": "wallstreet-online",
+   "topic": "aktien",
+   "published": "2026-12-22T16:01:00Z",
+   "fetchedAt": "2026-12-24T14:05:22Z",
+   "summary": "Wenn die Feiertage beginnen, hoffen Anleger auf die Weihnachtsrallye. Historisch spricht einiges für steigende Kurse. Doch ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.SLpVuOrnpEDshBfTJc4vIw&pid=News"
+  },
+  {
    "id": "a63d648f271cce3c",
    "title": "Kill Command Feels More Impactful with Beast Mastery's Tier Set in Patch 12.2",
    "url": "https://www.wowhead.com/news=384324/kill-command-feels-more-impactful-with-beast-masterys-tier-set-in-patch-12-2",
@@ -3104,6 +3193,21 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.hXRDiUQj4CpMZW6eunsEEQ&pid=News"
+  },
+  {
+   "id": "49ffd6afe3ab0cfa",
+   "title": "Der Börsen-TagDax ist vor Weihnachten gut drauf",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-ist-vor-Weihnachten-gut-drauf-id31672961.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-22T09:38:00Z",
+   "fetchedAt": "2026-12-24T14:05:22Z",
+   "summary": "\"Die Rally kann unabhängig von den zugrunde liegenden Risiken stattfinden, das ist der Zauber der Weihnachtsrally\", kommentierte Ipek Ozkardeskaya von Swissquote. \"Unsere historische Auswertung seit 1 ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.nf4pc3bDCT9f7aajjvIXeQ&pid=News"
   },
   {
    "id": "dca92e29d827f3c3",
@@ -11575,107 +11679,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.zVw7vFYKpwJ5iSmYsLwPgQ&pid=News"
-  },
-  {
-   "id": "7681246d133e65de",
-   "title": "30 Dax Unternehmen News: Aktuelle Nachrichten zur Dax-30-Liste",
-   "url": "https://www.wiwo.de/themen/die-30-dax-unternehmen",
-   "source": "WirtschaftsWoche",
-   "topic": "aktien",
-   "published": "2026-12-16T09:51:00Z",
-   "fetchedAt": "2026-12-18T11:05:17Z",
-   "summary": "Der Deutsche Aktienindex (DAX) listet die 30 bedeutendsten deutschen Börsenunternehmen auf. Zur aktuellen Dax-30-Liste gehören unter anderem Bayer, SAP, Wirecar",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.SbVeI1He2ugdCupHVJXIUQ&pid=News"
-  },
-  {
-   "id": "a6b3b255a542f100",
-   "title": "KI-Aktien stürzen ab: Warum der S&P 500 sein Jahresplus zu verlieren droht",
-   "url": "https://www.msn.com/de-de/nachrichten/other/ki-aktien-st%C3%BCrzen-ab-warum-der-s-p-500-sein-jahresplus-zu-verlieren-droht/ar-AA2jGTeS",
-   "source": "Business Insider Deutschland via MSN",
-   "topic": "aktien",
-   "published": "2026-12-16T09:22:00Z",
-   "fetchedAt": "2026-12-16T21:05:29Z",
-   "summary": "Der S&P 500 liegt am Mittwoch im Plus, hält sein Jahresplus aber nur mit Mühe. Eine Verlustserie bei KI-Werten hat die Indizes nach unten gezogen und gefährdet den Bullenmarkt bis zum Jahresende. Ein ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.uWspgEfzxNl3UqAeCajkrw&pid=News"
-  },
-  {
-   "id": "6ef5cc26bc8de493",
-   "title": "ETF-Rente: Union Investment kapituliert vor dem Billigwettbewerb",
-   "url": "https://www.manager-magazin.de/finanzen/etf-rente-union-investment-kapituliert-vor-dem-billigwettbewerb-a-173f4c91-f616-4c90-bd54-e0351c1b4cde#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-16T09:05:00Z",
-   "fetchedAt": "2026-12-16T10:05:14Z",
-   "summary": "Gestern vor ruinöser Rabattschlacht gewarnt, heute selbst unter den Billigheimern: Auch Union Investment legt nun ein Altersvorsorgeprodukt fast zum Nulltarif auf – und fällt auch gleich noch beim Thema passive ETFs um.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/0b336e04-2722-48d5-9d17-417c99265123_w520_r2.08_fpx66.67_fpy50.jpg"
-  },
-  {
-   "id": "a12a13eee2b0ef35",
-   "title": "S&P 500: Seltenes Sentiment-Setup mit 13,5% im Schnitt",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/s-p-500-seltenes-sentiment-setup-mit-13-5-im-schnitt/vi-AA2cNSmu",
-   "source": "Mario Lochner via MSN",
-   "topic": "aktien",
-   "published": "2026-12-16T08:50:37Z",
-   "fetchedAt": "2026-12-18T12:05:16Z",
-   "summary": "Mario Lochner erklärt, warum trotz Zinserhöhungen auf 3,75 bis 4% und Ölpreisen über 100 Dollar viele Negativfaktoren bereits eingepreist sein könnten. Er zeigt das seltene Sentiment-Setup und ordnet ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.KdbEIH1GpaigVxlWI_j3IQ&pid=News"
-  },
-  {
-   "id": "7db06811b5df94c2",
-   "title": "Aktien Frankfurt: Dax rutscht unter 25.000 Punkte – Hoffnung auf US-Erholung",
-   "url": "https://www.wiwo.de/finanzen/boerse/aktien-frankfurt-dax-rutscht-unter-25.000-punkte-hoffnung-auf-us-erholung/100278370.html",
-   "source": "WirtschaftsWoche",
-   "topic": "aktien",
-   "published": "2026-12-16T08:46:00Z",
-   "fetchedAt": "2026-12-16T22:05:26Z",
-   "summary": "Die Sorgen um die Konjunktur und die Ungewissheit um KI- und Zinsentwicklungen sorgen auch an der Börse für Vorsicht. Doch es gibt auch Gewinner.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.8tPJU7Pk4f0NVmQw_YqCDw&pid=News"
-  },
-  {
-   "id": "98a1eb9e29cf6a4f",
-   "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-16T08:43:09Z",
-   "fetchedAt": "2026-12-16T09:05:09Z",
-   "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YTJGGNB3YX44HJRSSBEQG6/hi-what-bitcoins-funding-rate-really-tells-you-1.jpg"
-  },
-  {
-   "id": "bd6359cabe027cf5",
-   "title": "Tesla AI4: Jedes Auto soll zum Robotaxi werden",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-ai4-jedes-auto-soll-zum-robotaxi-werden",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-12-16T08:28:00Z",
-   "fetchedAt": "2026-12-16T21:05:29Z",
-   "summary": "Elon Musk erklärt alle Tesla mit AI4-Hardware für grundsätzlich Robotaxi-fähig. Für Besitzer ist das dennoch kein Sofortstart, denn ...",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Cm3C9kKU7CfI_VNyIGXOxA&pid=News"
   }
  ]
 }
