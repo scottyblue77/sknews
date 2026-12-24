@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T05:05:22Z",
+ "generatedAt": "2026-12-24T06:05:37Z",
  "articles": [
   {
    "id": "0f8f4416a43da896",
@@ -327,7 +327,9 @@
    "fetchedAt": "2026-12-23T14:05:21Z",
    "summary": "Der Verpackungshersteller hat eine harte Sanierung hinter sich. Kurz vor Weihnachten durfte die Aktie in den SDAX zurück – und plötzlich gibt es sogar Kaufinteresse fürs ganze Unternehmen.",
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
+   "matched": [
+    "DAX"
+   ],
    "image": "https://media0.faz.net/image/76d072bdb494/w9504h5346x0y495/202608/43601.0.2469193947/injektionsflaeschchen-werden.webp"
   },
   {
@@ -661,6 +663,21 @@
    "image": "https://www.bing.com/th?id=ONUT.8xD1jGx3qR9MOaw7DXPaGw&pid=News"
   },
   {
+   "id": "b6a65b98d80d8b88",
+   "title": "Krieg in der Ukraine: SpaceX hebt Tempobegrenzung von Starlink in der Ukraine teilweise auf",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/spacex-starlink-drosselung-ukraine-drohnen-russland",
+   "source": "ZEIT ONLINE",
+   "topic": "spacex",
+   "published": "2026-12-23T08:15:00Z",
+   "fetchedAt": "2026-12-24T06:05:37Z",
+   "summary": "SpaceX hat erstmals zugegeben, die Geschwindigkeit von Starlink in der Ukraine gedrosselt zu haben. Teilweise sei das nun aufgehoben, teilte das Unternehmen mit.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.BcFWUrdU_ht50g274T56xA&pid=News"
+  },
+  {
    "id": "21e754e92be11176",
    "title": "Tesla Cybercab: App zeigt neue Besitzerfunktionen",
    "url": "https://www.elektroquatsch.de/artikel/tesla-cybercab-app-besitzerfunktionen-parken",
@@ -834,6 +851,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.IXEuXZ8OQgtM0WthNkFkxg&pid=News"
+  },
+  {
+   "id": "8d13b9e48982c4c6",
+   "title": "Der Börsen-TagDax legt vor Weihnachten kräftig zu",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-legt-vor-Weihnachten-kraeftig-zu-id31675633.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-23T05:40:00Z",
+   "fetchedAt": "2026-12-24T06:05:37Z",
+   "summary": "Der Dax setzt am letzten Handelstag vor Weihnachten seine Erholung fort. Der Leitindex gewinnt fast 1,5 Prozent auf 26.287 Punkte. Seit vergangenem Mittwoch summiert sich das Plus damit auf rund sechs ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.12zjAgETR3gldMLU_sZPIQ&pid=News"
   },
   {
    "id": "4f662cce28a6f3bb",
@@ -11642,34 +11674,6 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.T-RrC0wnfdlKKHg5NkJLhA&pid=News"
-  },
-  {
-   "id": "46f48238680cd4a3",
-   "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-   "url": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-16T03:29:45Z",
-   "fetchedAt": "2026-12-16T04:05:09Z",
-   "summary": "Turkish news agency İhlas Haber Ajansı listed Sirer’s X handle among accounts allegedly used by suspects to direct users to prediction markets.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YC1H3CN4X0JFES9TVV899Z/emin-gun-sirer.png"
-  },
-  {
-   "id": "abbd873025ee1635",
-   "title": "Börse: Dax droht erstes Verlustjahr seit 2022",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/b%C3%B6rse-dax-droht-erstes-verlustjahr-seit-2022/ar-AA2jEcJW",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-12-16T03:10:12Z",
-   "fetchedAt": "2026-12-16T12:05:22Z",
-   "summary": "Der Dax fällt unter die Marke von 25.000 Zählern, die Gewinne seit Jahresbeginn schmelzen dahin. Gegen den Trend legen Infineon-Aktien zu. In der zweiten Reihe sind Gerresheimer gefragt.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
   }
  ]
 }
