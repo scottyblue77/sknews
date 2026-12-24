@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T11:05:23Z",
+ "generatedAt": "2026-12-24T12:05:23Z",
  "articles": [
   {
    "id": "dbe6b900e8e28430",
@@ -123,6 +123,22 @@
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg"
   },
   {
+   "id": "0d22869ef74e5a03",
+   "title": "Die besten DAX-Werte für ein Basis-Investment",
+   "url": "https://www.msn.com/de-de/nachrichten/other/die-besten-dax-werte-f%C3%BCr-ein-basis-investment/ar-AA2kgcn6?ocid=BingNewsVerp",
+   "source": "WirtschaftsWoche via MSN",
+   "topic": "aktien",
+   "published": "2026-12-24T01:33:27Z",
+   "fetchedAt": "2026-12-24T12:05:23Z",
+   "summary": "Die besten Dax-Werte für ein Basis-Investment",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
    "id": "bca74cce751e4243",
    "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
    "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -180,6 +196,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.CVOnOfwh-wlQln00XN3qBg&pid=News"
+  },
+  {
+   "id": "939bb9a21bd6e095",
+   "title": "Tesla Cybercab Reaches Its Buyer",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70463992-tesla-cybercab-reaches-its-buyer-020.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "tesla",
+   "published": "2026-12-24T00:30:00Z",
+   "fetchedAt": "2026-12-24T12:05:23Z",
+   "summary": "WASHINGTON (dpa-AFX) - Tesla Inc. (TSLA) has delivered its fully autonomous Cybercab to a private customer. The first buyer, Matt Holm - a real estate agent and President of the Tesla Owners Club ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.zVw7vFYKpwJ5iSmYsLwPgQ&pid=News"
   },
   {
    "id": "70d398fde0a64c87",
@@ -11651,32 +11682,6 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.qklqnqwzgq9aivlUkudsXg&pid=News"
-  },
-  {
-   "id": "03e8e2cd838ca978",
-   "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-   "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-16T08:07:29Z",
-   "fetchedAt": "2026-12-16T09:05:09Z",
-   "summary": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1XWJSJ8XM9PBWB2HGFX3KCS/zcash-rally-etf-grayscale-privacy-coins.jpg"
-  },
-  {
-   "id": "b0c5f36e41272bbc",
-   "title": "Börse: Dax bleibt im Rückwärtsgang, Gerresheimer ziehen an",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-bleibt-im-rueckwaertsgang-gerresheimer-ziehen-an-a-ea525716-04b6-4e3b-8933-fc79a4ac0476#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-16T07:46:00Z",
-   "fetchedAt": "2026-12-16T08:05:09Z",
-   "summary": "Mit schwachen Vorgaben aus Übersee wird der Dax am Mittwoch niedriger erwartet. Im Fokus stehen weiter die Aktien von Gerresheimer, die durch Interesse von Finanzinvestoren Auftrieb erhalten.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   }
  ]
 }
