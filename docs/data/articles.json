@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T02:05:23Z",
+ "generatedAt": "2026-12-24T02:38:49Z",
  "articles": [
   {
    "id": "137529732cafd53e",
@@ -189,6 +189,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.UIDv5_DGmJQv60HUVNPr7g&pid=News"
+  },
+  {
+   "id": "93fad6bd62c8b108",
+   "title": "DAX vor Weihnachten: Fünf Gewinntage in Folge, 6,2 Prozent Plus",
+   "url": "https://www.netz-trends.de/dax-weihnachtsrally-rekordhoch-dezember-2026/",
+   "source": "Netz-Trends",
+   "topic": "aktien",
+   "published": "2026-12-23T15:26:00Z",
+   "fetchedAt": "2026-12-24T02:38:49Z",
+   "summary": "Der DAX schloss am 23. Dezember bei 26.305,62 Punkten und liegt nach fünf Gewinntagen gut 690 Punkte unter der Marke von 27.000.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.nB_kk0D9JfY6aqildzK0ng&pid=News"
   },
   {
    "id": "b79b755041eae895",
@@ -5642,6 +5657,21 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ORMS.e038330ad11fcfe4b1845e040c443ef6&pid=News"
+  },
+  {
+   "id": "cc217233527dc82c",
+   "title": "Krieg in der Ukraine - SpaceX: Starlink-Tempolimit in Ukraine teilweise aufgehoben",
+   "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-spacex-starlink-tempolimit-in-ukraine-teilweise-aufgehoben",
+   "source": "Schweizer Radio und Fernsehen (SRF)",
+   "topic": "spacex",
+   "published": "2026-12-20T20:40:00Z",
+   "fetchedAt": "2026-12-24T02:38:49Z",
+   "summary": "Elon Musks Raumfahrtfirma SpaceX hat die Geschwindigkeits-Begrenzung beim Satelliten-Internet Starlink in der Ukraine teilweise aufgehoben – im russisch besetzten Teil des Landes bleibt sie aber in ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.0pbWgfBOKRtR5Q98BuZUvw&pid=News"
   },
   {
    "id": "13413f7504758319",
@@ -11642,36 +11672,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pWrSlBXRhXUHbcUY2O_1RQ&pid=News"
-  },
-  {
-   "id": "5ddae38b135e21c6",
-   "title": "WoW Midnight – Patch 12.2 Finsternis auf Mitte Februar 2027 verschoben",
-   "url": "https://www.playcentral.de/world-of-warcraft-patch-12-2/",
-   "source": "PlayCentral",
-   "topic": "wow",
-   "published": "2026-12-16T01:50:00Z",
-   "fetchedAt": "2026-12-16T11:05:22Z",
-   "summary": "Blizzard verschiebt WoW Midnight Patch 12.2 Finsternis in Europa voraussichtlich auf den 17. Februar 2027. Mehr Zeit für QA, Bugfixes und Feinschliff, ohne neue Inhalte.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.FyLtbVLMO5Rsu5a2AFqpzQ&pid=News"
-  },
-  {
-   "id": "67b1a87bb8f25085",
-   "title": "De-Orbit-Manöver im Erdorbit: Elon Musk lässt 1000 Starlink-Satelliten kontrolliert verglühen",
-   "url": "https://www.msn.com/de-de/technik/weltraumforschung/de-orbit-man%C3%B6ver-im-erdorbit-elon-musk-l%C3%A4sst-1000-starlink-satelliten-kontrolliert-vergl%C3%BChen/ar-AA2jG9h3",
-   "source": "Hallo München via MSN",
-   "topic": "spacex",
-   "published": "2026-12-16T01:34:50Z",
-   "fetchedAt": "2026-12-16T11:05:22Z",
-   "summary": "Strengere Regeln im Erdorbit: SpaceX schickt rund 1000 Starlink-Satelliten auf Absturzkurs. Sie sollen kontrolliert in der Erdatmosphäre verglühen.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.gNKM7pW0BkkYQAX0v55SEg&pid=News"
   }
  ]
 }
