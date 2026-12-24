@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T08:05:23Z",
+ "generatedAt": "2026-12-24T09:05:23Z",
  "articles": [
   {
    "id": "72cbf075de774b05",
@@ -65,6 +65,67 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJTDWS015EBRKM2T5WZGG3N/not-like-before-digital-currencies-debut-amid-covid-19.jpg"
+  },
+  {
+   "id": "c71c54b4ad15e262",
+   "title": "Ukraine-Krieg-News: Musk-Firma Starlink macht Kiew schwere Vorwürfe",
+   "url": "https://www.t-online.de/nachrichten/ukraine/id_101587250/ukraine-krieg-news-musk-firma-starlink-macht-kiew-schwere-vorwuerfe.html",
+   "source": "t-online.de",
+   "topic": "spacex",
+   "published": "2026-12-24T00:37:00Z",
+   "fetchedAt": "2026-12-24T09:05:23Z",
+   "summary": "Russlands Ölförderung bricht ein. Der Streit zwischen Starlink und der Ukraine geht in die nächste Runde. Alle Nachrichten im Newsblog.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.8o5CeONuJE0tKpjVXOunmg&pid=News"
+  },
+  {
+   "id": "b03592ee36d2bf44",
+   "title": "Tesla Aktie: Erster Cybercab geht an Privatkunden",
+   "url": "https://goldesel.de/aktien/news/tesla-aktie-erster-cybercab-geht-an-privatkunden",
+   "source": "goldesel",
+   "topic": "tesla",
+   "published": "2026-12-24T00:36:00Z",
+   "fetchedAt": "2026-12-24T09:05:23Z",
+   "summary": "Tesla hat am 23. Dezember den ersten Cybercab an einen privaten Kunden übergeben. Der Zweisitzer ohne Lenkrad und Pedale kostet 29.990 US-Dollar ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Aktie",
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.4-R0O9AbiV8TLh_nv8_i3g&pid=News"
+  },
+  {
+   "id": "b07a3a56c5d8027d",
+   "title": "129 km/h im Ukraine-Krieg: Starlink drosselt Drohnen – Druck auf Elon Musk wächst",
+   "url": "https://www.merkur.de/politik/starlink-bremse-in-ukraine-spacex-drosselt-drohnen-zr-94653638.html",
+   "source": "Merkur.de",
+   "topic": "spacex",
+   "published": "2026-12-24T00:35:00Z",
+   "fetchedAt": "2026-12-24T09:05:23Z",
+   "summary": "Elon Musks Unternehmen SpaceX räumt Einschränkungen bei Starlink in der Ukraine ein und muss sich nun schweren Vorwürfen stellen.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.CVOnOfwh-wlQln00XN3qBg&pid=News"
+  },
+  {
+   "id": "70d398fde0a64c87",
+   "title": "Tesla-Chef Thierig rechnet im Interview mit IG Metall ab: „Sie leben in einer ideologischen Welt“",
+   "url": "https://www.msn.com/de-de/nachrichten/other/tesla-chef-thierig-rechnet-im-interview-mit-ig-metall-ab-sie-leben-in-einer-ideologischen-welt/ar-AA2kfUwL",
+   "source": "Berliner Zeitung via MSN",
+   "topic": "tesla",
+   "published": "2026-12-24T00:28:55Z",
+   "fetchedAt": "2026-12-24T09:05:23Z",
+   "summary": "2027 beginnt Stufe zwei der Tesla-Evolution in Brandenburg: Die Akkufertigung startet voll durch und der Bau der Cybercab-Fabrik beginnt. Wie immer zwei Schritte voraus.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.CspbMP0IzkTTJkgGF8eQtg&pid=News"
   },
   {
    "id": "57ccf0350b107c8f",
@@ -259,6 +320,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56582-the-best-2-set-in-years-havoc-demon-hunter-tier-set-review-for-patch-12-2.jpg"
+  },
+  {
+   "id": "c9eb43b3ac6e5bb5",
+   "title": "Starlink Ukraine: Spacex hebt Tempolimit teilweise auf",
+   "url": "https://www.tagesanzeiger.ch/starlink-ukraine-spacex-hebt-tempolimit-teilweise-auf-538837575236",
+   "source": "Tages-Anzeiger",
+   "topic": "spacex",
+   "published": "2026-12-23T16:00:00Z",
+   "fetchedAt": "2026-12-24T09:05:23Z",
+   "summary": "Nach Kritik aus Kiew hebt Musks Raumfahrtfirma die Drosselung für US-Regierungsleitungen auf. Drohnen bleiben ausgeschlossen.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.rqRWGdvTNjFXAVtq1Ao3Gg&pid=News"
   },
   {
    "id": "56c7d2bbbfef456a",
@@ -11604,77 +11680,6 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.8BoULPNrbQi5SYGG5MxhUg&pid=News"
-  },
-  {
-   "id": "57d1f9806fb252d2",
-   "title": "Demokraten schlagen Gesetz vor, um neue SpaceX-Finanzierung einzufrieren, bis die Starlink-Ukraine-Untersuchung abgeschlossen ist.",
-   "url": "https://de.qz.com/spacex-funding-freeze-bill-starlink-ukraine-121626",
-   "source": "de.qz",
-   "topic": "spacex",
-   "published": "2026-12-16T06:06:00Z",
-   "fetchedAt": "2026-12-17T09:05:19Z",
-   "summary": "Das Gesetz zur Verantwortung für Satellitenkommunikation in der Ukraine würde neue Lizenzen der FAA und FCC sowie die meisten neuen NASA-Verträge aussetzen.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.IQ1Obc0h9cc0Rt7q69JOYA&pid=News"
-  },
-  {
-   "id": "03508ef923faa1cd",
-   "title": "Der Börsen-TagBitcoin erlebt Horror-Jahr",
-   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Bitcoin-erlebt-Horror-Jahr-id31651706.html",
-   "source": "n-tv",
-   "topic": "crypto",
-   "published": "2026-12-16T05:51:00Z",
-   "fetchedAt": "2026-12-18T23:05:17Z",
-   "summary": "Der Bitcoin beendet ein turbulentes Jahr deutlich schwächer als viele traditionelle Anlageklassen. Seit Jahresbeginn hat die Kryptowährung rund die Hälfte ihres Werts verloren. Selbst Gold hat mit ein ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.WuOL0kg2wLAQJsrJMXLzfA&pid=News"
-  },
-  {
-   "id": "69ab4f12f9292e70",
-   "title": "AfD in Sachsen-Anhalt: Nur Naive warten darauf, dass sich die AfD entzaubert",
-   "url": "https://www.faz.net/aktuell/wirtschaft/afd-in-sachsen-anhalt-warum-ihre-wirtschaftspolitik-nicht-isoliert-bewertet-werden-darf-201766797.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-16T05:32:57Z",
-   "fetchedAt": "2026-12-18T21:05:34Z",
-   "summary": "So wie es kein richtiges Leben im Falschen gibt, so gibt es auch keine gute Wirtschaftspolitik, die auf die Ziele einer als gesichert rechtsextrem eingestuften Partei einzahlt.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/fc5b375d0158/w4635h2607x0y198/202612/7e2b32dd-2460-49f8-8465-7c60a02ef391/peter-kurth-rechts-wird-in.webp"
-  },
-  {
-   "id": "c1ea8ef66840bb2c",
-   "title": "Berufliche Neuorientierung: 1000 Euro weniger im Monat, aber glücklich",
-   "url": "https://www.faz.net/aktuell/finanzen/weniger-gehalt-mehr-sinn-drei-menschen-erzaehlen-vom-berufsneustart-accg-201754887.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-16T04:49:34Z",
-   "fetchedAt": "2026-12-16T05:05:16Z",
-   "summary": "Viele Menschen fangen mitten im Berufsleben noch mal ganz was Neues an. Drei Wechsler haben uns erzählt, wie sich das auf ihr Gehalt ausgewirkt hat.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/d6c1ab14aab8/w8124h4570x0y425/202603/43601.0.1921976594/manche-traeumen-sogar-davon.webp"
-  },
-  {
-   "id": "089b40a3c422571d",
-   "title": "Blizzard verschiebt den Start von WoW Midnight Staffel 3 und verspricht für die Zukunft weniger häufige Updates",
-   "url": "https://de.ign.com/world-of-warcraft/158087/blizzard-verschiebt-den-start-von-wow-midnight-staffel-3-und-verspricht-fur-die-zukunft-weniger-hauf",
-   "source": "IGN Deutschland",
-   "topic": "wow",
-   "published": "2026-12-16T04:37:00Z",
-   "fetchedAt": "2026-12-23T17:17:11Z",
-   "summary": "Während World of Warcraft Forever nach einem rekordverdächtigen Start immer noch auf Erfolgskurs ist, hat die aktuelle Version von WoW aufgrund von Fehlern und sich wiederholenden Inhalten zu kämpfen.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.vVgAya3ckE7ltx6naZ03fw&pid=News"
   }
  ]
 }
