@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T22:05:23Z",
+ "generatedAt": "2026-12-24T22:54:51Z",
  "articles": [
   {
    "id": "8fe2bcadb6fe8e25",
@@ -131,6 +131,21 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261224-spacewalkers.jpg"
+  },
+  {
+   "id": "d7f12f982899347f",
+   "title": "Großes Tesla-Update für Deutschland kommt – doch viele Besitzer gehen leer aus",
+   "url": "https://www.chip.de/news/auto-fahrrad/grosses-tesla-update-fuer-deutschland-kommt-doch-viele-besitzer-gehen-leer-aus_75d41885-3a88-4762-a2d7-9c95ee0343ec.html",
+   "source": "CHIP",
+   "topic": "tesla",
+   "published": "2026-12-24T12:27:00Z",
+   "fetchedAt": "2026-12-24T22:54:51Z",
+   "summary": "Tesla hat die Zulassung für sein bislang leistungsfähigstes Fahrassistenzsystem in Deutschland erhalten. Doch für die neue Funktion benötigen Kunden bestimmte Hardware und ein Abo für 99 Euro im Monat ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.MiHx55g8jF3fnG2Pz6Mayw&pid=News"
   },
   {
    "id": "a5f027f7b522dad9",
@@ -11663,21 +11678,6 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.2JMg0Kntd6ftfS89awh1kQ&pid=News"
-  },
-  {
-   "id": "5ec28301085810e5",
-   "title": "Tesla darf EU-weit freihändiges Fahren in der Stadt anbieten",
-   "url": "https://www.elektroauto-news.net/news/tesla-assisted-driving-eu-freihaendig-stadtverkehr",
-   "source": "Elektroauto-News.net",
-   "topic": "tesla",
-   "published": "2026-12-16T16:00:00Z",
-   "fetchedAt": "2026-12-17T07:05:23Z",
-   "summary": "Tesla darf seinen Fahrassistenten EU-weit auch für freihändiges Fahren in der Stadt anbieten. Davon könnten Mercedes und BMW profitieren.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.NbNEdfu0UpTIc7VhRlRZzg&pid=News"
   }
  ]
 }
