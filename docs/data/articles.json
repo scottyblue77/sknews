@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-24T17:44:27Z",
+ "generatedAt": "2026-12-24T18:05:24Z",
  "articles": [
+  {
+   "id": "f625189547b7db0b",
+   "title": "Neues vom Finanzplatz: Finanzaufsicht warnt Altersvorsorgesparer vor übertriebener Eile",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/bafin-warnt-altersvorsorgesparer-kein-zeitdruck-beim-vertragsabschluss-accg-201801507.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-24T17:43:19Z",
+   "fetchedAt": "2026-12-24T18:05:24Z",
+   "summary": "Außerdem gibt es einen abrupten Abgang aus der Helaba, und vom Commerzbank-Vorstand könnte bald auch nur noch einer verbleiben. First Data, V-Bank und die Krypto-App Cash haben Ärger mit der Aufsicht. Dazu weitere Personalwechsel zu Weihnachten. Schon gehört, dass ...?",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/10c9f439af2f/w5842h3286x0y345/202612/7ad77009-1d0f-4e4d-8f23-d460568fdb62/altersvorsorge-ist-wichtig.webp"
+  },
   {
    "id": "c3b6e33ba2cedc43",
    "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
@@ -11672,19 +11685,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56507-not-much-to-say-about-vengeances-2-set-but-the-4-set-is-interesting-in-patch-12.jpg"
-  },
-  {
-   "id": "194190795d6980f0",
-   "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-   "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-16T13:15:00Z",
-   "fetchedAt": "2026-12-16T14:05:20Z",
-   "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZAD2ERRQ2BQ0TP4C934GC3/hi-how-to-stake-ethereum-eth-7-steps-to-start-earning-rewards.jpg"
   }
  ]
 }
