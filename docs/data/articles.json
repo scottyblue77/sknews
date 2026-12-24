@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-24T16:05:47Z",
+ "generatedAt": "2026-12-24T17:05:22Z",
  "articles": [
+  {
+   "id": "b2ad6af2d9758843",
+   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+   "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-24T16:26:00Z",
+   "fetchedAt": "2026-12-24T17:05:22Z",
+   "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1.jpg"
+  },
   {
    "id": "1b24dd3c45f8b840",
    "title": "Set Bonuses Add Nothing Defensively for a Tank: Guardian Druid Tier Set Review for Patch 12.2",
@@ -91,6 +104,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAKJHV4MKKGJ8FJHE6W1G4D6/hi-bitcoin-vs-gold-who-wins-the-christmas-rally.jpg"
+  },
+  {
+   "id": "95189af1f158cbcb",
+   "title": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Donnerstagnachmittag",
+   "url": "https://www.msn.com/de-de/finanzen/allgemein/so-bewegen-sich-die-kurse-von-bitcoin-ripple-bitcoin-cash-und-ethereum-am-donnerstagnachmittag/ar-AA2khlmZ",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-24T08:23:15Z",
+   "fetchedAt": "2026-12-24T17:05:22Z",
+   "summary": "So entwickeln sich Bitcoin & Co. am Nachmittag.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "72cbf075de774b05",
@@ -11655,34 +11684,6 @@
    ],
    "image": "https://starwalk.space/gallery/images/starlink-composite/de/1140x641.jpg",
    "imgTried": true
-  },
-  {
-   "id": "6ea5581c16ffaad3",
-   "title": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-16T12:21:52Z",
-   "fetchedAt": "2026-12-16T12:24:23Z",
-   "summary": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen. Das durchschnittliche Ruhegehalt war rund 4,7 Prozent höher als vor Jahresfrist. Zugleich stieg die Zahl von Ruheständlern im Staatsdienst.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/10a8302b-2022-4942-8be3-df30cd84c9ac/AAABon52sWQ/AAABnSSvrFg/16x9-big/rentner-324.jpg?width=1920"
-  },
-  {
-   "id": "02be344ef49760dd",
-   "title": "De-Orbit-Manöver: Elon Musk lässt 1000 Starlink-Satelliten kontrolliert verglühen",
-   "url": "https://www.merkur.de/wissen/spacex-1000-starlink-satelliten-stuerzen-kontrolliert-ab-94642859.html",
-   "source": "Merkur.de",
-   "topic": "spacex",
-   "published": "2026-12-16T11:53:00Z",
-   "fetchedAt": "2026-12-16T20:05:20Z",
-   "summary": "SpaceX holt rund 1000 Starlink-Satelliten kontrolliert zur Erde zurück. Dahinter steckt eine neue, striktere Sicherheitsrichtlinie im Erdorbit.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Jf03RCkvSd5LVwUu7quAHg&pid=News"
   }
  ]
 }
