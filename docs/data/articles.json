@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-24T17:05:22Z",
+ "generatedAt": "2026-12-24T17:44:27Z",
  "articles": [
+  {
+   "id": "c3b6e33ba2cedc43",
+   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+   "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-24T17:31:54Z",
+   "fetchedAt": "2026-12-24T17:44:27Z",
+   "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg"
+  },
   {
    "id": "b2ad6af2d9758843",
    "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
@@ -151,6 +164,21 @@
    "image": "https://www.bing.com/th?id=ONUT.z1F1FuF1Jc-XOJixEMcJUg&pid=News"
   },
   {
+   "id": "ee124fbcde52f835",
+   "title": "Streit um Drohnen-Nutzung: SpaceX ändert Starlink-Regeln für Ukraine",
+   "url": "https://www.heise.de/news/SpaceX-Starlink-Tempolimit-in-Ukraine-teilweise-aufgehoben-11571553.html",
+   "source": "heise online",
+   "topic": "spacex",
+   "published": "2026-12-24T05:18:00Z",
+   "fetchedAt": "2026-12-24T17:44:27Z",
+   "summary": "Ein Starlink-Tempolimit sorgte für Aufruhr in der Ukraine. Betreiber SpaceX nimmt nun Stellung dazu und hebt Beschränkungen teilweise auf.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.tx9ZtntzfnfevB_xlwMGng&pid=News"
+  },
+  {
    "id": "ebecc7bd5fa60f8d",
    "title": "Tesla koppelt FSD-Probeabo künftig ans Update",
    "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-probeabo-startet-nach-software-update",
@@ -250,6 +278,21 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.T23DxoFpLjkOp77bexG7Dg&pid=News"
+  },
+  {
+   "id": "b71bb49f83e299c1",
+   "title": "Kurs Ethereum (ETH/EUR)",
+   "url": "https://de.marketscreener.com/kurs/kryptowahrung/ETHEREUM-ETH-EUR-45554095/",
+   "source": "MarketScreener",
+   "topic": "crypto",
+   "published": "2026-12-24T01:57:00Z",
+   "fetchedAt": "2026-12-24T17:44:27Z",
+   "summary": "Ethereum (ETH/EUR): Kurs, Charts, Kurse, Empfehlungen, Fundamentaldaten, Echtzeitnews und Analysen Kryptos Ethereum (ETH/EUR) | ETHEUR | | Autre ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.cGNDsk1RuMlNLyJcaTvANA&pid=News"
   },
   {
    "id": "a622471212aaf10e",
@@ -11642,48 +11685,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZAD2ERRQ2BQ0TP4C934GC3/hi-how-to-stake-ethereum-eth-7-steps-to-start-earning-rewards.jpg"
-  },
-  {
-   "id": "59ce927db8471330",
-   "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-16T13:05:34Z",
-   "fetchedAt": "2026-12-16T14:05:20Z",
-   "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCFGTGJ66RY49229JVJSMN/hi-can-quantum-computers-mine-bitcoin-faster.jpg"
-  },
-  {
-   "id": "e134a84986b31487",
-   "title": "Marktbericht: EZB vor weiterer Zinserhöhung",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-16T13:04:58Z",
-   "fetchedAt": "2026-12-16T13:05:19Z",
-   "summary": "Die Märkte rechnen am Donnerstag wegen der hohen Inflation fest mit der dritten Zinserhöhung der EZB in diesem Jahr. Aber ist damit auch der Zinsgipfel erreicht? Es bleibt viel Verunsicherung.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/a6552e39-faba-4ed3-9dc2-ac5cf71506f1/AAABon5OCII/AAABnSSvrFg/16x9-big/ezb-524.jpg?width=1920"
-  },
-  {
-   "id": "69370b4ff06edb92",
-   "title": "Starlink-Satelliten Live 2026: So finden Sie Elon Musk Satelliten heute",
-   "url": "https://starwalk.space/de/news/spacex-starlink-satellites-night-sky-visibility-guide",
-   "source": "starwalk",
-   "topic": "spacex",
-   "published": "2026-12-16T12:58:00Z",
-   "fetchedAt": "2026-12-17T09:50:18Z",
-   "summary": "Möchten Sie eine Starlink-Satellitenkette mit eigenen Augen sehen? Beachten Sie, dass das Timing entscheidend ist: Diese ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://starwalk.space/gallery/images/starlink-composite/de/1140x641.jpg",
-   "imgTried": true
   }
  ]
 }
