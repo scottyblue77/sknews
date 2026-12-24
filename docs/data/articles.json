@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-24T19:05:24Z",
+ "generatedAt": "2026-12-24T20:05:23Z",
  "articles": [
+  {
+   "id": "6128dcbd54127aca",
+   "title": "Prot Paladins' Tier is Simple but Strong in Patch 12.2",
+   "url": "https://www.wowhead.com/news=384346/prot-paladins-tier-is-simple-but-strong-in-patch-12-2",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-24T20:00:00Z",
+   "fetchedAt": "2026-12-24T20:05:23Z",
+   "summary": "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Protection Paladin expert, Pumps, dives into the details of the design and implementation of the Stand of the Wrathful Judicator. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56585-prot-paladins-tier-is-simple-but-strong-in-patch-12-2.jpg"
+  },
   {
    "id": "1110d4d204fe4d86",
    "title": "First Cybercab owner shares his experience in short vlogs (manual driving, software version, Tesla Reality View, frunk, more)",
@@ -231,6 +244,21 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.LJpIiy-KoS0wPOGEGuyRJA&pid=News"
+  },
+  {
+   "id": "5b5157925db958db",
+   "title": "Der Bitcoin-Kurs erholt sich auf über 48.000 US-Dollar, Rückenwind kommt aus der Handelspolitik. Welches Hemmnis droht im Januar?",
+   "url": "https://www.btc-echo.de/kategorie/kryptowaehrungen/bitcoin/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-24T05:00:00Z",
+   "fetchedAt": "2026-12-24T20:05:23Z",
+   "summary": "Was ist Bitcoin? Whitepaper, Genesis-Block, 21-Millionen-Limit, Satoshi und Transaktionen einfach erklärt. Dazu alle aktuellen Bitcoin-News auf BTC-ECHO.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.8cwlGoZ8mN5-sz_gHkvuBQ&pid=News"
   },
   {
    "id": "0f8f4416a43da896",
@@ -11654,35 +11682,6 @@
     "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.a3Iq5n5JxYDakalvC-CEew&pid=News"
-  },
-  {
-   "id": "3020160380823567",
-   "title": "Was ist das neueste Update in der Codebasis von ETH?",
-   "url": "https://coinmarketcap.com/de/cmc-ai/ethereum/latest-updates/",
-   "source": "coinmarketcap",
-   "topic": "crypto",
-   "published": "2026-12-16T15:45:00Z",
-   "fetchedAt": "2026-12-17T20:05:19Z",
-   "summary": "Überblick: Die Ethereum Foundation hat den Schutz vor Bedrohungen durch KI und künftige Quantencomputer zur Priorität erklärt.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://s2.coinmarketcap.com/static/cloud/img/splash_600x315_1.png?_=0bf85ea",
-   "imgTried": true
-  },
-  {
-   "id": "b0c5f36e41272bbc",
-   "title": "Börse: Dax droht erstes Verlustjahr seit 2022",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-bleibt-im-rueckwaertsgang-gerresheimer-ziehen-an-a-ea525716-04b6-4e3b-8933-fc79a4ac0476#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-16T14:48:00Z",
-   "fetchedAt": "2026-12-24T13:05:37Z",
-   "summary": "Dem Dax droht das erste Verlustjahr seit 2022. Gegen den Trend legen Chip-Aktien zu. Nvidia und Anthropic geben frühe Gewinne wieder ab.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   }
  ]
 }
