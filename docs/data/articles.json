@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-25T13:05:22Z",
+ "generatedAt": "2026-12-25T14:05:24Z",
  "articles": [
+  {
+   "id": "67097f57a6b9a897",
+   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-25T13:31:41Z",
+   "fetchedAt": "2026-12-25T14:05:24Z",
+   "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png"
+  },
+  {
+   "id": "11b90c2bb76c24b7",
+   "title": "Klimabilanz: Was beim Onlineeinkauf wirklich CO₂ spart",
+   "url": "https://www.faz.net/aktuell/finanzen/onlineshopping-und-klimabilanz-was-beim-bestellen-wirklich-co2-spart-accg-201779151.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-25T13:04:54Z",
+   "fetchedAt": "2026-12-25T14:05:24Z",
+   "summary": "Viele Menschen haben ein schlechtes Gewissen, wenn sie online bestellen. Dabei ist der Einkauf im Laden nicht unbedingt besser. Hier sind Tipps, die tatsächlich helfen, die Umwelt zu schonen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/31097b9f4ad0/w3000h1687x0y201/201905/43601.0.106663855/an-weihnachten-hat-der.webp"
+  },
   {
    "id": "36aad3fff72a82ac",
    "title": "Notenbank: Jahr der Entscheidung für die EZB",
@@ -91,6 +117,36 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/77cdbc9b-c251-48af-b34d-1bde88554c88_w520_r2.08_fpx48.99_fpy54.98.jpg"
+  },
+  {
+   "id": "c48040df9e3a9cd0",
+   "title": "Teslas Robotaxi wird zum sparsamsten Elektroauto der USA",
+   "url": "https://www.forschung-und-wissen.de/nachrichten/technik/teslas-robotaxi-wird-zum-sparsamsten-elektroauto-der-usa-133718136",
+   "source": "Forschung und Wissen",
+   "topic": "tesla",
+   "published": "2026-12-25T06:02:00Z",
+   "fetchedAt": "2026-12-25T14:05:24Z",
+   "summary": "Mit 176 MPGe überholt das Tesla Cybercab den Lucid Air Pure als sparsamstes Elektroauto der USA. Elon Musk hält sogar 200 MPGe für möglich.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.JKP1gh6_0fY9lD3opcXgOg&pid=News"
+  },
+  {
+   "id": "bbc94b1ae7327e62",
+   "title": "Erste Tesla Cybercab Auslieferung an privaten Kunden in Deutschland",
+   "url": "https://www.24matins.de/erste-tesla-cybercab-auslieferung-an-privaten-kunden-in-deutschland-291619",
+   "source": "24matins.de",
+   "topic": "tesla",
+   "published": "2026-12-25T06:00:00Z",
+   "fetchedAt": "2026-12-25T14:05:24Z",
+   "summary": "Tesla liefert erstmals sein autonomes Cybercab an einen privaten Kunden aus. Damit beginnt eine neue Phase im Mobilitätssektor, in der fahrerlose Taxis zunehmend Realität werden und innovative Technol ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ifgsKHaw3x49v1J-O9WzIw&pid=News"
   },
   {
    "id": "6b63a5804a01bfcd",
@@ -194,6 +250,21 @@
    "image": "https://wow.zamimg.com/uploads/blog/images/56585-prot-paladins-tier-is-simple-but-strong-in-patch-12-2.jpg"
   },
   {
+   "id": "d82096eecb821119",
+   "title": "Tesla Aktie: Banken rechnen mit fast 500.000 Autos",
+   "url": "https://www.aktiencheck.de/artikel/tesla-aktie-prognose-2027-25-12-2026",
+   "source": "aktiencheck.de",
+   "topic": "aktien",
+   "published": "2026-12-24T19:59:00Z",
+   "fetchedAt": "2026-12-25T14:05:24Z",
+   "summary": "JPMorgan und Deutsche Bank erwarten von Tesla rund 495.000 Auslieferungen im Schlussquartal, mehr als der Markt. Beim Kursziel trennen sich die Wege.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.dbQdP-Cp_S79tjQBC5Ydzw&pid=News"
+  },
+  {
    "id": "1110d4d204fe4d86",
    "title": "First Cybercab owner shares his experience in short vlogs (manual driving, software version, Tesla Reality View, frunk, more)",
    "url": "https://www.teslaoracle.com/2026/12/24/first-cybercab-owner-shares-his-experience-in-short-vlogs-manual-driving-software-version-tesla-reality-view-frunk-more/",
@@ -261,6 +332,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg"
   },
   {
+   "id": "67e2da28d27c8b5a",
+   "title": "WoW: Holt euch jetzt eure Weihnachtsgeschenke – ein Abo braucht ihr nicht",
+   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/wow-weihnachten-1563292/",
+   "source": "PC Games",
+   "topic": "wow",
+   "published": "2026-12-24T17:00:00Z",
+   "fetchedAt": "2026-12-25T14:05:24Z",
+   "summary": "In WoW Midnight und WoW Forever ist Bescherung angesagt. Einige der neuen Weihnachtsgeschenke bekommt ihr sogar ohne aktives Abo.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.d_KBpWUYUWYwO4Tk7lzFaw&pid=News"
+  },
+  {
    "id": "b2ad6af2d9758843",
    "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
    "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -272,6 +358,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1.jpg"
+  },
+  {
+   "id": "190240a29f1bac39",
+   "title": "Dividendenaktien 2027: Warum die höchste Rendite nicht die beste Wahl sein muss",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70468945-dividendenaktien-2027-warum-die-hoechste-rendite-nicht-die-beste-wahl-sein-muss-013.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "aktien",
+   "published": "2026-12-24T16:11:00Z",
+   "fetchedAt": "2026-12-25T14:05:24Z",
+   "summary": "Der S&P 500 schwächelt, Dividendenaktien trumpfen auf. Seeking Alpha hat 20 Titel für 2027 sortiert. An der Spitze steht ein Chipkonzern, weiter unten lauern Überraschungen. Eine davon hat ihre Divide ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.finanznachrichten.de/content/g/fb.png",
+   "imgTried": true
   },
   {
    "id": "2f43de118327af3a",
@@ -348,6 +450,22 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.YnJ55TsdftPPxE3mayATNQ&pid=News"
+  },
+  {
+   "id": "60f33be288a575e3",
+   "title": "Tesla Aktie News: Tesla gewinnt am Donnerstagnachmittag",
+   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-20-05-2026-11202033",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-24T15:13:00Z",
+   "fetchedAt": "2026-12-25T14:05:24Z",
+   "summary": "Zu den Verlierern des Tages zählt am Mittwochnachmittag die Aktie von Tesla. Das Papier von Tesla befand sich zuletzt im ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "1b24dd3c45f8b840",
@@ -11571,122 +11689,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.OhBLA-xoyfhfWd6c-uRbTQ&pid=News"
-  },
-  {
-   "id": "a363cf264a2930dc",
-   "title": "Robinhood joins crypto firms seeking US national bank charters",
-   "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-16T23:54:23Z",
-   "fetchedAt": "2026-12-17T01:05:19Z",
-   "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg"
-  },
-  {
-   "id": "dfb0ffb362b144f5",
-   "title": "DAX-Check LIVE: Aixtron, Infineon, Redcare Pharmacy, Rheinmetall, Siemens, SMA Solar im Fokus",
-   "url": "https://www.deraktionaer.de/videos/dax-checklive/dax-check-live-aixtron-infineon-redcare-pharmacy-rheinmetall-siemens-sma-solar-im-fokus-20473694.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-16T23:50:00Z",
-   "fetchedAt": "2026-12-17T21:13:14Z",
-   "summary": "DAX erholt sich um 0,9 % über 25.000 Punkte. Fokus auf EZB-Zinserhöhung. Unternehmen wie Siemens und Infineon profitieren von KI-Trends.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.vUfqzuVITqSH73fJzzmsKA&pid=News"
-  },
-  {
-   "id": "a3d20c9f325d80db",
-   "title": "Robotaxi von Tesla fährt auf Fußgängerpromenade",
-   "url": "https://www.rtl.de/news/robotaxi-von-tesla-faehrt-auf-fussgaengerpromenade-id31654541.html",
-   "source": "RTL",
-   "topic": "tesla",
-   "published": "2026-12-16T23:39:00Z",
-   "fetchedAt": "2026-12-17T18:05:28Z",
-   "summary": "Erst vor wenigen Tagen startet Tesla seinen Robotaxi-Dienst in Miami. Doch das Debüt des Elektroautobauers läuft nicht ganz nach Plan. Eines der fahrerlosen Taxis verirrt sich in eine Fußgängerzone.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.BYVSvOx6ppiimRzF25T5cA&pid=News"
-  },
-  {
-   "id": "4f4ecd3ff5a1ecae",
-   "title": "Miami Beach: Teslas Robotaxi verirrt sich an Fußgänger-Promenade",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/miami-beach-teslas-robotaxi-verirrt-sich-an-fu%C3%9Fg%C3%A4nger-promenade/ar-AA2jKQiU",
-   "source": "DER SPIEGEL via MSN",
-   "topic": "tesla",
-   "published": "2026-12-16T23:25:00Z",
-   "fetchedAt": "2026-12-17T08:05:24Z",
-   "summary": "Autonomes Fahren verspricht riesiges Einsparpotenzial und Freiheit. Ein fahrerloses Cybercab von Tesla setzte in Miami Beach nun aber seinen eigenen Willen durch.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ig-L4Ch39dB-rdU0tSdjXQ&pid=News"
-  },
-  {
-   "id": "dee27c1f93bdc3cf",
-   "title": "Cybercab-Robotaxi verirrt sich in Fußgänger-Promenade",
-   "url": "https://www.focusplus.de/politik/cybercab-robotaxi-verirrt-in-fussgaenger-promenade-21070",
-   "source": "focusplus",
-   "topic": "tesla",
-   "published": "2026-12-16T23:06:00Z",
-   "fetchedAt": "2026-12-18T11:05:17Z",
-   "summary": "Mit dem fahrerlosen Cybercab will Tesla-Chef Elon Musk den Robotaxi-Markt aufrollen. Kurz nach dem Debüt der Fahrzeuge in Miami gibt es einen Zwischenfall: Den Wagen zieht es an den Strand.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.52ewU07ZXlHUPdF0NO5b1w&pid=News"
-  },
-  {
-   "id": "5b11af0568cc274e",
-   "title": "Nachfolge von Lagarde: Spanier Hernández de Cos wird neuer EZB-Präsident",
-   "url": "https://www.faz.net/aktuell/finanzen/hernandez-de-cos-wird-neuer-ezb-praesident-201783047.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-16T22:48:59Z",
-   "fetchedAt": "2026-12-16T23:05:25Z",
-   "summary": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel billigte die Personalie offiziell am späten Mittwochabend.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/7e6c05ea04ec/w3667h2063x0y0/202612/77c7cf22-c55c-45a0-8725-bcdaa748f0d4/pablo-hern-ndez-de-cos-bei.webp"
-  },
-  {
-   "id": "5e8380198ef13be4",
-   "title": "Autonomes Fahren - Die nächste Revolution im Auto beginnt – und Mercedes ist schneller als Tesla",
-   "url": "https://www.msn.com/de-de/nachrichten/other/autonomes-fahren-die-n%C3%A4chste-revolution-im-auto-beginnt-und-mercedes-ist-schneller-als-tesla/ar-AA2jBOav",
-   "source": "WELT via MSN",
-   "topic": "tesla",
-   "published": "2026-12-16T22:48:13Z",
-   "fetchedAt": "2026-12-17T07:05:23Z",
-   "summary": "Autos, die selbstständig durch Städte navigieren, abbiegen und überholen: Was bislang vor allem in den USA und China möglich war, kommt jetzt nach Deutschland. Doch die EU setzt der Technik engere Gre ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.aYxg-nwIgz90Ealw5j-AXA&pid=News"
-  },
-  {
-   "id": "2358e8ce4d8c02d2",
-   "title": "DAX‑Prognose höher: EZB‑Zinsentscheid, Micron, Nike, Adidas, Infineon, Rheinmetall, Nvidia im Fokus",
-   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-hoeher-ezb-zinsentscheid-micron-nike-adidas-infineon-rheinmetall-nvidia-im-fokus-20473497.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-16T22:38:00Z",
-   "fetchedAt": "2026-12-17T08:05:24Z",
-   "summary": "DAX wird zum Donnerstagstart wieder freundlicher erwartet. EZB-Entscheidung und Ifo-Index im Fokus. Wall Street beendet Verlustserie. Micron und Nike heute mit Zahlen. Ölpreise steigen.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
   }
  ]
 }
