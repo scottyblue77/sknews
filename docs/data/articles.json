@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T17:05:24Z",
+ "generatedAt": "2026-12-25T17:46:03Z",
  "articles": [
   {
    "id": "9ed6dc468b94b3ed",
@@ -173,6 +173,22 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ifgsKHaw3x49v1J-O9WzIw&pid=News"
+  },
+  {
+   "id": "1647e768aa88e71e",
+   "title": "ANA: Starlink-WLAN kommt ab 2028 in die Boeing 787",
+   "url": "https://reisetopia.de/news/ana-starlink-wlan-boeing-787/",
+   "source": "reisetopia",
+   "topic": "spacex",
+   "published": "2026-12-25T05:15:00Z",
+   "fetchedAt": "2026-12-25T17:46:03Z",
+   "summary": "ANA Starlink ab 2028: Das schnelle WLAN kommt in die Boeing 787 und ist in allen Klassen kostenlos. Für welche Flugzeuge das nicht gilt, lest Ihr hier.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://reisetopia.de/wp-content/uploads/2025/06/ANA-Boeing-787-9-David-Syphers-2024.jpg",
+   "imgTried": true
   },
   {
    "id": "6b63a5804a01bfcd",
@@ -11669,22 +11685,6 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pWXqCVIlSnp5_9CezG1CmA&pid=News"
-  },
-  {
-   "id": "36edfb2858d3752e",
-   "title": "Vorfall in Miami Beach Teslas Robotaxi verirrt sich in Fußgängerpromenade",
-   "url": "https://www.spiegel.de/thema/tesla/",
-   "source": "SPIEGEL",
-   "topic": "tesla",
-   "published": "2026-12-17T00:25:00Z",
-   "fetchedAt": "2026-12-20T00:05:33Z",
-   "summary": "Das Autogeschäft bei Tesla schwächelt. Der Gewinn ist im dritten Quartal eingebrochen, der Umsatz stagniert. Chef Elon Musk ...",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": "https://cdn.prod.www.spiegel.de/public/spon/images/logos/fb_logo_default.jpg",
-   "imgTried": true
   }
  ]
 }
