@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-25T00:05:22Z",
+ "generatedAt": "2026-12-25T01:05:23Z",
  "articles": [
+  {
+   "id": "8dc8a584d0e892be",
+   "title": "New Neighborhood Endeavors and Decor Rewards in Patch 12.2",
+   "url": "https://www.mmo-champion.com/content/14809-New-Neighborhood-Endeavors-and-Decor-Rewards-in-Patch-12-2",
+   "source": "mmo-champion.com",
+   "topic": "wow",
+   "published": "2026-12-25T00:15:00Z",
+   "fetchedAt": "2026-12-25T01:05:23Z",
+   "summary": "New Neighborhood Endeavors and Decor Rewards in Patch 12.2 Here's a look at the four new Neighborhood Endeavors and decor rewards coming in Patch 12.2, featuring the Kirin Tor, Nazjatar, Stormrook and the Worldcore. Kirin Tor Endeavor: Study Abroad The Kirin Tor--the order of arc",
+   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
+   "matched": [],
+   "image": "",
+   "imgTried": true
+  },
   {
    "id": "8fe2bcadb6fe8e25",
    "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
@@ -2957,6 +2971,21 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56561-kill-command-feels-more-impactful-with-beast-masterys-tier-set-in-patch-12-2.jpg"
+  },
+  {
+   "id": "8e057bd54b35f33a",
+   "title": "Starship: SpaceX fängt erstmals beide Raketenstufen auf",
+   "url": "https://www.tagesanzeiger.ch/starship-spacex-faengt-erstmals-beide-raketenstufen-auf-782053871146",
+   "source": "Tages-Anzeiger",
+   "topic": "spacex",
+   "published": "2026-12-22T15:59:00Z",
+   "fetchedAt": "2026-12-25T01:05:23Z",
+   "summary": "Nach einer Erdumrundung landet auch die obere Stufe sicher am Startturm in Texas. SpaceX will beide Teile erneut einsetzen.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.N-VVQPGWrVYds0ips5Qziw&pid=News"
   },
   {
    "id": "fe3e6601c869aabe",
@@ -11648,36 +11677,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56508-one-of-the-strongest-in-a-long-time-mistweaver-monk-tier-set-review-for-patch-12.jpg"
-  },
-  {
-   "id": "b3656d351a212b39",
-   "title": "„Das hätte tragisch ausgehen können“: Teslas Cybercab-Robotaxi verirrt sich in Fußgänger-Promenade",
-   "url": "https://www.tagesspiegel.de/wirtschaft/dpa-selbstfahrende-autos-teslas-cybercab-robotaxi-verirrt-sich-in-fussganger-promenade-16419913.html",
-   "source": "Der Tagesspiegel",
-   "topic": "tesla",
-   "published": "2026-12-16T16:00:00Z",
-   "fetchedAt": "2026-12-17T05:05:44Z",
-   "summary": "Mit dem fahrerlosen Cybercab will Tesla-Chef Elon Musk den Robotaxi-Markt aufrollen. Kurz nach dem Debüt der Fahrzeuge in Miami gibt es einen Zwischenfall: Den Wagen zieht es an den Strand.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.3Xh2zgFHYTCyKOQd_QcZIw&pid=News"
-  },
-  {
-   "id": "f2e9c8d532c164a0",
-   "title": "Teslas Cybercab-Robotaxi verirrt sich in Fußgängerpromenade",
-   "url": "https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html",
-   "source": "heise online",
-   "topic": "tesla",
-   "published": "2026-12-16T16:00:00Z",
-   "fetchedAt": "2026-12-17T06:05:27Z",
-   "summary": "Kurz nach dem Debüt der fahrerlosen Cybercabs in Miami gibt es einen Zwischenfall: Den Wagen zieht es an den Strand.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.2JMg0Kntd6ftfS89awh1kQ&pid=News"
   }
  ]
 }
