@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T04:05:23Z",
+ "generatedAt": "2026-12-25T05:05:25Z",
  "articles": [
   {
    "id": "6b63a5804a01bfcd",
@@ -152,6 +152,21 @@
    "imgTried": true
   },
   {
+   "id": "771a5b8e8c548fb2",
+   "title": "WoW: Vergesst vor lauter Forever nicht euer Weihnachtsgeschenk in Retail",
+   "url": "https://mein-mmo.de/wow-winterhaucht-geschenke-2026/",
+   "source": "Mein-MMO.de",
+   "topic": "wow",
+   "published": "2026-12-24T16:00:00Z",
+   "fetchedAt": "2026-12-25T05:05:25Z",
+   "summary": "Auch in World of Warcraft feiert man Weihnachten - das Winterhauchfest. Es gibt neue Geschenke, die ihr euch schnell abholen solltet.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.kBvvzjCs1MqWcNLFD6zHqQ&pid=News"
+  },
+  {
    "id": "1b24dd3c45f8b840",
    "title": "Set Bonuses Add Nothing Defensively for a Tank: Guardian Druid Tier Set Review for Patch 12.2",
    "url": "https://www.wowhead.com/news=384345/set-bonuses-add-nothing-defensively-for-a-tank-guardian-druid-tier-set-review",
@@ -201,7 +216,8 @@
    "summary": "Tesla hat die Zulassung für sein bislang leistungsfähigstes Fahrassistenzsystem in Deutschland erhalten. Doch für die neue Funktion benötigen Kunden bestimmte Hardware und ein Abo für 99 Euro im Monat ...",
    "via": "Suche: Tesla FSD",
    "matched": [
-    "Tesla FSD"
+    "Tesla FSD",
+    "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.MiHx55g8jF3fnG2Pz6Mayw&pid=News"
   },
@@ -11668,19 +11684,6 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2021/05/Tesla-California-License-Plate-1-e1620150665681.jpeg",
    "imgTried": true
-  },
-  {
-   "id": "77735ea3bcc23abc",
-   "title": "Cum-Ex-Skandal: Prozess gegen frühere Warburg-Banker eingestellt",
-   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/cum-ex-prozess-warburg-banker-kommen-mit-geldauflagen-davon-201781311.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-16T16:57:47Z",
-   "fetchedAt": "2026-12-16T18:05:24Z",
-   "summary": "Zwei frühere Warburg-Angestellte kommen im Cum-Ex-Verfahren vorläufig mit Geldauflagen davon. Einer Hamburger Finanzbeamtin könnte nun zeitnah ein Prozess bevorstehen.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/04adcf805c00/w3000h1687x0y156/202208/43600.0.1089024510/das-strafverfahren-gegen-drei.webp"
   }
  ]
 }
