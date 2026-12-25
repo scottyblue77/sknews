@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-25T18:05:24Z",
+ "generatedAt": "2026-12-25T19:05:29Z",
  "articles": [
+  {
+   "id": "4d8925054fa340ff",
+   "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+   "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-25T18:00:00Z",
+   "fetchedAt": "2026-12-25T19:05:29Z",
+   "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg"
+  },
   {
    "id": "9ed6dc468b94b3ed",
    "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
@@ -1376,6 +1389,22 @@
     "Ethereum"
    ],
    "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "f57d341a3270acff",
+   "title": "Tesla FSD Supervised: Fast zu gut und deshalb nicht ungefährlich",
+   "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/tesla/tesla-fsd-supervised-testfahrt/",
+   "source": "ADAC",
+   "topic": "tesla",
+   "published": "2026-12-23T15:12:00Z",
+   "fetchedAt": "2026-12-25T19:05:29Z",
+   "summary": "Tesla verspricht schon lange automatisiertes Fahren, konnte sein Versprechen aber nie einhalten. Das soll sich jetzt ein Stück ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://assets.adac.de/image/upload/c_scale,f_auto,q_auto,t_2:1-default,w_1500/vorschau-tesla-fsd-supervised-testfahrt-v1-2610_rlt6vc",
    "imgTried": true
   },
   {
@@ -11657,34 +11686,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.wDARceEqAzdcBu_gQSLSOw&pid=News"
-  },
-  {
-   "id": "c2e7aaecc8f8843d",
-   "title": "Dax schließt über 25.000 Punkte – Tech-Aktien im Plus",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/dax-notiert-%C3%BCber-25-000-punkte-ezb-hebt-leitzins/ar-AA2jLJbS",
-   "source": "Handelsblatt via MSN",
-   "topic": "aktien",
-   "published": "2026-12-17T00:44:21Z",
-   "fetchedAt": "2026-12-17T22:05:22Z",
-   "summary": "Dax notiert über 25.000-Punkte – Warten auf EZB-Zinsentscheid ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.wDARceEqAzdcBu_gQSLSOw&pid=News"
-  },
-  {
-   "id": "c04020a82f89c81a",
-   "title": "SEC staff says certain DeFi lending activities don’t require registration",
-   "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-17T00:44:15Z",
-   "fetchedAt": "2026-12-17T01:05:19Z",
-   "summary": "The decentralized lending market spans more than 600 protocols with nearly $37 billion in total value locked.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg"
   }
  ]
 }
