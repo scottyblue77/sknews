@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T02:05:23Z",
+ "generatedAt": "2026-12-25T03:05:25Z",
  "articles": [
   {
    "id": "6b63a5804a01bfcd",
@@ -119,6 +119,37 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1.jpg"
+  },
+  {
+   "id": "74b5a79540f808d5",
+   "title": "S&P 500-Wert Deere-Aktie: So viel Gewinn hätte ein Investment in Deere von vor 10 Jahren eingefahren (finanzen.at)",
+   "url": "https://www.finanzen.at/aktien/deere-aktie",
+   "source": "finanzen.at",
+   "topic": "aktien",
+   "published": "2026-12-24T16:00:00Z",
+   "fetchedAt": "2026-12-25T03:05:25Z",
+   "summary": "Realtime-Kurs der Deere Aktie • Chart & Kursentwicklung • Nachrichten & Analysen • Kennzahlen & Prognosen • kostenlose Watchlist ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.S2gQeiPmK7VUrH3K3qmQQg&pid=News"
+  },
+  {
+   "id": "d9c973c1fe35706a",
+   "title": "Bitcoin Kurs in Euro und Dollar",
+   "url": "https://www.gold.de/kurse/bitcoinpreis/",
+   "source": "gold",
+   "topic": "crypto",
+   "published": "2026-12-24T16:00:00Z",
+   "fetchedAt": "2026-12-25T03:05:25Z",
+   "summary": "Update November 2026: Die Konsolidierung aus dem Spätsommer hat sich im Herbst zu einer spürbaren Korrektur ausgeweitet.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.gold.de/images/cta/bitcoin-preis-chart-kurs.png",
+   "imgTried": true
   },
   {
    "id": "1b24dd3c45f8b840",
@@ -11650,33 +11681,6 @@
     "WoW Hotfix"
    ],
    "image": "https://www.bing.com/th?id=ONUT.KgcUPkd8nMzeVUPpGZHjsA&pid=News"
-  },
-  {
-   "id": "9b44293f3aeb1d20",
-   "title": "This Neuralink patient moved his bed with his mind, thanks to an unexpected helper",
-   "url": "https://www.teslarati.com/this-neuralink-patient-moved-his-bed-with-his-mind-thanks-to-an-unexpected-helper/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-16T16:27:30Z",
-   "fetchedAt": "2026-12-16T17:05:13Z",
-   "summary": "A Neuralink patient with ALS says Grok built apps that let him control his home. The post This Neuralink patient moved his bed with his mind, thanks to an unexpected helper appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2022/11/Neuralink-R1-Implant-Robot-1000x600.jpeg",
-   "imgTried": true
-  },
-  {
-   "id": "9709e2376de61a53",
-   "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-16T16:24:15Z",
-   "fetchedAt": "2026-12-16T17:05:13Z",
-   "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZPZVE7DED0HDMVZXDX5VA9/analysic-analytics-coat-of-arms-red-bear-bitcoin-1.jpg"
   }
  ]
 }
