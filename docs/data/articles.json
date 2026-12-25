@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T03:05:25Z",
+ "generatedAt": "2026-12-25T03:06:39Z",
  "articles": [
   {
    "id": "6b63a5804a01bfcd",
@@ -904,6 +904,21 @@
    "topic": "aktien",
    "published": "2026-12-23T15:12:00Z",
    "fetchedAt": "2026-12-24T04:05:23Z",
+   "summary": "Neun Unternehmen und zwei Taxibetriebe sprachen bereits mit der Hamburger Verkehrsbehörde über eine mögliche Zulassung für selbstfahrende Taxis.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.c7XMJQG3OPJX1sJIGWnhZw&pid=News"
+  },
+  {
+   "id": "b0f936e2f765eb45",
+   "title": "Tesla-Aktie fällt an der NASDAQ: Konzern will Robotaxis in Hamburg zulassen lassen",
+   "url": "https://www.finanzen.net/nachricht/aktien/autonomes-fahren-tesla-aktie-tiefer-konzern-bewirbt-sich-um-robotaxi-zulassung-in-hamburg-00-16130780",
+   "source": "finanzen.net",
+   "topic": "aktien",
+   "published": "2026-12-23T15:12:00Z",
+   "fetchedAt": "2026-12-25T03:06:39Z",
    "summary": "Neun Unternehmen und zwei Taxibetriebe sprachen bereits mit der Hamburger Verkehrsbehörde über eine mögliche Zulassung für selbstfahrende Taxis.",
    "via": "Suche: Tesla Aktie",
    "matched": [
@@ -11666,21 +11681,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.dBfzV_iaAzhhZ0ihTkIZzw&pid=News"
-  },
-  {
-   "id": "680dbcd18d0247d9",
-   "title": "WoW-Spieler standen für eine einzige Quest Schlange – jetzt greift Blizzard mit Hotfix ein",
-   "url": "https://www.pcgames.de/World-of-Warcraft-Forever-Spiel-78891/News/Hotfix-16-Dezember-1562783/",
-   "source": "PC Games",
-   "topic": "wow",
-   "published": "2026-12-16T16:30:00Z",
-   "fetchedAt": "2026-12-17T14:05:20Z",
-   "summary": "Ausgerechnet eine der emotionalsten Questreihen der WoW-Geschichte sorgt für reichlich Frust in WoW Forever. Jetzt bessern die Entwickler nach.",
-   "via": "Suche: WoW Hotfix",
-   "matched": [
-    "WoW Hotfix"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.KgcUPkd8nMzeVUPpGZHjsA&pid=News"
   }
  ]
 }
