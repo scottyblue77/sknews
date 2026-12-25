@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T17:46:03Z",
+ "generatedAt": "2026-12-25T18:05:24Z",
  "articles": [
   {
    "id": "9ed6dc468b94b3ed",
@@ -91,6 +91,21 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/df002ddd-0c8a-4514-ac37-2384d68bd989_w520_r2.08_fpx69.86_fpy54.98.jpg"
+  },
+  {
+   "id": "6bb767d7f49a9220",
+   "title": "WoW Patch 12.2: Alle neuen Tier-Sets aus Season 3 im Überblick – Boni & Optik",
+   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/Specials/wow-midnight-tier-sets-1563294/",
+   "source": "PC Games",
+   "topic": "wow",
+   "published": "2026-12-25T10:00:00Z",
+   "fetchedAt": "2026-12-25T18:05:24Z",
+   "summary": "Mit Patch 12.2 bekommen alle 40 Spielweisen in WoW neue Tier-Set-Boni spendiert. Wir zeigen euch, was die neuen Sets können und wo ihr sie bekommt.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.UNjYFkyOcc2SMCkaXHKsVQ&pid=News"
   },
   {
    "id": "977c7ab55e6bc227",
@@ -11670,21 +11685,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg"
-  },
-  {
-   "id": "edfbb8d422835d11",
-   "title": "World of Warcraft belohnt die besten fünf Prozent jeder Mythic+-Spezialisierung mit einem eigenen Titel",
-   "url": "https://www.playcentral.de/wow-midnight-keystone-paragon-top-fuenf-prozent-titel/",
-   "source": "playcentral",
-   "topic": "wow",
-   "published": "2026-12-17T00:38:00Z",
-   "fetchedAt": "2026-12-17T09:05:19Z",
-   "summary": "In World of Warcraft: Midnight erhalten ambitionierte Mythic+-Spieler ab Saison 3 eine neue Chance auf einen exklusiven Titel.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.pWXqCVIlSnp5_9CezG1CmA&pid=News"
   }
  ]
 }
