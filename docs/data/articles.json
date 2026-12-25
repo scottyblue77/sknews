@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T07:05:39Z",
+ "generatedAt": "2026-12-25T08:05:25Z",
  "articles": [
   {
    "id": "6b63a5804a01bfcd",
@@ -420,6 +420,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ChyTx8LlzkMvcKpSQpZtgQ&pid=News"
+  },
+  {
+   "id": "2dfdacb6908ae4cc",
+   "title": "Satelliteninternet im Ukraine-Krieg: SpaceX erklärt Starlink-Drosselung mit Drohnennutzung",
+   "url": "https://www.golem.de/news/satelliteninternet-im-ukraine-krieg-spacex-erklaert-starlink-drosselung-mit-drohnennutzung-2612-216718.html",
+   "source": "Golem.de",
+   "topic": "spacex",
+   "published": "2026-12-24T03:23:00Z",
+   "fetchedAt": "2026-12-25T08:05:25Z",
+   "summary": "Laut SpaceX wurden für die Steuerung von Drohnen kommerzielle statt der autorisierten militärischen Starlink-Terminals eingesetzt.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.T-gH5VKmuFu_wmXikiG2OQ&pid=News"
   },
   {
    "id": "2f18908acd4545f5",
@@ -11431,6 +11446,21 @@
    "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
   },
   {
+   "id": "f2e9c8d532c164a0",
+   "title": "Teslas Cybercab-Robotaxi verirrt sich in Fußgängerpromenade",
+   "url": "https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html",
+   "source": "heise online",
+   "topic": "tesla",
+   "published": "2026-12-16T22:33:00Z",
+   "fetchedAt": "2026-12-25T08:05:25Z",
+   "summary": "Kurz nach dem Debüt der fahrerlosen Cybercabs in Miami gibt es einen Zwischenfall: Den Wagen zieht es an den Strand.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.iWNai1L8qDfC39tzk9n8Ng&pid=News"
+  },
+  {
    "id": "af1860966ad28c80",
    "title": "\"Hätte tragisch ausgehen können\": Robotaxi von Tesla fährt auf Fußgängerpromenade",
    "url": "https://www.msn.com/de-de/nachrichten/other/h%C3%A4tte-tragisch-ausgehen-k%C3%B6nnen-robotaxi-von-tesla-f%C3%A4hrt-auf-fu%C3%9Fg%C3%A4ngerpromenade/ar-AA2jJRCV",
@@ -11657,34 +11687,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.1QDuCBm1_IEDYYKJSzY42A&pid=News"
-  },
-  {
-   "id": "3998218165e21d25",
-   "title": "Ethereum gibt Gas – besser für die Zukunft gerüstet als Bitcoin?",
-   "url": "https://www.deraktionaer.de/artikel/deraktionaerplus/ethereum-gibt-gas-besser-fuer-die-zukunft-geruestet-als-bitcoin-20474351.html",
-   "source": "DER AKTIONÄR",
-   "topic": "crypto",
-   "published": "2026-12-16T18:35:00Z",
-   "fetchedAt": "2026-12-17T16:05:23Z",
-   "summary": "Ethereum ist womöglich besser für KI- und Quantenrisiken gerüstet als Bitcoin. Der Kurs steigt um mehr als zehn Prozent.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.CMvMNH9l0asCpGkc501ZtQ&pid=News"
-  },
-  {
-   "id": "c04a9370dc654c6a",
-   "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-   "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-16T18:17:25Z",
-   "fetchedAt": "2026-12-16T19:05:20Z",
-   "summary": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZVHWZBN7VYQM590XHJ6TYB/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin.png"
   }
  ]
 }
