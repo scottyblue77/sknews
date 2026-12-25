@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T22:05:25Z",
+ "generatedAt": "2026-12-25T22:55:02Z",
  "articles": [
   {
    "id": "39d7a5d8a94a921a",
@@ -472,6 +472,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1.jpg"
+  },
+  {
+   "id": "3020160380823567",
+   "title": "Was steht als Nächstes auf der Roadmap von ETH?",
+   "url": "https://coinmarketcap.com/de/cmc-ai/ethereum/latest-updates/",
+   "source": "coinmarketcap",
+   "topic": "crypto",
+   "published": "2026-12-24T16:26:00Z",
+   "fetchedAt": "2026-12-25T22:55:02Z",
+   "summary": "Laut der Konfiguration des Ethereum-Mainnets soll Glamsterdam nach der erfolgreichen Aktivierung im Hoodi-Testnetz folgen.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://s2.coinmarketcap.com/static/cloud/img/splash_600x315_1.png?_=549961b",
+   "imgTried": true
   },
   {
    "id": "190240a29f1bac39",
@@ -11669,21 +11685,6 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.wDn7QFGN4dPlp1W_bgos7g&pid=News"
-  },
-  {
-   "id": "49e264878646f0ec",
-   "title": "Tesla FSD V15: Sieben versteckte Änderungen",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-versteckte-aenderungen",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-12-17T01:30:00Z",
-   "fetchedAt": "2026-12-17T18:05:28Z",
-   "summary": "Tesla verteilt FSD V15.0.3 zusammen mit dem Software-Update 2026.38.6.13. Neben den offiziell dokumentierten Neuerungen entdecken Besitzer mehrere kleinere Anpassungen, die Bedienkomfort, ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Tv1A47ubY15wXZF6fsNdbw&pid=News"
   }
  ]
 }
