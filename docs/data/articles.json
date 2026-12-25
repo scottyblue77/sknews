@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T05:05:25Z",
+ "generatedAt": "2026-12-25T06:05:40Z",
  "articles": [
   {
    "id": "6b63a5804a01bfcd",
@@ -165,6 +165,21 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.kBvvzjCs1MqWcNLFD6zHqQ&pid=News"
+  },
+  {
+   "id": "5563137fa1e878b8",
+   "title": "Tesla FSD v15: Model S und Model X sollen folgen",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-model-s-model-x-update",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-24T16:00:00Z",
+   "fetchedAt": "2026-12-25T06:05:40Z",
+   "summary": "Tesla verteilt FSD v15 bereits an erste Fahrzeuge, doch Model S und Model X fehlen bislang im Rollout. Ein UI-Softwareentwickler des Unternehmens deutete nun an, dass sich das noch vor Weihnachten ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.YnJ55TsdftPPxE3mayATNQ&pid=News"
   },
   {
    "id": "1b24dd3c45f8b840",
@@ -11670,20 +11685,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZVHWZBN7VYQM590XHJ6TYB/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin.png"
-  },
-  {
-   "id": "dd2d8190252a18d3",
-   "title": "Tesla looks to transition its ride-hailing service into a Robotaxi in California",
-   "url": "https://www.teslarati.com/tesla-looks-transition-ride-hailing-service-into-robotaxi-california/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-16T17:49:08Z",
-   "fetchedAt": "2026-12-16T18:05:24Z",
-   "summary": "Tesla is looking to transition its California ride-hailing service into a Robotaxi platform, leading to an expansion of the driverless platform as the automaker aims to gain a permit to test autonomous cars in the Golden State. Tesla currently has the ability to operate a ride-ha",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2021/05/Tesla-California-License-Plate-1-e1620150665681.jpeg",
-   "imgTried": true
   }
  ]
 }
