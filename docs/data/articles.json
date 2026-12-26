@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T15:05:26Z",
+ "generatedAt": "2026-12-26T16:05:24Z",
  "articles": [
   {
    "id": "6cff57e9b6d9c505",
@@ -3447,6 +3447,22 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56576-more-class-tuning-and-profession-changes-patch-12-2-ptr-development-notes.jpg"
+  },
+  {
+   "id": "054606f2249441e1",
+   "title": "Tesla FSD nach EU-Freigabe: Warum HW3-Käufer trotz 7.500 Euro warten",
+   "url": "https://hh-autos.com/tesla-fsd-eu-zulassung-blockade/",
+   "source": "hh-autos",
+   "topic": "tesla",
+   "published": "2026-12-22T20:05:00Z",
+   "fetchedAt": "2026-12-26T16:05:24Z",
+   "summary": "Die monatelange EU-Blockade für Teslas erweitertes Assistenzsystem ist seit dem 15. Dezember 2026 gebrochen, doch Käufer ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://hh-autos.com/wp-content/uploads/2026/11/tesla-fsd-eu-zulassung-blockade-1200x675.jpg",
+   "imgTried": true
   },
   {
    "id": "e58ffb10bd360062",
@@ -11671,19 +11687,6 @@
    "via": "https://www.teslaoracle.com/feed/",
    "matched": [],
    "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Tesla-Cybercab-24-Stall-Charger-Austin-TX-1024x683.jpg"
-  },
-  {
-   "id": "10d593923ceb7bbe",
-   "title": "Börse: Dax startet mit über 25.000 Punkten, EZB-Zinsentscheid im Blick",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-startet-mit-ueber-25-000-punkten-ezb-zinsentscheid-im-blick-a-9fac204e-bacf-4126-bf86-652e60bc073f#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-17T08:18:00Z",
-   "fetchedAt": "2026-12-17T09:05:19Z",
-   "summary": "Die Tech-Erholung an der Wall Street hebt den Dax über 25.000 Punkte. Am Tag der erwarteten EZB-Zinserhöhung erwarten Anleger zudem das ifo-Geschäftsklima. Die Ölpreise steigen nach neuen Tankerangriffen im Nahen Osten.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   }
  ]
 }
