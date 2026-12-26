@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T02:59:59Z",
+ "generatedAt": "2026-12-26T03:05:23Z",
  "articles": [
   {
    "id": "39d7a5d8a94a921a",
@@ -216,6 +216,22 @@
    "image": "https://cdn.prod.www.manager-magazin.de/images/77cdbc9b-c251-48af-b34d-1bde88554c88_w520_r2.08_fpx48.99_fpy54.98.jpg"
   },
   {
+   "id": "3f38fa3029d8b068",
+   "title": "Die Heimat von Bitcoin. Für alle.",
+   "url": "https://www.bitcoin.com/de/",
+   "source": "bitcoin",
+   "topic": "crypto",
+   "published": "2026-12-25T08:00:00Z",
+   "fetchedAt": "2026-12-26T03:05:23Z",
+   "summary": "Ihre All-in-One-Plattform zum Kaufen, Verkaufen, Tauschen, Aufbewahren und Verdienen von Bitcoin und Kryptowährungen – ganz ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
    "id": "c48040df9e3a9cd0",
    "title": "Teslas Robotaxi wird zum sparsamsten Elektroauto der USA",
    "url": "https://www.forschung-und-wissen.de/nachrichten/technik/teslas-robotaxi-wird-zum-sparsamsten-elektroauto-der-usa-133718136",
@@ -244,6 +260,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ifgsKHaw3x49v1J-O9WzIw&pid=News"
+  },
+  {
+   "id": "45083caff61ad8f1",
+   "title": "Dax: Diese Aktien bieten die besten Kaufchancen nach der Korrektur",
+   "url": "https://www.wiwo.de/finanzen/boerse/dax-diese-aktien-bieten-die-besten-kaufchancen-nach-der-korrektur/100272296.html",
+   "source": "WirtschaftsWoche",
+   "topic": "aktien",
+   "published": "2026-12-25T06:00:00Z",
+   "fetchedAt": "2026-12-26T03:05:23Z",
+   "summary": "Dax-Aktien mit aussichtsreicher Entwicklung, die aktuell in Korrekturen stecken: Diese 8 Werte von Infineon bis Deutsche Bank bieten intakte Geschäftsmodelle und Einstiegschancen für den Aufschwung.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.34kb_aSy_xhNnSSb6zx3Cg&pid=News"
   },
   {
    "id": "1647e768aa88e71e",
@@ -11654,36 +11685,6 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.fhTj3fcYX4QNW8cPQIYnqQ&pid=News"
-  },
-  {
-   "id": "8b9ab1ece4d3c78b",
-   "title": "Cybercab von Tesla verirrt sich in Miami auf Fussgänger-Promenade",
-   "url": "https://www.nau.ch/news/wirtschaft/cybercab-von-tesla-verirrt-sich-in-miami-auf-fussganger-promenade-67216826",
-   "source": "Nau.ch",
-   "topic": "tesla",
-   "published": "2026-12-17T03:11:00Z",
-   "fetchedAt": "2026-12-17T12:05:22Z",
-   "summary": "Ein fahrerloses Cybercab von Tesla landet in Miami Beach auf einer Fussgängerpromenade. Passanten müssen ausweichen, die Polizei greift ein.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.0iQ30m-eIYRh6mfofJ72ng&pid=News"
-  },
-  {
-   "id": "752d5176cfa3949f",
-   "title": "Alternativen zu Starlink im Krieg Wie die Ukraine ihr eigenes Weltraum-Internet bekommen soll",
-   "url": "https://www.spiegel.de/wissenschaft/technik/",
-   "source": "DER SPIEGEL",
-   "topic": "spacex",
-   "published": "2026-12-17T03:01:00Z",
-   "fetchedAt": "2026-12-23T07:05:39Z",
-   "summary": "Deutschlands führende Nachrichtenseite. Alles Wichtige aus Politik, Wirtschaft, Sport, Kultur, Wissenschaft, Technik und mehr.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.YSC21E4YLNuXrW7Iw8cKuA&pid=News"
   }
  ]
 }
