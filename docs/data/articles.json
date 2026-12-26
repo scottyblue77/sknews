@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:05:25Z",
+ "generatedAt": "2026-12-26T22:05:26Z",
  "articles": [
   {
    "id": "c6c5d6db2c840779",
@@ -52,6 +52,21 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg"
+  },
+  {
+   "id": "ad2582e8c7d2ff61",
+   "title": "Tesla Cybercab könnte Parkgebühren einfach umfahren",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-cybercab-parkgebuehren-leerfahrt-app-funktion",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-26T13:53:00Z",
+   "fetchedAt": "2026-12-26T22:05:26Z",
+   "summary": "Die Leerfahrt könnte teure Parkplätze umgehen, verschiebt die Kosten aber an eine andere Stelle. Das Cybercab verbraucht Energie, sammelt zusätzliche Kilometer und beansprucht Straßenraum, obwohl ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.TENufMEomNfraMjHoE5BFg&pid=News"
   },
   {
    "id": "6cff57e9b6d9c505",
@@ -11664,21 +11679,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "41ee38297eb4f464",
-   "title": "Ethereum-Prognose 2027: Wann kehrt ETH zu alter Stärke zurück?",
-   "url": "https://www.msn.com/de-de/nachrichten/other/ethereum-prognose-2027-wann-kehrt-eth-zu-alter-st%C3%A4rke-zur%C3%BCck/ar-AA2jN6jA",
-   "source": "BTC-ECHO via MSN",
-   "topic": "crypto",
-   "published": "2026-12-17T10:00:00Z",
-   "fetchedAt": "2026-12-17T19:05:21Z",
-   "summary": "Das Ethereum-Netzwerk verarbeitet so viele Transaktionen wie nie und dennoch fällt der Kurs. Warum Banken mit einer Verdopplung rechnen.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.bU_XutayCQh7waBsXinh6g&pid=News"
   }
  ]
 }
