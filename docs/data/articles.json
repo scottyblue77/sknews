@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T19:05:26Z",
+ "generatedAt": "2026-12-26T20:05:42Z",
  "articles": [
   {
    "id": "c6c5d6db2c840779",
@@ -65,6 +65,19 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/9f1039302140/w4754h2674x123y0/202610/e09dd1b0-ca13-4380-9e13-9f1c895c1c4d/produktion-bei-rheinmetall.webp"
+  },
+  {
+   "id": "0aee1d54d098a522",
+   "title": "Gegen Pessimismus: Hört auf Merkel, geht an Eure Grenzen!",
+   "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/kommentar-zum-jahreswechsel-hoert-auf-merkel-geht-an-eure-grenzen-201800274.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-26T12:11:24Z",
+   "fetchedAt": "2026-12-26T20:05:42Z",
+   "summary": "Die eigenen Möglichkeiten austesten, die Verantwortung nicht auf andere abschieben: Wir schaffen das! Warum wir zum Jahreswechsel der Altkanzlerin folgen sollten.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/34160d7cbbef/w2048h1152x0y121/202612/675195ff-a22c-4e4d-b2ac-890baa9ddb49/angela-merkel-cdu-ehemalige.webp"
   },
   {
    "id": "916be653093a4144",
@@ -11079,6 +11092,19 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg"
   },
   {
+   "id": "10d593923ceb7bbe",
+   "title": "Jahresendrallye an der Börse: Dax im Plus, Nvidia Aktie und Moderna mit Kurssprung",
+   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-startet-mit-ueber-25-000-punkten-ezb-zinsentscheid-im-blick-a-9fac204e-bacf-4126-bf86-652e60bc073f#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-17T17:16:00Z",
+   "fetchedAt": "2026-12-26T20:05:42Z",
+   "summary": "Kommt doch noch die Jahresendrallye? Der US-Techindex Nasdaq legt binnen zwei Tagen mehr als 5 Prozent zu. Auch der Dax steigt deutlich. Gefragt sind vor allem KI-Highflyer. Die Aktie der KI-Zentralbank Nvidia legt zweistellig zu.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
+  },
+  {
    "id": "acedad4b9e392f38",
    "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
    "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11653,34 +11679,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.hTF_SQAWzLgdcQdLi6vrIQ&pid=News"
-  },
-  {
-   "id": "a276e8dfc5ad0547",
-   "title": "Der Börsen-TagSteigender Dax hält Hoffnung auf Jahresendrally am Leben",
-   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Steigender-Dax-haelt-Hoffnung-auf-Jahresendrally-am-Leben-id31657721.html",
-   "source": "n-tv",
-   "topic": "aktien",
-   "published": "2026-12-17T09:38:00Z",
-   "fetchedAt": "2026-12-19T13:05:21Z",
-   "summary": "Eine kräftige Erholung bei KI-Aktien in den USA und Asien hat auch dem deutschen Aktienmarkt neues Leben eingehaucht. Der Dax gewann 1,4 Prozent und ging mit 25.176 Zähler aus dem Handel. An den verga ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Bf0O9CpXiwdyZ9-GiRxKkg&pid=News"
-  },
-  {
-   "id": "fbeaa72e2245839f",
-   "title": "Zcash activates quantum-resistant payments in latest network upgrade",
-   "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-17T09:26:02Z",
-   "fetchedAt": "2026-12-17T09:50:18Z",
-   "summary": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QD479E84FW5KWH0FVCRS42/hi-how-zcash-went-from-low-profile-token-to-the-most-searched-asset-in-november-2.jpg"
   }
  ]
 }
