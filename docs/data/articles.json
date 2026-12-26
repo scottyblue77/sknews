@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T02:05:25Z",
+ "generatedAt": "2026-12-26T02:59:59Z",
  "articles": [
   {
    "id": "39d7a5d8a94a921a",
@@ -9752,6 +9752,21 @@
    "image": "https://www.bing.com/th?id=ONUT.3AtuV72UOt_bUlVR9oD4Sg&pid=News"
   },
   {
+   "id": "994d80dbb5bb2c7a",
+   "title": "Warum dieser Bitcoin-Crash für die Kryptowährung fatal sein könnte",
+   "url": "https://de.marketscreener.com/boersenanalyse/kryptowaehrungen/",
+   "source": "MarketScreener",
+   "topic": "crypto",
+   "published": "2026-12-18T04:01:00Z",
+   "fetchedAt": "2026-12-26T02:59:59Z",
+   "summary": "Hier finden Sie die neuesten Analysen zu Kryptowährungen. Bestimmen Sie mit Hilfe unserer Analysten die Markttrends, um die besten Kryptowährungen-Möglichkeiten zu finden.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ZnenO02osJ0cWQIFEpxk6w&pid=News"
+  },
+  {
    "id": "0041bbd958d8459c",
    "title": "SpaceX will 1000 Starlink-Satelliten verglühen lassen: Warum das nötig ist",
    "url": "https://www.heise.de/news/SpaceX-will-1000-Starlink-Satelliten-vergluehen-lassen-Warum-das-noetig-ist-11565946.html",
@@ -11669,22 +11684,6 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.YSC21E4YLNuXrW7Iw8cKuA&pid=News"
-  },
-  {
-   "id": "ce1d4270c2667b5c",
-   "title": "Bitcoin: Lesen Sie hier aktuelle News und neueste Nachrichten von heute zu Bitcoin.",
-   "url": "https://www.wiwo.de/themen/bitcoin",
-   "source": "WirtschaftsWoche",
-   "topic": "crypto",
-   "published": "2026-12-17T02:53:00Z",
-   "fetchedAt": "2026-12-18T12:05:16Z",
-   "summary": "Lesen Sie hier aktuelle News und die neuesten deutschen Nachrichten von heute zur ältesten Kryptowährung Bitcoin (BTC).",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.wiwo.de/images/wiwo_logo/4516976/3-formatOriginal.jpg",
-   "imgTried": true
   }
  ]
 }
