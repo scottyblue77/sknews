@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-26T16:24:54Z",
+ "generatedAt": "2026-12-26T17:05:25Z",
  "articles": [
+  {
+   "id": "9ecc7343c3b74485",
+   "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation",
+   "url": "https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-26T16:56:27Z",
+   "fetchedAt": "2026-12-26T17:05:25Z",
+   "summary": "Tesla FSD turns Grok into a professional chauffeur while adding garage parking orientation for owners. The post Tesla FSD turns Grok into a professional chauffeur and adds garage orientation appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-fsd-v15-2-start-self-driving-grok-release-notes.jpg"
+  },
   {
    "id": "6a5cf222830f202c",
    "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
@@ -52,6 +65,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/2492ba5a45f5/w3917h2203x0y387/202210/43600.0.1255572120/auf-dem-weg-zur-bank.webp"
+  },
+  {
+   "id": "2e7fdbf90b1f9222",
+   "title": "Krypto-Start in Russland: Sberbank beginnt den Handel mit Bitcoin und Ethereum",
+   "url": "https://www.btc-echo.de/news/krypto-in-russland-sberbank-startet-bitcoin-handel-243085/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-26T09:00:00Z",
+   "fetchedAt": "2026-12-26T17:05:25Z",
+   "summary": "Die größte russische Bank schaltet den Handel mit Bitcoin und Ethereum für ihre Kunden frei. Wie enorm das Interesse ausfällt – und welche Einschränkungen es gibt.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.NaJzTnBMhu-8DwpRZSpoFA&pid=News"
   },
   {
    "id": "4a3ca26bb89e1baf",
@@ -108,6 +136,21 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.7S-326tmN_MLcFM9blxlng&pid=News"
+  },
+  {
+   "id": "7716b8078b1e4686",
+   "title": "Ende der Rabattschlacht bei E-Autos? Was das für VW-, BMW- und Tesla-Aktien heißt",
+   "url": "https://www.finanzen.net/nachricht/aktien/stromer-weniger-rabatte-fuer-e-autos-was-bedeutet-das-fuer-die-aktien-von-vw-bmw-tesla-co-00-16133750",
+   "source": "finanzen.net",
+   "topic": "aktien",
+   "published": "2026-12-26T01:42:00Z",
+   "fetchedAt": "2026-12-26T17:05:25Z",
+   "summary": "Käufer von neuen Elektroautos können in Deutschland in den kommenden Monaten nicht mit allzu hohen Preisnachlässen rechnen.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.4LN02btES766y_uqXRu9wg&pid=News"
   },
   {
    "id": "730247356259a1dc",
@@ -4972,6 +5015,19 @@
    ],
    "image": "https://www.finanznachrichten.de/content/g/fb.png",
    "imgTried": true
+  },
+  {
+   "id": "64c91832a62504f9",
+   "title": "Unsicherer als erhofft: „Robotaxis tun ziemlich oft Dinge, wegen derer ein Fahrer seinen Führerschein verlieren würde“",
+   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/warum-der-zweifel-an-robotaxis-waechst-accg-201792233.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-22T05:22:34Z",
+   "fetchedAt": "2026-12-26T17:05:25Z",
+   "summary": "Riskante Überholmanöver und ignorierte Baustellen: Robotaxis fallen mit gravierenden Missgeschicken auf. Selbst das Vorzeigeunternehmen Waymo hat derzeit schwer zu kämpfen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/abcb70a8f7f1/w6000h3375x0y313/202605/43601.0.2038103446/zuletzt-oefter-in-brenzligen.webp"
   },
   {
    "id": "893b44ea20e3bf46",
@@ -11628,65 +11684,6 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Ciy9hfJgy3uknmWCh0n-HA&pid=News"
-  },
-  {
-   "id": "be0bce11b52f3a55",
-   "title": "S&P 500 Prognose 2027 von Barclays: 8.700 Punkte „2027 hängt an den Gewinnen – und die Gewinne hängen an den Chips“",
-   "url": "https://aktiencheck.de/artikel/sp-500-prognose-2027-barclays",
-   "source": "aktiencheck.de",
-   "topic": "aktien",
-   "published": "2026-12-17T09:17:00Z",
-   "fetchedAt": "2026-12-18T06:35:37Z",
-   "summary": "Barclays sieht den S&P 500 Ende 2027 bei 8.700 Punkten, warnt aber vor einem „potenziell systemischen Risiko“: Chip- und Hardwarekonzerne sollen fast drei ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ZwSVx5slwKlgopPN_nvBoQ&pid=News"
-  },
-  {
-   "id": "8ce2f71ff12bbb58",
-   "title": "Airbus A350-1000: Lufthansa bringt Starlink auf die Langstrecke",
-   "url": "https://www.aerotelegraph.com/ticker/airbus-a350-1000-lufthansa-bringt-starlink-auf-die-langstrecke/bb8682w",
-   "source": "aeroTELEGRAPH",
-   "topic": "spacex",
-   "published": "2026-12-17T09:12:00Z",
-   "fetchedAt": "2026-12-17T19:05:21Z",
-   "summary": "Nach der Einführung des satellitengestützten Internetangebots auf der Kurzstrecke beginnt die Lufthansa Group nun mit der Ausstattung ihrer Langstreckenflugzeuge. Bereits am 3. Dezember nahm mit dem a ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Uv33foN7RPMtVlcHZgVYXw&pid=News"
-  },
-  {
-   "id": "d6ca97ac9ad877ef",
-   "title": "Tesla Aktie News: Tesla schiebt sich am Abend vor",
-   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-24-11-2026-14752043",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-12-17T09:12:00Z",
-   "fetchedAt": "2026-12-18T23:05:17Z",
-   "summary": "Zu den Verlierern des Tages zählt am Freitagabend die Aktie von Tesla. Die Tesla-Aktie notierte zuletzt im NASDAQ-Handel in Rot ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "b30005c246beea14",
-   "title": "Europäische Zentralbank: Wie der KI-Bot \"Milton\" Zinsentscheidungen vorhersagt",
-   "url": "https://www.manager-magazin.de/finanzen/kuenstliche-intelligenz-wie-der-ki-bot-milton-ezb-zinsentscheidungen-vorhersagt-a-f14b7f5f-45c1-412f-846f-26de00e9697c#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-17T09:12:00Z",
-   "fetchedAt": "2026-12-23T17:17:11Z",
-   "summary": "Zentralbanker müssen analytisch stark und politisch unabhängig sein. Seit Neuestem zerbricht sich auch ein KI-Bot den Kopf des EZB-Rats. Ist die Maschine der bessere Währungshüter?",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/e7532f87-28d2-4045-abdd-b3767fa90185_w520_r2.08_fpx68.65_fpy54.99.jpg"
   }
  ]
 }
