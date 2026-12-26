@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-26T06:05:25Z",
+ "generatedAt": "2026-12-26T07:05:25Z",
  "articles": [
+  {
+   "id": "019c41263e87272b",
+   "title": "Muse, Dots und Co.: Wie gut funktioniert ein persönlicher KI-Assistent?",
+   "url": "https://www.faz.net/aktuell/finanzen/ki-assistenten-im-test-was-koennen-muse-dots-und-instinct-wirklich-accg-201762806.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-26T06:43:45Z",
+   "fetchedAt": "2026-12-26T07:05:25Z",
+   "summary": "Jetzt kann jeder seinen eigenen KI-Assistenten haben: Er bucht Reisen und den nächsten Restaurantbesuch. Ein Test.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/86b27a983366/w5145h2894x664y1106/202611/9e9afcf5-3ea0-4e0f-afca-c36b877e099f/werbung-fuer-den-ki.webp"
+  },
   {
    "id": "39d7a5d8a94a921a",
    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -11669,22 +11682,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA16PRKYHD2TBMF3H5HC4V91/hi-tornado-cash-shows-that-defi-cant-escape-regulation.jpg"
-  },
-  {
-   "id": "373a0c8db8a03aea",
-   "title": "iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc)",
-   "url": "https://www.finanzen.at/etf/ishares-sp-500-information-technology-sector-etf-ie00b3wjkg14",
-   "source": "finanzen",
-   "topic": "aktien",
-   "published": "2026-12-17T04:42:00Z",
-   "fetchedAt": "2026-12-19T20:05:35Z",
-   "summary": "So investiert der iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc): Der Fonds bildet möglichst genau die ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
