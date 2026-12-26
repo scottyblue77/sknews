@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T01:05:23Z",
+ "generatedAt": "2026-12-26T02:05:25Z",
  "articles": [
   {
    "id": "39d7a5d8a94a921a",
@@ -334,6 +334,21 @@
    ],
    "image": "https://assets.wallstreet-online.de/_media/22033/unternehmen/rheinmetall/size_1280/caracal-11-07-2023.jpg",
    "imgTried": true
+  },
+  {
+   "id": "99a5c05455baae25",
+   "title": "Deutsche Top-Konzerne wachsen - besonders eine Branche hemmt",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/deutsche-top-konzerne-wachsen-besonders-eine-branche-hemmt/ar-AA2kiABN",
+   "source": "Nordkurier via MSN",
+   "topic": "aktien",
+   "published": "2026-12-24T23:06:00Z",
+   "fetchedAt": "2026-12-26T02:05:25Z",
+   "summary": "Umsatzplus bei Deutschlands Top-Konzernen, doch beim Gewinn geht es leicht abwärts. Eine wichtige Industrie macht Sorgen. Und bleibt einem Experten zufolge auch die „größte Baustelle“ des Standorts.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT._uAci_zWE5n3j9ShF1qUVQ&pid=News"
   },
   {
    "id": "8fe2bcadb6fe8e25",
@@ -11670,21 +11685,6 @@
    ],
    "image": "https://www.wiwo.de/images/wiwo_logo/4516976/3-formatOriginal.jpg",
    "imgTried": true
-  },
-  {
-   "id": "0516273f47417216",
-   "title": "Tesla: Robotaxi verirrt sich in Fußgängerpromenade in Miami Beach",
-   "url": "https://www.msn.com/de-de/technik/technologieunternehmen/tesla-robotaxi-verirrt-sich-in-fu%C3%9Fg%C3%A4ngerpromenade-in-miami-beach/ar-AA2jKyF2",
-   "source": "DER SPIEGEL via MSN",
-   "topic": "tesla",
-   "published": "2026-12-17T02:41:26Z",
-   "fetchedAt": "2026-12-17T12:05:22Z",
-   "summary": "Autonomes Fahren verspricht riesiges Einsparpotenzial und Freiheit. Ein fahrerloses Cybercab von Tesla setzte in Miami Beach nun aber seinen eigenen Willen durch.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.JF3XSNp0ou90EoDXcEDQew&pid=News"
   }
  ]
 }
