@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-26T18:05:27Z",
+ "generatedAt": "2026-12-26T19:05:26Z",
  "articles": [
+  {
+   "id": "c6c5d6db2c840779",
+   "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+   "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-26T18:00:00Z",
+   "fetchedAt": "2026-12-26T19:05:26Z",
+   "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg"
+  },
   {
    "id": "80045672e42fb54b",
    "title": "Testament: Vererben wie Warren Buffett",
@@ -191,6 +204,7 @@
    "summary": "So entwickeln sich Bitcoin, Ripple & Co am Vormittag am Kryptomarkt.",
    "via": "Suche: Ethereum",
    "matched": [
+    "Bitcoin",
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.X2WfTvCtsx4lMinsdkczZA&pid=News"
@@ -11667,21 +11681,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QD479E84FW5KWH0FVCRS42/hi-how-zcash-went-from-low-profile-token-to-the-most-searched-asset-in-november-2.jpg"
-  },
-  {
-   "id": "8fe324f84cc243f6",
-   "title": "Jahresendrallye an der Börse: DAX im Plus, Nvidia Aktie und Moderna mit Kurssprung",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/jahresendrallye-an-der-b%C3%B6rse-dax-im-plus-nvidia-aktie-und-moderna-mit-kurssprung/ar-AA2jL949",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-12-17T09:17:36Z",
-   "fetchedAt": "2026-12-17T19:05:21Z",
-   "summary": "Kommt doch noch die Jahresendrallye? Der US-Techindex Nasdaq legt binnen zwei Tagen mehr als 5 Prozent zu. Auch der Dax steigt deutlich. Gefragt sind vor allem KI-Highflyer. Die Aktie der KI-Zentralba ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.BvROyKZnfjoZQrEzcl-L_g&pid=News"
   }
  ]
 }
