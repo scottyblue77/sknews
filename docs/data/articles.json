@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-26T11:05:30Z",
+ "generatedAt": "2026-12-26T12:05:26Z",
  "articles": [
+  {
+   "id": "916be653093a4144",
+   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-26T12:00:00Z",
+   "fetchedAt": "2026-12-26T12:05:26Z",
+   "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png"
+  },
   {
    "id": "d52b0f8409ab2a7a",
    "title": "Das Depot startet: Die besten Angebote für die Altersvorsorge",
@@ -3834,7 +3847,8 @@
    "summary": "Wenn die Feiertage beginnen, hoffen Anleger auf die Weihnachtsrallye. Historisch spricht einiges für steigende Kurse. Doch ...",
    "via": "Suche: DAX",
    "matched": [
-    "DAX"
+    "DAX",
+    "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.SLpVuOrnpEDshBfTJc4vIw&pid=News"
   },
@@ -4871,6 +4885,21 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.29TREA9i7RJ-asPIZ15EGQ&pid=News"
+  },
+  {
+   "id": "44f285274301b6ef",
+   "title": "Erfolg für Elon Musk - SpaceX fängt erstmals beide Starship-Raketenstufen wieder auf",
+   "url": "https://www.srf.ch/news/international/erfolg-fuer-elon-musk-spacex-faengt-erstmals-beide-starship-raketenstufen-wieder-auf",
+   "source": "Schweizer Radio und Fernsehen (SRF)",
+   "topic": "spacex",
+   "published": "2026-12-22T04:28:00Z",
+   "fetchedAt": "2026-12-26T12:05:26Z",
+   "summary": "Damit hat Musks Firma erstmals ein komplettes Raketensystem nach einem Flug in die Erdumlaufbahn zurückgewonnen. Bei einem erneuten Testflug der Riesen-Rakete Starship des Raumfahrtunternehmens SpaceX ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.OWoFsb8chbm2f2YtBoLcpA&pid=News"
   },
   {
    "id": "fbd7cec1ea4842a5",
@@ -11654,34 +11683,6 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2025/03/Elon-Musk-Trump-Tesla-White-House-4-1000x600.jpg",
    "imgTried": true
-  },
-  {
-   "id": "fc91b3d0dee0b75a",
-   "title": "Starlink im Flugzeug: So prüft ihr, ob euer Flug schnelles WLAN hat",
-   "url": "https://www.businessinsider.de/wirtschaft/starlink-im-flugzeug-so-prueft-ihr-ob-euer-flug-schnelles-wlan-hat/ybr7t7n/",
-   "source": "Business Insider Deutschland",
-   "topic": "spacex",
-   "published": "2026-12-17T07:02:00Z",
-   "fetchedAt": "2026-12-18T04:05:18Z",
-   "summary": "Hat euer Flug Starlink? BUSINESS INSIDER erklärt, mit welchen Online-Tools ihr schon vor der Reise prüfen könnt, ob euch schnelles WLAN im Flugzeug erwartet – doch es gibt einen Haken.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.7Z0HI0UVUJ0X5MlslL5boA&pid=News"
-  },
-  {
-   "id": "225f76c07f812704",
-   "title": "Wird 2027 ein Anleihejahr?: „Anleihen bieten so attraktive Perspektiven wie seit 20 Jahren nicht mehr“",
-   "url": "https://www.faz.net/premium/meine-finanzen/anleihen-so-attraktiv-wie-seit-20-jahren-nicht-mehr-was-anleger-jetzt-wissen-sollten-accg-201774827.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-17T06:57:32Z",
-   "fetchedAt": "2026-12-17T07:05:23Z",
-   "summary": "Mit Anleihen lässt sich wieder Geld verdienen. Wer neu einsteigt, kann sich über auskömmliche Renditen freuen – und über ein Gegengewicht zu Aktien.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/2ac6df4da0e6/w6000h3375x0y313/202609/43601.0.2557065675/schrittwechsel-in-den.webp"
   }
  ]
 }
