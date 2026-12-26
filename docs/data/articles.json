@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-26T09:05:22Z",
+ "generatedAt": "2026-12-26T09:58:58Z",
  "articles": [
+  {
+   "id": "d52b0f8409ab2a7a",
+   "title": "Das Depot startet: Die besten Angebote für die Altersvorsorge",
+   "url": "https://www.faz.net/aktuell/finanzen/altersvorsorgedepot-die-besten-angebote-im-vergleich-accg-201797507.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-26T09:30:05Z",
+   "fetchedAt": "2026-12-26T09:58:58Z",
+   "summary": "Altersvorsorgedepot heißt der bessere Nachfolger der Riester-Rente. Von Januar an können Sparer Verträge abschließen. Die F.A.S. hat Preise und Leistungen verglichen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/2492ba5a45f5/w3917h2203x0y387/202210/43600.0.1255572120/auf-dem-weg-zur-bank.webp"
+  },
   {
    "id": "4a3ca26bb89e1baf",
    "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
@@ -26,6 +39,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/86b27a983366/w5145h2894x664y1106/202611/9e9afcf5-3ea0-4e0f-afca-c36b877e099f/werbung-fuer-den-ki.webp"
+  },
+  {
+   "id": "8863101526c69cae",
+   "title": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Vormittag",
+   "url": "https://www.msn.com/de-de/finanzen/allgemein/so-bewegen-sich-die-kurse-von-bitcoin-ripple-bitcoin-cash-und-ethereum-am-vormittag/ar-AA2kmx33",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-26T00:48:21Z",
+   "fetchedAt": "2026-12-26T09:58:58Z",
+   "summary": "So entwickeln sich Bitcoin, Ripple & Co am Vormittag am Kryptomarkt.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.X2WfTvCtsx4lMinsdkczZA&pid=News"
   },
   {
    "id": "93a23e2282c02aad",
@@ -11654,36 +11682,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.L30BKnu8g53atlwZgxcwlQ&pid=News"
-  },
-  {
-   "id": "cbd845410f522405",
-   "title": "WoW players queued for a single quest – now Blizzard steps in with a hotfix",
-   "url": "https://www.pcgames.de/World-of-Warcraft-Forever-Spiel-78891/News/Hotfix-December-16-1562786/",
-   "source": "PC Games",
-   "topic": "wow",
-   "published": "2026-12-17T06:30:00Z",
-   "fetchedAt": "2026-12-17T16:34:59Z",
-   "summary": "One of the most emotional questlines in WoW history is, of all things, causing plenty of frustration in WoW Forever. Now the developers are making improvements.",
-   "via": "Suche: WoW Hotfix",
-   "matched": [
-    "WoW Hotfix"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.bsX4Uc_KwmeGY3uZaDCasQ&pid=News"
-  },
-  {
-   "id": "680dbcd18d0247d9",
-   "title": "WoW-Spieler standen für eine einzige Quest Schlange – jetzt greift Blizzard mit Hotfix ein",
-   "url": "https://www.pcgames.de/World-of-Warcraft-Forever-Spiel-78891/News/Hotfix-16-Dezember-1562783/",
-   "source": "PC Games",
-   "topic": "wow",
-   "published": "2026-12-17T06:30:00Z",
-   "fetchedAt": "2026-12-25T04:05:23Z",
-   "summary": "Ausgerechnet eine der emotionalsten Questreihen der WoW-Geschichte sorgt für reichlich Frust in WoW Forever. Jetzt bessern die Entwickler nach.",
-   "via": "Suche: WoW Hotfix",
-   "matched": [
-    "WoW Hotfix"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.KgcUPkd8nMzeVUPpGZHjsA&pid=News"
   }
  ]
 }
