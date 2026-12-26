@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T09:58:58Z",
+ "generatedAt": "2026-12-26T10:05:23Z",
  "articles": [
   {
    "id": "d52b0f8409ab2a7a",
@@ -239,6 +239,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/31097b9f4ad0/w3000h1687x0y201/201905/43601.0.106663855/an-weihnachten-hat-der.webp"
+  },
+  {
+   "id": "0761d8f3d42aca07",
+   "title": "WoW Midnight: Blizzard macht Schluss mit Meta-Zwang für M+-Belohnungen",
+   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/wow-midnight-meta-m-1563177/",
+   "source": "PC Games",
+   "topic": "wow",
+   "published": "2026-12-25T13:00:00Z",
+   "fetchedAt": "2026-12-26T10:05:23Z",
+   "summary": "Mit Patch 12.2 ändert Blizzard die Vergabe der begehrten M+-Saisonbelohnungen. Vor allem Spieler abseits der Meta profitieren davon.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.V72mFx0TaUbVWFb8vlGRsA&pid=News"
   },
   {
    "id": "36aad3fff72a82ac",
@@ -11667,21 +11682,6 @@
     "DAX"
    ],
    "image": "https://images.tagesschau.de/image/61468022-1c6c-4b32-9f9b-7ac157e174af/AAABoh1_IqI/AAABnSSvrFg/16x9-big/anthropic-156.jpg?width=1920"
-  },
-  {
-   "id": "047d7a853c022b62",
-   "title": "Aktien Frankfurt: Dax weiter auf Erholungskurs nach EZB-Zinserhöhung",
-   "url": "https://www.cash.ch/news/aktien-frankfurt-dax-weiter-auf-erholungskurs-nach-ezb-zinserhohung-993688",
-   "source": "cash",
-   "topic": "aktien",
-   "published": "2026-12-17T06:38:00Z",
-   "fetchedAt": "2026-12-17T21:13:14Z",
-   "summary": "Der deutsche Aktienmarkt hat am Donnerstag nach der erwartungsgemässen Zinsanhebung der Europäischen Zentralbank (EZB) seine deutlichen Gewinne gehalten. Starke Vorgaben der US-Börsen und einiger asia ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.L30BKnu8g53atlwZgxcwlQ&pid=News"
   }
  ]
 }
