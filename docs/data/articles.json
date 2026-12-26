@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T03:05:23Z",
+ "generatedAt": "2026-12-26T04:05:34Z",
  "articles": [
   {
    "id": "39d7a5d8a94a921a",
@@ -13,6 +13,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg"
+  },
+  {
+   "id": "ce73e34cae25ff0a",
+   "title": "Kaufkandidaten für den nächsten Aufschwung",
+   "url": "https://www.msn.com/de-de/finanzen/investitionen/kaufkandidaten-f%C3%BCr-den-n%C3%A4chsten-aufschwung/ar-AA2km43p",
+   "source": "Wirtschaftswoche via MSN",
+   "topic": "aktien",
+   "published": "2026-12-25T20:00:00Z",
+   "fetchedAt": "2026-12-26T04:05:34Z",
+   "summary": "Kaufkandidaten für den nächsten Aufschwung ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.vNs7sMskYzcQ1C8vqpzhDA&pid=News"
   },
   {
    "id": "4d8925054fa340ff",
@@ -4923,6 +4938,21 @@
    "image": "https://www.bing.com/th?id=ONUT.XbaRpiB0POVhtHbj8CCHmA&pid=News"
   },
   {
+   "id": "ce1d4270c2667b5c",
+   "title": "Bitcoin: Lesen Sie hier aktuelle News und neueste Nachrichten von heute zu Bitcoin.",
+   "url": "https://www.wiwo.de/themen/bitcoin",
+   "source": "WirtschaftsWoche",
+   "topic": "crypto",
+   "published": "2026-12-22T00:51:00Z",
+   "fetchedAt": "2026-12-26T04:05:34Z",
+   "summary": "Lesen Sie hier aktuelle News und die neuesten deutschen Nachrichten von heute zur ältesten Kryptowährung Bitcoin (BTC).",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT._lXfxNiAQ5gXM383HwXQ0Q&pid=News"
+  },
+  {
    "id": "48ce1b0c8e4687b1",
    "title": "Bitcoin, Dogecoin, Ethereum & Co. am Vormittag",
    "url": "https://www.msn.com/de-de/nachrichten/other/bitcoin-dogecoin-ethereum-co-am-vormittag/ar-AA2k6ka0",
@@ -6482,6 +6512,22 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.NXY3lZ92-h3x1YZJh9accw&pid=News"
+  },
+  {
+   "id": "c2ac5f06f6b6801d",
+   "title": "Tesla Cybertruck Cyberbeast aus erster Hand: 82.024 US-Dollar geboten",
+   "url": "https://www.tuningblog.eu/dies-u-das/tesla-cybertruck-cyberbeast-auktion-883912/",
+   "source": "Tuningblog",
+   "topic": "tesla",
+   "published": "2026-12-21T06:34:00Z",
+   "fetchedAt": "2026-12-26T04:05:34Z",
+   "summary": "121.985 US-Dollar kostete der Tesla Cybertruck Cyberbeast als Neuwagen. Bei Cars & Bids lag das höchste Gebot für den Pick-up aus erster Hand bei 82.024 US-Dollar.",
+   "via": "Suche: Tesla Roadster",
+   "matched": [
+    "Tesla Roadster"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "99060f54cdaaa269",
@@ -11640,51 +11686,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.mhW1ex0T0og9dHvIEQ03mg&pid=News"
-  },
-  {
-   "id": "5230033a5c7e6bb6",
-   "title": "Ethereum Foundation hält einen „verheerenderen” Angriff auf die Mathematik hinter Bitcoin zurück",
-   "url": "https://de.finance.yahoo.com/nachrichten/ethereum-foundation-h%C3%A4lt-verheerenderen-angriff-200000240.html",
-   "source": "Yahoo Finanzen",
-   "topic": "crypto",
-   "published": "2026-12-17T04:01:00Z",
-   "fetchedAt": "2026-12-17T22:05:22Z",
-   "summary": "Justin Drake von der Ethereum Foundation warnt vor einer stärkeren Attacke auf Bitcoin-Kryptografie und empfiehlt Tornado Cash-Ausstiege in wenigen Tagen.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.XwdE9_UyHDQISho884j3jg&pid=News"
-  },
-  {
-   "id": "21cee3715c2654cb",
-   "title": "Elon Musks autonomes Tesla-Taxi verirrt sich in die Fußgängerzone",
-   "url": "https://www.mopo.de/news/panorama/elon-musks-autonomes-tesla-taxi-verirrt-sich-in-die-fussgaengerzone/5141202",
-   "source": "Hamburger Morgenpost",
-   "topic": "tesla",
-   "published": "2026-12-17T03:18:00Z",
-   "fetchedAt": "2026-12-17T12:05:22Z",
-   "summary": "Spaziergänger mussten offenbar einem fahrerlosen Taxi von Elon Musks Firma Tesla ausweichen: Ein Robotaxi vom Typ Cybercab hat sich in Miami Beach im US-Bundesstaat Florida auf eine Strandpromenade ...",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.M9ZnzEIRKn7O7tqetuOYqQ&pid=News"
-  },
-  {
-   "id": "eba379374b3951bc",
-   "title": "Panne für Elon Musk: Radfahrer muss fahrerloses Tesla-Cybercab auf Strandpromenade stoppen",
-   "url": "https://www.msn.com/de-de/nachrichten/other/panne-f%C3%BCr-elon-musk-radfahrer-muss-fahrerloses-tesla-cybercab-auf-strandpromenade-stoppen/ar-AA2jLy6b",
-   "source": "Merkur.de via MSN",
-   "topic": "tesla",
-   "published": "2026-12-17T03:12:35Z",
-   "fetchedAt": "2026-12-17T12:05:22Z",
-   "summary": "Es sollte der große Start von Elon Musks Zukunftsflotte werden. Doch in Miami Beach brauchte es keine Software, um ein Cybercab zu stoppen – sondern einen Radler.",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.fhTj3fcYX4QNW8cPQIYnqQ&pid=News"
   }
  ]
 }
