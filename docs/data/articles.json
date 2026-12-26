@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-26T22:05:26Z",
+ "generatedAt": "2026-12-26T23:05:25Z",
  "articles": [
+  {
+   "id": "308e1f3c0b1072a6",
+   "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
+   "url": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-26T22:50:01Z",
+   "fetchedAt": "2026-12-26T23:05:25Z",
+   "summary": "Teslarati video gives a first look at Tesla Tap to Go picking a Supercharger stall. The post Tesla Tap to Go first look shows drivers picking a Supercharger stall appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-tap-to-go-supercharger-overhead-parking.jpg"
+  },
   {
    "id": "c6c5d6db2c840779",
    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
@@ -52,6 +65,21 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg"
+  },
+  {
+   "id": "7f10b523b66ad264",
+   "title": "Tesla FSD V15: Neues Display-Layout für Model S und X",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-display-layout-model-s-model-x",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-26T14:14:00Z",
+   "fetchedAt": "2026-12-26T23:05:25Z",
+   "summary": "Tesla soll FSD V15 auf Model S und Model X mit AI4-Hardware erproben. Die Fahrvisualisierung könnte vom Fahrerdisplay auf den zentralen ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ZPdfIZG1PXZpL1qiGblo3A&pid=News"
   },
   {
    "id": "ad2582e8c7d2ff61",
@@ -11648,37 +11676,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.i9p1v2tVEg3XAsKHIGcGcw&pid=News"
-  },
-  {
-   "id": "eaafc68308f1a4d9",
-   "title": "Dax wieder über 24.000 Punkten",
-   "url": "https://www.welt.de/finanzen/boerse/article6b2426c2c696b5361dcb2f0d/dax-wieder-ueber-24-000punkten.html",
-   "source": "WELT",
-   "topic": "aktien",
-   "published": "2026-12-17T10:15:00Z",
-   "fetchedAt": "2026-12-18T15:05:17Z",
-   "summary": "Der Index der 40 größten deutschen Aktiengesellschaften kletterte heute zeitweise bis auf 25.196,85 Punkte und gewann bis zum Ende des Handelstages insgesamt 1,42 Prozentpunkte gegenüber dem vorherige ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.oyzZoT232u65AQjPoQa4SA&pid=News"
-  },
-  {
-   "id": "2c67ed523446e17b",
-   "title": "12:43 Finanzen.net Bitcoin, Ethereum, Ripple & Co.: Wie sich die Kryptokurse am Mittag entwickeln",
-   "url": "https://www.finanzen.net/devisen/bitcoin-euro-kurs",
-   "source": "Finanzen",
-   "topic": "crypto",
-   "published": "2026-12-17T10:01:00Z",
-   "fetchedAt": "2026-12-17T18:05:28Z",
-   "summary": "Bitcoin, die erste dezentralisierte digitale Währung der Welt, hat die Art und Weise, wie wir Geld wahrnehmen und verwenden ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
