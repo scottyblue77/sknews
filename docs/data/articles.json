@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T07:15:25Z",
+ "generatedAt": "2026-12-27T08:05:26Z",
  "articles": [
   {
    "id": "308e1f3c0b1072a6",
@@ -96,6 +96,22 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg"
+  },
+  {
+   "id": "f9295cad20c69bab",
+   "title": "Ethereum-Preis",
+   "url": "https://www.okx.com/de/price/ethereum-eth",
+   "source": "okx",
+   "topic": "crypto",
+   "published": "2026-12-26T16:00:00Z",
+   "fetchedAt": "2026-12-27T08:05:26Z",
+   "summary": "Ethereum ist eine dezentralisierte Blockchain. Seine Kryptowährung ETH oder Ether hilft bei der Erstellung und Bereitstellung ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.okx.com/cdn/assets/imgs/778/CACC5AC2797F48E5A126C1DF834D970F.jpg",
+   "imgTried": true
   },
   {
    "id": "467ff055b9da828b",
@@ -11668,21 +11684,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XTT45HF7DNVDFWQYX09A81/memecoin-rain.png"
-  },
-  {
-   "id": "b4e315a369d0f590",
-   "title": "Kursrally an der Wall Street – Nasdaq springt um vier Prozent",
-   "url": "https://www.msn.com/de-de/nachrichten/other/kursrally-an-der-wall-street-nasdaq-springt-um-vier-prozent/ar-AA2jMXXQ",
-   "source": "Handelsblatt via MSN",
-   "topic": "aktien",
-   "published": "2026-12-17T12:51:00Z",
-   "fetchedAt": "2026-12-17T21:05:20Z",
-   "summary": "US-Börsen im Aufwind – kommt die „Weihnachtsrally“ doch noch?",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ZIn-Rd-OlQyMu2B-DfqN7w&pid=News"
   }
  ]
 }
