@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T01:05:26Z",
+ "generatedAt": "2026-12-27T02:05:27Z",
  "articles": [
   {
    "id": "308e1f3c0b1072a6",
@@ -80,6 +80,22 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg"
+  },
+  {
+   "id": "467ff055b9da828b",
+   "title": "Bitcoin-Hashrate und Difficulty aktuell",
+   "url": "https://cryptoticker.io/de/charts/bitcoin-network/",
+   "source": "cryptoticker.io",
+   "topic": "crypto",
+   "published": "2026-12-26T14:34:00Z",
+   "fetchedAt": "2026-12-27T02:05:27Z",
+   "summary": "Die Hashrate ist die gesamte Rechenleistung, mit der Miner das Bitcoin-Netzwerk absichern. Je höher sie ist, desto teurer wäre ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://cryptoticker.io/api/og/charts/de/bitcoin-network/",
+   "imgTried": true
   },
   {
    "id": "7f10b523b66ad264",
@@ -11622,6 +11638,21 @@
    "image": "https://www.bing.com/th?id=ONUT.3SXCSVp6OYUpSKYIGhqV5w&pid=News"
   },
   {
+   "id": "a00311a2c3aa9f5b",
+   "title": "Bitcoin-Bullrun: In sechs Wochen auf 80.000 Dollar?",
+   "url": "https://www.boerse-online.de/nachrichten/rohstoffe/bitcoin-bullrun-in-sechs-wochen-auf-80000-dollar-20474457.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "crypto",
+   "published": "2026-12-17T12:00:00Z",
+   "fetchedAt": "2026-12-27T02:05:27Z",
+   "summary": "Die Rekonstruktion privater Bitcoin-Schlüssel bleibt extrem unwahrscheinlich. Ein neues Signaturverfahren könnte 2026 einen Bullrun auslösen.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.-vr1VUC6h5HPwYnEexTb0w&pid=News"
+  },
+  {
    "id": "8a450246f6e9a756",
    "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
    "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11648,34 +11679,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.AJw37GwWqkKBOGvKyZ1jhA&pid=News"
-  },
-  {
-   "id": "b105587e5f2b422c",
-   "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-   "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-17T10:51:54Z",
-   "fetchedAt": "2026-12-17T11:05:20Z",
-   "summary": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1S61STASSJKJJNBSYS4A9P/hi-crypto-offers-russia-no-way-out-from-western-sanctions.jpg"
-  },
-  {
-   "id": "dde0eceafa6cac55",
-   "title": "Krypto-Rating von S&P: Welche Blockchain beim Risiko-Check am besten abschneidet",
-   "url": "https://www.btc-echo.de/news/krypto-rating-von-sp-welche-blockchain-beim-risiko-check-am-besten-abschneidet-242728/",
-   "source": "BTC-ECHO",
-   "topic": "crypto",
-   "published": "2026-12-17T10:45:00Z",
-   "fetchedAt": "2026-12-17T20:05:19Z",
-   "summary": "Ethereum erhält von S&P Global die bestmögliche Risikobewertung. Bei drei anderen Blockchains sehen die Analysten Schwächen.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.QamwTQ3ZV5HBAXoaKaCcTQ&pid=News"
   }
  ]
 }
