@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-27T14:38:01Z",
+ "generatedAt": "2026-12-27T15:05:28Z",
  "articles": [
+  {
+   "id": "dd86e78e89102670",
+   "title": "Der Steuertipp: Riester macht das Erben leichter",
+   "url": "https://www.faz.net/premium/meine-finanzen/vorsorge/bundesfinanzhof-erlaubt-wohn-riester-zur-tilgung-geerbter-immobilienkredite-accg-201733317.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-27T14:57:37Z",
+   "fetchedAt": "2026-12-27T15:05:28Z",
+   "summary": "Wenn Erben zur Immobilie auch noch den Kredit bekommen, stellt sich die Frage nach dem Abbezahlen. Da kann es Streit mit dem Finanzamt geben.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/3668ce423562/w5000h2813x0y476/202612/d0369ac1-5c7d-4779-9e13-2aa8308ef203/immobilienerben-muessen.webp"
+  },
   {
    "id": "3af5fb2e7d8998d1",
    "title": "The West is building walls. Build your plan B first",
@@ -84,6 +97,21 @@
    "image": "https://www.bing.com/th?id=ONUT.csVTldJriQKOtbq3RVqOlg&pid=News"
   },
   {
+   "id": "f26e3a5dcc8a1326",
+   "title": "WoW: Mit Patch 12.2 spart ihr jede Menge Gold bei euren Berufen",
+   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/wow-patch-122-gold-sparen-handwerk-1563178/",
+   "source": "PC Games",
+   "topic": "wow",
+   "published": "2026-12-27T03:00:00Z",
+   "fetchedAt": "2026-12-27T15:05:28Z",
+   "summary": "Mit Patch 12.2 könnt ihr eure Berufe in WoW deutlich günstiger vorantreiben. Zudem spendiert Blizzard euch mehr Wissenspunkte pro Auftrag.",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.W6YyO-r3mFLsmzvj8Yfx7g&pid=News"
+  },
+  {
    "id": "aa841f112984e0c5",
    "title": "SpaceX bringt nach Verzögerungen 27 Satelliten für Starlink ins All",
    "url": "https://www.more-magazine.com/news/spacex-starlink-27-satelliten-vandenberg/",
@@ -154,6 +182,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg"
+  },
+  {
+   "id": "f0d8d68c2caf8bc1",
+   "title": "Größtes OTA-Update der Branche: BYD macht seine Alternative zu Teslas FSD dauerhaft kostenlos",
+   "url": "https://www.notebookcheck.com/Groesstes-OTA-Update-der-Branche-BYD-macht-seine-Alternative-zu-Teslas-FSD-dauerhaft-kostenlos.1489450.0.html",
+   "source": "Notebookcheck",
+   "topic": "tesla",
+   "published": "2026-12-26T17:55:00Z",
+   "fetchedAt": "2026-12-27T15:05:28Z",
+   "summary": "BYDs God’s Eye C, ein Konkurrenzsystem zu Teslas FSD, kommt nach Autobahnen und Parkplätzen nun auch auf belebten Stadtstraßen zum Einsatz. Für die Fahrzeughalter kostet die neue Funktion nichts.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.nuD33PGU_w56rqQminTCMg&pid=News"
   },
   {
    "id": "2fc24b19654834f7",
@@ -11647,53 +11690,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56524-good-but-could-be-better-windwalker-monk-patch-12-2-tier-set-review.jpg"
-  },
-  {
-   "id": "a57c36ea383238f0",
-   "title": "#100 - Tesla FSD in Deutschland, Denza Z und VW-Probleme",
-   "url": "https://www.elektroquatsch.de/artikel/100-tesla-fsd-in-deutschland-denza-z-und-vw-probleme",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-12-17T16:00:00Z",
-   "fetchedAt": "2026-12-18T10:05:16Z",
-   "summary": "Die Jubiläumsfolge bringt Tesla-Hoffnungen, sportliche Konkurrenz für den Porsche Taycan und gleich mehrere Ärgernisse aus dem VW-Kosmos zusammen.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.nAGAFAMCCSo_YxZqIT501w&pid=News"
-  },
-  {
-   "id": "2f338e023ae8ab0e",
-   "title": "DAX vor Hexensabbat stabil – Terminmarkt könnte negative Vorgaben kompensieren",
-   "url": "https://www.wallstreet-online.de/nachricht/21857925-aktien-frankfurt-eroeffnung-dax-hexensabbat-stabil-terminmarkt-negative-vorgaben-kompensieren",
-   "source": "wallstreet-online",
-   "topic": "aktien",
-   "published": "2026-12-17T16:00:00Z",
-   "fetchedAt": "2026-12-18T11:05:17Z",
-   "summary": "Der DAX wird zur heutigen Handelseröffnung bei 25 185 Punkten erwartet. Die Vorgaben für den heutigen großen Verfallstermin haben es in sich. 18.12.2026",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://assets.wallstreet-online.de/_media/6/autor1280x720/size_1280/andreas-lipkow-cmc-1920.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "73b3dab991736257",
-   "title": "Kurs / Ethereum / Ethereum-Kursprognose und technische Analyse",
-   "url": "https://de.beincrypto.com/kurs/ethereum/price-prediction/",
-   "source": "de.beincrypto",
-   "topic": "crypto",
-   "published": "2026-12-17T16:00:00Z",
-   "fetchedAt": "2026-12-18T14:05:18Z",
-   "summary": "Die hier bereitgestellten Dienste, einschließlich, aber nicht beschränkt auf Informationen, Daten und Prognosen auf dieser ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
