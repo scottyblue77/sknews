@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T07:05:25Z",
+ "generatedAt": "2026-12-27T07:15:25Z",
  "articles": [
   {
    "id": "308e1f3c0b1072a6",
@@ -325,6 +325,21 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.TgeWHET2VHveOxn04E1vOg&pid=News"
+  },
+  {
+   "id": "01bdec2acb543d97",
+   "title": "Tesla und Airbus zeigen das Potenzial - neue Chancen für First Graphene?",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70470046-tesla-und-airbus-zeigen-das-potenzial-neue-chancen-fuer-first-graphene-176.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "aktien",
+   "published": "2026-12-26T00:58:00Z",
+   "fetchedAt": "2026-12-27T07:15:25Z",
+   "summary": "Anzeige / Werbung 26.12.2026 · Louis Blümlein Ob leistungsfähigere Batterien für Elektroautos oder leichtere Bauteile für Flugzeuge, große Industriekonzerne arbeiten kontinuierlich daran, die Eigensch ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.-lUmM2D8nLI1QgqXg0jonw&pid=News"
   },
   {
    "id": "8863101526c69cae",
@@ -10473,6 +10488,21 @@
    "image": "https://www.bing.com/th?id=ONUT.HrWxb-RMMiVzDCgX3v0-Gw&pid=News"
   },
   {
+   "id": "1213fc9dfaff38ab",
+   "title": "Bitcoin: Zerbricht 2027 das Fundament aller Prognosen?",
+   "url": "https://www.boerse-online.de/nachrichten/aktien/bitcoin-zerbricht-2027-das-fundament-aller-prognosen-20474374.html",
+   "source": "BÖRSE ONLINE",
+   "topic": "crypto",
+   "published": "2026-12-18T02:29:00Z",
+   "fetchedAt": "2026-12-27T07:15:25Z",
+   "summary": "Der Vier-Jahres-Zyklus für Bitcoin verliert an Bedeutung. 2027 wird entscheidend, ob Bitcoin institutionelles Kapital anzieht und technologische Hürden meistert.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.3SXCSVp6OYUpSKYIGhqV5w&pid=News"
+  },
+  {
    "id": "52b64058b244f2ab",
    "title": "Tesla plant Zukunft, in der Autobesitz optional wird",
    "url": "https://www.elektroquatsch.de/artikel/tesla-autobesitz-optional-cybercab-flottenstrategie",
@@ -11653,35 +11683,6 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ZIn-Rd-OlQyMu2B-DfqN7w&pid=News"
-  },
-  {
-   "id": "4a010512e9136b0b",
-   "title": "SpaceX lässt 1.000 Starlink-Satelliten verglühen: Das ist der Grund",
-   "url": "https://t3n.de/news/spacex-laesst-1-000-starlink-satelliten-vergluehen-das-ist-der-grund-1779240/",
-   "source": "t3n",
-   "topic": "spacex",
-   "published": "2026-12-17T12:41:00Z",
-   "fetchedAt": "2026-12-18T10:05:16Z",
-   "summary": "SpaceX hat Pläne angekündigt, rund 1.000 Satelliten aus dem Verkehr zu ziehen. Sie erfüllen nicht mehr die Vorgaben des Raumfahrtunternehmens.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "SpaceX Starship",
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.-YDw4DbfpWZTjG92S7_UFQ&pid=News"
-  },
-  {
-   "id": "2396e77ec80f9552",
-   "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-   "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-17T12:30:46Z",
-   "fetchedAt": "2026-12-17T13:05:27Z",
-   "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg"
   }
  ]
 }
