@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T14:05:47Z",
+ "generatedAt": "2026-12-27T14:38:01Z",
  "articles": [
   {
    "id": "3af5fb2e7d8998d1",
@@ -67,6 +67,21 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.UXGQaXa9n0h9dchuSudYsA&pid=News"
+  },
+  {
+   "id": "7240dd2ab5f427cf",
+   "title": "Tesla Aktie im Profi-Duell: 600 Dollar oder keine 25",
+   "url": "https://www.aktiencheck.de/artikel/profi-duell-tesla",
+   "source": "aktiencheck.de",
+   "topic": "aktien",
+   "published": "2026-12-27T04:49:00Z",
+   "fetchedAt": "2026-12-27T14:38:01Z",
+   "summary": "New Street Research sieht Tesla bei 600 Dollar, GLJ Research bei 24,86 Dollar. Vom Kurs aus sind das +52 oder -94 Prozent. Die Argumente im Zahlencheck.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.csVTldJriQKOtbq3RVqOlg&pid=News"
   },
   {
    "id": "aa841f112984e0c5",
@@ -11676,22 +11691,6 @@
    "via": "Suche: Ethereum",
    "matched": [
     "Ethereum"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "d63f1b9e69b12c2d",
-   "title": "Kurs / Bitcoin / Bitcoin-Kursprognose und technische Analyse",
-   "url": "https://de.beincrypto.com/kurs/bitcoin/price-prediction/",
-   "source": "de.beincrypto",
-   "topic": "crypto",
-   "published": "2026-12-17T16:00:00Z",
-   "fetchedAt": "2026-12-18T18:05:18Z",
-   "summary": "Die hier bereitgestellten Dienste, einschließlich, aber nicht beschränkt auf Informationen, Daten und Prognosen auf dieser ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
    ],
    "image": "",
    "imgTried": true
