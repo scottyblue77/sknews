@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T16:05:25Z",
+ "generatedAt": "2026-12-27T17:05:26Z",
  "articles": [
   {
    "id": "dd86e78e89102670",
@@ -54,6 +54,21 @@
    "image": "https://media0.faz.net/image/0a3aec5ded3d/w6000h3375x0y606/202612/ba7825aa-c85d-4866-b3ea-212cc0af71ea/durch-beitragssenkungen.webp"
   },
   {
+   "id": "e2cff1e86c91ac2e",
+   "title": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Sonntagnachmittag",
+   "url": "https://www.msn.com/de-de/nachrichten/other/so-bewegen-sich-die-kurse-von-bitcoin-ripple-bitcoin-cash-und-ethereum-am-sonntagnachmittag/ar-AA2kqyTz",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-27T08:23:14Z",
+   "fetchedAt": "2026-12-27T17:05:26Z",
+   "summary": "Das sind die aktuellen Kurse von Bitcoin, Dogecoin & Co..",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.2sn1qd3hwNkUcGeo1BoImQ&pid=News"
+  },
+  {
    "id": "9241fbabc4ffc4dc",
    "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
    "url": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
@@ -65,6 +80,21 @@
    "via": "https://www.teslarati.com/feed/",
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/spacex-starship-shares-trump-accounts.jpg"
+  },
+  {
+   "id": "24734a8ed696403f",
+   "title": "Tesla verhindert FSD-Tests mit veralteter Software",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-tests-aktuelle-software-version",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-27T08:16:00Z",
+   "fetchedAt": "2026-12-27T17:05:26Z",
+   "summary": "Tesla will kostenlose FSD-Testphasen künftig erst mit einer aktuellen Software-Version starten. Damit sollen veraltete Builds nicht länger den ersten Eindruck des Assistenzsystems prägen. Tesla will d ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.02uu8ltTcPgE6VLg2i94Kg&pid=News"
   },
   {
    "id": "826cddf46e3b590b",
@@ -297,6 +327,37 @@
     "Ethereum"
    ],
    "image": "https://www.okx.com/cdn/assets/imgs/778/CACC5AC2797F48E5A126C1DF834D970F.jpg",
+   "imgTried": true
+  },
+  {
+   "id": "752b0d185cb68012",
+   "title": "Aktuell: Tesla Cybercab „fährt sich selbst“ zu erstem Kunden – und parkt auf falscher Seite",
+   "url": "https://teslamag.de/category/news",
+   "source": "Teslamag.de",
+   "topic": "tesla",
+   "published": "2026-12-26T16:00:00Z",
+   "fetchedAt": "2026-12-27T17:05:26Z",
+   "summary": "Die Zukunft von Tesla liegt nicht in Elektroautos, ließ CEO Elon Musk bei der Hauptversammlung des Unternehmens am Donnerstag ein weiteres Mal wissen. Stattdessen werde Tesla wohl 80 Prozent seines ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.a3Iq5n5JxYDakalvC-CEew&pid=News"
+  },
+  {
+   "id": "73b3dab991736257",
+   "title": "Kurs / Ethereum / Ethereum-Kursprognose und technische Analyse",
+   "url": "https://de.beincrypto.com/kurs/ethereum/price-prediction/",
+   "source": "de.beincrypto",
+   "topic": "crypto",
+   "published": "2026-12-26T16:00:00Z",
+   "fetchedAt": "2026-12-27T17:05:26Z",
+   "summary": "Die hier bereitgestellten Dienste, einschließlich, aber nicht beschränkt auf Informationen, Daten und Prognosen auf dieser ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "",
    "imgTried": true
   },
   {
@@ -11635,63 +11696,6 @@
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/spacex-starship-flight-15-launch-1000x600.jpeg",
    "imgTried": true
-  },
-  {
-   "id": "8ea251e48e8db704",
-   "title": "Deutsche Staatsanleihen: Deutschlands Gläubiger sind geduldig",
-   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/deutschland-plant-rekordschulden-596-milliarden-euro-anleihen-fuer-2026-201785049.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-17T16:33:56Z",
-   "fetchedAt": "2026-12-17T17:05:29Z",
-   "summary": "Der Bund möchte im kommenden Jahr 16 Prozent mehr Anleihevolumen begeben. Trotzdem ist die Finanzagentur zuversichtlich, dass es ausreichend Nachfrage gibt.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/c049915376e8/w5052h2842x298y700/202509/43601.0.1253358525/der-schuldenmanager.webp"
-  },
-  {
-   "id": "4e90a4c4f324e414",
-   "title": "Der Raidboss von Patch 12.1.5: Wer ist eigentlich Kith'ix? World of Warcraft: Midnight",
-   "url": "https://www.msn.com/de-ch/unterhaltung/musik/der-raidboss-von-patch-12-1-5-wer-ist-eigentlich-kith-ix-world-of-warcraft-midnight/vi-AA2jOwpq",
-   "source": "YouTube via MSN",
-   "topic": "wow",
-   "published": "2026-12-17T16:25:02Z",
-   "fetchedAt": "2026-12-18T01:05:15Z",
-   "summary": "► Abo und Like nicht vergessen! Mein neuer Partner - holy Energy! Der Energy-Drink ohne Zucker, zahlreiche künstliche Zusätze - und mit viel Geschmack! ► 5€ Rabatt beim Erstkauf: Code GEEZAX5 ► 10% Ra ...",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.isK0ppUD0L9ROXDAtWgi_Q&pid=News"
-  },
-  {
-   "id": "5c3b72b3194a0cc7",
-   "title": "Tesla: Kaufsignal voraus",
-   "url": "https://www.deraktionaer.de/artikel/aktien/tesla-kaufsignal-voraus-20474968.html",
-   "source": "DER AKTIONÄR",
-   "topic": "tesla",
-   "published": "2026-12-17T16:13:00Z",
-   "fetchedAt": "2026-12-18T13:52:30Z",
-   "summary": "Tesla-Aktie steigt dank EU-Zulassung für verbessertes Fahrassistenzsystem. Analysten sehen Wachstumspotenzial und setzen Kursziel bei 380 Dollar.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla Aktie",
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.V5hNKbkg9_lYRbs7zHXXaw&pid=News"
-  },
-  {
-   "id": "717686cfa98c184f",
-   "title": "Bund will 2027 knapp 600 Milliarden Euro am Finanzmarkt aufnehmen",
-   "url": "https://www.manager-magazin.de/finanzen/bund-will-2027-knapp-600-milliarden-euro-am-finanzmarkt-aufnehmen-a-fae5907e-2a6c-4fa1-bfd8-4d26a9686b7d#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-17T16:08:00Z",
-   "fetchedAt": "2026-12-17T16:34:59Z",
-   "summary": "Der Bund will sich 2027 eine Rekordsumme bei Investoren am Finanzmarkt besorgen. Die für das Schuldenmanagement zuständige Finanzagentur plant, Bundeswertpapiere in Höhe von knapp 600 Milliarden Euro auszugeben.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/32f1e1af-0001-0004-0000-000000265243_w520_r2.08_fpx29.51_fpy44.97.jpg"
   }
  ]
 }
