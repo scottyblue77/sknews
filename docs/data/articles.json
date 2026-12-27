@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-27T17:05:26Z",
+ "generatedAt": "2026-12-27T18:05:43Z",
  "articles": [
+  {
+   "id": "f64776b4d164e7e3",
+   "title": "The $10B question: Where is crypto safe after 2026?",
+   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-27T18:00:00Z",
+   "fetchedAt": "2026-12-27T18:05:43Z",
+   "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png"
+  },
   {
    "id": "dd86e78e89102670",
    "title": "Der Steuertipp: Riester macht das Erben leichter",
@@ -110,6 +123,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ekNCPpzU0LBCiaUuCxnqQA&pid=News"
+  },
+  {
+   "id": "f887f3a6f266d5bf",
+   "title": "Nachrichten»Gewinner 2027: DAX und Co. vor einem starken Jahr? Goldman Sachs macht Hoffnung",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70472373-gewinner-2027-dax-und-co-vor-einem-starken-jahr-goldman-sachs-macht-hoffnung-049.htm",
+   "source": "FinanzNachrichten.de",
+   "topic": "aktien",
+   "published": "2026-12-27T06:23:00Z",
+   "fetchedAt": "2026-12-27T18:05:43Z",
+   "summary": "© Foto: Hannes P Albert - dpaGoldman Sachs erwartet steigende europäische Aktienmärkte. Doch ob DAX und Co. 2027 überzeugen, hängt vor allem von einer entscheidenden Entwicklung ab Enthaltene Werte: D ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Dfnb3nMHSk7ZbtBbgTgWoQ&pid=News"
   },
   {
    "id": "47d0bec7a5bb2ed6",
@@ -11667,35 +11695,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow"
-  },
-  {
-   "id": "36fdddfd0573e55d",
-   "title": "Dax steigt nach starkem Vortag weiter - \"großer Verfallstag\"",
-   "url": "https://www.onvista.de/news/2026/12-18-dax-steigt-nach-starkem-vortag-weiter-grosser-verfallstag-41121301-19-26594265",
-   "source": "onvista",
-   "topic": "aktien",
-   "published": "2026-12-17T16:57:00Z",
-   "fetchedAt": "2026-12-19T15:05:32Z",
-   "summary": "Nach der kräftigen Erholung am Vortag hat der Dax am Freitag nochmals moderat höher ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.oaMOq5sBgHz9LmmWEPP6jw&pid=News"
-  },
-  {
-   "id": "36b642f98626dbc4",
-   "title": "SpaceX confirms Starship Flight 16 launch date and double catch attempt",
-   "url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-17T16:44:00Z",
-   "fetchedAt": "2026-12-17T17:05:29Z",
-   "summary": "SpaceX has set Starship Flight 16’s potential launch for as early as Sunday, December 20, from its Starbase facility in Texas, pending regulatory approval. The 75-minute launch window opens at 3:00 p.m. Central Time, with backup opportunities on December 21 and 22. Should those d",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/spacex-starship-flight-15-launch-1000x600.jpeg",
-   "imgTried": true
   }
  ]
 }
