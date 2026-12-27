@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T09:05:28Z",
+ "generatedAt": "2026-12-27T10:05:27Z",
  "articles": [
   {
    "id": "3158fdf94a5f51fe",
@@ -26,6 +26,36 @@
    "via": "https://www.teslarati.com/feed/",
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/spacex-starship-shares-trump-accounts.jpg"
+  },
+  {
+   "id": "aa841f112984e0c5",
+   "title": "SpaceX bringt nach Verzögerungen 27 Satelliten für Starlink ins All",
+   "url": "https://www.more-magazine.com/news/spacex-starlink-27-satelliten-vandenberg/",
+   "source": "more-magazine.com",
+   "topic": "spacex",
+   "published": "2026-12-27T01:41:00Z",
+   "fetchedAt": "2026-12-27T10:05:27Z",
+   "summary": "Nach mehreren Verzögerungen startete SpaceX am 26. Dezember 27 Satelliten für Starlink von Vandenberg. Ihre Aussetzung ist bestätigt.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT._I2evXQRb0z55RTgS2Bo3Q&pid=News"
+  },
+  {
+   "id": "bd4dab7c43bd843f",
+   "title": "Acht DAX-Aktien, bei denen sich 2027 der Einstieg lohnen könnte",
+   "url": "https://www.msn.com/de-de/finanzen/top-aktien/acht-dax-aktien-bei-denen-sich-2027-der-einstieg-lohnen-k%C3%B6nnte/ar-AA2km43p",
+   "source": "WirtschaftsWoche via MSN",
+   "topic": "aktien",
+   "published": "2026-12-27T01:17:00Z",
+   "fetchedAt": "2026-12-27T10:05:27Z",
+   "summary": "Acht Dax-Aktien, bei denen sich 2027 der Einstieg lohnen könnte ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.vNs7sMskYzcQ1C8vqpzhDA&pid=News"
   },
   {
    "id": "308e1f3c0b1072a6",
@@ -11610,6 +11640,19 @@
    "imgTried": true
   },
   {
+   "id": "155f6b2c611bb2e9",
+   "title": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-17T14:40:59Z",
+   "fetchedAt": "2026-12-27T10:05:27Z",
+   "summary": "Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/41951011-cb4e-41b2-810a-6d6c8ee243c3/AAABooLyyPI/AAABnSSvrFg/16x9-big/ezb-580.jpg?width=1920"
+  },
+  {
    "id": "e9e4971d8410a617",
    "title": "WoW: Saison 2 endet – diese Reittiere, Erfolge und Belohnungen sind bald weg",
    "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/midnight-season-2-ende-1562855/",
@@ -11649,50 +11692,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA080GQPFBA2ZHBX2AD5TW57/hi-north-korea-hack-ai.png"
-  },
-  {
-   "id": "eebdcdb16cc1836e",
-   "title": "S&P 500-Werte",
-   "url": "https://www.finanzen.net/index/s&p_500/werte",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-12-17T13:59:00Z",
-   "fetchedAt": "2026-12-18T16:05:36Z",
-   "summary": "Hier finden Sie die Auflistung aller S&P 500 Werte mit aktuellen Kursen. Der Standard and Poor`s 500 (S&P 500) ist neben Dow ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "b4a57ac0a9be8415",
-   "title": "Musk gegen den US-Kongress: Welche Gefahr für Tesla und SpaceX wirklich droht",
-   "url": "https://www.ariva.de/news/musk-gegen-den-us-kongress-welche-gefahr-fuer-tesla-und-rsf-12246216",
-   "source": "ARIVA.DE",
-   "topic": "aktien",
-   "published": "2026-12-17T13:39:00Z",
-   "fetchedAt": "2026-12-18T11:05:17Z",
-   "summary": "Ab Januar haben die Demokraten im Kongress die Mehrheit. Warum Elon Musk Untersuchungen drohen und was das für die Tesla-Aktie bedeuten könnte.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.dezJlSuMr3nWmOD5SpiPLw&pid=News"
-  },
-  {
-   "id": "db879942b550dd85",
-   "title": "So schlagen Tages- und Festgeld die Inflation",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-17T13:36:49Z",
-   "fetchedAt": "2026-12-17T14:05:20Z",
-   "summary": "Banken geben die höheren Leitzinsen zunehmend an Verbraucher weiter. Tages- und Festgeldzinsen sind so hoch wie lange nicht. Es gilt aber einiges zu beachten. Von Christian Sachsinger.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/4f4d8c29-c050-4efc-bc7d-55e21d7c5c06/AAABm_32lgc/AAABnSSvrFg/16x9-big/zinsen-102.jpg?width=1920"
   }
  ]
 }
