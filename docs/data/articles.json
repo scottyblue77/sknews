@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-27T20:05:28Z",
+ "generatedAt": "2026-12-27T21:05:28Z",
  "articles": [
+  {
+   "id": "d37e3a9b777126ef",
+   "title": "Emergency spacewalk frees stuck clamp that slowed critical coolant system repair",
+   "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
+   "source": "spaceflightnow.com",
+   "topic": "spacex",
+   "published": "2026-12-27T20:55:45Z",
+   "fetchedAt": "2026-12-27T21:05:28Z",
+   "summary": "",
+   "via": "https://spaceflightnow.com/feed/",
+   "matched": [],
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Kutryk-SAFER.jpg"
+  },
   {
    "id": "850e7f035f692ad8",
    "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
@@ -52,6 +65,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg"
+  },
+  {
+   "id": "04cb2b067d6161d4",
+   "title": "Tesla Cybercab: Grünheide macht Platz für neue Halle",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-cybercab-gruenheide-neue-produktionshalle",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-27T12:11:00Z",
+   "fetchedAt": "2026-12-27T21:05:28Z",
+   "summary": "Tesla bereitet in Grünheide eine rund 54 Hektar große Fläche für eine zusätzliche Produktionshalle vor. Ab 2029 sollen dort Cybercabs entstehen, doch für den fahrerlosen Betrieb in Europa fehlt ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.I_ScKvCq5AE4emkvz8om_w&pid=News"
   },
   {
    "id": "d762eb7ec08b32fe",
@@ -333,6 +361,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "9adaa78a1d0bcacd",
+   "title": "Tesla parkt per Fingertipp auf dem Display ein",
+   "url": "https://www.forschung-und-wissen.de/nachrichten/technik/tesla-parkt-per-fingertipp-auf-dem-display-ein-133718337",
+   "source": "Forschung und Wissen",
+   "topic": "tesla",
+   "published": "2026-12-26T23:30:00Z",
+   "fetchedAt": "2026-12-27T21:05:28Z",
+   "summary": "Mit FSD 15.2 bringt Tesla Tap to Go: Ein Fingertipp auf die Reality View wählt die Parklücke, ein Tipp auf das Hologramm-Auto dreht die Parkrichtung.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.EQAIKShPpn6P5_8ITm8Acg&pid=News"
   },
   {
    "id": "308e1f3c0b1072a6",
@@ -11664,48 +11707,6 @@
    "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
    "matched": [],
    "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/wowHolidaySaleMidnight00.png"
-  },
-  {
-   "id": "b285188439b51add",
-   "title": "Previously Removed Shop Mounts Return in Blizzard's \"Build-A-Bundle\"",
-   "url": "https://www.wowhead.com/news=384283/previously-removed-shop-mounts-return-in-blizzards-build-a-bundle",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-17T19:00:58Z",
-   "fetchedAt": "2026-12-17T20:05:19Z",
-   "summary": "A new World of Warcraft \"Build-a-Bundle\" is available through the in-game shop for $40 USD, containing previously removed shop mounts. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56529-previously-removed-shop-mounts-return-in-blizzards-build-a-bundle.jpg"
-  },
-  {
-   "id": "7454ba3e6b797f57",
-   "title": "Tesla News: Aktuelle Nachrichten von heute zur Aktie & Autohersteller Tesla Inc.",
-   "url": "https://www.handelsblatt.com/themen/tesla",
-   "source": "Handelsblatt",
-   "topic": "tesla",
-   "published": "2026-12-17T19:00:00Z",
-   "fetchedAt": "2026-12-18T15:05:17Z",
-   "summary": "Mit dem fahrerlosen Cybercab will Tesla-Chef Elon Musk den Robotaxi-Markt aufrollen. Kurz nach dem Debüt der Fahrzeuge in Miami ...",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": "https://www.handelsblatt.com/images/opengraph_default_logo/8744082/2-formatOriginal.png",
-   "imgTried": true
-  },
-  {
-   "id": "d35b084b46963e76",
-   "title": "Russia, Brazil move to close gaps in crypto regulation",
-   "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-17T18:45:33Z",
-   "fetchedAt": "2026-12-17T19:05:21Z",
-   "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png"
   }
  ]
 }
