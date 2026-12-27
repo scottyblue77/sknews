@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T02:05:27Z",
+ "generatedAt": "2026-12-27T03:05:25Z",
  "articles": [
   {
    "id": "308e1f3c0b1072a6",
@@ -26,6 +26,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg"
+  },
+  {
+   "id": "2fc24b19654834f7",
+   "title": "Satoshis letzte Spur? Fingerabdruck im Bitcoin-Whitepaper nach 18 Jahren geknackt",
+   "url": "https://www.blocktrainer.de/blog/satoshis-letzte-spur-fingerabdruck-im-bitcoin-whitepaper-nach-18-jahren-geknackt",
+   "source": "blocktrainer",
+   "topic": "crypto",
+   "published": "2026-12-26T17:40:00Z",
+   "fetchedAt": "2026-12-27T03:05:25Z",
+   "summary": "Ein digitaler Fingerabdruck im Bitcoin-Whitepaper hätte Satoshis echten Namen verraten können. Nach 18 Jahren wurde das Rätsel gelöst. Doch was kam ans Licht?",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.blocktrainer.de/fileadmin/_processed_/f/7/csm_Satoshi-Whitepaper_23eeb02fb4.jpg",
+   "imgTried": true
   },
   {
    "id": "80045672e42fb54b",
@@ -3062,6 +3078,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.3RZ1wh8YrN_gfTtyNNedAg&pid=News"
+  },
+  {
+   "id": "3dd90db6c7e63917",
+   "title": "DAX-Dividenden: Aktionären winkt Rekordjahr!",
+   "url": "https://www.finanztrends.de/news/dax-dividenden-aktionaeren-winkt-rekordjahr/",
+   "source": "Finanztrends",
+   "topic": "aktien",
+   "published": "2026-12-23T01:49:00Z",
+   "fetchedAt": "2026-12-27T03:05:25Z",
+   "summary": "Für das Geschäftsjahr 2026 erwartet die DekaBank 58,4 Milliarden Euro DAX-Dividenden; Investitionen könnten künftige Erhöhungen begrenzen.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.VOyPFf9okLYfC7kL0XIeXA&pid=News"
   },
   {
    "id": "f6d8261f0c245c94",
@@ -11651,34 +11682,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.-vr1VUC6h5HPwYnEexTb0w&pid=News"
-  },
-  {
-   "id": "8a450246f6e9a756",
-   "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-   "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-17T11:39:11Z",
-   "fetchedAt": "2026-12-17T12:05:22Z",
-   "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2J0C2PCAGZC7WZDC6R7BJFX/hi-solana-ecosystem-expands-institutional-push-with-europe-focused-research-arm-1.jpg"
-  },
-  {
-   "id": "15281f9fd8a64cf6",
-   "title": "DAX zum Hexensabbat in Wartestellung – Micron spuckt in die KI‑Suppe",
-   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/dax-zum-hexensabbat-in-wartestellung-micron-spuckt-in-die-ki-suppe-20474969.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-17T11:01:00Z",
-   "fetchedAt": "2026-12-18T08:05:31Z",
-   "summary": "Der DAX kämpft mit fehlenden Käufern vor dem großen Verfallstag, während der Ausblick von Micron die Technologiebranche belastet.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.AJw37GwWqkKBOGvKyZ1jhA&pid=News"
   }
  ]
 }
