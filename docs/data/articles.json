@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-27T13:05:28Z",
+ "generatedAt": "2026-12-27T14:05:47Z",
  "articles": [
+  {
+   "id": "3af5fb2e7d8998d1",
+   "title": "The West is building walls. Build your plan B first",
+   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-27T14:00:00Z",
+   "fetchedAt": "2026-12-27T14:05:47Z",
+   "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg"
+  },
   {
    "id": "d762eb7ec08b32fe",
    "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
@@ -39,6 +52,21 @@
    "via": "https://www.teslarati.com/feed/",
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/spacex-starship-shares-trump-accounts.jpg"
+  },
+  {
+   "id": "47d0bec7a5bb2ed6",
+   "title": "Tesla zeigt, wie FSD auf Europas Verkehrschaos reagiert",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-europa-reaktionen-verkehrschaos",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-27T05:06:00Z",
+   "fetchedAt": "2026-12-27T14:05:47Z",
+   "summary": "Tesla demonstriert in einem Video, wie sein assistiertes Fahrsystem auf plötzlich kreuzende Fußgänger, Radfahrer und schlechte Sicht reagiert.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.UXGQaXa9n0h9dchuSudYsA&pid=News"
   },
   {
    "id": "aa841f112984e0c5",
@@ -6559,6 +6587,21 @@
    "imgTried": true
   },
   {
+   "id": "a7eac3d374e2696b",
+   "title": "BYD wächst in Europa schneller als Tesla – und schielt auf die Formel 1",
+   "url": "https://www.deraktionaer.de/aktien/kurse/byd-cne100000296.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-21T16:00:00Z",
+   "fetchedAt": "2026-12-27T14:05:47Z",
+   "summary": "Die BYD-Aktie hat am Mittwoch im heimischen Handel mehr als vier Prozent verloren. Auslöser für das deutliche Minus war ein Protest chinesischer Beschäftigter eines Kooperationspartners. Nach deren ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.xPN1q5QRY7LQFDLkZ0ZJag&pid=News"
+  },
+  {
    "id": "0673042e22ddbb01",
    "title": "Elon Musks Raumfahrtkonzern SpaceX fängt untere Boosterstufe nach Start von Starship-Rakete auf",
    "url": "https://www.spiegel.de/wissenschaft/",
@@ -11652,50 +11695,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "a341beb47d3f2801",
-   "title": "Neuer JPMorgan-Bericht: Short-Interesse bei BlackRocks Bitcoin-ETF erreicht Rekordniveau",
-   "url": "https://www.blocktrainer.de/blog",
-   "source": "blocktrainer",
-   "topic": "crypto",
-   "published": "2026-12-17T16:00:00Z",
-   "fetchedAt": "2026-12-20T01:05:33Z",
-   "summary": "Blocktrainer behandelt aktuelle News rund um Bitcoin und liefert tiefgehende Blog-Artikel zu wirtschaftlichen und technischen Themen mit BTC-Bezug.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Nj2f5mmV8Vz1The0Hyv7dA&pid=News"
-  },
-  {
-   "id": "9af7c175b6852f74",
-   "title": "DAX-Parkettkamera - Börse Frankfurt live",
-   "url": "https://www.t-online.de/finanzen/boerse/artikel/id_40972834/dax-realtime-kostenlos.html",
-   "source": "t-online.de",
-   "topic": "aktien",
-   "published": "2026-12-17T16:00:00Z",
-   "fetchedAt": "2026-12-20T02:05:33Z",
-   "summary": "Mit der t-online-Parkettkamera können Sie jederzeit auf die Kurstafel an der Frankfurter Börse blicken und so in Realtime den Tagesverlauf des Dax beobachten. Neben dem Kurs zum wichtigsten Aktieninde ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "155f6b2c611bb2e9",
-   "title": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-17T14:40:59Z",
-   "fetchedAt": "2026-12-27T10:05:27Z",
-   "summary": "Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/41951011-cb4e-41b2-810a-6d6c8ee243c3/AAABooLyyPI/AAABnSSvrFg/16x9-big/ezb-580.jpg?width=1920"
   }
  ]
 }
