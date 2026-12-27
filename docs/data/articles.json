@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T19:47:10Z",
+ "generatedAt": "2026-12-27T20:05:28Z",
  "articles": [
   {
    "id": "850e7f035f692ad8",
@@ -67,6 +67,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png"
   },
   {
+   "id": "a377f44255f070a2",
+   "title": "Wiener Studenten hackten Starlink-Antenne und halfen SpaceX, Sicherheitslücke zu schließen",
+   "url": "https://www.diepresse.com/41578990/wiener-studenten-hackten-starlink-antenne-und-halfen-spacex-zu",
+   "source": "Die Presse",
+   "topic": "spacex",
+   "published": "2026-12-27T12:00:00Z",
+   "fetchedAt": "2026-12-27T20:05:28Z",
+   "summary": "Zwei Studenten der TU Wien entdeckten die Schwachstelle und informierten SpaceX. Das Unternehmen behob die Lücke. Ihre Ergebnisse stellten die beiden beim Chaos Communication Congress in Hamburg vor.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.e0CTdvwmNhiaDAYjnkCMbA&pid=News"
+  },
+  {
    "id": "944ac43da579c1bb",
    "title": "Anlagedepot-Update: Neues Allzeithoch im Anlagedepot: DAX raus, Netflix rein!",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70472774-anlagedepot-update-neues-allzeithoch-im-anlagedepot-dax-raus-netflix-rein-678.htm",
@@ -82,6 +97,21 @@
    "image": "https://www.bing.com/th?id=ONUT.--lw3LbQwRvM6xWMQ-4W7g&pid=News"
   },
   {
+   "id": "0888fc97cb9b51fb",
+   "title": "Wiener Studenten knackten Musks Starlink-Antennen",
+   "url": "https://www.msn.com/de-at/technik/technologieunternehmen/wiener-studenten-knackten-musks-starlink-antennen/ar-AA2kqOa8",
+   "source": "Kronen Zeitung via MSN",
+   "topic": "spacex",
+   "published": "2026-12-27T11:00:26Z",
+   "fetchedAt": "2026-12-27T20:05:28Z",
+   "summary": "Wiener Studenten haben eine Sicherheitslücke im Satelliteninternet Starlink entdeckt, die weitreichende Folgen hätte haben können. Mit einem raffinierten Hackerangriff gelang es ihnen, eine Empfangsan ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.SnFXMdYnQAD-4T2jHyMfIw&pid=News"
+  },
+  {
    "id": "92a62276755f5d62",
    "title": "TU-Studenten hacken Starlink",
    "url": "https://wien.orf.at/stories/3384806/",
@@ -95,6 +125,21 @@
     "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.omkeWkRo2u9kiOiAZix2HQ&pid=News"
+  },
+  {
+   "id": "38a40bb4150666dc",
+   "title": "Starlink gehackt: TU-Wien-Studierende knacken Satellitenantenne",
+   "url": "https://www.msn.com/de-at/technik/cybersicherheit/starlink-gehackt-tu-wien-studierende-knacken-satellitenantenne/ar-AA2kqOjk",
+   "source": "futurezone.at via MSN",
+   "topic": "spacex",
+   "published": "2026-12-27T11:00:00Z",
+   "fetchedAt": "2026-12-27T20:05:28Z",
+   "summary": "Jetzt arbeiten Felber und Berndorfer gemeinsam mit Starlink daran, die Geräte sicherer zu machen.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.HDom-0m7Nni8vaF_bZ8Dhg&pid=News"
   },
   {
    "id": "3158fdf94a5f51fe",
@@ -120,6 +165,7 @@
    "summary": "Das sind die aktuellen Kurse von Bitcoin, Dogecoin & Co..",
    "via": "Suche: Ethereum",
    "matched": [
+    "Bitcoin",
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.2sn1qd3hwNkUcGeo1BoImQ&pid=News"
@@ -11660,49 +11706,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png"
-  },
-  {
-   "id": "22017845bb7d9700",
-   "title": "SpaceX moves its first Florida Starship booster onto pad 39A for a historic test",
-   "url": "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-17T18:35:45Z",
-   "fetchedAt": "2026-12-17T19:05:21Z",
-   "summary": "SpaceX rolled Booster 24 to pad 39A overnight, setting up Starship's first Florida propellant test. The post SpaceX moves its first Florida Starship booster onto pad 39A for a historic test appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/space-starship-super-heavy-booster-gigabay-florida-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "dd441750d2a8ac13",
-   "title": "World of Warcraft Holiday Sale on Battle.net Shop - Midnight 50% Off",
-   "url": "https://www.wowhead.com/news=384282/world-of-warcraft-holiday-sale-on-battle-net-shop-midnight-50-off",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-17T18:22:32Z",
-   "fetchedAt": "2026-12-17T19:05:21Z",
-   "summary": "It's time for the World of Warcraft Holiday sale on the Battle.net Shop. Many items, including the Midnight expansion, are 50% off! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56528-world-of-warcraft-holiday-sale-on-battle-net-shop-midnight-50-off.jpg"
-  },
-  {
-   "id": "c4db10e9e66ef26f",
-   "title": "Tesla Aktie: Mobilität statt Besitz",
-   "url": "https://www.aktiencheck.de/artikel/tesla-aktie-mobilitaet-statt-besitz",
-   "source": "aktiencheck.de",
-   "topic": "aktien",
-   "published": "2026-12-17T18:22:00Z",
-   "fetchedAt": "2026-12-18T03:05:11Z",
-   "summary": "Tesla erweitert sein Robotaxi-Netz, doch ein Unfall, offene Genehmigungen und schwächere Quartalszahlen erschweren den Übergang zum Mobilitätsdienst.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
