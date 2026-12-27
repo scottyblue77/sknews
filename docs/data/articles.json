@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-27T11:05:27Z",
+ "generatedAt": "2026-12-27T12:05:26Z",
  "articles": [
+  {
+   "id": "d762eb7ec08b32fe",
+   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-27T12:00:00Z",
+   "fetchedAt": "2026-12-27T12:05:26Z",
+   "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png"
+  },
   {
    "id": "3158fdf94a5f51fe",
    "title": "Niedrigere Beiträge: Welche Krankenkassen jetzt günstiger werden",
@@ -56,6 +69,22 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.vNs7sMskYzcQ1C8vqpzhDA&pid=News"
+  },
+  {
+   "id": "604395813a3fc5b8",
+   "title": "Auswahl für 6 Monate · Jederzeit im Footer änderbar",
+   "url": "https://www.aktiencheck.de/markt/dax",
+   "source": "Aktien Check",
+   "topic": "aktien",
+   "published": "2026-12-26T23:38:00Z",
+   "fetchedAt": "2026-12-27T12:05:26Z",
+   "summary": "KI zahlt sich langsamer ausMehrere Strategen warnen vor einem Einbruch der Investitionen in künstliche Intelligenz. 2027 zähle ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "308e1f3c0b1072a6",
@@ -11667,34 +11696,6 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/41951011-cb4e-41b2-810a-6d6c8ee243c3/AAABooLyyPI/AAABnSSvrFg/16x9-big/ezb-580.jpg?width=1920"
-  },
-  {
-   "id": "e9e4971d8410a617",
-   "title": "WoW: Saison 2 endet – diese Reittiere, Erfolge und Belohnungen sind bald weg",
-   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/midnight-season-2-ende-1562855/",
-   "source": "PC Games",
-   "topic": "wow",
-   "published": "2026-12-17T14:30:00Z",
-   "fetchedAt": "2026-12-18T12:05:16Z",
-   "summary": "Wer in WoW noch Saison-2-Belohnungen will, sollte jetzt loslegen: Viele Reittiere, Titel und Erfolge fallen mit dem Start von Saison 3 weg.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.qasUWgCghdJqVo2zcS7rAw&pid=News"
-  },
-  {
-   "id": "5153ee723c7d9d31",
-   "title": "Will Void Damage Throw Off the Balance of Balance Druids? Patch 12.2 Tier Set Review",
-   "url": "https://www.wowhead.com/news=384274/will-void-damage-throw-off-the-balance-of-balance-druids-patch-12-2-tier-set",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-17T14:00:00Z",
-   "fetchedAt": "2026-12-17T14:05:20Z",
-   "summary": "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Balance Druid expert, Chicken, dives into the details of the design and implementation of the Raiment of Elune's Chosen. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56523-will-void-damage-throw-off-the-balance-of-balance-druids-patch-12-2-tier-set.jpg"
   }
  ]
 }
