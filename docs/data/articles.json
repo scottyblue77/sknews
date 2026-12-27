@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T03:05:25Z",
+ "generatedAt": "2026-12-27T04:05:26Z",
  "articles": [
   {
    "id": "308e1f3c0b1072a6",
@@ -1318,6 +1318,21 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.8cwlGoZ8mN5-sz_gHkvuBQ&pid=News"
+  },
+  {
+   "id": "18ded4c33261240e",
+   "title": "Ukraine: SpaceX hebt Starlink-Tempolimit teilweise auf",
+   "url": "https://www.ksta.de/politik/ukraine-krieg/ukraine-spacex-hebt-starlink-tempolimit-teilweise-auf-1447816",
+   "source": "Kölner Stadt-Anzeiger",
+   "topic": "spacex",
+   "published": "2026-12-24T04:38:00Z",
+   "fetchedAt": "2026-12-27T04:05:26Z",
+   "summary": "Einschränkungen für das Tempo, mit dem sich Terminals des Satelliten-Internets Starlink bewegen durften, hatten für Aufruhr in der Ukraine gesorgt.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Kxq1lHmQ0qgl0gUtvRx7Kw&pid=News"
   },
   {
    "id": "0f8f4416a43da896",
@@ -11667,21 +11682,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.3SXCSVp6OYUpSKYIGhqV5w&pid=News"
-  },
-  {
-   "id": "a00311a2c3aa9f5b",
-   "title": "Bitcoin-Bullrun: In sechs Wochen auf 80.000 Dollar?",
-   "url": "https://www.boerse-online.de/nachrichten/rohstoffe/bitcoin-bullrun-in-sechs-wochen-auf-80000-dollar-20474457.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "crypto",
-   "published": "2026-12-17T12:00:00Z",
-   "fetchedAt": "2026-12-27T02:05:27Z",
-   "summary": "Die Rekonstruktion privater Bitcoin-Schlüssel bleibt extrem unwahrscheinlich. Ein neues Signaturverfahren könnte 2026 einen Bullrun auslösen.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.-vr1VUC6h5HPwYnEexTb0w&pid=News"
   }
  ]
 }
