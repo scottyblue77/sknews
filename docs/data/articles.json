@@ -1,6 +1,60 @@
 {
- "generatedAt": "2026-12-28T12:05:29Z",
+ "generatedAt": "2026-12-28T13:05:28Z",
  "articles": [
+  {
+   "id": "dd3aa505f85582db",
+   "title": "Jahreswechsel: Benzinpreis könnte um 20 Cent je Liter steigen",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/tankrabatt-endet-benzinpreis-koennte-um-20-cent-je-liter-steigen-accg-201809401.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-28T12:59:51Z",
+   "fetchedAt": "2026-12-28T13:05:28Z",
+   "summary": "Zum Jahreswechsel endet der Tankrabatt. Am 6. Januar beginnt der Spritpreisdeckel. Autofahrer sollten sich auf höhere Preise einstellen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/87e7dabc10b9/w4252h2392x0y222/angebote/b1d1a2d7-4958-49e8-99dc-2861e809a502-imago_st_1228_11120001_0891420368.jpg/wie-geht-es-mit-den.webp"
+  },
+  {
+   "id": "10758f2665e1752f",
+   "title": "Lieferant zum KI-Boom: Jenoptik sticht 2026 unter den deutschen Aktien heraus",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/jenoptik-beste-aktie-in-dax-und-mdax-kommt-2026-aus-jena-accg-201809370.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-28T12:51:42Z",
+   "fetchedAt": "2026-12-28T13:05:28Z",
+   "summary": "Zwei Tage vor Handelsschluss ist Jenoptik ein Titel kaum mehr zu nehmen: Mit gut 90 Prozent Kursplus beste Aktie 2026 im MDAX. Was steckt hinter dem Aufschwung?",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://media0.faz.net/image/df79a4ed1581/w6000h3375x0y313/202607/43601.0.2389439534/die-jenoptik-ag-hat-ihren-sitz.webp"
+  },
+  {
+   "id": "77408420d18c2d3f",
+   "title": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-28T12:23:34Z",
+   "fetchedAt": "2026-12-28T13:05:28Z",
+   "summary": "Der US-Angriff auf Kuba verschärft die geopolitische Lage. Während der DAX recht robust bleibt, geraten Kryptowährungen unter Druck. Was bedeutet die Eskalation für die Finanzmärkte? Von Michelle Goddemeier.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/71dfe021-06ff-4382-a08e-334cf5cd5ac9/AAABorwWzFw/AAABnSSvrFg/16x9-big/kuba-404.jpg?width=1920"
+  },
+  {
+   "id": "93ad0124e502662d",
+   "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
+   "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-28T12:16:09Z",
+   "fetchedAt": "2026-12-28T13:05:28Z",
+   "summary": "eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M523JDGKG0QK3TC6NKTCP3GA/crimes-code-tweezers-theft-hack-hacker-red-wallet-2.jpg"
+  },
   {
    "id": "06a040237f5eae3b",
    "title": "Can crypto self-custody survive the next decade?",
@@ -130,7 +184,9 @@
    "fetchedAt": "2026-12-28T06:33:04Z",
    "summary": "Nach dem langen Feiertagswochenende dürfte es an der Börse gemächlich zugehen. Dennoch geben sich die Händler optimistisch: Sie halten sogar neue DAX-Rekorde für möglich.",
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
+   "matched": [
+    "DAX"
+   ],
    "image": "https://images.tagesschau.de/image/2609e1b0-d1f0-4c7b-b37c-1557eb7b88f2/AAABn8telGg/AAABnSSvrFg/16x9-big/boerse-536.jpg?width=1920"
   },
   {
@@ -171,6 +227,81 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg"
+  },
+  {
+   "id": "02f7222dba9e6591",
+   "title": "Tesla Aktie: Taiwan testet FSD, doch Kunden müssen warten",
+   "url": "https://www.aktiencheck.de/artikel/tesla-aktie-taiwan-fsd-test",
+   "source": "aktiencheck.de",
+   "topic": "tesla",
+   "published": "2026-12-28T04:50:00Z",
+   "fetchedAt": "2026-12-28T13:05:28Z",
+   "summary": "Tesla darf seinen Fahrassistenten in Taiwan ab heute auf 5.600 Kilometern testen. Warum das noch keine Zulassung ist und was es für die Aktie heißt.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.jJfIvsVs7CstFauX3HAwlQ&pid=News"
+  },
+  {
+   "id": "5d811054887f1986",
+   "title": "Bitcoin-Kurs aktuell",
+   "url": "https://www.btc-echo.de/kurs/bitcoin/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-28T04:19:00Z",
+   "fetchedAt": "2026-12-28T13:05:28Z",
+   "summary": "Der aktuelle Bitcoin-Kurs liegt bei 44.960,00 € (48.013,00 $). BTC-Kursverlauf, Live-Chart und aktuelle News jetzt live verfolgen!",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.BdtZ6djZ4jhCu0p4gL1LUQ&pid=News"
+  },
+  {
+   "id": "6998d5ef4261fd0d",
+   "title": "Weniger Risiko nach Kuba-Angriff: Bitcoin fällt unter 48.000 US-Dollar",
+   "url": "https://www.msn.com/de-at/finanzen/wirtschaft/weniger-risiko-nach-kuba-angriff-bitcoin-f%C3%A4llt-unter-48-000-us-dollar/ar-AA2ktJRP",
+   "source": "derStandard.at via MSN",
+   "topic": "crypto",
+   "published": "2026-12-28T04:12:41Z",
+   "fetchedAt": "2026-12-28T13:05:28Z",
+   "summary": "Riskante Anlagen sind nach dem US-Angriff auf Ziele in Kuba weniger nachgefragt. Auch andere Kryptoeinheiten stehen unter Verkaufsdruck ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT._4Vj7ZoIAGVpiR62Kfmghg&pid=News"
+  },
+  {
+   "id": "af4cf55768b21c7b",
+   "title": "Sechster Gewinntag in Folge? Dax gibt Tagesplus wieder her",
+   "url": "https://www.msn.com/de-de/nachrichten/other/sechster-gewinntag-in-folge-dax-gibt-tagesplus-wieder-her/ar-AA2ksgp0",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-28T04:11:50Z",
+   "fetchedAt": "2026-12-28T13:05:28Z",
+   "summary": "Sechster Gewinntag in Folge? Dax startet erneut im Plus ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ITw229scIoAVmYoKwrdOlw&pid=News"
+  },
+  {
+   "id": "90e0241bde32541c",
+   "title": "Der Börsen-TagDax tritt auf der Stelle",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-tritt-auf-der-Stelle-id31683476.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-28T04:04:00Z",
+   "fetchedAt": "2026-12-28T13:05:28Z",
+   "summary": "Update von der Frankfurter Börse: Der Dax hat sich bislang nur wenig bewegt. Der deutsche Leitindex notierte am Mittag 0,1 Prozent höher bei 26.330 Punkten. Der EuroStoxx50 verlor 0,1 Prozent auf 6254 ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.oopqHFf1L9wWlj5lDjSXHA&pid=News"
   },
   {
    "id": "59d1a675d27680e4",
@@ -379,6 +510,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.LjCfgyyACLuGYGOqfJ0Pjw&pid=News"
+  },
+  {
+   "id": "e9ebb3476ebff838",
+   "title": "Der Börsen-TagDax höher erwartet - Handels- und Geopolitik im Blick",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-hoeher-erwartet-Handels-und-Geopolitik-im-Blick-id31682532.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-28T00:10:00Z",
+   "fetchedAt": "2026-12-28T13:05:28Z",
+   "summary": "Der Dax wird Kursentwicklung an den Terminmärkten zufolge mit Gewinnen in den Handel starten. Am Mittwoch, dem letzten Handelstag vor der Weihnachtspause, hatte der deutsche Leitindex 1,4 Prozent höhe ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.nf4pc3bDCT9f7aajjvIXeQ&pid=News"
   },
   {
    "id": "16d4ac193683b2af",
@@ -646,6 +792,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.kw5_GhZUcszr6325jbJAbA&pid=News"
+  },
+  {
+   "id": "5f55685304adfbd2",
+   "title": "Tesla-Aktie: Was Sie zur aktuellen Lage wissen sollten",
+   "url": "https://www.wallstreet-online.de/nachricht/21893790-news-ueberblick-tesla-aktie-aktuellen-lage-wissen",
+   "source": "wallstreet-online",
+   "topic": "aktien",
+   "published": "2026-12-27T15:55:00Z",
+   "fetchedAt": "2026-12-28T13:05:28Z",
+   "summary": "Die Produktionsausweitung und die Emag‑Akquisition könnten Teslas technologische Basis und die Kapazität für autonome Dienste stärken. Gleichzeitig erhöhen regulatorische Unsicherheiten in der EU, ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.b8rt06CEKehjC_JR8ftyOg&pid=News"
   },
   {
    "id": "dd86e78e89102670",
@@ -11537,166 +11698,6 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ZIn-Rd-OlQyMu2B-DfqN7w&pid=News"
-  },
-  {
-   "id": "71fc409b94c95bde",
-   "title": "Marktbericht: Was bringt der Hexensabbat?",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-18T06:42:33Z",
-   "fetchedAt": "2026-12-18T07:05:16Z",
-   "summary": "Stoppt der große Verfallstag die DAX-Erholung? Beobachter sind gespannt, ob der deutsche Leitindex die 25.000 Punkte-Marke halten kann. Die US-Börsen hatten am Vortag deutlich zugelegt.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/637010d4-8a67-4354-8847-b316454ab453/AAABocSOaSA/AAABnSSvrFg/16x9-big/boerse-572.jpg?width=1920"
-  },
-  {
-   "id": "578222dd1024cb21",
-   "title": "EU approves Tesla Assisted Driving (FSD Supervised), next steps and expected rollout timeline",
-   "url": "https://www.teslaoracle.com/2026/12/17/eu-approves-tesla-assisted-driving-fsd-supervised-next-steps-and-expected-rollout-timeline/",
-   "source": "teslaoracle.com",
-   "topic": "tesla",
-   "published": "2026-12-18T06:26:53Z",
-   "fetchedAt": "2026-12-18T06:35:37Z",
-   "summary": "As we predicted in our previous report, the European Union approved Tesla Assisted Driving (TAD / FSD Supervised) across Europe. At the TCMV meeting on December 15, the vote favored adopting TAD across Europe. If there had been no decision at the TCMV meeting, the process would’v",
-   "via": "https://www.teslaoracle.com/feed/",
-   "matched": [],
-   "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Tesla-FSD-Approved-in-EU-27-Countries-1024x576.jpg"
-  },
-  {
-   "id": "81644a35f9ba5c67",
-   "title": "ETH/USD - Ethereum US Dollar",
-   "url": "https://de.investing.com/crypto/ethereum/eth-usd",
-   "source": "Investing",
-   "topic": "crypto",
-   "published": "2026-12-18T06:08:00Z",
-   "fetchedAt": "2026-12-18T15:05:17Z",
-   "summary": "Ethereum Kurs Dollar im Fokus: Alle wichtigen Daten auf einen Blick. Verfolgen Sie den aktuellen ETH USD Wechselkurs ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "f18be7117b50be3a",
-   "title": "Apple, Bayer, Eni – die Aktien des Jahres und was noch in ihnen steckt",
-   "url": "https://www.manager-magazin.de/finanzen/geldanlage/apple-bayer-eni-die-aktien-des-jahres-und-was-noch-in-ihnen-steckt-a-258c9260-10d2-477c-a422-8eb6f229a097#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-18T06:05:00Z",
-   "fetchedAt": "2026-12-18T06:35:37Z",
-   "summary": "Der mächtigste Turbo für die Weltaktiendepots hieß 2026: Apple. Im Euro Stoxx 50 und im Dax führten Eni und Bayer. Was war ihre Siegerformel? Und wie stehen ihre Chancen für 2027?",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/af4ade31-885c-454e-9f9b-3f597efa4ad4_w520_r2.08_fpx48.63_fpy44.98.jpg"
-  },
-  {
-   "id": "4d34d70211ac01c7",
-   "title": "SpaceX Aktie Prognose 2027 & Kursziel",
-   "url": "https://www.boerse-express.com/analyse/spacex-aktie-kaufen-oder-verkaufen",
-   "source": "Börse Express",
-   "topic": "spacex",
-   "published": "2026-12-18T05:33:00Z",
-   "fetchedAt": "2026-12-18T14:05:18Z",
-   "summary": "Die SpaceX-Aktie hat sich erholt, und mit der bedingten Genehmigung für Starmind rückt die Frage in den Vordergrund, ob sich ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.boerse-express.com/assets/evergreen-covers/8f0ff38885/evergreen_US84615Q1031_16x9_42438f0f__FillWzE5MjAsMTA4MF0.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "a72c5329040be183",
-   "title": "Jetzt den Einstieg nutzen: die heiße Vier-Wochen-Chance, wenn der DAX nicht zu stark fällt",
-   "url": "https://www.boerse-online.de/nachrichten/aktien/jetzt-den-einstieg-nutzen-die-heisse-vier-wochen-chance-wenn-der-dax-nicht-zu-stark-faellt-20475344.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "aktien",
-   "published": "2026-12-18T05:30:00Z",
-   "fetchedAt": "2026-12-18T15:05:17Z",
-   "summary": "Der DAX-Capped-Call-Plus-Optionsschein könnte bis zum 15. Januar 2027 um 23 % steigen, wenn der DAX über 24.200 Punkten bleibt. Risikomanagement ist entscheidend.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Uexp21NwE0bFyuF8vlT9Qg&pid=News"
-  },
-  {
-   "id": "bfb58f6d5f57d885",
-   "title": "SpaceX will 1.000 Starlink-Satelliten in der Atmosphäre verglühen lassen",
-   "url": "https://www.scinexx.de/news/kosmos/spacex-will-1-000-starlink-satelliten-in-der-atmosphaere-vergluehen-lassen/",
-   "source": "scinexx",
-   "topic": "spacex",
-   "published": "2026-12-18T05:20:00Z",
-   "fetchedAt": "2026-12-18T17:05:32Z",
-   "summary": "Mehr als die Hälfte der funktionsfähigen Satelliten in der Erdumlaufbahn gehört zur Flotte von SpaceX. Das Raumfahrtunternehmen will rund 1.000 seiner ...",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.n03VCn6VUOr6mMegZ38jTw&pid=News"
-  },
-  {
-   "id": "59a96b145047ae4f",
-   "title": "Lufthansa führt Starlink auf der Langstrecke ein",
-   "url": "https://www.touristik-aktuell.de/verkehr/lufthansa-starlink-langstrecke/",
-   "source": "touristik aktuell",
-   "topic": "spacex",
-   "published": "2026-12-18T05:18:00Z",
-   "fetchedAt": "2026-12-18T13:52:30Z",
-   "summary": "Lufthansa startet Starlink-Internet auf der Langstrecke: Ab Dezember im A350-1000, bis 2029 in der gesamten Flotte. Highspeed-WLAN gratis für Statuskunden.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.QvykIvgjs0bW8kDLKRgAxw&pid=News"
-  },
-  {
-   "id": "a77beb90c96e17f5",
-   "title": "Der Börsen-TagDax deutlich im Plus",
-   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-deutlich-im-Plus-id31660746.html",
-   "source": "n-tv",
-   "topic": "aktien",
-   "published": "2026-12-18T05:17:00Z",
-   "fetchedAt": "2026-12-18T15:05:17Z",
-   "summary": "Update von der Frankfurter Börse: Der Dax hat am Tag des sogenannten großen Verfalls ab Mittag deutlich im positiven Bereich notiert. Der deutsche Leitindex stieg um 0,7 Prozent auf 25.357 Punkte. Der ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ZcAkF7XCD1-q-zqXlapT3w&pid=News"
-  },
-  {
-   "id": "74d96bff6a88e912",
-   "title": "Surfen über den Wolken: Lufthansa rüstet Langstreckenflieger mit Starlink-Internet auf",
-   "url": "https://www.fnp.de/frankfurt/lufthansa-startet-starlink-wlan-auf-langstreckenfluegen-94645247.html",
-   "source": "Frankfurter Neue Presse",
-   "topic": "spacex",
-   "published": "2026-12-18T05:00:00Z",
-   "fetchedAt": "2026-12-18T13:52:30Z",
-   "summary": "Lufthansa rüstet ihre Langstreckenjets mit Starlink-Internet von SpaceX aus. Der erste Airbus A350 ist bereits mit Highspeed-WLAN abgehoben.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.omdiG-wpn3AmJ8PaarRqrw&pid=News"
-  },
-  {
-   "id": "07fb9f9f3b20f6df",
-   "title": "Elon Musk boosts the case for keeping oil and gas while betting on solar",
-   "url": "https://www.teslarati.com/elon-musk-oil-gas-energy-transition/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-18T04:51:58Z",
-   "fetchedAt": "2026-12-18T05:05:16Z",
-   "summary": "Musk reposted a case against abandoning oil and gas early, days after praising China's solar. The post Elon Musk boosts the case for keeping oil and gas while betting on solar appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/elon-musk-solar-farm-1000x600.jpg",
-   "imgTried": true
   }
  ]
 }
