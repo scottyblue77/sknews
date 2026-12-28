@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T09:05:26Z",
+ "generatedAt": "2026-12-28T10:05:28Z",
  "articles": [
   {
    "id": "b0a958e72fb4145b",
@@ -24,7 +24,9 @@
    "fetchedAt": "2026-12-28T09:05:26Z",
    "summary": "Der Dax notiert am Montag trotz des US-Militärschlags gegen Kuba im Plus. Die Kursrallye geht damit vorerst weiter. Die Ölpreise präsentieren sich kaum verändert. Aktien von Bayer verlieren.",
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
+   "matched": [
+    "DAX"
+   ],
    "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
   },
   {
@@ -106,6 +108,37 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg"
   },
   {
+   "id": "fe49bf698c443f8d",
+   "title": "Aktien Frankfurt Eröffnung: Jahresendspurt des Dax geht weiter",
+   "url": "https://www.cash.ch/news/aktien-frankfurt-eroffnung-jahresendspurt-des-dax-geht-weiter-995101",
+   "source": "cash",
+   "topic": "aktien",
+   "published": "2026-12-28T01:52:00Z",
+   "fetchedAt": "2026-12-28T10:05:28Z",
+   "summary": "Auf die vorweihnachtliche Börsenrally sind am Montag weitere moderate Gewinne gefolgt. Nachrichten über US-Exportbeschränkungen für Chips nach China sowie ein US-Angriff auf Kuba bewegten kaum.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.L30BKnu8g53atlwZgxcwlQ&pid=News"
+  },
+  {
+   "id": "165ffbd535835a72",
+   "title": "S&P 500 Future",
+   "url": "https://www.finanzen.net/futures/s&p-500-future",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-28T01:50:00Z",
+   "fetchedAt": "2026-12-28T10:05:28Z",
+   "summary": "Stelle jetzt die Weichen für 2027 und sichere dir dein Weihnachtsgeschenk von Finanzen invest.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
    "id": "814a5ef0e974576d",
    "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
    "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -117,6 +150,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png"
+  },
+  {
+   "id": "fc11ad5328ca4c56",
+   "title": "Dax startet nach Weihnachten im Plus",
+   "url": "https://presse-augsburg.de/dax-startet-nach-weihnachten-im-plus/",
+   "source": "Presse Augsburg",
+   "topic": "aktien",
+   "published": "2026-12-28T01:32:00Z",
+   "fetchedAt": "2026-12-28T10:05:28Z",
+   "summary": "Der Dax startet nach Weihnachten mit Gewinnen: Der deutsche Leitindex liegt bei rund 26.400 Punkten und nähert sich seinem Rekordhoch.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.jpS_TmAI5hAWGJ5QFu5p5w&pid=News"
   },
   {
    "id": "ce2f141657a3cea1",
@@ -293,6 +341,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png"
   },
   {
+   "id": "f48600311e041f88",
+   "title": "Dax steigt trotz US-Angriff auf Kuba und neuen Chip-Kontrollen",
+   "url": "https://www.onvista.de/news/2026/12-28-dax-steigt-trotz-us-angriff-auf-kuba-und-neuen-chip-kontrollen-41121301-19-26597489",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-27T17:00:00Z",
+   "fetchedAt": "2026-12-28T10:05:28Z",
+   "summary": "Auf die vorweihnachtliche Börsenrally sind am Montag weitere moderate Gewinne gefolgt. Nachrichten über US-Exportbeschränkungen für Chips nach China sowie ein US-Angriff auf Kuba bewegten kaum.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.yy9d4z9QYPAM-K8qcYUjkg&pid=News"
+  },
+  {
    "id": "d63f1b9e69b12c2d",
    "title": "Kurs / Bitcoin / Bitcoin-Kursprognose und technische Analyse",
    "url": "https://de.beincrypto.com/kurs/bitcoin/price-prediction/",
@@ -455,6 +518,21 @@
     "Tesla Cybercab"
    ],
    "image": "https://www.bing.com/th?id=ONUT.I_ScKvCq5AE4emkvz8om_w&pid=News"
+  },
+  {
+   "id": "483e65de42eaafb5",
+   "title": "TU-Wien-Studenten übernahmen Starlink-Antenne – SpaceX behob Lücke",
+   "url": "https://www.vienna.at/tu-wien-studenten-uebernahmen-starlink-antenne-spacex-behob-luecke/11703071",
+   "source": "VIENNA.AT",
+   "topic": "spacex",
+   "published": "2026-12-27T12:06:00Z",
+   "fetchedAt": "2026-12-28T10:05:28Z",
+   "summary": "Zwei Studenten der TU Wien fanden eine Sicherheitslücke in Starlink-Terminals. SpaceX behob sie laut Universität noch am Tag der vertraulichen Meldung.- Studenten konnten Starlink-Antenne vollständig ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ZNhg5-JDaZ4_Z23qJe13UA&pid=News"
   },
   {
    "id": "d762eb7ec08b32fe",
@@ -11630,82 +11708,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.7SLhaI8DcAfC7NDvgXO1Gw&pid=News"
-  },
-  {
-   "id": "b562c97d3460e206",
-   "title": "Börse am Mittag Dax legt zu, Adidas-Aktie profitiert von Nike",
-   "url": "https://www.manager-magazin.de/finanzen/",
-   "source": "manager magazin",
-   "topic": "aktien",
-   "published": "2026-12-18T01:16:00Z",
-   "fetchedAt": "2026-12-18T13:05:16Z",
-   "summary": "Deutschlands erste Adresse für Wirtschaftsnachrichten. Alles Wichtige über Konzernriesen und Newcomer, Wirtschaftspolitik, Banken und Finanzen sowie Lifestyle.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.QJ6LEPQF6C464N_m78_mVg&pid=News"
-  },
-  {
-   "id": "b88b314027f6f24b",
-   "title": "Der Börsen-TagDax schaukelt sich Richtung Wochenende",
-   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-schaukelt-sich-Richtung-Wochenende-id31659169.html",
-   "source": "n-tv",
-   "topic": "aktien",
-   "published": "2026-12-18T01:14:00Z",
-   "fetchedAt": "2026-12-18T13:05:16Z",
-   "summary": "Der Dax bleibt sich auch am letzten Handelstag der Börsenwoche treu: Der deutsche Börsenleitindex, der im gestrigen Geschäft 1,4 Prozent auf 25.176 Punkte zugelegt hatte und damit die Scharte vom Mitt ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.4iex5z1bIBTy_BvjyZxzZA&pid=News"
-  },
-  {
-   "id": "dca1d019e1937984",
-   "title": "Krypto-Markt im Blick: Bitcoin kann Stabilisierung bei 45.000 Dollar nicht halten",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/krypto-markt-im-blick-bitcoin-kann-stabilisierung-bei-45-000-dollar-nicht-halten/ar-AA2jQC07",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-12-18T01:05:09Z",
-   "fetchedAt": "2026-12-18T13:05:16Z",
-   "summary": "Nach Wochen heftiger Turbulenzen findet die älteste Kryptowährung vorerst eine Verschnaufpause – doch die Jahresbilanz bleibt desaströs.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "e1495166688b5d5b",
-   "title": "Dax behält Schwung bei und verbucht Wochenplus",
-   "url": "https://www.onvista.de/news/2026/12-18-dax-behaelt-schwung-bei-und-verbucht-wochenplus-41121301-19-26594603",
-   "source": "onvista",
-   "topic": "aktien",
-   "published": "2026-12-18T00:55:00Z",
-   "fetchedAt": "2026-12-19T07:05:15Z",
-   "summary": "Nach einem verhaltenen Auftakt hat der Dax am Freitag seine Vortagserholung ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.aiyWoAcs1UYq3uj_eMXxUA&pid=News"
-  },
-  {
-   "id": "699c2605b9c396f7",
-   "title": "Bis zu 22 Milliarden Dollar: Elon Musk verschenkt SpaceX-Aktien an Millionen Kinder",
-   "url": "https://www.msn.com/de-de/finanzen/allgemein/bis-zu-22-milliarden-dollar-elon-musk-verschenkt-spacex-aktien-an-millionen-kinder/ar-AA2jQSSQ",
-   "source": "Business Insider Deutschland via MSN",
-   "topic": "spacex",
-   "published": "2026-12-18T00:38:49Z",
-   "fetchedAt": "2026-12-18T10:05:16Z",
-   "summary": "Was würden Kinder nächste Woche lieber unter dem Weihnachtsbaum finden: eine Spielzeugrakete oder einen Anteil an einem echten Raumfahrtunternehmen? SpaceX-Aktien gehen an Kinder in den USA, die Verte ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.sr7JC1Wm_8-10N3x5ULIDw&pid=News"
   }
  ]
 }
