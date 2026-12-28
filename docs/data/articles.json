@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T02:05:28Z",
+ "generatedAt": "2026-12-28T03:05:45Z",
  "articles": [
   {
    "id": "814a5ef0e974576d",
@@ -4954,6 +4954,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "d249cefc72e70188",
+   "title": "DAX - Überkauft",
+   "url": "https://www.wallstreet-online.de/nachricht/21874953-dax-ueberkauft",
+   "source": "wallstreet-online",
+   "topic": "aktien",
+   "published": "2026-12-22T14:12:00Z",
+   "fetchedAt": "2026-12-28T03:05:45Z",
+   "summary": "/* Optional: Webfont nachladen. In Outlook wird das ignoriert, dort greift der Fallback Arial. */ @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;700&display=swap'); Trend ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.LY3rT0GUr-jeZSrYhOACNA&pid=News"
   },
   {
    "id": "4bf351c09fd6e25c",
@@ -11696,21 +11711,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png"
-  },
-  {
-   "id": "116070fae7876400",
-   "title": "DAX knüpft an Vortagserholung an und dreht ins Wochenplus",
-   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/dax-knuepft-an-vortagserholung-an-und-dreht-ins-wochenplus-20475743.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-17T20:24:00Z",
-   "fetchedAt": "2026-12-18T18:05:18Z",
-   "summary": "Der DAX verteidigt die 200-Tage-Linie und schließt 1,15% höher. MTU fällt stark, während Infineon und Adidas zulegen. MDAX steigt ebenfalls.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.kR6RUS3UkZ36xBJa9SGRpw&pid=News"
   }
  ]
 }
