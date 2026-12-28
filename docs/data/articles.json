@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-28T01:05:30Z",
+ "generatedAt": "2026-12-28T02:05:28Z",
  "articles": [
+  {
+   "id": "814a5ef0e974576d",
+   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-28T01:41:23Z",
+   "fetchedAt": "2026-12-28T02:05:28Z",
+   "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png"
+  },
   {
    "id": "e555e0b460430916",
    "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -52,6 +65,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png"
+  },
+  {
+   "id": "d63f1b9e69b12c2d",
+   "title": "Kurs / Bitcoin / Bitcoin-Kursprognose und technische Analyse",
+   "url": "https://de.beincrypto.com/kurs/bitcoin/price-prediction/",
+   "source": "de.beincrypto",
+   "topic": "crypto",
+   "published": "2026-12-27T16:00:00Z",
+   "fetchedAt": "2026-12-28T02:05:28Z",
+   "summary": "Die hier bereitgestellten Dienste, einschließlich, aber nicht beschränkt auf Informationen, Daten und Prognosen auf dieser ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "dd86e78e89102670",
@@ -108,6 +137,21 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.AODBNAzaSFa_QgJ743M15A&pid=News"
+  },
+  {
+   "id": "324563cd74c03876",
+   "title": "Tether (USDT) kaufen: Anleitung und Anbieter",
+   "url": "https://www.btc-echo.de/krypto-kaufen/tether-kaufen/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-27T12:12:00Z",
+   "fetchedAt": "2026-12-28T02:05:28Z",
+   "summary": "Du willst mit USDT handeln? In unserer Anleitung erfährst du, wo & wie man Tether (USDT) sicher kaufen kann! ► Jetzt mehr erfahren!",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ARX003jirag0YZAB2NVouA&pid=News"
   },
   {
    "id": "04cb2b067d6161d4",
@@ -11667,47 +11711,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.kR6RUS3UkZ36xBJa9SGRpw&pid=News"
-  },
-  {
-   "id": "f847fc0c2d43a348",
-   "title": "Aktienkurse: Nvidia springt um mehr als zehn Prozent",
-   "url": "https://www.faz.net/aktuell/finanzen/boersen-maerkte/nvidia-springt-um-mehr-als-zehn-prozent-nasdaq-legt-3-9-prozent-zu-201786867.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-17T20:12:43Z",
-   "fetchedAt": "2026-12-17T21:05:20Z",
-   "summary": "Die US-Börsen setzen ihren Aufwärtstrend fort. Besonders Chipaktien sind den zweiten Tag in Folge gefragt. Der Nasdaq steigt um 3,9 Prozent, der Blick auf den Jahresstart fällt optimistisch aus.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/8374db4b58fe/w5830h3279x0y304/202612/6456acfb-ac8c-43f2-9419-51865a3f7a13/die-new-yorker-boerse.webp"
-  },
-  {
-   "id": "86c9e8807b9e4ba2",
-   "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-   "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-17T20:05:06Z",
-   "fetchedAt": "2026-12-17T21:05:20Z",
-   "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg"
-  },
-  {
-   "id": "da82640af13ffcfc",
-   "title": "S&P 500 Prognose 2027 von Goldman Sachs: 8.700 Punkte warum die Bank trotz Gewinnbremse optimistisch bleibt",
-   "url": "https://www.aktiencheck.de/artikel/sp-500-prognose-2027-goldman-sachs",
-   "source": "aktiencheck.de",
-   "topic": "aktien",
-   "published": "2026-12-17T20:00:00Z",
-   "fetchedAt": "2026-12-18T07:05:16Z",
-   "summary": "Goldman Sachs hält an seinem Ziel von 8.700 Punkten für den S&P 500 Ende 2027 fest – obwohl das Gewinnwachstum von rund 30 auf 11 Prozent einbricht. Weil der ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.o5mXU4n9IHKk1g7umZSu1Q&pid=News"
   }
  ]
 }
