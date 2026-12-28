@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-28T05:05:27Z",
+ "generatedAt": "2026-12-28T06:05:45Z",
  "articles": [
+  {
+   "id": "ae3ad047cf80592a",
+   "title": "ETF-Boom: Gehebelte ETFs locken mit XXL-Gewinnen und gefährden Anleger und Finanzmärkte",
+   "url": "https://www.manager-magazin.de/finanzen/geldanlage/etf-boom-gehebelte-etfs-locken-mit-xxl-gewinnen-und-gefaehrden-anleger-und-finanzmaerkte-a-c07b0207-ffb7-40d8-89fc-53bd63e1956d#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-28T05:53:00Z",
+   "fetchedAt": "2026-12-28T06:05:45Z",
+   "summary": "Doppelte Rendite oder mehr: Getunte ETFs locken mit XXL-Profiten dank Hebelkraft. Doch Experten warnen: Die Fonds sind nicht nur hochriskant für Privatanleger, sondern bedrohen sogar die Stabilität der Finanzmärkte.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/aad0b7b0-1af8-4bc0-bc06-e3c733097cfa_w520_r2.08_fpx50_fpy50.jpg"
+  },
   {
    "id": "5d0cdd8d19313e26",
    "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
@@ -107,6 +120,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "85651a51cda94f75",
+   "title": "Cybercab aus Grünheide: Tesla plant Tausende Jobs",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-cybercab-gruenheide-tausende-neue-jobs",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-27T16:00:00Z",
+   "fetchedAt": "2026-12-28T06:05:45Z",
+   "summary": "Tesla will die Gigafactory Berlin für rund 3 Milliarden Euro um eine Cybercab-Produktion erweitern. Dafür sollen mehrere Tausend zusätzliche Arbeitsplätze entstehen, der Produktionsstart ist für 2029 ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.cRrbcv8_0j5Q-8VdylMuzA&pid=News"
   },
   {
    "id": "dd86e78e89102670",
@@ -11679,36 +11707,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png"
-  },
-  {
-   "id": "9bff57479bf11a8c",
-   "title": "Is VOO Still the Best S&P 500 ETF? A Breakdown of the Top ETFs Heading Into 2027",
-   "url": "https://www.msn.com/en-us/money/top-stocks/is-voo-still-the-best-s-p-500-etf-a-breakdown-of-the-top-etfs-heading-into-2027/ar-AA2jPtZZ",
-   "source": "The Motley Fool via MSN",
-   "topic": "aktien",
-   "published": "2026-12-17T21:00:02Z",
-   "fetchedAt": "2026-12-18T12:05:16Z",
-   "summary": "VOO is still a fine core holding, but the fee gap between S&P 500 funds has nearly vanished. The bigger choice for 2027 is how the index is constructed.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.zvNrgluoePlWkxTz6SbhXA&pid=News"
-  },
-  {
-   "id": "af9613d97eef4196",
-   "title": "Tesla will assistiertes Fahren ab Januar in der gesamten EU anbieten",
-   "url": "https://www.msn.com/de-de/nachrichten/other/tesla-will-assistiertes-fahren-ab-januar-in-der-gesamten-eu-anbieten/ar-AA2jPEhe",
-   "source": "Techno-Science.net via MSN",
-   "topic": "tesla",
-   "published": "2026-12-17T21:00:00Z",
-   "fetchedAt": "2026-12-18T06:35:37Z",
-   "summary": "Ein Tesla, der eine Stadt durchqueren, Kreisverkehre bewältigen und auf eine Autobahn auffahren kann, ohne dass der Fahrer regelmäßig das Lenkrad bedienen muss? Diese Möglichkeit, die es bereits in me ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.rS4iKsnZSTqM3zhc-IPN7A&pid=News"
   }
  ]
 }
