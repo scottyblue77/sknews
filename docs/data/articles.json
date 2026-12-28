@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-28T06:05:45Z",
+ "generatedAt": "2026-12-28T06:33:04Z",
  "articles": [
+  {
+   "id": "a306ab5982f8878d",
+   "title": "Marktbericht: Gewinne mit angezogener Handbremse",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-28T06:22:25Z",
+   "fetchedAt": "2026-12-28T06:33:04Z",
+   "summary": "Nach dem langen Feiertagswochenende dürfte es an der Börse gemächlich zugehen. Dennoch geben sich die Händler optimistisch: Sie halten sogar neue DAX-Rekorde für möglich.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/2609e1b0-d1f0-4c7b-b37c-1557eb7b88f2/AAABn8telGg/AAABnSSvrFg/16x9-big/boerse-536.jpg?width=1920"
+  },
   {
    "id": "ae3ad047cf80592a",
    "title": "ETF-Boom: Gehebelte ETFs locken mit XXL-Gewinnen und gefährden Anleger und Finanzmärkte",
@@ -52,6 +65,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png"
+  },
+  {
+   "id": "11af9fc5395a6af2",
+   "title": "DAX leicht fester erwartet: Rheinmetall, Commerzbank, Omterra (Siemens Energy) und BMW im Fokus",
+   "url": "https://www.deraktionaer.de/artikel/aktien/dax-leicht-fester-erwartet-rheinmetall-commerzbank-omterra-siemens-energy-und-bmw-im-fokus-20479806.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-27T22:33:00Z",
+   "fetchedAt": "2026-12-28T06:33:04Z",
+   "summary": "DAX schloss mit Gewinnen vor Weihnachten. Chipwerte unter Druck, Brent-Öl fiel. Wall Street stieg dank Handelsabkommen mit China. Märkte zeigen gemischte Tendenzen.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
   },
   {
    "id": "e555e0b460430916",
@@ -11679,34 +11707,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
-  },
-  {
-   "id": "beb102f743391fcf",
-   "title": "AppLovin an der Spitze des S&P 500: Was die Aktie antreibt",
-   "url": "https://www.deraktionaer.de/artikel/aktien/applovin-an-der-spitze-des-sp-500-was-die-aktie-antreibt-20475777.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-17T21:47:00Z",
-   "fetchedAt": "2026-12-18T18:54:38Z",
-   "summary": "AppLovin steigt im S&P 500, dank eines 1,5-Milliarden-Dollar-Angebots für Criteo und starkem Umsatzwachstum im aktuellen Jahr. Analysten sehen großes Potenzial.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.C4jJK22-28O3k8GVkJVkcg&pid=News"
-  },
-  {
-   "id": "a6e5a84920a86b25",
-   "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-   "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-17T21:44:08Z",
-   "fetchedAt": "2026-12-17T22:05:22Z",
-   "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png"
   }
  ]
 }
