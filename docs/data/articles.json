@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-28T04:05:28Z",
+ "generatedAt": "2026-12-28T05:05:27Z",
  "articles": [
+  {
+   "id": "5d0cdd8d19313e26",
+   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+   "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-28T04:50:19Z",
+   "fetchedAt": "2026-12-28T05:05:27Z",
+   "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg"
+  },
   {
    "id": "4dd1b6da5b5da20d",
    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
@@ -340,6 +353,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ekNCPpzU0LBCiaUuCxnqQA&pid=News"
+  },
+  {
+   "id": "5900712d246f7736",
+   "title": "Bitcoin im Jahr 2140: Das ist die Prognose von Michael Saylor",
+   "url": "https://www.btc-echo.de/news/bitcoin-im-jahr-2140-die-prognose-von-michael-saylor-243110/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-27T07:30:00Z",
+   "fetchedAt": "2026-12-28T05:05:27Z",
+   "summary": "Die Zeit zwischen den Jahren ist auch die Zeit der Bitcoin-Prognosen für 2027. Michael Saylor hingegen wagt den Ausblick in eine ferne Zukunft.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.q7TYMs0mMrvr1kZ8WvWitw&pid=News"
   },
   {
    "id": "f887f3a6f266d5bf",
@@ -11681,36 +11709,6 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.rS4iKsnZSTqM3zhc-IPN7A&pid=News"
-  },
-  {
-   "id": "08c056274659c7a7",
-   "title": "WoW Midnight: Blizzard spendiert Housing-Fans mehr Freiheiten und neue Features",
-   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/wow-Housing-Patch-122-1562860/",
-   "source": "PC Games",
-   "topic": "wow",
-   "published": "2026-12-17T21:00:00Z",
-   "fetchedAt": "2026-12-18T18:54:38Z",
-   "summary": "Wer in WoW Midnight gerne an seinem Haus bastelt, darf sich freuen. Patch 12.2 soll drei neue Hausstufen, höhere Budgets und neue Funktionen bringen.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.aXifcS9csQQK8yPlVqISHQ&pid=News"
-  },
-  {
-   "id": "d3550f9aa88f3f73",
-   "title": "SpaceX News: Aktuelle Nachrichten zu Elon Musks Raumfahrtunternehmen",
-   "url": "https://www.wiwo.de/themen/spacex",
-   "source": "WirtschaftsWoche",
-   "topic": "spacex",
-   "published": "2026-12-17T20:57:00Z",
-   "fetchedAt": "2026-12-18T10:05:16Z",
-   "summary": "SpaceX ist ein US-amerikanisches Raumfahrtunternehmen aus Kalifornien. Gegründet wurde das Unternehmen 2002 von Tesla-Chef Elon Musk.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.f_xo2O7CfaSQ_jIFoxi2dw&pid=News"
   }
  ]
 }
