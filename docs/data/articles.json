@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-28T21:05:28Z",
+ "generatedAt": "2026-12-28T22:05:27Z",
  "articles": [
+  {
+   "id": "0766c2e98e6bdaf5",
+   "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+   "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-28T21:14:45Z",
+   "fetchedAt": "2026-12-28T22:05:27Z",
+   "summary": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZ5JS0HKNFAFYF7ZADZPX2N/hi-can-ai-bots-verify-you.png"
+  },
   {
    "id": "d4db1516c4e8cdd5",
    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
@@ -89,7 +102,9 @@
    "fetchedAt": "2026-12-28T17:49:16Z",
    "summary": "Der US-Angriff auf Kuba und neue Spannungen im Chipstreit mit China sorgen für Unsicherheit an den Börsen. Der DAX zeigte sich dennoch robust. Er stieg auf den höchsten Wert seit Mitte November.",
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
+   "matched": [
+    "DAX"
+   ],
    "image": "https://images.tagesschau.de/image/68dbb183-1517-4291-a260-61dfdc68e500/AAABnLJS29A/AAABnSSvrFg/16x9-big/boerse-490.jpg?width=1920"
   },
   {
@@ -263,6 +278,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY3H29SXQV3PW4KZ1QZ4EGP/japan-stablecoin-sakura-spring-business.jpg"
+  },
+  {
+   "id": "1d403d5e708b87d1",
+   "title": "L&G DAX® Daily 2x Long UCITS ETF",
+   "url": "https://www.finanzen.at/etf/lg-dax-daily-2x-long-etf-ie00b4qnhh68",
+   "source": "finanzen.at",
+   "topic": "aktien",
+   "published": "2026-12-28T11:30:00Z",
+   "fetchedAt": "2026-12-28T22:05:27Z",
+   "summary": "L&G DAX® DAILY 2X LONG UCITS ETF: alle wichtigen Informationen zum L&G DAX® DAILY 2X LONG UCITS ETF Fonds: Kurs, Chart, Zusammensetzung ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.S2gQeiPmK7VUrH3K3qmQQg&pid=News"
   },
   {
    "id": "220343c48d5283f0",
@@ -927,6 +957,22 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png"
   },
   {
+   "id": "2e4143ec5fb24921",
+   "title": "Thống kê thị trường Ethereum",
+   "url": "https://www.binance.com/vi/price/ethereum",
+   "source": "binance",
+   "topic": "crypto",
+   "published": "2026-12-28T01:41:00Z",
+   "fetchedAt": "2026-12-28T22:05:27Z",
+   "summary": "Giá hiện tại của Ethereum là 1.555 US$ cho mỗi (ETH / USD) với vốn hóa thị trường hiện tại là 190,2 ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
    "id": "fc11ad5328ca4c56",
    "title": "Dax startet nach Weihnachten im Plus",
    "url": "https://presse-augsburg.de/dax-startet-nach-weihnachten-im-plus/",
@@ -1000,6 +1046,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.nf4pc3bDCT9f7aajjvIXeQ&pid=News"
+  },
+  {
+   "id": "6791c6a2342089e6",
+   "title": "Elon Musk könnte Tesla und SpaceX 2027 doch noch fusionieren",
+   "url": "https://newsbit.de/elon-musk-koennte-tesla-und-spacex-2027-doch-noch-fusionieren/",
+   "source": "newsbit",
+   "topic": "aktien",
+   "published": "2026-12-28T00:10:00Z",
+   "fetchedAt": "2026-12-28T22:05:27Z",
+   "summary": "Die Fusion von Tesla und SpaceX ist verschoben, aber nicht endgültig vom Tisch. Zwei Szenarien könnten Musks Megadeal 2027 wieder ins Gespräch bringen.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7VdNtXfBYZjzHzMZCUYrnQ&pid=News"
   },
   {
    "id": "0574958e7044f41e",
@@ -7354,6 +7415,21 @@
    "image": "https://www.bing.com/th?id=ONUT.m_vFIEuzUjHMbCJXn6kF-w&pid=News"
   },
   {
+   "id": "36f678eea405e603",
+   "title": "Der Börsen-TagDax deutlich im Plus",
+   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-deutlich-im-Plus-id31671674.html",
+   "source": "n-tv",
+   "topic": "aktien",
+   "published": "2026-12-22T03:58:00Z",
+   "fetchedAt": "2026-12-28T22:05:27Z",
+   "summary": "Update von der Frankfurter Börse: Der Dax hat sich um die Marke von 26.000 Punkten herum bewegt. Am Mittag notierte der deutsche Leitindex 0,8 Prozent höher bei 26.002 Zählern. Der EuroStoxx50 stieg ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Juh48M1DCHQURKlrhleD5A&pid=News"
+  },
+  {
    "id": "40fd1e4190b67359",
    "title": "Bitcoin, Dogecoin, Ethereum & Co. am Dienstagmittag",
    "url": "https://www.msn.com/de-de/finanzen/allgemein/bitcoin-dogecoin-ethereum-co-am-dienstagmittag/ar-AA2k7NyM",
@@ -11458,6 +11534,21 @@
    "image": "https://www.bing.com/th?id=ONUT.WHMasuGo2tQq_V_QH6ExZA&pid=News"
   },
   {
+   "id": "b202eff18a27e032",
+   "title": "SpaceX wagt mit Starship Flug 16 erstmals eine doppelte Turmlandung",
+   "url": "https://www.forschung-und-wissen.de/nachrichten/astronomie/spacex-wagt-mit-starship-flug-16-erstmals-eine-doppelte-turmlandung-133717654",
+   "source": "Forschung und Wissen",
+   "topic": "spacex",
+   "published": "2026-12-19T00:51:00Z",
+   "fetchedAt": "2026-12-28T22:05:27Z",
+   "summary": "Bei Starship Flug 16 am 20. Dezember 2026 versucht SpaceX erstmals, sowohl den Super-Heavy-Booster als auch die Oberstufe am Startturm aufzufangen.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.qATRcJAUQnbfWAlkQAaK7g&pid=News"
+  },
+  {
    "id": "2f50d4731d300ad0",
    "title": "Doppelter Fang am 20. Dezember: SpaceX will erstmals beide Starship-Stufen aus der Luft zurückholen",
    "url": "https://www.msn.com/de-de/technik/weltraumforschung/doppelter-fang-am-20-dezember-spacex-will-erstmals-beide-starship-stufen-aus-der-luft-zur%C3%BCckholen/ar-AA2jV0H0",
@@ -11615,85 +11706,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56541-new-dinosaur-mount-and-pet-in-january-2027-trading-post-preview.jpg"
-  },
-  {
-   "id": "bc8d7c3789f18eea",
-   "title": "WoW: Forever Hardcore Ruleset, Midnight Season 2 Wrap-Up, Eclipse Update - WoW Weekly Recap",
-   "url": "https://www.wowhead.com/news=384299/wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update-wow-weekly",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-18T18:09:20Z",
-   "fetchedAt": "2026-12-18T18:54:38Z",
-   "summary": "Blizzard has recapped some of the important WoW news this week, including the release date of WoW: Forever Hardcore, Patch 12.2 being delayed, and more! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56540-wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update-wow-weekly.jpg"
-  },
-  {
-   "id": "8bd9dfa928fda204",
-   "title": "WoW Weekly: Forever Hardcore, Midnight Season 2 Wrap-Up, Eclipse Update and More",
-   "url": "https://www.mmo-champion.com/content/14798-WoW-Weekly-Forever-Hardcore-Midnight-Season-2-Wrap-Up-Eclipse-Update-and-More",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-18T18:08:00Z",
-   "fetchedAt": "2026-12-18T18:54:38Z",
-   "summary": "WoW Weekly: Forever Hardcore, Midnight Season 2 Wrap-Up, Eclipse Update and More Originally Posted by Blizzard ( Blue Tracker / Official Forums ) In this week's WoW Weekly, the WoW: Forever Hardcore Ruleset goes live February 4! Finish your remaining Midnight Season 2 tasks befor",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/wowweekly00.png"
-  },
-  {
-   "id": "3777c06d8d786e24",
-   "title": "Börse: Dax im Plus, Micron-Aktie mit Kurssturz",
-   "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-erholung-stockt-techwerte-im-fokus-a-a80f0bf0-f4ab-4aaa-8e18-ede9628a1789#ref=rss",
-   "source": "manager-magazin.de",
-   "topic": "aktien",
-   "published": "2026-12-18T17:59:00Z",
-   "fetchedAt": "2026-12-28T16:05:28Z",
-   "summary": "Der Dax baut seine Gewinne zum Wochenschluss aus. Die Aktien deutscher KI-Profiteure legen trotz des Kurseinbruchs bei Micron zu. Der Goldpreis fällt weiter.",
-   "via": "https://www.manager-magazin.de/finanzen/index.rss",
-   "matched": [],
-   "image": "https://cdn.prod.www.manager-magazin.de/images/dd9d7ac8-0638-4b61-9db7-b4a12eefd076_w520_r2.08_fpx37.5_fpy49.99.jpg"
-  },
-  {
-   "id": "9d2e417a5aaa3418",
-   "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-18T17:40:44Z",
-   "fetchedAt": "2026-12-18T18:05:18Z",
-   "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg"
-  },
-  {
-   "id": "1b8a8249b0f56407",
-   "title": "Tesla looks to expand Robotaxi to Switzerland",
-   "url": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-18T17:35:41Z",
-   "fetchedAt": "2026-12-18T18:05:18Z",
-   "summary": "Tesla is looking to expand Robotaxi all the way to Switzerland, new filings show, as the company prepares to take its autonomous ride-hailing service international, just like it has with its Full Self-Driving suite. Tesla has filed a trademark application in Switzerland for the n",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2025/08/robotaxi-austin-launch-1536x1025-1-2-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "208a677e4b21bab8",
-   "title": "Tesla redesigns Model Y and Model 3 product pages with new trim layouts",
-   "url": "https://www.teslarati.com/tesla-model-3-y-product-pages/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-18T17:15:21Z",
-   "fetchedAt": "2026-12-18T18:05:18Z",
-   "summary": "Tesla redesigned Model 3 and Model Y product pages with dedicated pages for every trim. The post Tesla redesigns Model Y and Model 3 product pages with new trim layouts appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-model-3-redesigned-product-page-1024x572.jpg"
   }
  ]
 }
