@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-29T18:05:30Z",
+ "generatedAt": "2026-12-29T19:05:30Z",
  "articles": [
+  {
+   "id": "e3e1ad29450deafc",
+   "title": "All New Battle Pets in Patch 12.2: Eclipse",
+   "url": "https://www.wowhead.com/news=384334/all-new-battle-pets-in-patch-12-2-eclipse",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-29T18:35:11Z",
+   "fetchedAt": "2026-12-29T19:05:30Z",
+   "summary": "Here are all the new battle pets coming in Patch 12.2! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56577-all-new-battle-pets-in-patch-12-2-eclipse.png"
+  },
   {
    "id": "e1a5df15f934deed",
    "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
@@ -196,6 +209,36 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0GWVB92B03YMAK699BZYW6/putin2-1.jpg"
+  },
+  {
+   "id": "41ebcea8ee00fb97",
+   "title": "Lunarlink: SpaceX will 288 Satelliten um den Mond kreisen lassen",
+   "url": "https://winfuture.de/news,163606.html",
+   "source": "WinFuture.de",
+   "topic": "spacex",
+   "published": "2026-12-29T10:21:00Z",
+   "fetchedAt": "2026-12-29T19:05:30Z",
+   "summary": "SpaceX stellt Antrag für Projekt 'Lunarlink' Die USA haben bekanntermaßen große Pläne für den Aufbau einer dauerhaften Präsenz von Menschen auf dem Mond. Auch Elon Musk und seine Firma SpaceX wollen d ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.fTCYhD6SLnDGX3GNhKAJ_g&pid=News"
+  },
+  {
+   "id": "b2ce74bd9cc603bd",
+   "title": "Tesla FSD: Südkorea prüft Freigabe für China-Autos",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-suedkorea-prueft-freigabe-china-autos",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-29T10:05:00Z",
+   "fetchedAt": "2026-12-29T19:05:30Z",
+   "summary": "Südkorea prüft Teslas Antrag, FSD auch für rund 180.000 in China produzierte Fahrzeuge freizugeben. Vor praktischen Fahrtests verlangen die Behörden weitere technische Angaben zur Sicherheitslogik des ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.U8zSIX6_FAdZSQTo5F58mw&pid=News"
   },
   {
    "id": "892f68a9b4bf8899",
@@ -11669,48 +11712,6 @@
    ],
    "image": "https://www.finanztrends.de/wp-content/uploads/2026/11/Beitragsbild-1893390-2026-11-21-05-02-10.webp",
    "imgTried": true
-  },
-  {
-   "id": "9c817af3f66954bf",
-   "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-   "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-20T11:53:00Z",
-   "fetchedAt": "2026-12-20T12:19:12Z",
-   "summary": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9MGVTKWD4GF9XVJX6W1ZSY/where-can-you-acquire-master-degree-in-crypto2.jpg"
-  },
-  {
-   "id": "77a827405f5793a7",
-   "title": "Teslas Fahrassistent kommt nach Deutschland – aber es gibt gleich zwei große Haken",
-   "url": "https://www.gamestar.de/artikel/tesla-fahrassistent-fsd-deutschland,3465301.html",
-   "source": "GameStar",
-   "topic": "tesla",
-   "published": "2026-12-20T11:40:00Z",
-   "fetchedAt": "2026-12-21T08:54:27Z",
-   "summary": "In den USA können Tesla-Fahrer schon seit Jahren freihändig durch die Stadt düsen, und jetzt kommt Teslas Fahrassistent auch ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "1cc9193f411b575d",
-   "title": "Digitaler Euro: Jeder hat die freie Wahl",
-   "url": "https://www.faz.net/aktuell/finanzen/digitaler-euro-eine-innovation-fuer-europas-souveraenitaet-201789315.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-20T11:33:19Z",
-   "fetchedAt": "2026-12-20T12:19:12Z",
-   "summary": "Der digitale Euro gibt den Menschen eine weitere Möglichkeit zum Bezahlen. Er ist eine Innovation für die Souveränität Europas.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/f978258029d7/w5568h3132x0y290/202612/5e469a00-e4b1-4765-9cd6-9ffc5da88b72/das-euro-symbol-in-der.webp"
   }
  ]
 }
