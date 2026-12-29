@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-29T00:05:30Z",
+ "generatedAt": "2026-12-29T01:05:27Z",
  "articles": [
+  {
+   "id": "fed52bcfc82f6473",
+   "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+   "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-29T00:20:45Z",
+   "fetchedAt": "2026-12-29T01:05:27Z",
+   "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZG9ZX4ABK8MG5KYEXJBMH6/hi-japan-what-is-aave.jpg"
+  },
   {
    "id": "0766c2e98e6bdaf5",
    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
@@ -119,6 +132,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp"
+  },
+  {
+   "id": "4e7549eaf9575416",
+   "title": "Warum mich dieser PvP-Modus von World of Warcraft: Midnight gefesselt hat",
+   "url": "https://www.msn.com/de-at/nachrichten/other/warum-mich-dieser-pvp-modus-von-world-of-warcraft-midnight-gefesselt-hat/vi-AA2kuZ3D",
+   "source": "YouTube via MSN",
+   "topic": "wow",
+   "published": "2026-12-28T16:25:02Z",
+   "fetchedAt": "2026-12-29T01:05:27Z",
+   "summary": "Jakeem Johnson war überglücklich, als er zu einem seltenen Schneefall erwachte, der im Januar im Bundesstaat Florida gefallen war. Es war das erste Mal, dass er Schnee erlebte. Dieses Video wurde im ...",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "92d13dc2600ccf75",
@@ -11702,32 +11731,6 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.P_akLmb8W8daUZ55_EU6XA&pid=News"
-  },
-  {
-   "id": "0f5db4ac274d08e3",
-   "title": "Tesla’s “Ecological paradise” gets green light from City of Austin",
-   "url": "https://www.teslarati.com/tesla-giga-texas-ecological-paradise-approved/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-18T23:48:13Z",
-   "fetchedAt": "2026-12-19T00:05:15Z",
-   "summary": "Austin approved and released Tesla's site plan for its Giga Texas ecological paradise riverfront park. The post Tesla’s “Ecological paradise” gets green light from City of Austin appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2025/04/download-1.webp"
-  },
-  {
-   "id": "65be54d0b3fece40",
-   "title": "WoW Holiday Build-a-Bundle: Pick Your Ride, Pick Your Pals",
-   "url": "https://www.mmo-champion.com/content/14800-WoW-Holiday-Build-a-Bundle-Pick-Your-Ride-Pick-Your-Pals",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-18T23:01:00Z",
-   "fetchedAt": "2026-12-18T23:05:17Z",
-   "summary": "WoW Holiday Build-a-Bundle: Pick Your Ride, Pick Your Pals Originally Posted by Blizzard ( Blue Tracker / Official Forums ) The Holiday Build-a-Bundle in the World of Warcraft in-game shop is available now through January 5*! Looking for your next trusty ride or a new companion f",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/holidayBuildABundleMountsAndPets00.png"
   }
  ]
 }
