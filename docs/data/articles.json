@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T15:05:30Z",
+ "generatedAt": "2026-12-29T16:05:31Z",
  "articles": [
   {
    "id": "4416219b2906fa0b",
@@ -294,6 +294,21 @@
    "image": "https://www.bing.com/th?id=ONUT.MyTH_WCz7p8Vov3Y7CVxgA&pid=News"
   },
   {
+   "id": "6fad08698ff1cf8b",
+   "title": "Börse: Dax stabil, Infineon und Rheinmetall im Plus, US-Vorgaben bremsen Rallye",
+   "url": "https://www.msn.com/de-de/nachrichten/other/b%C3%B6rse-dax-stabil-infineon-und-rheinmetall-im-plus-us-vorgaben-bremsen-rallye/ar-AA2kwT9d",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-29T05:50:21Z",
+   "fetchedAt": "2026-12-29T16:05:31Z",
+   "summary": "Nach einem freundlichen Start hat der deutsche Leitindex seine Gewinne nahezu vollständig wieder abgegeben. Trotz der aktuellen Stagnation beläuft sich das Jahresplus für den Dax aktuell auf 8 Prozent ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.kqQqc4qzXDqOrPafSGg0RA&pid=News"
+  },
+  {
    "id": "b5e02c6018366403",
    "title": "Tesla FSD v15.2: Grok steuert Autopilot, Tap to Go parkt per Fingertipp",
    "url": "https://borncity.com/news/tesla-fsd-v15-2-grok-steuert-autopilot-tap-to-go-parkt-per-fingertipp/",
@@ -393,6 +408,22 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.QfWbYwu9xJVhbROlHqIy-Q&pid=News"
+  },
+  {
+   "id": "3e9c2a30c74f6ec3",
+   "title": "Aktien Frankfurt: Dax stabil - Jahresendally stockt",
+   "url": "https://www.t-online.de/finanzen/boerse/ticker/aktien-frankfurt-dax-stabil-jahresendally-stockt/0DBB3A0053B9EACB/",
+   "source": "t-online.de",
+   "topic": "aktien",
+   "published": "2026-12-29T04:06:00Z",
+   "fetchedAt": "2026-12-29T16:05:31Z",
+   "summary": "Zuletzt ging es für den deutschen Leitindex wieder leicht aufwärts mit plus 0,1 Prozent auf 26.466 Punkte. Am Morgen hatte er, unterstützt von der Erholung an den asiatischen Börsen, etwas über 26.500 ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "eac9d1babb7dc752",
@@ -720,6 +751,21 @@
    "via": "https://www.teslarati.com/feed/",
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-model-y-fsd-supervised-visualization-hands-off-wheel.jpg"
+  },
+  {
+   "id": "bb2164c7646cce01",
+   "title": "Dax-Aktien: 8 Kaufkandidaten nach der jüngsten Korrektur",
+   "url": "https://www.wiwo.de/finanzen/boerse/dax-aktien-8-kaufkandidaten-nach-der-juengsten-korrektur/100272296.html",
+   "source": "WirtschaftsWoche",
+   "topic": "aktien",
+   "published": "2026-12-28T18:06:00Z",
+   "fetchedAt": "2026-12-29T16:05:31Z",
+   "summary": "Dax-Aktien mit aussichtsreicher Entwicklung, die aktuell in Korrekturen stecken: Diese 8 Werte von Infineon bis Deutsche Bank bieten intakte Geschäftsmodelle und Einstiegschancen für den Aufschwung.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.34kb_aSy_xhNnSSb6zx3Cg&pid=News"
   },
   {
    "id": "747ccdd59414ac27",
@@ -11664,50 +11710,6 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.u0D4plXcTDfJ5joJFTJpHw&pid=News"
-  },
-  {
-   "id": "ba58f40625555f65",
-   "title": "Tesla app gives Cybercab owners a Banish style drop off",
-   "url": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-20T04:29:07Z",
-   "fetchedAt": "2026-12-20T05:05:37Z",
-   "summary": "Tesla app version 4.64.0 adds Cybercab support and reveals a Banish style drop off flow. The post Tesla app gives Cybercab owners a Banish style drop off appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-app-cybercab-banish-drop-off.jpg"
-  },
-  {
-   "id": "5457eabc7f7cf452",
-   "title": "Tesla Holiday Update 2026: Welche Modelle profitieren",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-holiday-update-2026-modelle-funktionen",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-12-20T04:24:00Z",
-   "fetchedAt": "2026-12-20T22:05:18Z",
-   "summary": "Teslas Holiday Update 2026 bringt neue Kamerafunktionen, Grok-Erweiterungen und mehr Unterhaltung ins Fahrzeug.",
-   "via": "Suche: Tesla Roadster",
-   "matched": [
-    "Tesla Roadster"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.vjL-AZ2v0CGt5Kj-1nlC9g&pid=News"
-  },
-  {
-   "id": "065c03765a6fc637",
-   "title": "DAX-Ausblick: Die Weihnachtsrallye",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70432794-dax-ausblick-die-weihnachtsrallye-441.htm",
-   "source": "FinanzNachrichten.de",
-   "topic": "aktien",
-   "published": "2026-12-20T04:15:00Z",
-   "fetchedAt": "2026-12-20T14:05:16Z",
-   "summary": "Auch an den Börsen geht es auf Weihnachten zu. Das hat zu einer kleinen Rallye zum Ende der Handelswoche geführt. Obwohl der Index zwischendurch bis auf 24.799 Punkte gesunken war, folgte eine deutlic ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.finanznachrichten.de/content/g/fb.png",
-   "imgTried": true
   }
  ]
 }
