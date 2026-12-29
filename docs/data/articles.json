@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-29T20:05:30Z",
+ "generatedAt": "2026-12-29T21:05:29Z",
  "articles": [
+  {
+   "id": "005be7c008c18ae1",
+   "title": "Ethereum to pause attester slashing amid AI security concerns",
+   "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-29T20:35:54Z",
+   "fetchedAt": "2026-12-29T21:05:29Z",
+   "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1JD3S67F699BG74Y3M3A63/hi-key-ethereum-eips-to-watch.png"
+  },
   {
    "id": "50660377ccb3fd6a",
    "title": "Argentina rules out crypto payments for citizenship amid economic recession",
@@ -11693,22 +11706,6 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.3NprU6-MgMk1n0bBHccfWA&pid=News"
-  },
-  {
-   "id": "871e927002ca6c8a",
-   "title": "Fear and Greed Index Bitcoin: Stimmung aktuell",
-   "url": "https://cryptoticker.io/de/charts/fear-greed/",
-   "source": "cryptoticker.io",
-   "topic": "crypto",
-   "published": "2026-12-20T12:13:00Z",
-   "fetchedAt": "2026-12-20T22:23:52Z",
-   "summary": "Was zeigt der Fear and Greed Index für Bitcoin? Der Fear and Greed Index von CoinMarketCap steht aktuell bei 8 von 100 Punkten ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://cryptoticker.io/api/og/charts/de/fear-greed/",
-   "imgTried": true
   }
  ]
 }
