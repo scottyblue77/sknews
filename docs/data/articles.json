@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T23:05:28Z",
+ "generatedAt": "2026-12-29T00:05:30Z",
  "articles": [
   {
    "id": "0766c2e98e6bdaf5",
@@ -1051,6 +1051,21 @@
    "image": "https://www.bing.com/th?id=ONUT.v18SKE5c2NDq0jckUEtqmA&pid=News"
   },
   {
+   "id": "e0b961fe08f2adac",
+   "title": "Dax im Plus trotz Kuba-Konflikt – Rheinmetall an der Spitze",
+   "url": "https://www.onvista.de/news/2026/12-28-dax-im-plus-trotz-kuba-konflikt-rheinmetall-an-der-spitze-41121301-19-26597708",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-28T00:49:00Z",
+   "fetchedAt": "2026-12-29T00:05:30Z",
+   "summary": "Der Dax schloss mit 0,57 Prozent im Plus bei 26.455 Punkten am Montag auf das höchste Niveau seit Mitte November. Es war der sechste Gewinntag des Leitindex in Folge.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ELrYWMZ1HDW3uEEzJQew2A&pid=News"
+  },
+  {
    "id": "ce2f141657a3cea1",
    "title": "Sechster Gewinntag in Folge? Dax startet erneut im Plus",
    "url": "https://www.msn.com/de-de/finanzen/allgemein/sechster-gewinntag-in-folge-dax-startet-erneut-im-plus/ar-AA2ksgp0",
@@ -1468,6 +1483,22 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.kw5_GhZUcszr6325jbJAbA&pid=News"
+  },
+  {
+   "id": "2677d397d5d4e191",
+   "title": "Deutsche Märkte öffnen in 8 Stunden 24 Minuten",
+   "url": "https://de.finance.yahoo.com/quote/ETH-EUR/history/",
+   "source": "Yahoo Finanzen",
+   "topic": "crypto",
+   "published": "2026-12-27T16:00:00Z",
+   "fetchedAt": "2026-12-29T00:05:30Z",
+   "summary": "28. Dez. 2026 1.474,69 1.476,26 1.425,45 1.470,31 1.470,31 6.388.675.072 27. Dez. 2026 1.474,29 1.505,87 1.464,83 1.474,60 1.474 ...",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://s.yimg.com/cv/apiv2/cv/apiv2/social/images/yahoo-finance-default-logo.png",
+   "imgTried": true
   },
   {
    "id": "5f55685304adfbd2",
@@ -4185,6 +4216,22 @@
     "Tesla FSD"
    ],
    "image": "https://assets.adac.de/image/upload/c_scale,f_auto,q_auto,t_2:1-default,w_1500/vorschau-tesla-fsd-supervised-testfahrt-v1-2610_rlt6vc",
+   "imgTried": true
+  },
+  {
+   "id": "6627d5a032295efe",
+   "title": "Tesla Aktie News: Tesla am Montagabend mit Einbußen",
+   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-17-11-2026-14752043",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-23T15:12:00Z",
+   "fetchedAt": "2026-12-29T00:05:30Z",
+   "summary": "Wenig Veränderung zeigt am Montagabend die Aktie von Tesla. Die Tesla-Aktie notierte im NASDAQ-Handel zuletzt bei 393,41 USD und ...",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "",
    "imgTried": true
   },
   {
@@ -11681,45 +11728,6 @@
    "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
    "matched": [],
    "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/holidayBuildABundleMountsAndPets00.png"
-  },
-  {
-   "id": "a9525f226e582ba6",
-   "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
-   "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
-   "source": "spaceflightnow.com",
-   "topic": "spacex",
-   "published": "2026-12-18T22:46:37Z",
-   "fetchedAt": "2026-12-18T22:47:48Z",
-   "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled during a window that opens at 3:53 a.m. EST (0853 UTC).",
-   "via": "https://spaceflightnow.com/feed/",
-   "matched": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261218_Leo_Falcon-4_fairing.jpeg"
-  },
-  {
-   "id": "7716747f305c0e29",
-   "title": "New Red Eye Customization Available for Blood Elves in Patch 12.2",
-   "url": "https://www.wowhead.com/news=384229/new-red-eye-customization-available-for-blood-elves-in-patch-12-2",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-18T22:45:07Z",
-   "fetchedAt": "2026-12-18T22:47:48Z",
-   "summary": "New Red Eye customizations are available for Blood Elves in Patch 12.2 that aren't tied to the Dark Ranger customization! Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56480-new-red-eye-customization-available-for-blood-elves-in-patch-12-2.jpg"
-  },
-  {
-   "id": "bf5128732090b2ea",
-   "title": "Binance restricts KuCoin transactions following EU sanctions",
-   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-18T22:05:48Z",
-   "fetchedAt": "2026-12-18T22:47:48Z",
-   "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png"
   }
  ]
 }
