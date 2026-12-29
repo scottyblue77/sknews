@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-29T17:05:30Z",
+ "generatedAt": "2026-12-29T18:01:07Z",
  "articles": [
+  {
+   "id": "e1a5df15f934deed",
+   "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+   "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+   "source": "spaceflightnow.com",
+   "topic": "spacex",
+   "published": "2026-12-29T17:56:06Z",
+   "fetchedAt": "2026-12-29T18:01:07Z",
+   "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
+   "via": "https://spaceflightnow.com/feed/",
+   "matched": [],
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261106-F9-File-Feature-Image.jpg"
+  },
+  {
+   "id": "e96c5628762df221",
+   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+   "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-29T17:41:49Z",
+   "fetchedAt": "2026-12-29T18:01:07Z",
+   "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1918QN9JCZBJSME8TZ13T1/hi-ransomware-money-being-cashed-out-through-centralized-exchanges-how-to-stop-this-2.png"
+  },
   {
    "id": "8ca12687ae473620",
    "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
@@ -239,6 +265,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0AQE1Q3M3CHEP2VRQQW2RC/canada-skating-hokey-ice-winter-playing-bitcoin.jpg"
   },
   {
+   "id": "9432c3e7fd8dded5",
+   "title": "Bitcoin, Dogecoin, Ethereum & Co. am Nachmittag",
+   "url": "https://www.msn.com/de-de/finanzen/investitionen/bitcoin-dogecoin-ethereum-co-am-nachmittag/ar-AA2kyHsr",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-29T08:23:15Z",
+   "fetchedAt": "2026-12-29T18:01:07Z",
+   "summary": "Bitcoin, Ethereum, Ripple & Co.: Wie sich die Kryptokurse am Nachmittag entwickeln.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.RiPR87SGuXQc21GOjQRczA&pid=News"
+  },
+  {
    "id": "8bbb458a24b7dfa0",
    "title": "Börse: Dax mit moderaten Gewinnen, Aktien von Infineon und Aixtron gefragt",
    "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-mit-moderaten-gewinnen-aktien-von-infineon-und-aixtron-gefragt-a-b505fe68-7c10-4d26-9e3b-03268d569379#ref=rss",
@@ -259,6 +300,21 @@
    "topic": "aktien",
    "published": "2026-12-29T07:30:00Z",
    "fetchedAt": "2026-12-29T17:05:30Z",
+   "summary": "Dax verteidigt Gewinne der Weihnachtsrally – beste Serie seit Juni ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ITw229scIoAVmYoKwrdOlw&pid=News"
+  },
+  {
+   "id": "e0aae45f116afbca",
+   "title": "Dax sieben Tage in Folge im Plus – längste Serie seit einem Jahr",
+   "url": "https://www.msn.com/de-de/finanzen/allgemein/dax-sieben-tage-in-folge-im-plus-l%C3%A4ngste-serie-seit-einem-jahr/ar-AA2kx3ny",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-29T07:30:00Z",
+   "fetchedAt": "2026-12-29T18:01:07Z",
    "summary": "Dax verteidigt Gewinne der Weihnachtsrally – beste Serie seit Juni ...",
    "via": "Suche: DAX",
    "matched": [
@@ -332,7 +388,9 @@
    "fetchedAt": "2026-12-29T07:43:57Z",
    "summary": "Der Angriff der USA auf Kuba hat der Jahresendrally an den Börsen einen Dämpfer verpasst. Dabei zeigt sich ein gemischtes Bild an den Finanzmärkten. Für den DAX könnte es weiter aufwärts gehen.",
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
+   "matched": [
+    "DAX"
+   ],
    "image": "https://images.tagesschau.de/image/9ec4f2f2-7645-46b0-ba13-bb7823f852db/AAABoK6DAQE/AAABnSSvrFg/16x9-big/boerse-336.jpg?width=1920"
   },
   {
@@ -744,6 +802,22 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/d054a3fee319/w8192h4608x0y300/202604/43601.0.2027560791/das-mittlere-management-geraet.webp"
+  },
+  {
+   "id": "373a0c8db8a03aea",
+   "title": "iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc)",
+   "url": "https://www.finanzen.at/etf/ishares-sp-500-information-technology-sector-etf-ie00b3wjkg14",
+   "source": "finanzen",
+   "topic": "aktien",
+   "published": "2026-12-28T20:04:00Z",
+   "fetchedAt": "2026-12-29T18:01:07Z",
+   "summary": "So investiert der iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc): Der Fonds bildet möglichst genau die ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "8e593851af3ea116",
@@ -11637,75 +11711,6 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Wt8uH7pXTwyQV21Dzn6sDA&pid=News"
-  },
-  {
-   "id": "b62536a39d8656f8",
-   "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-20T09:05:00Z",
-   "fetchedAt": "2026-12-20T10:05:19Z",
-   "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg"
-  },
-  {
-   "id": "0b4d8a9ab1c81854",
-   "title": "SpaceX: Warum das wahre Gewinnpotenzial noch weit größer sein könnte als gedacht",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70433166-spacex-warum-das-wahre-gewinnpotenzial-noch-weit-groesser-sein-koennte-als-gedacht-013.htm",
-   "source": "FinanzNachrichten.de",
-   "topic": "spacex",
-   "published": "2026-12-20T08:11:00Z",
-   "fetchedAt": "2026-12-21T02:05:18Z",
-   "summary": "SpaceX könnte sich als deutlich wertvoller erweisen, als viele bisher annehmen. Eine Analyse auf Seeking Alpha argumentiert, dass Anleger die langfristigen Ertragsquellen von Starlink und dem Starship ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Wt8uH7pXTwyQV21Dzn6sDA&pid=News"
-  },
-  {
-   "id": "0333d54c21f84613",
-   "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-   "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-20T07:43:00Z",
-   "fetchedAt": "2026-12-20T08:05:37Z",
-   "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg"
-  },
-  {
-   "id": "ef9787cea0af7ca6",
-   "title": "Tages- und Festgeld: Hier gibt es vier Prozent",
-   "url": "https://www.faz.net/aktuell/finanzen/tagesgeld-und-festgeld-wo-es-nach-ezb-zinserhoehung-bis-zu-vier-prozent-gibt-accg-201785842.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-20T06:52:04Z",
-   "fetchedAt": "2026-12-20T07:05:19Z",
-   "summary": "Die Europäische Zentralbank hat die Leitzinsen erhöht. Es sind gute Zeiten für Sparer, die Tages- und Festgeld lieben.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/a3d4208d9b50/w6386h3592x453y1522/202309/43600.0.2066364655/es-lohnt-sich-angebote-zu.webp"
-  },
-  {
-   "id": "0b6572eabcc0116f",
-   "title": "SpaceX sagt Starship-Testflug wegen eines Problems am Boden ab",
-   "url": "https://www.watson.ch/international/raumfahrt/791262161-spacex-sagt-starship-testflug-wegen-eines-problems-am-boden-ab",
-   "source": "watson",
-   "topic": "spacex",
-   "published": "2026-12-20T06:42:00Z",
-   "fetchedAt": "2026-12-21T04:05:38Z",
-   "summary": "SpaceX hat den 16. Starship-Testflug kurz vor dem Start in Texas abgesagt. Elon Musk kündigte an, dass der Test am Montag nachgeholt werden soll.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.9_BEi1HskGn0IRcnXcgBFg&pid=News"
   }
  ]
 }
