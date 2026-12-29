@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-29T06:05:27Z",
+ "generatedAt": "2026-12-29T07:43:57Z",
  "articles": [
+  {
+   "id": "20b9bb7ad749787c",
+   "title": "Kapital für Nachhaltigkeit: Familienvermögen wollen den Wandel",
+   "url": "https://www.faz.net/premium/meine-finanzen/family-offices-wollen-den-wandel-finanzieren-accg-201799898.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-29T06:49:26Z",
+   "fetchedAt": "2026-12-29T07:43:57Z",
+   "summary": "Immer mehr Unternehmerfamilien wollen ihr Vermögen nutzen, um den wirtschaftlichen Wandel mitzugestalten. Doch ESG-Etiketten reichen ihnen nicht: Eine Studie zeigt, worauf es bei Transformationsinvestitionen wirklich ankommt.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/424d44ea244f/w3000h1687x0y84/202304/43600.0.1724614320/nach-dem-verkauf-der.webp"
+  },
+  {
+   "id": "eb9e8f7afaa48126",
+   "title": "Kolumne Märkte Inside: 2027 könnte neue Gewinner bringen",
+   "url": "https://www.faz.net/premium/meine-finanzen/vermoegensaufbau/kapitalmarktjahr-2027-warum-neue-gewinner-den-sp-500-praegen-koennten-accg-201810766.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-29T06:48:05Z",
+   "fetchedAt": "2026-12-29T07:43:57Z",
+   "summary": "Ambitionierte Gewinnerwartungen, hohe Staatsschulden und geopolitische Risiken prägen das neue Kapitalmarktjahr. Bei Aktien wie bei Anleihen kommt es stärker auf Differenzierung an.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/8817b27e895a/w2960h1665x0y29/202612/12799042-50c0-4fa1-a4b7-8851e18f28be/vom-star-zum-krisenfall-nvidia.webp"
+  },
+  {
+   "id": "f03e476bd1b1f1b6",
+   "title": "Marktbericht: Deutsche Aktien weiter gefragt",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-29T06:35:07Z",
+   "fetchedAt": "2026-12-29T07:43:57Z",
+   "summary": "Der Angriff der USA auf Kuba hat der Jahresendrally an den Börsen einen Dämpfer verpasst. Dabei zeigt sich ein gemischtes Bild an den Finanzmärkten. Für den DAX könnte es weiter aufwärts gehen.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/9ec4f2f2-7645-46b0-ba13-bb7823f852db/AAABoK6DAQE/AAABnSSvrFg/16x9-big/boerse-336.jpg?width=1920"
+  },
   {
    "id": "5d34e4838cd3e129",
    "title": "Immobilien: „Wir sind Freundinnen. Können wir uns ein Baugrundstück teilen?“",
@@ -52,6 +91,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZG9ZX4ABK8MG5KYEXJBMH6/hi-japan-what-is-aave.jpg"
+  },
+  {
+   "id": "a83efd842ecd423d",
+   "title": "Märkte-Dax kaum verändert erwartet - Kuba im Blick",
+   "url": "https://www.msn.com/de-de/nachrichten/other/m%C3%A4rkte-dax-kaum-ver%C3%A4ndert-erwartet-kuba-im-blick/ar-AA2kwhyP",
+   "source": "Reuters via MSN",
+   "topic": "aktien",
+   "published": "2026-12-28T22:37:45Z",
+   "fetchedAt": "2026-12-29T07:43:57Z",
+   "summary": "Frankfurt, 29. Dez (Reuters) - Der Dax wird am Dienstag der Kursentwicklung an den Terminmärkten zufolge mit wenig Bewegung in den Handel starten. Am Montag hatte der deutsche Leitindex 0,6 Prozent hö ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.6q3L8jlidaiqHJhQYRSnUA&pid=News"
   },
   {
    "id": "0766c2e98e6bdaf5",
@@ -508,6 +562,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.MENszM4PTsd7ItqI4yErXA&pid=News"
+  },
+  {
+   "id": "1fe5d65d7bbc6050",
+   "title": "Autonomes Fahren: Tesla verkauft erstes Cybercab an Privatperson",
+   "url": "https://www.golem.de/news/autonomes-fahren-tesla-verkauft-erstes-cybercab-an-privatperson-2612-216782.html",
+   "source": "Golem.de",
+   "topic": "tesla",
+   "published": "2026-12-28T10:05:00Z",
+   "fetchedAt": "2026-12-29T07:43:57Z",
+   "summary": "Der erste zweisitzige Cybercab wurde am 23. Dezember in Austin an den Käufer übergeben. Das Auto besitzt weder ein Lenkrad noch Pedale und fuhr ohne Fahrer zum Wohnsitz seines neuen Besitzers. Elon ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.yB5RQr19ksDrB-gS-VOHkA&pid=News"
   },
   {
    "id": "e8e72127eca9b4c0",
@@ -1263,7 +1332,8 @@
    "summary": "„Zeigt uns den Beweis“ – im neuen Jahr muss der KI-Boom an der Wall Street liefern ...",
    "via": "Suche: S&P 500",
    "matched": [
-    "S&P 500"
+    "S&P 500",
+    "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.adcJhGS2RDBTtym5ut3pqw&pid=News"
   },
@@ -11652,81 +11722,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/8c59028f8f57/w6720h3780x0y350/202608/43601.0.2455178650/bargeldlos-bezahlen-dafuer.webp"
-  },
-  {
-   "id": "dc7c870c9eede4e4",
-   "title": "Xbox Announces Warcraft Television Series in Development",
-   "url": "https://www.wowhead.com/news=384308/xbox-announces-warcraft-television-series",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-19T06:24:25Z",
-   "fetchedAt": "2026-12-19T07:05:15Z",
-   "summary": "Xbox has announced that a Warcraft television series is in the works! This series will be produced by Kilter Films, known for producing the popular TV series Westworld and Fallout. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56551-xbox-announces-warcraft-television-series.png"
-  },
-  {
-   "id": "4911150360cdde11",
-   "title": "Quo vadis Bitcoin? Die Prognosen reichen von 3000 Dollar bis zu neuem Rekordhoch",
-   "url": "https://www.msn.com/de-at/nachrichten/other/quo-vadis-bitcoin-die-prognosen-reichen-von-3000-dollar-bis-zu-neuem-rekordhoch/ar-AA2jWgCW",
-   "source": "Kleine Zeitung via MSN",
-   "topic": "crypto",
-   "published": "2026-12-19T05:53:46Z",
-   "fetchedAt": "2026-12-19T18:05:31Z",
-   "summary": "Analysten sehen den Boden nahe, die meisten rechnen aber frühestens 2028 mit einem neuen Rekord. Einige erwarten gar keinen mehr.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.K5WshaT45E-PnDnjiPBe1w&pid=News"
-  },
-  {
-   "id": "5830b5fb652200cb",
-   "title": "Bitcoin kaufen: Anleitung und die besten Anbieter 2026 im Vergleich",
-   "url": "https://www.btc-echo.de/krypto-kaufen/bitcoin-kaufen/",
-   "source": "BTC-ECHO",
-   "topic": "crypto",
-   "published": "2026-12-19T04:15:00Z",
-   "fetchedAt": "2026-12-20T00:57:37Z",
-   "summary": "Bitcoin hat sich in den vergangenen Jahren trotz hoher Volatilität als eines der bekanntesten digitalen Assets etabliert.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://cdn.sanity.io/images/ed60z6z7/production/3b5ec381bb695d615a8403a1a8e19ad9cfb398b5-1920x1280.webp?rect=0,139,1920,1003&w=1200&h=627&fit=crop&auto=format",
-   "imgTried": true
-  },
-  {
-   "id": "7cb5774ca8f81eaa",
-   "title": "So entwickeln sich Bitcoin, Ripple & Co am Mittag am Kryptomarkt",
-   "url": "https://www.msn.com/de-de/finanzen/allgemein/so-entwickeln-sich-bitcoin-ripple-co-am-mittag-am-kryptomarkt/ar-AA2jVGaH",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-12-19T03:43:06Z",
-   "fetchedAt": "2026-12-19T19:05:21Z",
-   "summary": "So entwickeln sich Bitcoin & Co. am Mittag.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.uk3POueNmojJX_CUhgBtIg&pid=News"
-  },
-  {
-   "id": "3ed243de550e55bb",
-   "title": "Die Stimmung am Krypto-Markt ist so schlecht wie selten. Zwei Analysehäuser haben ausgerechnet, wo der Bitcoin-Boden liegen könnte.",
-   "url": "https://www.btc-echo.de/kategorie/kryptowaehrungen/",
-   "source": "BTC-ECHO",
-   "topic": "crypto",
-   "published": "2026-12-19T03:30:00Z",
-   "fetchedAt": "2026-12-19T22:05:38Z",
-   "summary": "Aktuelle Nachrichten zum Thema Kryptowährungen. Deutschsprachige News zu Bitcoin, Blockchain & Kryptowährungen auf BTC-ECHO.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin",
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.WwJ87zYvDNC14FvYxE2NLA&pid=News"
   }
  ]
 }
