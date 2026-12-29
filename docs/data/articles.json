@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-29T04:05:29Z",
+ "generatedAt": "2026-12-29T05:05:26Z",
  "articles": [
+  {
+   "id": "567245fd5ec2a2ca",
+   "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+   "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-29T04:57:30Z",
+   "fetchedAt": "2026-12-29T05:05:26Z",
+   "summary": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZW7N810KRJGYK09T6W6J2Y/hi-coinbase-hack.jpg"
+  },
   {
    "id": "cd47af49dd15f75f",
    "title": "What the Round Rock Cybercab police report reveals about the barrier crash",
@@ -11715,21 +11728,6 @@
    "matched": [],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "e67ebe5b1bdd3462",
-   "title": "Aktienmarkt: DAX gewinnt zum Wochenschluss 1,15 Prozent",
-   "url": "https://www.netz-trends.de/aktienmarkt-dax-wochenschluss-dezember-2026/",
-   "source": "Netz-Trends",
-   "topic": "aktien",
-   "published": "2026-12-19T01:59:00Z",
-   "fetchedAt": "2026-12-19T13:05:21Z",
-   "summary": "Aktienmarkt und DAX am Freitag: Der Leitindex gewinnt 1,15 Prozent. Der TecDAX steigt stärker. Vor Weihnachten bleiben drei Handelstage.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.nVS_iaJyguYh_xpEBJuvQQ&pid=News"
   }
  ]
 }
