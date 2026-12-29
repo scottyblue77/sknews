@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:43:57Z",
+ "generatedAt": "2026-12-29T08:05:28Z",
  "articles": [
   {
    "id": "20b9bb7ad749787c",
@@ -253,6 +253,22 @@
     "World of Warcraft Midnight"
    ],
    "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "43e2bbd791e2bc18",
+   "title": "Dax kaum verändert erwartet - Kuba im Blick",
+   "url": "https://www.onvista.de/news/2026/12-29-dax-kaum-veraendert-erwartet-kuba-im-blick-0-20-26597878",
+   "source": "onvista",
+   "topic": "aktien",
+   "published": "2026-12-28T15:59:00Z",
+   "fetchedAt": "2026-12-29T08:05:28Z",
+   "summary": "Frankfurt, ⁠29. Dez (Reuters) - Der Dax wird am Dienstag der Kursentwicklung an den Terminmärkten zufolge mit wenig Bewegung in den Handel starten. Am Montag hatte der ‌deutsche Leitindex 0,6 ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.onvista.de/og/onvista.png?v=2",
    "imgTried": true
   },
   {
@@ -11709,19 +11725,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.6roOhSfSfMWUIbms9gtO9g&pid=News"
-  },
-  {
-   "id": "aef1466be5cd0bb2",
-   "title": "Neue Bezahlmöglichkeit: Was PayPal vom digitalen Euro unterscheidet",
-   "url": "https://www.faz.net/aktuell/finanzen/digitaler-euro-vs-paypal-was-sie-ueber-die-unterschiede-wissen-sollten-accg-201788143.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-19T07:01:53Z",
-   "fetchedAt": "2026-12-19T07:54:51Z",
-   "summary": "Von 2029 an soll der digitale Euro die Wege zum Bezahlen erweitern. Aber einiges ist bei der neuen Methode anders als bei PayPal & Co. Das sollten Sie wissen.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/8c59028f8f57/w6720h3780x0y350/202608/43601.0.2455178650/bargeldlos-bezahlen-dafuer.webp"
   }
  ]
 }
