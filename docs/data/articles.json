@@ -1,6 +1,71 @@
 {
- "generatedAt": "2026-12-29T10:05:29Z",
+ "generatedAt": "2026-12-29T11:05:35Z",
  "articles": [
+  {
+   "id": "fb1eafbfd871cc67",
+   "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+   "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-29T11:00:20Z",
+   "fetchedAt": "2026-12-29T11:05:35Z",
+   "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0NHRRS8H1C1MQMN372S87A/article-covers-245599-bitcoin-bear-market-almost-over-btc-price-metric-outpaces-2022-bottom-960x640.webp"
+  },
+  {
+   "id": "943033d6655a26df",
+   "title": "Crypto’s biggest market winners and losers of 2026",
+   "url": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-29T11:00:00Z",
+   "fetchedAt": "2026-12-29T11:05:35Z",
+   "summary": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JF8CDKRW7NHR08C7HVYBBC/hi-5-market-patterns-that-repeat-every-december.jpg"
+  },
+  {
+   "id": "a985349d41b81280",
+   "title": "Altersvorsorgedepot für die Rente: Was Anleger beachten sollten",
+   "url": "https://www.manager-magazin.de/finanzen/geldanlage/altersvorsorgedepot-fuer-die-rente-was-anleger-beachten-sollten-a-52637d7a-3420-477b-b522-c6aeadd0da84#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-29T10:52:00Z",
+   "fetchedAt": "2026-12-29T11:05:35Z",
+   "summary": "Mehr Freiheit beim Investieren, mehr Geld vom Staat: Das Altersvorsorgedepot sortiert das Sparen neu. Doch die Anleger tragen mehr Risiko und müssen ihr Geld bis zur Rente binden. Ein kritischer Blick auf das Angebot ist nötig.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/1b7e30ec-f037-4b1e-bbbf-af9d47407165_w520_r2.08_fpx41.33_fpy50.jpg"
+  },
+  {
+   "id": "3376f805b5c9a80a",
+   "title": "Immobilien-Krise: Wohnungen und Häuser sind überwiegend günstiger",
+   "url": "https://www.manager-magazin.de/finanzen/immobilien/immobilien-krise-wohnungen-und-haeuser-sind-ueberwiegend-guenstiger-a-7f9de205-7870-4798-9f09-c91dc3f334b8#ref=rss",
+   "source": "manager-magazin.de",
+   "topic": "aktien",
+   "published": "2026-12-29T10:49:00Z",
+   "fetchedAt": "2026-12-29T11:05:35Z",
+   "summary": "Höhere Zinsen machen die Finanzierung von Eigentumswohnungen teurer. In den Metropolen und im Osten sind sie trotzdem erschwinglicher als vor einem Jahr.",
+   "via": "https://www.manager-magazin.de/finanzen/index.rss",
+   "matched": [],
+   "image": "https://cdn.prod.www.manager-magazin.de/images/caedcd5a-4c21-4630-b6ac-04e7d922fe16_w520_r2.08_fpx69.14_fpy51.jpg"
+  },
+  {
+   "id": "8522bc221c26f803",
+   "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+   "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-29T10:35:56Z",
+   "fetchedAt": "2026-12-29T11:05:35Z",
+   "summary": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0GWVB92B03YMAK699BZYW6/putin2-1.jpg"
+  },
   {
    "id": "7c7724496198c849",
    "title": "Jahreswechsel: Benzinpreis-Schock",
@@ -117,6 +182,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZW7N810KRJGYK09T6W6J2Y/hi-coinbase-hack.jpg"
+  },
+  {
+   "id": "03a1f37541948bb4",
+   "title": "Elon Musks Unternehmen räumt ein, Starlink in der Ukraine eingeschränkt zu haben: Jetzt wird der Grund bekannt",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/elon-musks-unternehmen-r%C3%A4umt-ein-starlink-in-der-ukraine-eingeschr%C3%A4nkt-zu-haben-jetzt-wird-der-grund-bekannt/ar-AA2kx6XK",
+   "source": "Heftig via MSN",
+   "topic": "spacex",
+   "published": "2026-12-29T02:05:11Z",
+   "fetchedAt": "2026-12-29T11:05:35Z",
+   "summary": "Das Geständnis folgt kurz nach Rufen aus der Politik nach mehr Kontrolle und schürt Sorgen, Musks Konzern könnte die Außenpolitik lenken. Moderne Technik bestimmt inzwischen fast jeden Bereich unseres ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.GcQw1XYKaHTzLxg8yKkuMA&pid=News"
   },
   {
    "id": "cd47af49dd15f75f",
@@ -11637,91 +11717,6 @@
    ],
    "image": "https://www.finanztrends.de/wp-content/uploads/2026/12/SpaceX-2385452-2026-12-20-04-53-07.webp",
    "imgTried": true
-  },
-  {
-   "id": "04b8d22eb7edf5ed",
-   "title": "Tesla FSD V15.1.1: Garagenparken kommt dazu",
-   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-v15-1-1-garagenparken-minikarte",
-   "source": "elektroquatsch",
-   "topic": "tesla",
-   "published": "2026-12-19T16:00:00Z",
-   "fetchedAt": "2026-12-20T07:05:19Z",
-   "summary": "Tesla verteilt FSD V15.1.1 zunächst begrenzt an Model 3, Model Y und Cybertruck. Das Update ergänzt Garagenparken, eine dynamische Minikarte, ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.W0NA701mcd0C4rCwtwIZEQ&pid=News"
-  },
-  {
-   "id": "8f37d122b358db5a",
-   "title": "Aktuelle Marktberichte auf FinanzNachrichten.de",
-   "url": "https://www.finanznachrichten.de/nachrichten/marktberichte.htm",
-   "source": "FinanzNachrichten.de",
-   "topic": "aktien",
-   "published": "2026-12-19T16:00:00Z",
-   "fetchedAt": "2026-12-20T13:05:19Z",
-   "summary": "Aktuelle Marktberichte. FinanzNachrichten.de bietet die wichtigsten Nachrichten aus dem Bereich Aktien, Börse und Wirtschaft mit täglich über 12.000 Wirtschafts-News sowie Aktienkurse ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.finanznachrichten.de/content/g/fb.png",
-   "imgTried": true
-  },
-  {
-   "id": "959604dbd00ccc01",
-   "title": "Starship-Start live verfolgen: Alle Zeiten auf einen Blick",
-   "url": "https://www.diesachsen.de/meissen-news/starship-start-live-verfolgen-alle-zeiten-auf-einen-blick-3214311",
-   "source": "DieSachsen.de",
-   "topic": "spacex",
-   "published": "2026-12-19T15:30:00Z",
-   "fetchedAt": "2026-12-20T13:05:19Z",
-   "summary": "Meißen/Starbase. Wer am Sonntagabend noch nichts vorhat, kann live Raumfahrtgeschichte verfolgen: SpaceX will die Riesenrakete Starship zu ihrem 16. Testflug starten. Das Startfenster öffnet sich um ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.8KFe_9kfp_vvEtDDN36gcQ&pid=News"
-  },
-  {
-   "id": "26b477dd1b224149",
-   "title": "Astalor Nemesis Boss Preview on Patch 12.2 PTR",
-   "url": "https://www.wowhead.com/news=384175/astalor-nemesis-boss-preview-on-patch-12-2-ptr",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-19T15:00:00Z",
-   "fetchedAt": "2026-12-19T15:05:32Z",
-   "summary": "Astalor is available for testing on the Patch 12.2 PTR and it's a very red encounter in a red room. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56463-astalor-nemesis-boss-preview-on-patch-12-2-ptr.jpg"
-  },
-  {
-   "id": "821550105b08e43c",
-   "title": "Rentenreform: Breite Geldanlage für die Kapitalrente",
-   "url": "https://www.faz.net/aktuell/finanzen/kapitalrente-so-sollten-hunderte-milliarden-euro-am-besten-angelegt-werden-accg-201789509.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-19T14:08:07Z",
-   "fetchedAt": "2026-12-19T15:05:32Z",
-   "summary": "Ob die Kapitalrente kommt, hängt vom Ausgang des Rentenstreits zwischen Union und SPD ab. Aber wenn sie kommt, wie sollten die Milliarden Euro angelegt werden?",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/f61a395a71be/w4170h2346x0y92/202610/43601.0.2764225228/der-staatsfonds-von-singapur.webp"
-  },
-  {
-   "id": "143072a34cf84f86",
-   "title": "Strategie für die Rente: Fünf Schritte für einen sorglosen Ruhestand",
-   "url": "https://www.faz.net/aktuell/finanzen/ruhestand-finanzieren-fuenf-schritte-fuer-eine-sichere-entnahmestrategie-accg-201741940.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-19T12:29:21Z",
-   "fetchedAt": "2026-12-19T13:05:21Z",
-   "summary": "Wer gut spart, hat nur den halben Job getan. Auch Entsparen will gelernt sein. So geht’s.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/766ea6aa697c/w6192h3483x0y323/202609/43601.0.2496709295/nicht-nur-im-garten-wartet.webp"
   }
  ]
 }
