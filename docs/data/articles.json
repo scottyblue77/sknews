@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T01:54:23Z",
+ "generatedAt": "2026-12-29T02:05:30Z",
  "articles": [
   {
    "id": "cd47af49dd15f75f",
@@ -380,6 +380,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/0cdd488b3b3d/w5000h2812x0y261/202612/a0b30b64-4de8-446d-b68e-2f58b6b4c8e9/das-icon-der-d-you-app.webp"
+  },
+  {
+   "id": "d09b3133fecffbed",
+   "title": "S&P 500 Outlook 2027: Why I See 8,500 Within Reach",
+   "url": "https://seekingalpha.com/article/4980650-sp500-outlook-2027-why-i-see-8500-within-reach",
+   "source": "Seeking Alpha",
+   "topic": "aktien",
+   "published": "2026-12-28T11:00:00Z",
+   "fetchedAt": "2026-12-29T02:05:30Z",
+   "summary": "The bull case for the S&P 500: earnings growth and a 24.5x multiple support upside, while AI, rates, and energy prices threaten valuations.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.728n6rIRg9bopy_6CgKX9Q&pid=News"
   },
   {
    "id": "83a7cce80a4bc1ff",
@@ -4152,6 +4167,22 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.Nj2f5mmV8Vz1The0Hyv7dA&pid=News"
+  },
+  {
+   "id": "8dad401fbf8dc656",
+   "title": "iShares S&P 500 Information Technology Sector ETF",
+   "url": "https://www.finanzen.net/etf/ishares-sp-500-information-technology-sector-etf-ie00b3wjkg14",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-23T16:00:00Z",
+   "fetchedAt": "2026-12-29T02:05:30Z",
+   "summary": "Der Kurs des iShares S&P 500 Information Technology Sector ETF legte bis auf ein Tageshoch von 42,98 EUR zu. Zum Ertönen der ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "56c7d2bbbfef456a",
@@ -11699,36 +11730,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.nVS_iaJyguYh_xpEBJuvQQ&pid=News"
-  },
-  {
-   "id": "e825e4011c8591fc",
-   "title": "Rocket Lab Aktie: Raumfahrt-Rally vor Starship hat sie gehoben",
-   "url": "https://www.finanztrends.de/news/rocket-lab-aktie-raumfahrt-rally-vor-starship-hat-sie-gehoben/",
-   "source": "Finanztrends",
-   "topic": "spacex",
-   "published": "2026-12-19T01:42:00Z",
-   "fetchedAt": "2026-12-19T10:05:33Z",
-   "summary": "Der Raumfahrtkonzern beendete seinen ersten Einsatz für die US Space Force und integrierte Iridiums Satellitennetz samt Kreditverpflichtungen.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.WHMasuGo2tQq_V_QH6ExZA&pid=News"
-  },
-  {
-   "id": "b202eff18a27e032",
-   "title": "SpaceX wagt mit Starship Flug 16 erstmals eine doppelte Turmlandung",
-   "url": "https://www.forschung-und-wissen.de/nachrichten/astronomie/spacex-wagt-mit-starship-flug-16-erstmals-eine-doppelte-turmlandung-133717654",
-   "source": "Forschung und Wissen",
-   "topic": "spacex",
-   "published": "2026-12-19T00:51:00Z",
-   "fetchedAt": "2026-12-28T22:05:27Z",
-   "summary": "Bei Starship Flug 16 am 20. Dezember 2026 versucht SpaceX erstmals, sowohl den Super-Heavy-Booster als auch die Oberstufe am Startturm aufzufangen.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.qATRcJAUQnbfWAlkQAaK7g&pid=News"
   }
  ]
 }
