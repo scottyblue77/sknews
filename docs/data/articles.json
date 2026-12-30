@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-30T19:05:32Z",
+ "generatedAt": "2026-12-30T20:05:31Z",
  "articles": [
+  {
+   "id": "972eeddea0d28e91",
+   "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+   "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-30T19:38:27Z",
+   "fetchedAt": "2026-12-30T20:05:31Z",
+   "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB42T3PJ9BH36EEQKZFSBAQ5/hi-how-to-buy-usd-coin-usdc-in-united-states-2.png"
+  },
+  {
+   "id": "427434f035d1c2fd",
+   "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+   "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-30T19:09:45Z",
+   "fetchedAt": "2026-12-30T20:05:31Z",
+   "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3VAPX3HA5BQFN72SC8YN9E/hi-what-is-brain-chip.png"
+  },
   {
    "id": "cd7b7b584037de61",
    "title": "PvP Journey Track Preview in Patch 12.2 - Legacy Elite Sets, Twilight Gladiator's Transmog",
@@ -11613,35 +11639,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.zgdmE0gJkcRXtWfqiR3tqg&pid=News"
-  },
-  {
-   "id": "0b815279167ceaa5",
-   "title": "weniger Netto: Das neue Jahr beginnt mit einem Beitragsschock",
-   "url": "https://www.faz.net/aktuell/wirtschaft/bis-zu-124-euro-weniger-das-neue-jahr-beginnt-mit-einem-beitragsschock-accg-201784182.html",
-   "source": "faz.net",
-   "topic": "aktien",
-   "published": "2026-12-21T09:27:20Z",
-   "fetchedAt": "2026-12-21T13:05:21Z",
-   "summary": "Die Bundesregierung hat Entlastungen versprochen. Doch die Gehaltsabrechnung im Januar droht unerfreulich zu werden. Das zeigen exklusive Berechnungen für die F.A.Z.",
-   "via": "https://www.faz.net/rss/aktuell/finanzen/",
-   "matched": [],
-   "image": "https://media0.faz.net/image/dda34a24b301/w5945h3344x355y1026/202610/43601.0.2631102136/wer-im-januar-auf-seine.webp"
-  },
-  {
-   "id": "00c762525de6cf74",
-   "title": "Der aktuelle Kurs der Tesla Perpetual Futures Aktie beträgt 393,92.",
-   "url": "https://de.investing.com/equities/tsla-usd-perpetual-futures",
-   "source": "Investing",
-   "topic": "aktien",
-   "published": "2026-12-21T09:16:00Z",
-   "fetchedAt": "2026-12-21T18:57:27Z",
-   "summary": "Was ist das Börsenkürzel für Tesla Perpetual Futures? Das Börsenkürzel für Tesla Perpetual Futures lautet \"TSLA/USD\".",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
