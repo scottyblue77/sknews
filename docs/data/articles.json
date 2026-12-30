@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-30T22:05:32Z",
+ "generatedAt": "2026-12-30T23:05:30Z",
  "articles": [
+  {
+   "id": "bcdc9d9777e5308b",
+   "title": "New \"Raid Prep\" Browser Game Raises Concerns About the Future of Encounter Testing",
+   "url": "https://www.wowhead.com/news=384365/new-raid-prep-browser-game-raises-concerns-about-the-future-of-encounter-testing",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-30T22:30:52Z",
+   "fetchedAt": "2026-12-30T23:05:30Z",
+   "summary": "A new \"raid prep\" tool has appeared for the Xal'atath encounter in Patch 12.2, but players may not immediately realize why it's not as accurate or useful as it initially appears. Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56588-new-raid-prep-browser-game-raises-concerns-about-the-future-of-encounter-testing.jpg"
+  },
+  {
+   "id": "b09a5a9b2db104b2",
+   "title": "Unter 50.000: KI-Sorgen und Fed-Protokoll belasten Dow Jones",
+   "url": "https://www.faz.net/aktuell/finanzen/boersen-maerkte/aktien-indizes/dow-jones-unter-druck-ki-sorgen-und-fed-protokoll-belasten-wall-street-201816928.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-30T22:15:50Z",
+   "fetchedAt": "2026-12-30T23:05:30Z",
+   "summary": "An der ⁠Wall Street hat der Dow Jones am Mittwoch nachgegeben. ‌Der US-Standardwerteindex verliert ein Prozent auf 49.962 Punkte. Für Unsicherheit sorgt auch ein Bericht, wonach SpaceX-Ingenieure heimlich KI-Modelle von ⁠Anthropic genutzt hätten.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/1d65be0ad6ce/w6000h3375x0y313/202612/907888b3-ce8d-4e07-96c3-45e3986784b9/haendler-an-der-new-york-stock.webp"
+  },
+  {
+   "id": "c93cb1d9a537b1cf",
+   "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+   "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-30T22:11:27Z",
+   "fetchedAt": "2026-12-30T23:05:30Z",
+   "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4DPAJVYCVY0BVKETX92X9X/trump-signing-papers-1.jpg"
+  },
   {
    "id": "811aa0d9d557f214",
    "title": "Fed officials float larger rate hikes as inflation progress stalls",
@@ -170,6 +209,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/d124fb503013/w2000h1125x0y104/202606/43601.0.2182910540/als-wuerde-man-knochenmark.webp"
+  },
+  {
+   "id": "1d83458287e24e2f",
+   "title": "Tesla Cybercab: Erste Privatlieferung mit engen Regeln",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-cybercab-erste-privatlieferung-regeln",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-30T14:10:00Z",
+   "fetchedAt": "2026-12-30T23:05:30Z",
+   "summary": "Tesla hat das erste Cybercab an einen externen Privatkunden in Austin ausgeliefert. Der symbolträchtige Schritt bleibt vorerst auf ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.iX5oEI0SAuTwL3XbB1tkww&pid=News"
   },
   {
    "id": "13dabf82b7e360d1",
@@ -11573,68 +11627,6 @@
    "via": "Suche: S&P 500",
    "matched": [
     "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "45e7573eedf2548e",
-   "title": "SpaceX bricht Starship-Start nach einem Treibstoffleck ab",
-   "url": "https://winfuture.de/news,163469.html",
-   "source": "WinFuture.de",
-   "topic": "spacex",
-   "published": "2026-12-21T11:29:00Z",
-   "fetchedAt": "2026-12-30T11:05:29Z",
-   "summary": "Der letzte für dieses Jahr geplante Testflug der Großrakete Starship musste aufgrund massiver Probleme rund 20 Minuten vor dem Abheben gestoppt werden. Doch der nächste Versuch zum Einfangen beider ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.1xe0NTVoeGj7tZDkOSAuiQ&pid=News"
-  },
-  {
-   "id": "d042e0d13b1136f5",
-   "title": "Tesla-Aktie: Baut Elon Musk jetzt das größte Autowerk Europas?",
-   "url": "https://www.sharedeals.de/tesla-aktie-baut-elon-musk-jetzt-das-groesste-autowerk-europas/",
-   "source": "sharedeals.de",
-   "topic": "tesla",
-   "published": "2026-12-21T11:28:00Z",
-   "fetchedAt": "2026-12-21T22:05:21Z",
-   "summary": "Stellenaufbau statt -abbau. Tesla lässt die deutschen Autobauer mal wieder alt aussehen und sorgt pünktlich vor Weihnachten für einen Paukenschlag. Grünheide bei Berlin scheint Elon Musk zu gefallen, ...",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Aktie",
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.NghbfwvmwiyhXhhleA6EfA&pid=News"
-  },
-  {
-   "id": "f007bf07c7113840",
-   "title": "S&P 500 drohen 11 Prozent Minus – 4 Trades sollen jetzt schützen",
-   "url": "https://www.businessinsider.de/wirtschaft/sandp-500-drohen-11-prozent-minus-4-trades-sollen-jetzt-schuetzen/138skr9/",
-   "source": "Business Insider Deutschland",
-   "topic": "aktien",
-   "published": "2026-12-21T11:00:00Z",
-   "fetchedAt": "2026-12-22T08:53:53Z",
-   "summary": "Der S&P 500 könnte um mehr als elf Prozent einbrechen, warnt die Strategin Mary Ann Bartels. Sie nennt vier defensive Investments, mit denen Anleger ihre Portfolios gegen weitere Zinserhöhungen ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.7dK9W4nnkEGiC5vrqFi58A&pid=News"
-  },
-  {
-   "id": "772055f90811e5ce",
-   "title": "Ethereum Classic: So viel hätten Anleger mit einem Investment von vor 3 Jahren verloren",
-   "url": "https://www.msn.com/de-de/nachrichten/other/ethereum-classic-so-viel-h%C3%A4tten-anleger-mit-einem-investment-von-vor-3-jahren-verloren/ar-AA2k4ppc",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-12-21T10:43:04Z",
-   "fetchedAt": "2026-12-21T20:05:18Z",
-   "summary": "Bei einem frühen Engagement in Ethereum Classic hätten Anleger so viel Verlust gemacht.",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
    ],
    "image": "",
    "imgTried": true
