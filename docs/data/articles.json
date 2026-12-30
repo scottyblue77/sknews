@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-30T10:05:29Z",
+ "generatedAt": "2026-12-30T11:05:29Z",
  "articles": [
+  {
+   "id": "40a79aeff81fa974",
+   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+   "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-30T10:25:56Z",
+   "fetchedAt": "2026-12-30T11:05:29Z",
+   "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3611FX57EQS4HC6XHD69ZK/hi-bitcoin-could-be-the-next-big-inflation-hedge-960x640.webp"
+  },
+  {
+   "id": "07f18e62cb1d956b",
+   "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+   "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-30T10:01:06Z",
+   "fetchedAt": "2026-12-30T11:05:29Z",
+   "summary": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg"
+  },
   {
    "id": "a9a0a036c6221af7",
    "title": "Wechselkurs: Wie der Dollar so stark wurde – und der Euro so schwach",
@@ -133,6 +159,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg"
+  },
+  {
+   "id": "eb2930f6ee6cdb99",
+   "title": "Bitcoin-Uhr tickt: Warum Experten für 2027 optimistisch sind",
+   "url": "https://www.msn.com/de-de/nachrichten/other/bitcoin-uhr-tickt-warum-experten-f%C3%BCr-2027-optimistisch-sind/ar-AA2kATYP",
+   "source": "t-online.de via MSN",
+   "topic": "crypto",
+   "published": "2026-12-30T02:04:00Z",
+   "fetchedAt": "2026-12-30T11:05:29Z",
+   "summary": "Große Sprachmodelle haben eine Schwachstelle entdeckt, die den gesamten Kryptomarkt ins Wanken bringt. Experten sagen: Genau diese Krise könnte Bitcoin zu neuen Höhen verhelfen.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.evN49Mg-IScAKISp6R4dsw&pid=News"
   },
   {
    "id": "8b1da04a71ad8235",
@@ -549,6 +591,51 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22VM784R14VGQAGK2E33BPY/hi-metaplanet-vs-strategy-key-differences-in-their-approach-to-bitcoin-holdings-2.jpg"
+  },
+  {
+   "id": "c977eb602eba9115",
+   "title": "SpaceX und Tesla 2027: Nur einer ist die Roboter-Wette",
+   "url": "https://aktiencheck.de/artikel/spacex-tesla-aktie-2027-physical-ai-roboter-wette",
+   "source": "aktiencheck.de",
+   "topic": "aktien",
+   "published": "2026-12-29T13:38:00Z",
+   "fetchedAt": "2026-12-30T11:05:29Z",
+   "summary": "SpaceX soll Tesla 2027 beim Umsatz überholen, dank vermieteter Rechner. Was Optimus wert ist, wer mehr Risiko trägt und welche Termine zählen.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.w9fp-uGbimymGXFvZPwWGA&pid=News"
+  },
+  {
+   "id": "b89831fdca849a57",
+   "title": "Aktien Frankfurt: Dax steigt am achten Handelstag in Folge dicht ans Rekordhoch",
+   "url": "https://www.cash.ch/news/aktien-frankfurt-dax-steigt-am-achten-handelstag-in-folge-dicht-ans-rekordhoch-995526",
+   "source": "cash",
+   "topic": "aktien",
+   "published": "2026-12-29T13:32:00Z",
+   "fetchedAt": "2026-12-30T11:05:29Z",
+   "summary": "Der Dax zeigt sich am letzten Handelstag des Jahres weiter freundlich. Zuletzt stieg der deutsche Leitindex im bis 14.00 Uhr verkürzten Börsenhandel um 0,5 Prozent auf 26.632 Punkte. Damit fehlen ihm ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.XEYhz4i8MrAWsCuKPWna0w&pid=News"
+  },
+  {
+   "id": "7243c085e12404e0",
+   "title": "S&P 500: Death Cross ist da – kommt jetzt der Bärenmarkt?",
+   "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/sp-500-death-cross-ist-da-kommt-jetzt-der-baerenmarkt-20481464.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-29T13:30:00Z",
+   "fetchedAt": "2026-12-30T11:05:29Z",
+   "summary": "Charttechniker sprechen von einem Death Cross, wenn die 50-Tage-Linie die 200-Tage-Linie von oben nach unten durchbricht. Es gilt als bedeutendes bärisches Signal. Zuletzt gab es ein solches Signal ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.IUPabsuGeEELgJbLDUFP1Q&pid=News"
   },
   {
    "id": "6709da932851b9f2",
@@ -10702,6 +10789,21 @@
    "imgTried": true
   },
   {
+   "id": "45e7573eedf2548e",
+   "title": "SpaceX bricht Starship-Start nach einem Treibstoffleck ab",
+   "url": "https://winfuture.de/news,163469.html",
+   "source": "WinFuture.de",
+   "topic": "spacex",
+   "published": "2026-12-21T11:29:00Z",
+   "fetchedAt": "2026-12-30T11:05:29Z",
+   "summary": "Der letzte für dieses Jahr geplante Testflug der Großrakete Starship musste aufgrund massiver Probleme rund 20 Minuten vor dem Abheben gestoppt werden. Doch der nächste Versuch zum Einfangen beider ...",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.1xe0NTVoeGj7tZDkOSAuiQ&pid=News"
+  },
+  {
    "id": "d042e0d13b1136f5",
    "title": "Tesla-Aktie: Baut Elon Musk jetzt das größte Autowerk Europas?",
    "url": "https://www.sharedeals.de/tesla-aktie-baut-elon-musk-jetzt-das-groesste-autowerk-europas/",
@@ -11575,112 +11677,6 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.pPLBKsKEWm8jhQwgbrp5Hg&pid=News"
-  },
-  {
-   "id": "4932d20feccce5ef",
-   "title": "Dax startet im Plus – „KI-Sorgen und Ängste werden geringer“",
-   "url": "https://www.msn.com/de-de/nachrichten/other/dax-startet-im-plus-ki-sorgen-und-%C3%A4ngste-werden-geringer/ar-AA2k292S",
-   "source": "Handelsblatt via MSN",
-   "topic": "aktien",
-   "published": "2026-12-21T00:31:12Z",
-   "fetchedAt": "2026-12-21T08:54:27Z",
-   "summary": "Dax startet im Plus – „KI-Sorgen und Ängste werden geringer“ ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ITw229scIoAVmYoKwrdOlw&pid=News"
-  },
-  {
-   "id": "9cc7630c3a1c4b95",
-   "title": "Börse: Dax auf Erholungskurs, US-Tech-Rallye stützt, Infineon-Aktie und Thyssenkrupp im Blick",
-   "url": "https://www.msn.com/de-de/nachrichten/other/b%C3%B6rse-dax-auf-erholungskurs-us-tech-rallye-st%C3%BCtzt-infineon-aktie-im-blick/ar-AA2k1mlA",
-   "source": "manager magazin via MSN",
-   "topic": "aktien",
-   "published": "2026-12-21T00:14:26Z",
-   "fetchedAt": "2026-12-21T10:05:21Z",
-   "summary": "Die US-Tech-Rallye dürfte den Dax in der Weihnachtswoche tragen. Die Papiere von Infineon und Thyssenkrupp stehen im Fokus. Gerresheimer kehrt zurück in den SDax. Der Ölpreis steigt den vierten Tag in ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.kqQqc4qzXDqOrPafSGg0RA&pid=News"
-  },
-  {
-   "id": "f8369afaf9e91fa7",
-   "title": "Probleme bei Musks Mars-Mission: Starship-Testflug kurz vor Start gestoppt",
-   "url": "https://de.nachrichten.yahoo.com/probleme-musks-mars-mission-starship-072915712.html",
-   "source": "Yahoo Nachrichten Deutschland",
-   "topic": "spacex",
-   "published": "2026-12-21T00:03:00Z",
-   "fetchedAt": "2026-12-21T18:05:21Z",
-   "summary": "Kurz vor dem Abheben musste SpaceX den 16. Testflug des Starship abbrechen. Ein Leck am Boden durchkreuzte die Pläne von Elon Musk – ein Neustart naht. Starbase, Texas – Der Countdown lief bereits, do",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://s.yimg.com/lo/mysterio/api/c9c1806130c55f657b40b8f618e661830878d2c54eb7cda19acdfd2449f0e9b3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fde%2Fmerkur_505%2F39f94818aa6eb0578b09863f3d9ab60e.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "9b4bb2d840735f7e",
-   "title": "DAX-Ausblick: Startschuss für eine Santa-Claus-Rallye?",
-   "url": "https://finanzmarktwelt.de/dax/",
-   "source": "finanzmarktwelt",
-   "topic": "aktien",
-   "published": "2026-12-20T23:53:00Z",
-   "fetchedAt": "2026-12-21T08:54:27Z",
-   "summary": "Der DAX startet mit deutlich verbesserten charttechnischen Perspektiven und der Hoffnung auf eine Jahresendrallye in die ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://finanzmarktwelt.de",
-   "imgTried": true
-  },
-  {
-   "id": "da2308f469b0c26a",
-   "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
-   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
-   "source": "spaceflightnow.com",
-   "topic": "spacex",
-   "published": "2026-12-20T23:40:59Z",
-   "fetchedAt": "2026-12-21T00:05:22Z",
-   "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC).",
-   "via": "https://spaceflightnow.com/feed/",
-   "matched": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg"
-  },
-  {
-   "id": "d3d075c624c272fb",
-   "title": "DAX-Check LIVE: SDAX-Jahresrückblick - Die größten Gewinner & Verlierer des Jahres 2026",
-   "url": "https://www.deraktionaer.de/videos/dax-checklive/dax-check-live-sdax-jahresrueckblick-die-groessten-gewinner-verlierer-des-jahres-2026-20476501.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-20T23:37:00Z",
-   "fetchedAt": "2026-12-21T11:05:19Z",
-   "summary": "DAX steigt um 200 Punkte auf 25.660 Zähler, angeführt von Daimler Truck und Infineon. OHB führt die Gewinner des Jahres mit 80 Prozent an.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.49HFv8Y1zIOcDs1gxtk2iQ&pid=News"
-  },
-  {
-   "id": "6625f0d48c2e1a85",
-   "title": "SpaceX Aktie: Booster 24 hat zum ersten Mal getankt",
-   "url": "https://www.finanztrends.de/news/spacex-aktie-booster-24-hat-zum-ersten-mal-getankt/",
-   "source": "Finanztrends",
-   "topic": "spacex",
-   "published": "2026-12-20T23:26:00Z",
-   "fetchedAt": "2026-12-21T08:05:19Z",
-   "summary": "Neben dem Betankungstest endeten die Fusionsgespräche mit Tesla; Wells Fargo reduzierte das Kursziel für SpaceX auf 240 Dollar.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.finanztrends.de/wp-content/uploads/2026/12/SpaceX-2385675-2026-12-21-07-26-06.webp",
-   "imgTried": true
   }
  ]
 }
