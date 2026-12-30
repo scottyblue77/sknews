@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T15:10:14Z",
+ "generatedAt": "2026-12-30T16:05:33Z",
  "articles": [
   {
    "id": "13dabf82b7e360d1",
@@ -89,7 +89,9 @@
    "fetchedAt": "2026-12-30T12:05:51Z",
    "summary": "Ein turbulentes Börsenjahr neigt sich dem Ende zu. Während der DAX zulegen konnte, fällt die Bilanz der einzelnen Unternehmen unterschiedlich aus. Wer überzeugte und wer enttäuschte im Jahr 2026? Von Michelle Goddemeier.",
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
+   "matched": [
+    "DAX"
+   ],
    "image": "https://images.tagesschau.de/image/50074d5b-f085-4f1f-8bc1-e86b5fc68d5e/AAABlesRZC4/AAABnSSvrFg/16x9-big/boerse-398.jpg?width=1920"
   },
   {
@@ -130,6 +132,19 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg"
+  },
+  {
+   "id": "23ad1be5014c973a",
+   "title": "Neue Rangliste: Das sind die Gewinner und Verlierer unter den Milliardären",
+   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/elon-musk-fast-billionaer-wer-gewann-und-verlor-im-superreichen-ranking-accg-201814658.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-30T09:32:17Z",
+   "fetchedAt": "2026-12-30T16:05:33Z",
+   "summary": "Amerikanische Technologieunternehmer führen die Rangliste der Superreichen an. Wer war in diesem Jahr besonders erfolgreich? Und wer ist der reichste Europäer?",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/d6b47fb55420/w7152h4023x0y382/v/2026/12/30/HhHJ-NYL/handschlag-elon-musk-und.webp"
   },
   {
    "id": "a9a0a036c6221af7",
@@ -200,6 +215,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB2XCPCS0JR0WSYTRG1AGMF8/hi-what-crypto-industry-should-expect-from-regulators-in-2022-experts-answer-part-3.jpg"
   },
   {
+   "id": "81b3f2b41a2b507a",
+   "title": "Tesla erweitert FSD erstmals nach Südamerika",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-supervised-suedamerika-start",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-30T07:21:00Z",
+   "fetchedAt": "2026-12-30T16:05:33Z",
+   "summary": "Tesla kündigt FSD Supervised für Argentinien, Chile, Kolumbien und Uruguay an. Der Rollout soll bald beginnen, ist für Kunden aber noch ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ojH9LDSFcM8sAfgIbh5wWg&pid=News"
+  },
+  {
    "id": "a56ca5ce0d937ae8",
    "title": "Immobilien: Teures Wohnen",
    "url": "https://www.faz.net/aktuell/finanzen/teures-wohnen-warum-mietendeckel-und-vergesellschaftung-keine-loesung-sind-accg-201812820.html",
@@ -254,6 +284,21 @@
     "DAX"
    ],
    "image": "https://images.tagesschau.de/image/d9d4ee9e-7741-471b-9ff8-7482d6779b3e/AAABoasB5dg/AAABnSSvrFg/16x9-big/dax-284.jpg?width=1920"
+  },
+  {
+   "id": "6c7afa05d2727fe8",
+   "title": "Börsenjahr 2026: Dax mit 8,5 Prozent Jahresplus, Bayer größter Gewinner, Rheinmetall größter Verlierer",
+   "url": "https://www.msn.com/de-de/nachrichten/other/b%C3%B6rsenjahr-2026-dax-mit-85-prozent-jahresplus-bayer-gr%C3%B6%C3%9Fter-gewinner-rheinmetall-gr%C3%B6%C3%9Fter-verlierer/ar-AA2kAEqL",
+   "source": "manager magazin via MSN",
+   "topic": "aktien",
+   "published": "2026-12-30T06:28:00Z",
+   "fetchedAt": "2026-12-30T16:05:33Z",
+   "summary": "Am letzten Handelstag des Jahres hat sich der Dax noch einmal seinem Rekordhoch aus dem November angenähert. Der größte Gewinner im deutschen Leitindex ist Bayer, der größte Verlierer Rheinmetall. Das ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.kqQqc4qzXDqOrPafSGg0RA&pid=News"
   },
   {
    "id": "aa099a23500bdcf3",
@@ -11620,51 +11665,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "99060f54cdaaa269",
-   "title": "Marktbericht: Letzte Chance für DAX-Endspurt",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-21T06:18:06Z",
-   "fetchedAt": "2026-12-21T07:05:19Z",
-   "summary": "Dank starker US-Börsen dürfte der DAX seine Erholung zu Wochenbeginn zunächst fortsetzen. Doch wie nachhaltig die Gewinne sind, wird sich zeigen. Denn am Mittwoch stehen neue US-Inflationsdaten an.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://images.tagesschau.de/image/dbf6824c-6636-4bc6-8d94-3f8affb3b5fc/AAABlgxm1Pw/AAABnSSvrFg/16x9-big/boerse-frankfurt-marktbericht-115.jpg?width=1920"
-  },
-  {
-   "id": "e2bb180afa9c4bfe",
-   "title": "Vonovia-Aktie unter den DAX-Schlusslichtern: Wie die Zinswende den Immobilienriesen bremst",
-   "url": "https://www.msn.com/de-de/nachrichten/other/vonovia-aktie-unter-den-dax-schlusslichtern-wie-die-zinswende-den-immobilienriesen-bremst/ar-AA2k2u55",
-   "source": "finanzen.net via MSN",
-   "topic": "aktien",
-   "published": "2026-12-21T05:55:00Z",
-   "fetchedAt": "2026-12-21T14:05:28Z",
-   "summary": "Die EZB dreht erneut an der Zinsschraube, doch was belastet Vonovia stärker: die Finanzierungskosten, der Bestandswert oder die Politik?",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.dcJ2TPGMRSpYxU4bXzvmBw&pid=News"
-  },
-  {
-   "id": "5b27cadc10f2dc3f",
-   "title": "Opening Bell: S&P 500, Nasdaq 100, Anthropic, CoreWeave, Riot Platforms, Nvidia, Nike, Palo Alto",
-   "url": "https://www.deraktionaer.de/videos/boersen-maerkte/opening-bell-sp-500-nasdaq-100-anthropic-coreweave-riot-platforms-nvidia-nike-palo-alto-20476957.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-21T05:40:00Z",
-   "fetchedAt": "2026-12-21T15:05:22Z",
-   "summary": "DAX startet freundlich, Analysten warnen vor Rücksetzern. Cybersecurity-Aktien boomen, während Nike auf Tiefstand sinkt. Nvidia und ASML unter Exportkontrollen.",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.GKRXP7WP1eigV-GBYle4sQ&pid=News"
   }
  ]
 }
