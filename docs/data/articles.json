@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-30T03:05:32Z",
+ "generatedAt": "2026-12-30T04:05:29Z",
  "articles": [
+  {
+   "id": "7b0614c358462dd1",
+   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-30T03:58:16Z",
+   "fetchedAt": "2026-12-30T04:05:29Z",
+   "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg"
+  },
   {
    "id": "8b1da04a71ad8235",
    "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
@@ -11680,19 +11693,6 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.yyd3nqlGvV2_0oJJYvZ_Ag&pid=News"
-  },
-  {
-   "id": "fcc0f2aa9979d2fa",
-   "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
-   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-   "source": "spaceflightnow.com",
-   "topic": "spacex",
-   "published": "2026-12-20T14:24:25Z",
-   "fetchedAt": "2026-12-20T15:05:17Z",
-   "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m. EST / 2100 UTC).",
-   "via": "https://spaceflightnow.com/feed/",
-   "matched": [],
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg"
   }
  ]
 }
