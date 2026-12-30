@@ -1,6 +1,58 @@
 {
- "generatedAt": "2026-12-30T18:05:30Z",
+ "generatedAt": "2026-12-30T19:05:32Z",
  "articles": [
+  {
+   "id": "cd7b7b584037de61",
+   "title": "PvP Journey Track Preview in Patch 12.2 - Legacy Elite Sets, Twilight Gladiator's Transmog",
+   "url": "https://www.wowhead.com/news=384361/pvp-journey-track-preview-in-patch-12-2-legacy-elite-sets-twilight-gladiators",
+   "source": "wowhead.com",
+   "topic": "wow",
+   "published": "2026-12-30T18:40:19Z",
+   "fetchedAt": "2026-12-30T19:05:32Z",
+   "summary": "Players can progress a new PvP Journey Track in Patch 12.2 to earn legacy Elite PvP sets and other rewards! Continue reading »",
+   "via": "https://www.wowhead.com/news/rss/retail",
+   "matched": [],
+   "image": "https://wow.zamimg.com/uploads/blog/images/56587-pvp-journey-track-preview-in-patch-12-2-legacy-elite-sets-twilight-gladiators.jpg"
+  },
+  {
+   "id": "b97af328cbe81a67",
+   "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
+   "source": "tagesschau.de",
+   "topic": "aktien",
+   "published": "2026-12-30T18:37:32Z",
+   "fetchedAt": "2026-12-30T19:05:32Z",
+   "summary": "2026 war ein wechselhaftes Jahr an der Börse. Rekordhochs trafen auf geopolitische Schocks, Inflations- und Zinsängste. Die KI-Branche erlebte ein Wechselbad der Gefühle. Von Till Bücker.",
+   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
+   "matched": [],
+   "image": "https://images.tagesschau.de/image/44fb6a56-bad1-4143-8a18-dc5c2550d81c/AAABoshSv7w/AAABnSSvrFg/16x9-big/boerse-620.jpg?width=1920"
+  },
+  {
+   "id": "b068c3b8c06ccc13",
+   "title": "Bittensor co-founder pledges to repay users after $39M hack",
+   "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-30T18:25:50Z",
+   "fetchedAt": "2026-12-30T19:05:32Z",
+   "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3W0MM2ZD86BSRWAWC45320/red-version.jpeg"
+  },
+  {
+   "id": "5816d2aa0910abc4",
+   "title": "Mythic Xal'atath Fight Recreated by AI as a Browser Game",
+   "url": "https://www.mmo-champion.com/content/14812-Mythic-Xal-atath-Fight-Recreated-by-AI-as-a-Browser-Game",
+   "source": "mmo-champion.com",
+   "topic": "wow",
+   "published": "2026-12-30T18:09:00Z",
+   "fetchedAt": "2026-12-30T19:05:32Z",
+   "summary": "Mythic Xal'atath Fight Recreated by AI as a Browser Game Even though the Mythic Xal'atath fight has not been available for testing on the Public Test Realm, a developer has tasked AI to recreate it as a browser game based on the Dungeon Journal and datamined information. Disclaim",
+   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
+   "matched": [],
+   "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/browsergame01.webp"
+  },
   {
    "id": "967e13ad08fc5b6d",
    "title": "Vor dem neuen Börsenjahr: Breit streuen bewährt sich",
@@ -242,6 +294,21 @@
    "image": "https://www.bing.com/th?id=ONUT.V6JNR8vJqSM9h3xaxkByUw&pid=News"
   },
   {
+   "id": "9517703467435ea2",
+   "title": "Neun DAX-Werte für Anleger, die Spezialfälle nicht scheuen",
+   "url": "https://www.msn.com/de-de/finanzen/top-aktien/neun-dax-werte-für-anleger-die-spezialfälle-nicht-scheuen/ar-AA2krUQs",
+   "source": "WirtschaftsWoche via MSN",
+   "topic": "aktien",
+   "published": "2026-12-30T09:13:00Z",
+   "fetchedAt": "2026-12-30T19:05:32Z",
+   "summary": "Neun Dax-Werte für Anleger, die Spezialfälle nicht scheuen ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Bcngxiif_aWPAL8LyG_MqQ&pid=News"
+  },
+  {
    "id": "6d9873f734f091d1",
    "title": "WoW: Die sehr seltenen Boss-Drops des Weltenkern-Raids in der Übersicht",
    "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/sehr-seltene-Drops-Weltenkern-Raid-1563534/",
@@ -282,7 +349,8 @@
    "summary": "Bitcoin, Ethereum und Solana liegen am Mittag klar im Plus. Die US-Spot-Bitcoin-ETFs verzeichneten am Dienstag leichte Abflüsse. Am Abend steht das Fed-Protokoll im Fokus.",
    "via": "Suche: Bitcoin",
    "matched": [
-    "Bitcoin"
+    "Bitcoin",
+    "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.dMJugPCjYA_-lgoZ2C98mw&pid=News"
   },
@@ -11574,82 +11642,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "3f677baca1510d3d",
-   "title": "Dax schließt deutlich im Plus – MTU-Aktie erholt sich",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/dax-schlie%C3%9Ft-deutlich-im-plus-mtu-aktie-erholt-sich/ar-AA2k292S",
-   "source": "Handelsblatt via MSN",
-   "topic": "aktien",
-   "published": "2026-12-21T09:09:04Z",
-   "fetchedAt": "2026-12-21T18:05:21Z",
-   "summary": "Dax notiert im Plus – Industrie-Aktie steigt um knapp sieben Prozent ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ITw229scIoAVmYoKwrdOlw&pid=News"
-  },
-  {
-   "id": "7867b8eb8f93d9dd",
-   "title": "Bitget secures MiCA license in Austria, eyes European expansion",
-   "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-21T09:00:00Z",
-   "fetchedAt": "2026-12-21T10:05:21Z",
-   "summary": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg"
-  },
-  {
-   "id": "ba696d1ae6fd2a61",
-   "title": "DAX (846900) - Chart",
-   "url": "https://de.investing.com/indices/germany-30-chart",
-   "source": "Investing",
-   "topic": "aktien",
-   "published": "2026-12-21T08:38:00Z",
-   "fetchedAt": "2026-12-21T21:05:21Z",
-   "summary": "Der DAX 30 Chart zeigt Ihnen den aktuellen Indexstand in Echtzeit – kostenlos und ohne Anmeldung. Unser intuitiver Chart ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "2cca8d7756e143da",
-   "title": "DAX (846900)",
-   "url": "https://de.investing.com/indices/germany-30",
-   "source": "Investing",
-   "topic": "aktien",
-   "published": "2026-12-21T08:38:00Z",
-   "fetchedAt": "2026-12-21T22:05:21Z",
-   "summary": "Hier finden Sie den aktuellen DAX 40 (DAX 30) Kurs bei 25.786,97 in Realtime, dazu den vollständigen Index-Chart, gratis News ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "9c63c787a5543e8e",
-   "title": "Bitcoin rutscht unter 45.000 US-Dollar: Strategy kauft nach, PCE-Daten im Fokus",
-   "url": "https://www.msn.com/de-de/finanzen/top-aktien/bitcoin-rutscht-unter-45-000-us-dollar-strategy-kauft-nach-pce-daten-im-fokus/ar-AA2k49os",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-12-21T08:30:00Z",
-   "fetchedAt": "2026-12-21T17:05:21Z",
-   "summary": "Der Verkaufsdruck am Kryptomarkt hält zum Wochenstart an. Unterdessen baut Strategy seinen Bitcoin-Bestand weiter aus, während Anleger auf die PCE-Inflationsdaten am Mittwoch blicken.",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin",
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.m44yZJgAVY75i7kP2mv-sw&pid=News"
   }
  ]
 }
