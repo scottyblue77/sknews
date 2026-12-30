@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-30T01:05:28Z",
+ "generatedAt": "2026-12-30T02:05:50Z",
  "articles": [
+  {
+   "id": "8b1da04a71ad8235",
+   "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+   "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-30T01:54:18Z",
+   "fetchedAt": "2026-12-30T02:05:50Z",
+   "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M368H3Z8D0XWGWSGQZKMAXQJ/ai-crypto.jpg"
+  },
   {
    "id": "4a0304f6d1286083",
    "title": "21Shares to shutter 9 US crypto ETFs in January",
@@ -3321,7 +3334,8 @@
    "summary": "Die Zukunft von Tesla liegt nicht in Elektroautos, ließ CEO Elon Musk bei der Hauptversammlung des Unternehmens am Donnerstag ein weiteres Mal wissen. Stattdessen werde Tesla wohl 80 Prozent seines ...",
    "via": "Suche: Tesla Cybercab",
    "matched": [
-    "Tesla Cybercab"
+    "Tesla Cybercab",
+    "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.a3Iq5n5JxYDakalvC-CEew&pid=News"
   },
@@ -11653,6 +11667,21 @@
    "image": "https://www.bing.com/th?id=ONUT.VApJbIuqs3EMTZx4H-K4Tg&pid=News"
   },
   {
+   "id": "aca209668cbe40c0",
+   "title": "Starship: SpaceX sagt 16. Testflug wegen Bodenproblem ab",
+   "url": "https://www.tagesanzeiger.ch/starship-spacex-sagt-16-testflug-wegen-bodenproblem-ab-419389080967",
+   "source": "Tages-Anzeiger",
+   "topic": "spacex",
+   "published": "2026-12-20T14:50:00Z",
+   "fetchedAt": "2026-12-30T02:05:50Z",
+   "summary": "Ein mögliches Leck am Treibstoffsystem macht SpaceX einen Strich durch die Rechnung. Elon Musk nennt bereits einen neuen Termin.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.yyd3nqlGvV2_0oJJYvZ_Ag&pid=News"
+  },
+  {
    "id": "fcc0f2aa9979d2fa",
    "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
@@ -11664,36 +11693,6 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg"
-  },
-  {
-   "id": "872b557c83e525d6",
-   "title": "SpaceX sagt Starship-Testflug wegen Problemen am Boden ab",
-   "url": "https://www.msn.com/de-ch/nachrichten/other/spacex-sagt-starship-testflug-wegen-problemen-am-boden-ab/ar-AA2k0nQI",
-   "source": "DER SPIEGEL via MSN",
-   "topic": "spacex",
-   "published": "2026-12-20T14:12:00Z",
-   "fetchedAt": "2026-12-20T23:05:16Z",
-   "summary": "Die Riesenrakete Starship spielt eine wichtige Rolle bei den Weltraumplänen von Elon Musk SpaceX und der US-Raumfahrtbehörde Nasa. Jetzt gab es einen Rückschlag.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.F8CNCGYrsHX9zezTp4Kc1w&pid=News"
-  },
-  {
-   "id": "dbf6b5105d190d8e",
-   "title": "Problem am Boden: SpaceX sagt Starship-Testflug kurzfristig ab",
-   "url": "https://www.msn.com/de-de/nachrichten/other/problem-am-boden-spacex-sagt-starship-testflug-kurzfristig-ab/ar-AA2jZGQm",
-   "source": "n-tv via MSN",
-   "topic": "spacex",
-   "published": "2026-12-20T14:09:58Z",
-   "fetchedAt": "2026-12-20T22:23:52Z",
-   "summary": "Bei bisherigen Tests der SpaceX-Rakete Starship ist es noch nicht gelungen, beide Raketenstufen wieder unzerstört auf der Erde aufzufangen. Nun soll es einen neuen Versuch geben. Doch der muss kurzfri ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.17-YpsEPQeoQnHqmSyQJjw&pid=News"
   }
  ]
 }
