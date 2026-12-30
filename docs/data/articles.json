@@ -1,6 +1,33 @@
 {
- "generatedAt": "2026-12-30T09:05:31Z",
+ "generatedAt": "2026-12-30T10:05:29Z",
  "articles": [
+  {
+   "id": "a9a0a036c6221af7",
+   "title": "Wechselkurs: Wie der Dollar so stark wurde – und der Euro so schwach",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/euro-mit-staerkstem-sturz-seit-2015-warum-der-dollar-2026-so-stark-wurde-accg-201812053.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-30T09:28:44Z",
+   "fetchedAt": "2026-12-30T10:05:29Z",
+   "summary": "Maß aller Währungsdinge bleibt der US-Dollar. Der Euro hingegen erlebte 2026 gegenüber der amerikanischen Währung den stärksten Absturz seit 2015. Und im nächsten Jahr warten neue Risiken.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/e0cb4affc90e/w6144h3456x0y0/202612/892ee5d6-aade-415b-ae6f-7dac42e6d5eb/entwuerfe-fuer-die-neuen-euro.webp"
+  },
+  {
+   "id": "d9d9c5e10f0ecc4d",
+   "title": "Tesla FSD is getting a home charger destination option",
+   "url": "https://www.teslarati.com/tesla-fsd-home-charger-option/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-30T09:13:52Z",
+   "fetchedAt": "2026-12-30T10:05:29Z",
+   "summary": "Phil Duan says Tesla FSD will get a home charger option, with no timing given. The post Tesla FSD is getting a home charger destination option appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2024/09/tesla-model-y-home-charging-1000x600.jpg",
+   "imgTried": true
+  },
   {
    "id": "d98f3c5a7bee5e14",
    "title": "Börse: Dax steigt am letzten Handelstag des Börsenjahres, Bayer, BASF ​und Brenntag gefragt, Ölpreise fallen",
@@ -121,6 +148,51 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M368H3Z8D0XWGWSGQZKMAXQJ/ai-crypto.jpg"
   },
   {
+   "id": "c6ad981533fbb42a",
+   "title": "Starlink im Ukrainekrieg: WSJ enthüllt, wie Trump, Selenskyj und Putin um Musk rangen",
+   "url": "https://www.msn.com/de-de/nachrichten/other/starlink-im-ukrainekrieg-wsj-enth%C3%BCllt-wie-trump-selenskyj-und-putin-um-musk-rangen/ar-AA2kB21h",
+   "source": "Berliner Zeitung via MSN",
+   "topic": "spacex",
+   "published": "2026-12-30T01:53:27Z",
+   "fetchedAt": "2026-12-30T10:05:29Z",
+   "summary": "Das WSJ nennt Elon Musk eine „Supermacht“ im Ukrainekrieg. Wie viel Einfluss der SpaceX-Chef hat, zeigt ein Anruf vom Nato-Gipfel in Ankara.",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT._Q8PfrlKgS6hec2kNIb-dQ&pid=News"
+  },
+  {
+   "id": "58686cf5f8cc9064",
+   "title": "Lunarlink: SpaceX plant Satelliteninternet für den Mond",
+   "url": "https://www.msn.com/de-de/technik/technologieunternehmen/lunarlink-spacex-plant-satelliteninternet-f%C3%BCr-den-mond/ar-AA2kB9eL",
+   "source": "ZEIT ONLINE via MSN",
+   "topic": "spacex",
+   "published": "2026-12-30T01:33:26Z",
+   "fetchedAt": "2026-12-30T10:05:29Z",
+   "summary": "Der US-Konzern SpaceX will Satelliten ins All schicken, um den Mond mit Internet zu versorgen. Das Netzwerk namens Lunalink soll ähnlich wie Starlink funktionieren.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.cgs4qR33kb9gFy2HyxcLtQ&pid=News"
+  },
+  {
+   "id": "ea986367147818e4",
+   "title": "Dax vor achtem Gewinntag in Folge – Euro gerät unter Druck",
+   "url": "https://www.msn.com/de-de/nachrichten/other/dax-vor-achtem-gewinntag-in-folge-euro-ger%C3%A4t-unter-druck/ar-AA2kB8YE",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-30T01:08:41Z",
+   "fetchedAt": "2026-12-30T10:05:29Z",
+   "summary": "Dax vor achtem Gewinntag in Folge – Euro fällt auf tiefsten Stand seit Mai 2025 ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ITw229scIoAVmYoKwrdOlw&pid=News"
+  },
+  {
    "id": "e2a3684a86c41801",
    "title": "Kryptowährungen: Aktueller Marktbericht zu Bitcoin & Co.",
    "url": "https://www.msn.com/de-de/nachrichten/other/kryptow%C3%A4hrungen-aktueller-marktbericht-zu-bitcoin-co/ar-AA2kBg7s",
@@ -150,6 +222,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.xtv1ZZvGQFlm2djQpQlEDA&pid=News"
+  },
+  {
+   "id": "77dff1fe7a345f6b",
+   "title": "Bitcoin erholt sich auf 48.700 US-Dollar: Fed-Protokoll am Abend im Fokus",
+   "url": "https://www.msn.com/de-de/finanzen/top-aktien/bitcoin-erholt-sich-auf-48-700-us-dollar-fed-protokoll-am-abend-im-fokus/ar-AA2kBsY6",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-30T00:45:00Z",
+   "fetchedAt": "2026-12-30T10:05:29Z",
+   "summary": "Bitcoin hat die Verluste der Nacht aufgeholt. Nach drei Handelstagen mit Zuflüssen verzeichneten die US-Spot-Bitcoin-ETFs Nettoabflüsse von rund 13 Millionen US-Dollar. Am Abend steht das Fed-Protokol ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.-5hMuQ7O0q3MMunBkfCVNA&pid=News"
   },
   {
    "id": "ab3c042f3296afef",
@@ -490,6 +577,21 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M597BM0AMWQ1YPAXSBBRRVZN/south-korea-1.jpg"
+  },
+  {
+   "id": "b1b3ee81f1448dff",
+   "title": "DAX erneut im Plus: Bayer, SAP und Zalando stark, Rheinmetall und Infineon schwächeln",
+   "url": "https://www.deraktionaer.de/artikel/aktien/dax-erneut-im-plus-bayer-sap-und-zalando-stark-rheinmetall-und-infineon-schwaecheln-20481496.html",
+   "source": "DER AKTIONÄR",
+   "topic": "aktien",
+   "published": "2026-12-29T12:45:00Z",
+   "fetchedAt": "2026-12-30T10:05:29Z",
+   "summary": "Der DAX steigt am Jahresende um 0,4 % auf 26.593 Punkte. Der positive Trend profitiert von einer geringeren KI- und Chipbelastung im Index.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.kR6RUS3UkZ36xBJa9SGRpw&pid=News"
   },
   {
    "id": "eb3a71b924449723",
@@ -1646,6 +1748,19 @@
    "published": "2026-12-28T12:59:51Z",
    "fetchedAt": "2026-12-28T13:05:28Z",
    "summary": "Zum Jahreswechsel endet der Tankrabatt. Am 6. Januar beginnt der Spritpreisdeckel. Autofahrer sollten sich auf höhere Preise einstellen.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/87e7dabc10b9/w4252h2392x0y222/angebote/b1d1a2d7-4958-49e8-99dc-2861e809a502-imago_st_1228_11120001_0891420368.jpg/wie-geht-es-mit-den.webp"
+  },
+  {
+   "id": "2e9176eaeb25ce7e",
+   "title": "Teureres Benzin: Jetzt noch schnell volltanken?",
+   "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/tankrabatt-endet-sollte-man-jetzt-noch-schnell-volltanken-accg-201809401.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-28T12:59:51Z",
+   "fetchedAt": "2026-12-30T10:05:29Z",
+   "summary": "Zum Jahreswechsel endet der Tankrabatt. Der Benzinpreis könnte um 20 Cent je Liter steigen.",
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/87e7dabc10b9/w4252h2392x0y222/angebote/b1d1a2d7-4958-49e8-99dc-2861e809a502-imago_st_1228_11120001_0891420368.jpg/wie-geht-es-mit-den.webp"
@@ -4841,6 +4956,21 @@
    "via": "https://spaceflightnow.com/feed/",
    "matched": [],
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261224-spacewalkers.jpg"
+  },
+  {
+   "id": "33ecef37c9890909",
+   "title": "S&P 500-Prognose 2027: JPMorgan und Jefferies kappen Ziele wegen Warshs Fed - das müssen Anleger wissen",
+   "url": "https://www.msn.com/de-de/nachrichten/other/s-p-500-prognose-2027-jpmorgan-und-jefferies-kappen-ziele-wegen-warshs-fed-das-m%C3%BCssen-anleger-wissen/ar-AA2k15Ba",
+   "source": "finanzen.net via MSN",
+   "topic": "aktien",
+   "published": "2026-12-24T13:19:00Z",
+   "fetchedAt": "2026-12-30T10:05:29Z",
+   "summary": "Schon bevor 2027 begonnen hat, wackeln an der Wall Street schon die ersten Kursziele für den S&P 500, und der Auslöser sitzt nicht in den Konzernzentralen, sondern in Washington.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.m44yZJgAVY75i7kP2mv-sw&pid=News"
   },
   {
    "id": "d7f12f982899347f",
@@ -11551,143 +11681,6 @@
    ],
    "image": "https://www.finanztrends.de/wp-content/uploads/2026/12/SpaceX-2385675-2026-12-21-07-26-06.webp",
    "imgTried": true
-  },
-  {
-   "id": "15c74d411aaf5a9a",
-   "title": "DAX-FLASH: Leichte Gewinne zum Auftakt der Weihnachtswoche",
-   "url": "https://www.t-online.de/finanzen/boerse/ticker/dax-flash-leichte-gewinne-zum-auftakt-der-weihnachtswoche/0DBB2A005E464350/",
-   "source": "t-online.de",
-   "topic": "aktien",
-   "published": "2026-12-20T23:18:00Z",
-   "fetchedAt": "2026-12-21T16:05:21Z",
-   "summary": "FRANKFURT (dpa-AFX) - Der Dax dürfte am Montag mit einem knappen Plus in die verkürzte Weihnachtswoche starten. Mit Kursgewinnen in Asien und positiven US-Tech-Indikationen im Rücken taxierte der Brok ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "7d25ce33dbc19d31",
-   "title": "Dax dürfte mit Gewinnen in die Weihnachtswoche starten",
-   "url": "https://www.onvista.de/news/2026/12-21-dax-duerfte-mit-gewinnen-in-die-weihnachtswoche-starten-41121301-19-26595239",
-   "source": "onvista",
-   "topic": "aktien",
-   "published": "2026-12-20T23:03:00Z",
-   "fetchedAt": "2026-12-21T14:05:28Z",
-   "summary": "Der Dax dürfte am Montag mit einem knappen Plus in die verkürzte Weihnachtswoche ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ELrYWMZ1HDW3uEEzJQew2A&pid=News"
-  },
-  {
-   "id": "f45409501aa3054a",
-   "title": "Bayer-Aktie: Wie viel Kurspotenzial hat der Dax-Gewinner 2027?",
-   "url": "https://www.capital.de/wirtschaft-politik/bayer-aktie--wie-viel-kurspotenzial-hat-der-dax-gewinner-2027--38717404.html",
-   "source": "Capital",
-   "topic": "aktien",
-   "published": "2026-12-20T23:00:00Z",
-   "fetchedAt": "2026-12-21T11:05:19Z",
-   "summary": "Die Bayer-Aktie hat 2026 mehr als 50 Prozent zugelegt. Doch trotz der Entspannung im Glyphosat-Streit bleiben viele Probleme ungelöst.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.RmO6OUZU1oD12Fb9_b33Tw&pid=News"
-  },
-  {
-   "id": "359b2b9fbe0dd5d0",
-   "title": "Dax höher erwartet - Konjunktur und VW im Blick",
-   "url": "https://www.msn.com/de-de/nachrichten/other/dax-h%C3%B6her-erwartet-konjunktur-und-vw-im-blick/ar-AA2k1vS9",
-   "source": "Reuters via MSN",
-   "topic": "aktien",
-   "published": "2026-12-20T22:34:41Z",
-   "fetchedAt": "2026-12-21T09:05:18Z",
-   "summary": "Frankfurt, 21. Dez (Reuters) - Der Dax wird am Montag der Kursentwicklung an den Terminmärkten zufolge mit Gewinnen in den Handel starten. Am Freitag hatte der deutsche Leitindex 1,2 Prozent höher bei ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "bd6d3f0de6710ad0",
-   "title": "SpaceX: Leck im Treibstoffsystem stoppt 16. Starship-Testflug",
-   "url": "https://www.msn.com/de-at/technik/weltraumforschung/spacex-leck-im-treibstoffsystem-stoppt-16-starship-testflug/ar-AA2k1VdA",
-   "source": "manager magazin via MSN",
-   "topic": "spacex",
-   "published": "2026-12-20T22:33:00Z",
-   "fetchedAt": "2026-12-21T07:05:19Z",
-   "summary": "Ein Leck im Treibstoffsystem stoppte den 16. Starship-Testflug von SpaceX. Unternehmenschef Elon Musk peilt nun Montag als neuen Termin an.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ir6k-1YBKzUOqJ6mtFG7OQ&pid=News"
-  },
-  {
-   "id": "65383279361d6727",
-   "title": "Riesenrakete von SpaceX steht erstmals auf der Startrampe von Apollo 11",
-   "url": "https://www.forschung-und-wissen.de/nachrichten/astronomie/riesenrakete-von-spacex-steht-erstmals-auf-der-startrampe-von-apollo-11-133717858",
-   "source": "Forschung und Wissen",
-   "topic": "spacex",
-   "published": "2026-12-20T22:30:00Z",
-   "fetchedAt": "2026-12-21T20:05:18Z",
-   "summary": "Erstmals steht ein Starship-Booster auf Pad 39A am Kennedy Space Center, von wo Apollo 11 zum Mond startete. Was SpaceX dort jetzt testet.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.V3VXLkr3kYVk8Rf99zILbQ&pid=News"
-  },
-  {
-   "id": "0f45e7f3cb346c5f",
-   "title": "DAX‑Prognose: Fest – ASML, Infineon, MTU, Rheinmetall, Gerresheimer, SUSS, Anthropic im Fokus",
-   "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-fest-asml-infineon-mtu-rheinmetall-gerresheimer-suss-anthropic-im-fokus-20476337.html",
-   "source": "DER AKTIONÄR",
-   "topic": "aktien",
-   "published": "2026-12-20T22:05:00Z",
-   "fetchedAt": "2026-12-21T06:05:33Z",
-   "summary": "Der DAX dürfte fest in die neue Woche starten. Gerresheimer und Anthropic steigen in Indizes auf. Chip-Werte im Fokus.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.CTGkILVNUfSU0rcQWWs16w&pid=News"
-  },
-  {
-   "id": "90a594604bbc5e1b",
-   "title": "SpaceX verschiebt Start seiner Megarakete Starship «wegen eines Problems am Boden»",
-   "url": "https://www.letemps.ch/de/wissenschaften/spacex-verschiebt-start-seiner-megarakete-starship-wegen-eines-problems-am-boden",
-   "source": "Le Temps",
-   "topic": "spacex",
-   "published": "2026-12-20T21:33:00Z",
-   "fetchedAt": "2026-12-21T06:05:33Z",
-   "summary": "Wird das Leck im Versorgungssystem am Boden rasch behoben, könnte der Testflug der Megarakete am Montag stattfinden. SpaceX will erstmals versuchen, beide Stufen von Starship aufzufangen, die das Unte ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.t-x2xmrQP9_pa-jhe9QdDg&pid=News"
-  },
-  {
-   "id": "45e7573eedf2548e",
-   "title": "SpaceX bricht Starship-Start nach einem Treibstoffleck ab",
-   "url": "https://winfuture.de/news,163469.html",
-   "source": "WinFuture.de",
-   "topic": "spacex",
-   "published": "2026-12-20T21:29:00Z",
-   "fetchedAt": "2026-12-21T19:05:19Z",
-   "summary": "Der letzte für dieses Jahr geplante Testflug der Großrakete Starship musste aufgrund massiver Probleme rund 20 Minuten vor dem Abheben gestoppt werden. Doch der nächste Versuch zum Einfangen beider ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.1xe0NTVoeGj7tZDkOSAuiQ&pid=News"
   }
  ]
 }
