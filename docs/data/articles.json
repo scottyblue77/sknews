@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T15:05:33Z",
+ "generatedAt": "2026-12-30T15:10:14Z",
  "articles": [
   {
    "id": "13dabf82b7e360d1",
@@ -771,6 +771,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "6c1416d5c794ee3a",
+   "title": "Lunarlink: SpaceX plant 605 Satelliten für den Mond",
+   "url": "https://www.golem.de/news/lunarlink-spacex-plant-605-satelliten-fuer-den-mond-2612-216842.html",
+   "source": "Golem.de",
+   "topic": "spacex",
+   "published": "2026-12-29T18:01:00Z",
+   "fetchedAt": "2026-12-30T15:10:14Z",
+   "summary": "SpaceX will ein großes Satelliten-Kommunikationsnetz für den Mond und den Raum zwischen Erde und Mond aufbauen. Ein Antrag zeigt die Pläne.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ibkOfABIxReFhBWVdJupPQ&pid=News"
   },
   {
    "id": "dbe184e657342a4e",
@@ -11650,21 +11665,6 @@
     "S&P 500"
    ],
    "image": "https://www.bing.com/th?id=ONUT.GKRXP7WP1eigV-GBYle4sQ&pid=News"
-  },
-  {
-   "id": "8283b71a6ee79108",
-   "title": "SpaceX fordert die Abschaffung des ländlichen Breitbandprogramms der USA unter Verweis auf Starlink.",
-   "url": "https://de.qz.com/spacex-cancel-bead-rural-broadband-starlink-122126",
-   "source": "de.qz",
-   "topic": "spacex",
-   "published": "2026-12-21T05:20:00Z",
-   "fetchedAt": "2026-12-21T15:05:22Z",
-   "summary": "SpaceX sagt, dass Starlink das 42,5 Milliarden Dollar schwere BEAD-Programm überflüssig gemacht hat, da Senatsdemokraten behaupten, dass die Regeln geändert wurden, um es zu begünstigen.",
-   "via": "Suche: Starlink",
-   "matched": [
-    "Starlink"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.LclGfkI2WF-yl77agudNVQ&pid=News"
   }
  ]
 }
