@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T03:05:32Z",
+ "generatedAt": "2026-12-31T04:05:37Z",
  "articles": [
   {
    "id": "dbba660915ff11b0",
@@ -238,6 +238,21 @@
    ],
    "image": "https://www.blocktrainer.de/fileadmin/_processed_/f/3/csm_Blocktrainer_logo_4_3_grau_49d873d29a.jpg",
    "imgTried": true
+  },
+  {
+   "id": "4f5f9e2fdde2a637",
+   "title": "SpaceX Aktie: SoftBank holt Starlink aufs Handy in Japan",
+   "url": "https://www.finanztrends.de/news/spacex-aktie-softbank-holt-starlink-aufs-handy-in-japan/",
+   "source": "Finanztrends",
+   "topic": "spacex",
+   "published": "2026-12-30T16:00:00Z",
+   "fetchedAt": "2026-12-31T04:05:37Z",
+   "summary": "SpaceX brachte 24 Starlink-V3-Satelliten ins All; erstmals wurden Ober- und Unterstufe einer Orbitalrakete geborgen.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.yxbtAb5kEd5s80PEIBqcng&pid=News"
   },
   {
    "id": "c3dc341a3a97f32f",
@@ -11614,21 +11629,6 @@
    ],
    "image": "https://static.news.bitcoin.com/wp-content/uploads/2025/05/bitcoincom_news_meta_new-1024x514.png",
    "imgTried": true
-  },
-  {
-   "id": "5f5b2ef0a63e53cd",
-   "title": "Aktien Frankfurt: Dax setzt Weihnachtsrally fort",
-   "url": "https://www.cash.ch/news/aktien-frankfurt-dax-setzt-weihnachtsrally-fort-994473",
-   "source": "cash",
-   "topic": "aktien",
-   "published": "2026-12-21T13:30:00Z",
-   "fetchedAt": "2026-12-22T11:05:38Z",
-   "summary": "Der Dax hat am Dienstag seine Weihnachtsrally fortgesetzt. Gegen Mittag gewann der deutsche Leitindex noch 0,74 Prozent auf 25.978 Punkte, nachdem er zuvor bis auf 26.069 Zähler geklettert war. Das Pl ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.XEYhz4i8MrAWsCuKPWna0w&pid=News"
   }
  ]
 }
