@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T19:05:08Z",
+ "generatedAt": "2026-12-31T20:05:26Z",
  "articles": [
   {
    "id": "5c5ea5c1e80af8a7",
@@ -270,6 +270,21 @@
     "Bitcoin"
    ],
    "image": "https://www.bing.com/th?id=ONUT.DXa1IR1IlWUGnQhAOWuM4g&pid=News"
+  },
+  {
+   "id": "3ed243de550e55bb",
+   "title": "Ethereum zieht beim DEX-Handel erstmals seit über zwei Jahren an Solana vorbei. Warum das weniger an Ethereum liegt, als es scheint.",
+   "url": "https://www.btc-echo.de/kategorie/kryptowaehrungen/",
+   "source": "BTC-ECHO",
+   "topic": "crypto",
+   "published": "2026-12-31T06:10:00Z",
+   "fetchedAt": "2026-12-31T20:05:26Z",
+   "summary": "Aktuelle Nachrichten zum Thema Kryptowährungen. Deutschsprachige News zu Bitcoin, Blockchain & Kryptowährungen auf BTC-ECHO.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.cC_VunOVrkcYMNc-9tw7fA&pid=News"
   },
   {
    "id": "f415098fecd056db",
@@ -11614,19 +11629,6 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.UPOJxetSV4Jz2B3YKolu3Q&pid=News"
-  },
-  {
-   "id": "4222c7213e8ddb32",
-   "title": "US Congress passes bill to ban prediction market bets on war, death",
-   "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-21T21:40:33Z",
-   "fetchedAt": "2026-12-21T22:05:21Z",
-   "summary": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD48WX0YKC8R7W4934YD8H5/top-10-congresspeople-involved-in-crypto1.png"
   }
  ]
 }
