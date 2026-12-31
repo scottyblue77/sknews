@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-31T05:05:30Z",
+ "generatedAt": "2026-12-31T06:05:32Z",
  "articles": [
+  {
+   "id": "f415098fecd056db",
+   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-31T05:09:07Z",
+   "fetchedAt": "2026-12-31T06:05:32Z",
+   "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB57QW1ECTR8D4DR70DA48GQ/stone-volatility-instability-balance-crypto-market-unstable-bitcoin-coin.jpg"
+  },
   {
    "id": "dbba660915ff11b0",
    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
@@ -253,6 +266,21 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.yxbtAb5kEd5s80PEIBqcng&pid=News"
+  },
+  {
+   "id": "a9f41dba9ab422fd",
+   "title": "Tesla FSD: Südkorea plant eigene Sicherheitsprüfung",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-fsd-suedkorea-eigene-sicherheitspruefung",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-30T16:00:00Z",
+   "fetchedAt": "2026-12-31T06:05:32Z",
+   "summary": "Südkorea bereitet eine eigene Sicherheitsprüfung für Teslas Fahrerassistenzsystem FSD vor. Dabei sollen die zuständigen Behörden untersuchen, wie zuverlässig das System auf koreanischen Straßen ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.7wjQ0ExVHufqufMu_wh5WA&pid=News"
   },
   {
    "id": "c3dc341a3a97f32f",
@@ -11602,32 +11630,6 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/d1085fe8606f/w4750h2672x0y554/202612/7485dd55-107e-4a6c-8096-294e60ac27d5/duerr-werk-in-bietigheim.webp"
-  },
-  {
-   "id": "80f21f926e18228d",
-   "title": "Aptos community approves post-quantum signatures with 100% support",
-   "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-21T13:51:00Z",
-   "fetchedAt": "2026-12-21T14:05:28Z",
-   "summary": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg"
-  },
-  {
-   "id": "b72d3149ed642107",
-   "title": "Telekom plant riesiges KI-Rechenzentrum",
-   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
-   "source": "tagesschau.de",
-   "topic": "aktien",
-   "published": "2026-12-21T13:45:06Z",
-   "fetchedAt": "2026-12-21T14:05:28Z",
-   "summary": "Auch in Europa denken Unternehmen und Politik mit Blick auf Künstliche Intelligenz mittlerweile in größeren Dimensionen. Die Deutsche Telekom will nun in Bayern ihre erste \"KI-Gigafactory\" errichten.",
-   "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
-   "matched": [],
-   "image": "https://images.tagesschau.de/image/49cbe0d7-0885-4b36-982d-f2feae967104/AAABopgNFU0/AAABnSSvrFg/16x9-big/telekom-248.jpg?width=1920"
   }
  ]
 }
