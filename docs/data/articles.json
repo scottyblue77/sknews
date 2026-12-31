@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-31T00:05:31Z",
+ "generatedAt": "2026-12-31T01:05:32Z",
  "articles": [
+  {
+   "id": "a78bd5f80bd598b0",
+   "title": "Tesla tops Consumer Reports owner satisfaction ranking as Musk says owners are the happiest",
+   "url": "https://www.teslarati.com/tesla-consumer-reports-owner-satisfaction/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2026-12-31T00:56:58Z",
+   "fetchedAt": "2026-12-31T01:05:32Z",
+   "summary": "Tesla topped the Consumer Reports owner satisfaction ranking with 86% saying they would buy again. The post Tesla tops Consumer Reports owner satisfaction ranking as Musk says owners are the happiest appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybertruck-consumer-reports-owner-satisfaction.jpg"
+  },
   {
    "id": "7029620ae29f3dc0",
    "title": "US agencies name cryptographic algorithms at risk from AI advances",
@@ -196,6 +209,22 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg"
+  },
+  {
+   "id": "e4b56aa25091da29",
+   "title": "US-Behörden konkretisieren Kryptografie-Warnung – Bitcoin-Upgrade nimmt Gestalt an",
+   "url": "https://www.blocktrainer.de/",
+   "source": "blocktrainer",
+   "topic": "crypto",
+   "published": "2026-12-30T16:00:00Z",
+   "fetchedAt": "2026-12-31T01:05:32Z",
+   "summary": "Das Blocktrainer-Team liefert sachliche und fundierte Aufklärungsarbeit rund um die Themen Bitcoin und Wirtschaft. Durch den ...",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.blocktrainer.de/fileadmin/_processed_/f/3/csm_Blocktrainer_logo_4_3_grau_49d873d29a.jpg",
+   "imgTried": true
   },
   {
    "id": "c3dc341a3a97f32f",
@@ -11599,34 +11628,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg"
-  },
-  {
-   "id": "1979fa2215787fa3",
-   "title": "Aktien: Was Strategen 2027 für den Dax erwarten",
-   "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/aktien-was-strategen-2027-fuer-den-dax-erwarten/100274059.html",
-   "source": "Handelsblatt",
-   "topic": "aktien",
-   "published": "2026-12-21T12:47:00Z",
-   "fetchedAt": "2026-12-22T10:05:21Z",
-   "summary": "19 von 20 Banken und Fondshäusern rechnen 2027 damit, dass der deutsche Leitindex steigt. Dennoch gibt es nicht nur Optimismus für den Dax – eine Bank erwartet einen Absturz von rund 14 Prozent.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.AluBCeISFIyPfSxZ1ZBbTg&pid=News"
-  },
-  {
-   "id": "f3ba88883291d336",
-   "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-   "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-21T12:14:52Z",
-   "fetchedAt": "2026-12-21T13:05:21Z",
-   "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png"
   }
  ]
 }
