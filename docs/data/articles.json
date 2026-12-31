@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-31T02:05:47Z",
+ "generatedAt": "2026-12-31T02:42:16Z",
  "articles": [
+  {
+   "id": "dbba660915ff11b0",
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-31T02:14:05Z",
+   "fetchedAt": "2026-12-31T02:42:16Z",
+   "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg"
+  },
   {
    "id": "a78bd5f80bd598b0",
    "title": "Tesla tops Consumer Reports owner satisfaction ranking as Musk says owners are the happiest",
@@ -760,6 +773,21 @@
    "via": "https://www.manager-magazin.de/finanzen/index.rss",
    "matched": [],
    "image": "https://cdn.prod.www.manager-magazin.de/images/b2e87c83-3b9b-4393-9d95-a6efe12f36db_w520_r2.08_fpx51.34_fpy49.jpg"
+  },
+  {
+   "id": "6565c6de96a1f8ec",
+   "title": "NSA macht ernst: Gängige Verschlüsselung hat nur noch ein Jahr",
+   "url": "https://www.trendingtopics.eu/nsa-verschluesselung-frist-2027/",
+   "source": "Trending Topics",
+   "topic": "crypto",
+   "published": "2026-12-30T05:01:00Z",
+   "fetchedAt": "2026-12-31T02:42:16Z",
+   "summary": "Die NSA nennt erstmals gefährdete Verschlüsselung: DSA, alte Diffie-Hellman-Gruppen, Pairings und 256-Bit-Kurven. Welche Fristen jetzt gelten.",
+   "via": "Suche: Ethereum",
+   "matched": [
+    "Ethereum"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.xSh5WdmBUItwCvN25ETTGA&pid=News"
   },
   {
    "id": "b443a499ebf07ec3",
@@ -11601,35 +11629,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.XEYhz4i8MrAWsCuKPWna0w&pid=News"
-  },
-  {
-   "id": "6e9f4a22ee07e281",
-   "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-   "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-21T13:28:07Z",
-   "fetchedAt": "2026-12-21T14:05:28Z",
-   "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg"
-  },
-  {
-   "id": "650017daa39a601f",
-   "title": "Tesla Aktie News: Tesla tendiert am Montagabend nahe Vortagesschluss",
-   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-20-04-2026-14752043",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-12-21T13:12:00Z",
-   "fetchedAt": "2026-12-21T22:05:21Z",
-   "summary": "Die Aktie von Tesla gehört am Dienstagabend zu den Verlustbringern des Tages. Der Tesla-Aktie ging im NASDAQ-Handel die Puste aus.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
