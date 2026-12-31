@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-31T12:05:47Z",
+ "generatedAt": "2026-12-31T13:05:27Z",
  "articles": [
+  {
+   "id": "642ed9209d91e874",
+   "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+   "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-31T12:40:29Z",
+   "fetchedAt": "2026-12-31T13:05:27Z",
+   "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6R6HFGR0ZQXJ31EX11P2NV5/hi-how-zachxbt-traced-a-31m-bitcoin-donation-to-a-flagged-wallet.jpg"
+  },
+  {
+   "id": "172e1715872f81f7",
+   "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+   "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-31T12:30:00Z",
+   "fetchedAt": "2026-12-31T13:05:27Z",
+   "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3HKT9R7TBFZATB2WWRT2AW/license-approved.jpg"
+  },
   {
    "id": "35bb8fe9c1ef6787",
    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
@@ -65,6 +91,36 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB57QW1ECTR8D4DR70DA48GQ/stone-volatility-instability-balance-crypto-market-unstable-bitcoin-coin.jpg"
+  },
+  {
+   "id": "9b1d08e486a902cd",
+   "title": "2027 bringen Mercedes, BMW und Tesla das automatisierte Auto nach Europa",
+   "url": "https://www.msn.com/de-de/nachrichten/other/2027-bringen-mercedes-bmw-und-tesla-das-automatisierte-auto-nach-europa/ar-AA2kFTs2",
+   "source": "Wirtschaftswoche via MSN",
+   "topic": "tesla",
+   "published": "2026-12-31T04:40:29Z",
+   "fetchedAt": "2026-12-31T13:05:27Z",
+   "summary": "2027 bringen Mercedes, BMW und Tesla das automatisierte Auto nach Europa ...",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.1qAovI7ICaP0AR024MBZTw&pid=News"
+  },
+  {
+   "id": "283979b688b39428",
+   "title": "Bitcoin-Kurs erholt sich: Hoffnung auf Schutz gegen Quantencomputer",
+   "url": "https://www.heise.de/news/Bitcoin-Kurs-erholt-sich-Hoffnung-auf-Schutz-gegen-Quantencomputer-11574029.html",
+   "source": "heise online",
+   "topic": "crypto",
+   "published": "2026-12-31T04:33:00Z",
+   "fetchedAt": "2026-12-31T13:05:27Z",
+   "summary": "Wegen der Angst vor Quantencomputern war der Bitcoin Anfang Dezember deutlich gefallen. Nun stieg der Kurs wieder auf über 50.000 Dollar.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.yeg5ouKK4CCv-vmOMVIBOw&pid=News"
   },
   {
    "id": "0e94078a3f67727a",
@@ -411,6 +467,22 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.7wjQ0ExVHufqufMu_wh5WA&pid=News"
+  },
+  {
+   "id": "8a2e5dd8f5a9cd88",
+   "title": "Vanguard S&P 500 UCITS ETF (Dist)",
+   "url": "https://extraetf.com/de/etf-profile/IE00B3XXRP09",
+   "source": "extraetf",
+   "topic": "aktien",
+   "published": "2026-12-30T16:00:00Z",
+   "fetchedAt": "2026-12-31T13:05:27Z",
+   "summary": "Ich bin einverstanden, dass mich die Isarvest GmbH (Verlag), Ickstattstraße 7, 80469 München, per E-Mail auf interessante ...",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://extraetf.com/assets/images/pages/etf-profile-extraetf.png",
+   "imgTried": true
   },
   {
    "id": "c3dc341a3a97f32f",
@@ -11553,78 +11625,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACMNQ2X1GV2SFSH6XYBPNVY/hi-what-is-ransomware-in-crypto-bitcoin.png"
-  },
-  {
-   "id": "d3de8e3b062581c4",
-   "title": "SpaceX shares arrive in kids’ Trump Accounts, Musk says more on the way",
-   "url": "https://www.teslarati.com/spacex-shares-arrive-in-kids-trump-accounts-musk-says-more-on-the-way/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-21T16:47:20Z",
-   "fetchedAt": "2026-12-21T17:05:21Z",
-   "summary": "SpaceX shares have begun arriving in children’s Trump Accounts, and Elon Musk says the deposits will continue each month as more families claim their accounts. Parents have reported seeing the shares appear in recent days, confirming the first wave of a broader distribution tied ",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2025/03/Elon-Musk-Trump-Tesla-White-House-4-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "c31c3093da911fe3",
-   "title": "SpaceX: Greifarme fangen untere Raketenstufe bei Testflug wieder auf",
-   "url": "https://www.msn.com/de-de/nachrichten/other/spacex-greifarme-fangen-untere-raketenstufe-bei-testflug-wieder-auf/ar-AA2k57Rp",
-   "source": "ZEIT ONLINE via MSN",
-   "topic": "spacex",
-   "published": "2026-12-21T16:38:00Z",
-   "fetchedAt": "2026-12-22T01:25:25Z",
-   "summary": "SpaceX hat eine weitere Starship-Rakete in eine Umlaufbahn geschickt. Greifarme sollen erstmals zwei Stufen auffangen. Elon Musks Unternehmen hofft auf einen Meilenstein.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.mMvGC2RnfImfJ5mi7eVLfw&pid=News"
-  },
-  {
-   "id": "d55404b99b123b7a",
-   "title": "EQS-News: Bitmine Immersion Technologies, Inc.: Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY ...",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70450111-eqs-news-bitmine-immersion-technologies-inc-bitmine-immersion-technologies-bmnr-kuendigt-die-post-quantum-institutional-alliance-mit-anchorage-di-022.htm",
-   "source": "FinanzNachrichten.de",
-   "topic": "crypto",
-   "published": "2026-12-21T16:37:00Z",
-   "fetchedAt": "2026-12-22T14:05:43Z",
-   "summary": "EQS-News: Bitmine Immersion Technologies, Inc. / Schlagwort(e): Vereinbarung Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital ...",
-   "via": "Suche: Ethereum",
-   "matched": [
-    "Ethereum"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Prfs9klC2SyN2nQH3ybJ5Q&pid=News"
-  },
-  {
-   "id": "641f4f23429a4a94",
-   "title": "Starship Flight 16 aims to catch both booster and ship for the first time in history",
-   "url": "https://www.teslarati.com/spacex-starship-flight-16-launch-retry/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-21T16:31:03Z",
-   "fetchedAt": "2026-12-21T17:05:21Z",
-   "summary": "SpaceX will retry the Starship Flight 16 launch today after its Sunday propellant leak scrub. The post Starship Flight 16 aims to catch both booster and ship for the first time in history appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/spacex-starship-flight-16-launch-retry-starbase.jpg"
-  },
-  {
-   "id": "a0abc0cbf66960f0",
-   "title": "305er-Gear per Quest! 6 zusätzliche Chancen auf T-Set! Bis zu 40% mehr EP! Diese Woche in WoW",
-   "url": "https://www.msn.com/de-at/nachrichten/other/305er-gear-per-quest-6-zus%C3%A4tzliche-chancen-auf-t-set-bis-zu-40-mehr-ep-diese-woche-in-wow/vi-AA2k532g",
-   "source": "YouTube via MSN",
-   "topic": "wow",
-   "published": "2026-12-21T16:25:02Z",
-   "fetchedAt": "2026-12-22T01:25:25Z",
-   "summary": "Wir gucken uns in diesem Video an, welche Dinge ihr in der aktuellen id von World of Warcraft: Midnight erledigen solltet. ► Abo und Like nicht vergessen! ********************************************* ...",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.fH69oA_RtNXV3OBCFogMLg&pid=News"
   }
  ]
 }
