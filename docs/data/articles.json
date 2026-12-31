@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-31T17:05:08Z",
+ "generatedAt": "2026-12-31T18:05:08Z",
  "articles": [
+  {
+   "id": "4ff0f9dbeaa6cb7a",
+   "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+   "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-31T17:32:01Z",
+   "fetchedAt": "2026-12-31T18:05:08Z",
+   "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6B3FBDNEDC8A5Q6QTJ173V/article-covers-256252-bitcoin-taco-pumps-71k-oil-crashes-trump-pauses-iran-strikes-960x640.webp"
+  },
+  {
+   "id": "0b7dfd0c20d333ea",
+   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+   "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-31T16:59:29Z",
+   "fetchedAt": "2026-12-31T18:05:08Z",
+   "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png"
+  },
   {
    "id": "716f8769f8d2c763",
    "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
@@ -104,6 +130,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/5bcc1ec0758f/w8115h4565x0y423/202611/b729e07e-ae80-43a9-810d-3aa77a12a4a5/die-deutsche-bank-hat-2026.webp"
+  },
+  {
+   "id": "7067110e980bf45e",
+   "title": "Bitcoin-Achterbahn zum Jahresende: Kurs schießt hoch und fällt wieder zurück",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/bitcoin-achterbahn-zum-jahresende-kurs-schie%C3%9Ft-hoch-und-f%C3%A4llt-wieder-zur%C3%BCck/ar-AA2kH1BP",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-31T09:26:35Z",
+   "fetchedAt": "2026-12-31T18:05:08Z",
+   "summary": "Zwischen Quantencomputer-Sorgen, Short-Eindeckungen und dünnem Jahresendgeschäft schwankt die Kryptowährung heftig – was steckt dahinter?",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.DXa1IR1IlWUGnQhAOWuM4g&pid=News"
   },
   {
    "id": "7e74e8609a5574e4",
@@ -443,6 +484,19 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3VAPX3HA5BQFN72SC8YN9E/hi-what-is-brain-chip.png"
   },
   {
+   "id": "97502d932b18d5d0",
+   "title": "Ende von Lufthansa Cityline: Die Kündigung kam zum Fest",
+   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/lufthansa-cityline-kuendigungen-vor-weihnachten-und-sorgen-der-piloten-201815382.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2026-12-30T18:55:22Z",
+   "fetchedAt": "2026-12-31T18:05:08Z",
+   "summary": "Das Aus für den Lufthansa-Betrieb Cityline ist besiegelt. Flugbegleitern, die eine Option nicht annahmen, wurde gekündigt. Auch Cityline-Piloten sind in Sorge – zumal eine Altersteilzeitregelung zum Problem wird.",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/112940a50c61/w4761h2678x382y0/202612/97588a1a-d75b-4fae-968b-8c4afea7bff1/cityline-schliessung-300.webp"
+  },
+  {
    "id": "cd7b7b584037de61",
    "title": "PvP Journey Track Preview in Patch 12.2 - Legacy Elite Sets, Twilight Gladiator's Transmog",
    "url": "https://www.wowhead.com/news=384361/pvp-journey-track-preview-in-patch-12-2-legacy-elite-sets-twilight-gladiators",
@@ -561,7 +615,8 @@
    "summary": "SpaceX brachte 24 Starlink-V3-Satelliten ins All; erstmals wurden Ober- und Unterstufe einer Orbitalrakete geborgen.",
    "via": "Suche: SpaceX Starship",
    "matched": [
-    "SpaceX Starship"
+    "SpaceX Starship",
+    "Starlink"
    ],
    "image": "https://www.bing.com/th?id=ONUT.yxbtAb5kEd5s80PEIBqcng&pid=News"
   },
@@ -11570,64 +11625,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACSHJFDVRYBHBTFJS867YJJ/ethereum-sign-removed.jpeg"
-  },
-  {
-   "id": "d94a6e4a905dde90",
-   "title": "FSD Supervised: Tesla führt Assisted Driving in Deutschland ein",
-   "url": "https://www.golem.de/news/fsd-supervised-tesla-fuehrt-assisted-driving-in-deutschland-ein-2612-216673.html",
-   "source": "Golem.de",
-   "topic": "tesla",
-   "published": "2026-12-21T19:15:00Z",
-   "fetchedAt": "2026-12-22T16:46:31Z",
-   "summary": "Das jüngst umbenannte FSD Supervised kommt nach Deutschland: Tesla Assisted Driving wurde die Zulassung erteilt.",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.-Zi2cJOCDeYh-OumKVy25A&pid=News"
-  },
-  {
-   "id": "ff9dc98cf289abde",
-   "title": "DAX-Wert mit über 50% Kurspotenzial: So schätzen Analysten die Lage ein",
-   "url": "https://www.boerse-online.de/nachrichten/aktien/dax-wert-mit-ueber-50-kurspotenzial-so-schaetzen-analysten-die-lage-ein-20477076.html",
-   "source": "BÖRSE ONLINE",
-   "topic": "aktien",
-   "published": "2026-12-21T19:15:00Z",
-   "fetchedAt": "2026-12-22T16:46:31Z",
-   "summary": "Infineon profitiert von der KI-Revolution, steigert 2026 den Umsatz mit Rechenzentren auf 4 Milliarden Euro. Analysten sehen großes Kurspotenzial von 60%.",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.9U6JQLbfF8cEHDMySyyRuA&pid=News"
-  },
-  {
-   "id": "92b99444d8cad51d",
-   "title": "WoW: Blizzard entschädigt Spieler mit zusätzlichen Bonuswürfen",
-   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/wow-midnight-bonuswurf-1563121/",
-   "source": "PC Games",
-   "topic": "wow",
-   "published": "2026-12-21T19:00:00Z",
-   "fetchedAt": "2026-12-22T16:05:26Z",
-   "summary": "Ein ärgerlicher Bug brachte einige Spieler in WoW Midnight um ihre verdienten Bonuswürfe. Zum kommenden ID-Wechsel macht Blizzard den Fehler wieder gut.",
-   "via": "Suche: World of Warcraft Midnight",
-   "matched": [
-    "World of Warcraft Midnight"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.bk86OJUUwk_OAXo3kaIsVg&pid=News"
-  },
-  {
-   "id": "7aa48024bdfa544e",
-   "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-   "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-21T18:26:41Z",
-   "fetchedAt": "2026-12-21T18:57:27Z",
-   "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACTJRXCKP8VF41FCJQKE949/hi-how-to-buy-ethereum-with-bitmine.png"
   }
  ]
 }
