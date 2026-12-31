@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T09:05:31Z",
+ "generatedAt": "2026-12-31T10:05:32Z",
  "articles": [
   {
    "id": "7e74e8609a5574e4",
@@ -65,6 +65,22 @@
    "via": "https://www.teslarati.com/feed/",
    "matched": [],
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybertruck-consumer-reports-owner-satisfaction.jpg"
+  },
+  {
+   "id": "0bef588762bb19cc",
+   "title": "Digitalwährungen im Fokus: So bewegen sich Bitcoin & Co. am Vormittag",
+   "url": "https://www.msn.com/de-de/nachrichten/other/digitalw%C3%A4hrungen-im-fokus-so-bewegen-sich-bitcoin-co-am-vormittag/ar-AA2kEGLU",
+   "source": "finanzen.net via MSN",
+   "topic": "crypto",
+   "published": "2026-12-31T00:48:20Z",
+   "fetchedAt": "2026-12-31T10:05:32Z",
+   "summary": "Digitalwährungen im Fokus: So bewegen sich Bitcoin & Co. am Donnerstagvormittag.",
+   "via": "Suche: Bitcoin",
+   "matched": [
+    "Bitcoin"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "7029620ae29f3dc0",
@@ -415,6 +431,21 @@
     "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.i3xoMCRkm5iO4XLX3LE3pA&pid=News"
+  },
+  {
+   "id": "18cd069c16ef9f89",
+   "title": "Tesla: Cybercab fährt 80 km/h, im Winter und bei Regen gar nicht",
+   "url": "https://www.golem.de/news/tesla-cybercab-faehrt-80-km-h-im-winter-und-bei-regen-gar-nicht-2612-216853.html",
+   "source": "Golem.de",
+   "topic": "tesla",
+   "published": "2026-12-30T12:39:00Z",
+   "fetchedAt": "2026-12-31T10:05:32Z",
+   "summary": "Der Youtuber MKBHD ist einer der ersten Kunden des Tesla Cybercab. Laut einer eigenen Wette muss er sich eventuell den Kopf rasieren.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT._mJNT422z0MCWZskCrqPIw&pid=News"
   },
   {
    "id": "05900baa4f705923",
@@ -11595,38 +11626,6 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.89oDODzmHbrvqme6kAbwAw&pid=News"
-  },
-  {
-   "id": "5211f7ee3d3a908b",
-   "title": "S&P 500-ETFs",
-   "url": "https://www.finanzen100.de/etf/benchmark/sp-500-etf/",
-   "source": "Finanzen100",
-   "topic": "aktien",
-   "published": "2026-12-21T14:35:00Z",
-   "fetchedAt": "2026-12-22T05:05:22Z",
-   "summary": "Der Aktienindex S&P 500 umfasst die Aktien der 500 größten börsennotierten US-Unternehmen. Er wird von der Ratingagentur ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "86180b106f32d40b",
-   "title": "Nachrichten»Tesla-Aktie: Deutsche Bank sieht steigende Q4-Auslieferungen",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70443598-tesla-aktie-deutsche-bank-sieht-steigende-q4-auslieferungen-046.htm",
-   "source": "FinanzNachrichten.de",
-   "topic": "aktien",
-   "published": "2026-12-21T14:15:00Z",
-   "fetchedAt": "2026-12-21T23:05:18Z",
-   "summary": "AUSTIN, Texas (IT-Times) - Der kalifornische Elektroauto-Hersteller Tesla hat einen Research-Bericht von der Deutschen Bank erhalten, wobei für das vierte Quartal mit einem Absatzwachstum gerechnet wi ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.finanznachrichten.de/content/g/fb.png",
-   "imgTried": true
   }
  ]
 }
