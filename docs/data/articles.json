@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T01:05:32Z",
+ "generatedAt": "2026-12-31T02:05:47Z",
  "articles": [
   {
    "id": "a78bd5f80bd598b0",
@@ -333,6 +333,22 @@
     "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.i3xoMCRkm5iO4XLX3LE3pA&pid=News"
+  },
+  {
+   "id": "05900baa4f705923",
+   "title": "Tesla Aktie News: Tesla wird am Mittwochabend ausgebremst",
+   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-02-12-2026-14752043",
+   "source": "Finanzen",
+   "topic": "aktien",
+   "published": "2026-12-30T12:23:00Z",
+   "fetchedAt": "2026-12-31T02:05:47Z",
+   "summary": "Zu den bestplatzierten Aktien des Tages zählt am Freitagabend der Anteilsschein von Tesla. Zuletzt wies die Tesla-Aktie Gewinne aus.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "cc17d3c4cdd7f500",
@@ -787,6 +803,21 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.BzV8lRj7xbWsbl0U9piSnQ&pid=News"
+  },
+  {
+   "id": "1fffe50c378fb862",
+   "title": "Tesla Cybercab: Miami-Flotte wächst nach langen Wartezeiten",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-cybercab-miami-flotte-wartezeiten-ausbau",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2026-12-30T02:15:00Z",
+   "fetchedAt": "2026-12-31T02:05:47Z",
+   "summary": "Teslas Cybercab-Dienst ist in Miami offenbar deutlich stärker gefragt, als es die anfängliche Flottengröße zulässt. Berichten von Fahrgästen zufolge lagen die Wartezeiten an den ersten Tagen häufig ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.2zccREp_61LtIUh9wv46mA&pid=News"
   },
   {
    "id": "eb2930f6ee6cdb99",
@@ -11599,35 +11630,6 @@
    ],
    "image": "",
    "imgTried": true
-  },
-  {
-   "id": "c1b47639d9010352",
-   "title": "S&P 500 steigt und macht Dezemberverlust wett",
-   "url": "https://www.msn.com/de-de/nachrichten/other/s-p-500-steigt-und-macht-dezemberverlust-wett/ar-AA2k4ZzV",
-   "source": "Deutsche Wirtschafts Nachrichten via MSN",
-   "topic": "aktien",
-   "published": "2026-12-21T13:09:23Z",
-   "fetchedAt": "2026-12-21T22:05:21Z",
-   "summary": "Was Anleger aus der jüngsten Marktbewegung mitnehmen sollten ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "4e249b8bcd156c5f",
-   "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-   "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-21T12:53:55Z",
-   "fetchedAt": "2026-12-21T13:05:21Z",
-   "summary": "The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg"
   }
  ]
 }
