@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T11:05:31Z",
+ "generatedAt": "2026-12-31T12:05:47Z",
  "articles": [
   {
    "id": "35bb8fe9c1ef6787",
@@ -65,6 +65,38 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB57QW1ECTR8D4DR70DA48GQ/stone-volatility-instability-balance-crypto-market-unstable-bitcoin-coin.jpg"
+  },
+  {
+   "id": "0e94078a3f67727a",
+   "title": "SpaceX: Hat das Starship den Heiligen Gral der Raumfahrt gefunden?",
+   "url": "https://www.golem.de/news/spacex-hat-das-starship-den-heiligen-gral-der-raumfahrt-gefunden-2612-216840.html",
+   "source": "Golem.de",
+   "topic": "spacex",
+   "published": "2026-12-31T04:01:00Z",
+   "fetchedAt": "2026-12-31T12:05:47Z",
+   "summary": "SpaceX will mit nur einem Flug schnelle und vollständige Wiederverwendung gezeigt haben und schweigt über Probleme und Geschäftsmodelle.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "",
+   "imgTried": true
+  },
+  {
+   "id": "656eb612cdecf018",
+   "title": "Zu wenig Schub kann Leistungsdefizit des Starship erklären",
+   "url": "https://www.golem.de/news/spacex-hat-das-starship-den-heiligen-gral-der-raumfahrt-gefunden-2612-216840-2.html",
+   "source": "Golem.de",
+   "topic": "spacex",
+   "published": "2026-12-31T02:59:00Z",
+   "fetchedAt": "2026-12-31T12:05:47Z",
+   "summary": "SpaceX will mit nur einem Flug schnelle und vollständige Wiederverwendung gezeigt haben und schweigt über Probleme und Geschäftsmodelle.",
+   "via": "Suche: SpaceX Starship",
+   "matched": [
+    "SpaceX Starship"
+   ],
+   "image": "",
+   "imgTried": true
   },
   {
    "id": "dbba660915ff11b0",
@@ -1021,6 +1053,21 @@
    "image": "https://www.bing.com/th?id=ONUT.qwoJs9k4RqDocd2aykV8eA&pid=News"
   },
   {
+   "id": "18ae362bda832b3b",
+   "title": "DAX - Viertes Plusjahr in der Folge so gut wie sicher",
+   "url": "https://www.wallstreet-online.de/nachricht/21902274-dax-viertes-plusjahr-folge-gut",
+   "source": "wallstreet-online",
+   "topic": "aktien",
+   "published": "2026-12-30T04:31:00Z",
+   "fetchedAt": "2026-12-31T12:05:47Z",
+   "summary": "/* Optional: Webfont nachladen. In Outlook wird das ignoriert, dort greift der Fallback Arial. */ @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;700&display=swap'); Trend ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.DilQdNN6RCMEImawU-nmXA&pid=News"
+  },
+  {
    "id": "7b0614c358462dd1",
    "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
    "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1136,6 +1183,21 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.6pTcTRpcNLYczLKwzmiucw&pid=News"
+  },
+  {
+   "id": "3d790acfa9a89c7d",
+   "title": "Elon Musks Cybercab ist da – erste Besitzer entdecken Schwächen am 30.000-Dollar-Tesla",
+   "url": "https://de.finance.yahoo.com/nachrichten/elon-musks-cybercab-erste-besitzer-141050852.html",
+   "source": "Yahoo Finanzen",
+   "topic": "tesla",
+   "published": "2026-12-30T01:10:00Z",
+   "fetchedAt": "2026-12-31T12:05:47Z",
+   "summary": "Teslas neue Cybercabs rollen zu ihren ersten privaten Besitzern, und mit ihnen kommen die – eher gemischten – ersten Urteile.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.pbDvDrgelru0mnBADuMeuQ&pid=News"
   },
   {
    "id": "ea986367147818e4",
@@ -11563,66 +11625,6 @@
     "World of Warcraft Midnight"
    ],
    "image": "https://www.bing.com/th?id=ONUT.fH69oA_RtNXV3OBCFogMLg&pid=News"
-  },
-  {
-   "id": "dcf3d5666a9f57cd",
-   "title": "Starship zu Testflug gestartet: SpaceX will erstmals beide Stufen einfangen",
-   "url": "https://www.msn.com/de-de/technik/weltraumforschung/starship-zu-testflug-gestartet-spacex-will-erstmals-beide-stufen-einfangen/ar-AA2k4Asc",
-   "source": "AFP via MSN",
-   "topic": "spacex",
-   "published": "2026-12-21T16:25:00Z",
-   "fetchedAt": "2026-12-22T14:05:43Z",
-   "summary": "Mit einem Tag Verzögerung ist die Starship-Rakete des US-Raumfahrtunternehmens SpaceX zu einem womöglich wegweisenden Testflug gestartet. Starship ist mit einer Höhe von 124 Metern die größte und leis ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.se8bF9GVF5hDvVCa7oA6og&pid=News"
-  },
-  {
-   "id": "35c5a2599d5d19bd",
-   "title": "Tesla Assisted Driving gets its newest approval in Europe",
-   "url": "https://www.teslarati.com/tesla-assisted-driving-newest-approval-europe-switzerland/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-21T16:00:55Z",
-   "fetchedAt": "2026-12-21T16:05:21Z",
-   "summary": "Tesla announced on Monday that it was expanding its Assisted Driving platform, known as TAD, to Switzerland, announcing the start of deployment as soon as today as the Holiday Update begins to roll out. Tesla stated that “A Christmas miracle now rolling out to Swiss owners” to an",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-fsd-tad-approval-switzerland-1000x600.jpg",
-   "imgTried": true
-  },
-  {
-   "id": "6c2045cc42e31bc8",
-   "title": "SpaceX Starship: Booster bei 16. Testflug aufgefangen",
-   "url": "https://www.tagesanzeiger.ch/spacex-starship-booster-bei-16-testflug-aufgefangen-894347570913",
-   "source": "Tages-Anzeiger",
-   "topic": "spacex",
-   "published": "2026-12-21T16:00:00Z",
-   "fetchedAt": "2026-12-22T01:25:25Z",
-   "summary": "Der 16. Starship-Testflug beginnt mit einem Erfolg in Texas. Nun soll auch die obere Stufe zum Startturm zurückkehren.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.EPggzGkQ_Om_0NBkAvLKnA&pid=News"
-  },
-  {
-   "id": "8a2e5dd8f5a9cd88",
-   "title": "Vanguard S&P 500 UCITS ETF (Dist)",
-   "url": "https://extraetf.com/de/etf-profile/IE00B3XXRP09",
-   "source": "extraetf",
-   "topic": "aktien",
-   "published": "2026-12-21T16:00:00Z",
-   "fetchedAt": "2026-12-22T12:05:23Z",
-   "summary": "Ich bin einverstanden, dass mich die Isarvest GmbH (Verlag), Ickstattstraße 7, 80469 München, per E-Mail auf interessante ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "https://extraetf.com/assets/images/pages/etf-profile-extraetf.png",
-   "imgTried": true
   }
  ]
 }
