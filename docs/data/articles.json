@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-30T23:05:30Z",
+ "generatedAt": "2026-12-31T00:05:31Z",
  "articles": [
+  {
+   "id": "7029620ae29f3dc0",
+   "title": "US agencies name cryptographic algorithms at risk from AI advances",
+   "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2026-12-30T23:26:58Z",
+   "fetchedAt": "2026-12-31T00:05:31Z",
+   "summary": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4KQYK11EB64M604136VTA7/hackercodekeyremaster.jpg"
+  },
   {
    "id": "bcdc9d9777e5308b",
    "title": "New \"Raid Prep\" Browser Game Raises Concerns About the Future of Encounter Testing",
@@ -828,6 +841,21 @@
    "topic": "aktien",
    "published": "2026-12-30T01:08:41Z",
    "fetchedAt": "2026-12-30T10:05:29Z",
+   "summary": "Dax vor achtem Gewinntag in Folge – Euro fällt auf tiefsten Stand seit Mai 2025 ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ITw229scIoAVmYoKwrdOlw&pid=News"
+  },
+  {
+   "id": "32b8afa31cce05e3",
+   "title": "Dax beendet Börsenjahr 2026 im Plus – Achter Gewinntag in Fogle",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/dax-vor-achtem-gewinntag-in-folge-euro-ger%C3%A4t-unter-druck/ar-AA2kB8YE",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2026-12-30T01:08:41Z",
+   "fetchedAt": "2026-12-31T00:05:31Z",
    "summary": "Dax vor achtem Gewinntag in Folge – Euro fällt auf tiefsten Stand seit Mai 2025 ...",
    "via": "Suche: DAX",
    "matched": [
@@ -11599,37 +11627,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png"
-  },
-  {
-   "id": "9f3eee681a0a08bb",
-   "title": "Tesla nimmt die 400-Dollar-Marke ins Visier",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70443033-tesla-nimmt-die-400-dollar-marke-ins-visier-665.htm",
-   "source": "FinanzNachrichten.de",
-   "topic": "aktien",
-   "published": "2026-12-21T11:51:00Z",
-   "fetchedAt": "2026-12-21T23:05:18Z",
-   "summary": "Eine gescheiterte Fusion, eine wichtige Entscheidung in Brüssel und eine bemerkenswerte Aufholjagd an der Nasdaq: Der Dezember hat Tesla bislang einiges abverlangt. Kurz vor Weihnachten scheint die St ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.acJDr68cYVcu8LcY0zXuJw&pid=News"
-  },
-  {
-   "id": "dec9d0bc2bb9ff8e",
-   "title": "S&P 500 (SPX)",
-   "url": "https://de.investing.com/indices/us-spx-500",
-   "source": "Investing",
-   "topic": "aktien",
-   "published": "2026-12-21T11:34:00Z",
-   "fetchedAt": "2026-12-22T01:25:25Z",
-   "summary": "Hier finden Sie Informationen über den US SPX 500 CFD Index. Der US SPX 500 Index ist der bekannteste der vielen Indizes im ...",
-   "via": "Suche: S&P 500",
-   "matched": [
-    "S&P 500"
-   ],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
