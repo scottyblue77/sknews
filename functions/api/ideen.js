@@ -66,18 +66,21 @@ Antworte nur mit JSON: {"vorschlaege": ["…", "…"]}`;
   }
   if (mode === "verstehen") {
     return `Sebastian schreibt frei und oft stichwortartig auf, was ihn interessiert. Verstehe, was er eigentlich wissen will, und plane eine News-Recherche dazu.
+Wichtig: Es zählt, was in seinem Gedanken unten steht. Thema, frühere Gedanken und bisheriges Gespräch sind nur Hintergrund. Übernimm daraus nichts, was nicht zu seinem Gedanken passt, und mach aus einer neuen Frage nie eine Frage zum alten Thema.
 ${kontext}
 
 Sein Gedanke: "${cut(b.text, 2000)}"
 
 Antworte nur mit JSON in genau dieser Form:
-{"verstanden": "…", "thema": "…", "schlagworte": ["…"], "suchanfragen": ["…"], "verbindungen": [{"thema": "…", "grund": "…"}], "neue_themen": ["…"], "nachfrage": "…", "optionen": ["…"]}
+{"verstanden": "…", "thema": "…", "schlagworte": ["…"], "suchanfragen": ["…"], "verbindungen": [{"thema": "…", "grund": "…"}], "neue_themen": ["…"], "nachfrage": "…", "optionen": ["…"], "wechsel": false, "dauerhaft": false}
 - verstanden: ein Satz, als Frage oder Interesse formuliert, was er wissen will (z. B. "Welche AR-Brille mit 6DoF-Tracking taugt aktuell als Beamer-Ersatz für 4K-Inhalte?")
 - thema: wohin das gehört: genau einer seiner Themennamen aus der Liste, wenn es passt, sonst ein neuer kurzer Themenname (1 bis 3 Wörter, z. B. "AR-Brillen")
 - schlagworte: 3 bis 6 aussagekräftige Begriffe oder Wortgruppen im Zusammenhang (z. B. "AR-Brille mit 6DoF", "Beamer-Ersatz", "4K-Bildqualität"), keine Füllwörter, keine allgemeinen Einzelwörter wie "Technik"
 - suchanfragen: 2 bis 3 präzise News-Suchanfragen mit 3 bis 7 Wörtern, die zusammen die Frage abdecken; für internationale Technik-Themen darf eine davon Englisch sein
 - verbindungen: bis zu 2 seiner anderen Themen, die wirklich damit zusammenhängen, mit kurzem Grund (höchstens 12 Wörter); leer, wenn keins passt
 - neue_themen: höchstens 2 Themenbereiche, die er noch nicht hat
+- dauerhaft: true, wenn er will, dass das künftig regelmäßig oder laufend verfolgt wird ("regelmäßig", "immer wieder", "halt mich auf dem Laufenden", "beobachten", "ab jetzt"), sonst false
+- wechsel: ${b.folgefrage ? `true, wenn sein Gedanke ein anderes Thema ist als das bisherige Gespräch (dann gilt nur der neue Gedanke, ignoriere das Gespräch ganz), false, wenn er daran anknüpft` : "false"}
 ${b.nachgefragt ? `- nachfrage: leer lassen, er hat deine Rückfrage schon beantwortet; beziehe seine Antwort aus dem Gespräch in verstanden und suchanfragen ein
 - optionen: leer` : `- nachfrage: eine kurze, freundliche Rückfrage (höchstens 15 Wörter), was ihn daran genau interessiert, damit die Recherche wirklich passt (z. B. "Geht es dir eher um Zulassung und Zeitplan oder um Technik und Konkurrenz?"). Nur leer lassen, wenn die Frage schon ganz konkret ist.
 - optionen: 3 bis 4 kurze Antworten auf die Rückfrage (2 bis 6 Wörter), deutlich verschiedene Blickwinkel; leer, wenn keine Rückfrage`}
@@ -177,6 +180,8 @@ function aufraeumen(mode, d){
     neue_themen: list(d.neue_themen, 2, 40),
     nachfrage: cut(d.nachfrage, 180),
     optionen: cut(d.nachfrage, 10) ? list(d.optionen, 4, 60) : [],
+    wechsel: d.wechsel === true || d.wechsel === "true",
+    dauerhaft: d.dauerhaft === true || d.dauerhaft === "true",
   };
   if (mode === "antwort") return { kern: cut(d.kern, 900), punkte: punkte(25), einordnung: cut(d.einordnung, 700), offen: list(d.offen, 3, 200), weiter: list(d.weiter, 3, 120) };
   if (mode === "erkenntnisse") {
@@ -536,6 +541,7 @@ export async function onRequestPost({ request, env }){
       const { data, by } = await frage(env, p, mode);
       const out = { ...aufraeumen(mode, data || {}), by };
       if (mode === "verstehen" && b.nachgefragt) { out.nachfrage = ""; out.optionen = []; }
+      if (mode === "verstehen" && !b.folgefrage) out.wechsel = false;
       if (mode === "antwort") out.gelesen = gelesen;
       return json(out);
     } catch (e) {

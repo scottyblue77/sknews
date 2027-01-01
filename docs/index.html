@@ -299,6 +299,17 @@ textarea{font:15px/1.45 var(--f-body);color:var(--ink);background:var(--bg);bord
 .frag .askbar input:focus{border:0;box-shadow:none;outline:none;background:none}
 .askgo{flex:none;width:40px;height:40px;border-radius:50%;border:0;cursor:pointer;font:700 17px var(--f-body);color:#02121f;background:linear-gradient(135deg,#9ff6ff,#2bb8ff);box-shadow:0 0 16px -2px rgb(63 224 255 / .8);transition:transform .15s}
 .askgo:hover{transform:scale(1.07)}
+.askmic{flex:none;width:40px;height:40px;border-radius:50%;cursor:pointer;display:grid;place-items:center;border:1px solid var(--jv-line);background:rgb(63 224 255 / .06);color:var(--jv-cyan);position:relative;transition:transform .15s,background .2s,color .2s}
+.askmic[hidden]{display:none}
+.askmic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.askmic svg rect{fill:currentColor;stroke:none}
+.askmic:hover{transform:scale(1.07);border-color:var(--jv-cyan)}
+.askmic:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.askmic.live{background:#ff4f7b;border-color:#ff4f7b;color:#fff;box-shadow:0 0 18px -2px #ff4f7b}
+.askmic.live::before,.askmic.live::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid #ff4f7b;animation:mic-ring 1.4s ease-out infinite;pointer-events:none}
+.askmic.live::after{animation-delay:.7s}
+@keyframes mic-ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.9);opacity:0}}
+.askbar.listening{box-shadow:0 0 0 2px rgb(255 79 123 / .55),0 0 40px -6px rgb(255 79 123 / .7)}
 .askgo:disabled{opacity:.5;transform:none}
 .askgo:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .frag .sugg{width:min(680px,100%);justify-content:center;margin:0}
@@ -382,6 +393,7 @@ textarea{font:15px/1.45 var(--f-body);color:var(--ink);background:var(--bg);bord
 .chat .opts .chip.go{background:linear-gradient(135deg,#7ff0ff,#2bb8ff);color:#02121f;font-weight:700;border-color:transparent}
 .bubble .einordnung,.erk-out .einordnung{margin:0;padding:8px 12px;border-left:2px solid var(--jv-amber);background:rgb(255 193 99 / .06);border-radius:0 8px 8px 0;font-size:14px}
 .einordnung span{display:block;font:600 10px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--jv-amber);margin-bottom:2px}
+.bubble .dauer{margin:0;padding:8px 12px;border-radius:8px;background:rgb(94 230 160 / .12);border:1px solid rgb(94 230 160 / .5);color:#bff5d8;font-size:14px;animation:jv-pop .4s backwards .3s}
 .erk #erk{display:flex;flex-direction:column;gap:10px}
 .erk-out{display:flex;flex-direction:column;gap:6px}
 .erk-out h5{margin:6px 0 0;font:600 10px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--jv-cyan)}
@@ -392,7 +404,7 @@ textarea{font:15px/1.45 var(--f-body);color:var(--ink);background:var(--bg);bord
 .erk .chip.take{cursor:pointer;border-style:dashed}
 .erk .warn{color:var(--jv-amber)}
 @media (max-width:640px){.bubble{padding:11px 12px}.work-feed div span{width:6.5em}.like{width:44px;height:44px}}
-@media (prefers-reduced-motion:reduce){.bubble,.news-row,.bubble .punkte li,.work-feed div,.askbar.typing::after,.bubble.ki.working::before,.like.pop{animation:none!important}}
+@media (prefers-reduced-motion:reduce){.bubble,.news-row,.bubble .punkte li,.work-feed div,.askbar.typing::after,.askmic.live::before,.askmic.live::after,.bubble.ki.working::before,.like.pop{animation:none!important}}
 
 /* YouTube: klein, höchstens 3 bewertete Videos */
 .yt-strip{display:flex;flex-direction:column;gap:6px;margin-top:4px}
@@ -547,6 +559,7 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
     <form id="gedForm" class="askbar" role="search" autocomplete="off">
       <span class="jv-core" id="gedCore" aria-hidden="true"></span>
       <input id="gedText" type="text" placeholder="Frag die KI oder schreib einen Gedanken …" aria-label="Frag die KI oder schreib einen Gedanken" role="combobox" aria-autocomplete="list" aria-controls="gedSugg" aria-expanded="false" enterkeyhint="search" autocomplete="off">
+      <button class="askmic" type="button" id="gedMic" aria-label="Spracheingabe" aria-pressed="false" title="Sprechen statt tippen" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4"/></svg></button>
       <button class="askgo" type="submit" id="gedSave" aria-label="Fragen">➜</button>
     </form>
     <ul id="gedSugg" class="sugg" role="listbox" aria-label="Vorschläge" hidden></ul>
@@ -609,7 +622,7 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
     <div class="empty"><strong>Lade News …</strong></div>
   </main>
   <!-- Version: bei jeder Code-Änderung hochzählen, gleich wie der Git-Tag (README „Versionen“) -->
-  <p class="sub" style="text-align:center;margin:28px 0 8px">SK News v1.2.0</p>
+  <p class="sub" style="text-align:center;margin:28px 0 8px">SK News v1.2.1</p>
 </div>
 
 <dialog id="reDlg" class="re-dlg jv" aria-labelledby="reTitle">
@@ -764,11 +777,20 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
   }
   function badge(text, on){ const b = $("syncBadge"); b.textContent = text; b.classList.toggle("on", !!on); }
 
+  // Speichern nacheinander: zwei Schreibvorgänge gleichzeitig (z. B. Thema anlegen und Gespräch ablegen) hätten
+  // beide den alten Stand (sha) und der zweite scheiterte mit 409 („woanders geändert“).
+  let intSaving = null, intAgain = null;
   async function saveInterests(msg){
     store.set(LS.int, state.interests);
     if (state.interestsSha !== undefined) store.set(LS.intSha, state.interestsSha);
     render();
     if (!gh.on){ badge("nur lokal gespeichert"); return; }
+    if (intSaving){ intAgain = msg; return intSaving; }
+    intSaving = writeInterests(msg);
+    await intSaving; intSaving = null;
+    if (intAgain){ const m = intAgain; intAgain = null; return saveInterests(m); }
+  }
+  async function writeInterests(msg){
     try {
       badge("speichere …");
       const r = await gh.write("config/interests.json", state.interests, `Interessen: ${msg}`, state.interestsSha);
@@ -1718,6 +1740,7 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
         ${yt.html(t.videos, url => c.likes.has(url))}
         ${isLast ? topicRow(t) + searchRow(t) : ""}
         ${isLast && (t.weiter || []).length ? `<div class="chips follow">${t.weiter.map(w => `<button type="button" class="chip take" data-chat-ask="${esc(w)}">↳ ${esc(w)}</button>`).join("")}</div>` : ""}
+        ${isLast && c.dauerhaft ? `<p class="dauer">✓ ${esc(c.dauerhaft)}</p>` : ""}
         ${isLast ? `<div class="chat-actions">${c.committed ? `<span class="hint">✓ In deiner Info-Welt${c.likes.size ? ` · ${c.likes.size} gelikt` : ""}</span>` : `<button type="button" class="btn" data-chat-commit>Übernehmen</button><span class="hint">oder einfach einen Artikel liken</span>`}<a class="btn ghost" href="deals.html?neu=${encodeURIComponent((c.msgs.filter(m => m.rolle === "du").at(-1)?.text || "").slice(0, 200))}" title="Produkt aus diesem Gespräch auf der Deals-Seite beobachten">🏷 Zu Deals</a><button type="button" class="btn ghost" data-chat-close>Neues Gespräch</button></div>` : ""}
         ${t.by ? `<small class="by">${esc(t.by)}</small>` : ""}
       </div>`;
@@ -1751,7 +1774,10 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
         c = { id: uid(), msgs: [], turns: [], topicId: null, newName: "", likes: new Map(), searchesOff: new Set(), committed: false };
         const g = guessTopic(text); if (g) c.topicId = g.id;
       }
-      const nachgefragt = c.turns.some(x => x.phase === "frage");
+      let nachgefragt = c.turns.some(x => x.phase === "frage");
+      // Antwort direkt auf die Rückfrage: dann gehören Frage und Antwort zusammen. Sonst zählt nur die neue Nachricht,
+      // das bisherige Gespräch ist nur Kontext (früher ging alles zusammengeklebt raus, der Chat hing am alten Thema).
+      const antwortAufRueckfrage = last()?.phase === "frage";
       ged.busy = true; $("gedSave").disabled = true; $("gedCore").classList.add("fast");
       if (last()?.phase === "frage") render();   // Chips der Rückfrage ausblenden
       c.msgs.push({ rolle: "du", text, at: new Date().toISOString(), ...(opts.v ? { skip: true } : {}) });
@@ -1760,11 +1786,22 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
       c.turns.push(t); c.msgs.push(km);
       render();
       box().lastElementChild?.scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "nearest" });
-      const userText = c.msgs.filter(m => m.rolle === "du" && !m.skip).map(m => m.text).join(" / ");
+      let userText = antwortAufRueckfrage || opts.v ? c.msgs.filter(m => m.rolle === "du" && !m.skip).slice(-2).map(m => m.text).join(" / ") : text;
       // 1. verstehen
       let v = opts.v || null;
       if (!v && ki.ok !== false){
-        try { v = await ki.ask({ mode: "verstehen", text: nachgefragt ? userText : text, nachgefragt, ...ki.context(topic()), verlauf: verlauf().slice(0, -1) }); }
+        try {
+          v = await ki.ask({ mode: "verstehen", text: userText, nachgefragt: antwortAufRueckfrage, folgefrage: c.turns.length > 1 && !antwortAufRueckfrage, ...ki.context(topic()), verlauf: verlauf().slice(0, -1) });
+          // Neues Thema mitten im Gespräch: neues Gespräch beginnen und frisch verstehen, ohne den alten Kontext
+          if (v?.wechsel && c.turns.length > 1 && !antwortAufRueckfrage){
+            const msg = c.msgs[c.msgs.length - 2];
+            c = { id: uid(), msgs: [msg, km], turns: [t], topicId: null, newName: "", likes: new Map(), searchesOff: new Set(), committed: false };
+            km.turn = 0; nachgefragt = false;
+            const g = guessTopic(text); if (g) c.topicId = g.id;
+            render();
+            v = await ki.ask({ mode: "verstehen", text, ...ki.context(topic()) });
+          }
+        }
         catch (e) { t.err = e.message; }
       }
       if (!v){
@@ -1823,6 +1860,8 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
       if (!quellen.length) t.antwort = { kern: "Dazu habe ich gerade keine aktuellen Artikel gefunden. Formulier es anders oder etwas allgemeiner." };
       else if (!t.antwort?.kern) t.antwort = { kern: `Die KI kann gerade keine Antwort schreiben${ki.ok === false ? " (offline)" : ""}. Hier sind die ${quellen.length} gefundenen Artikel, like einfach, was passt.` };
       t.videos = await vidP;
+      // "regelmäßig", "halt mich auf dem Laufenden" …: dauerhaftes Thema anlegen, der stündliche Abruf sammelt mit
+      if (v.dauerhaft) dauerhaft(v);
       km.text = t.antwort?.kern || ""; km.at = new Date().toISOString();
       upd(t, { phase: "fertig", fresh: true });
       setTimeout(() => { t.fresh = false; }, 1500);
@@ -1831,6 +1870,15 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
       if (c.committed) persist();
     }
 
+    function dauerhaft(v){
+      let tp = topic(), neu = false;
+      if (!tp){ tp = newTopic(c.newName || v.thema || "Neues Thema"); c.topicId = tp.id; neu = true; }
+      if (isOff(tp)) delete tp.mode;
+      const kw = new Set((tp.keywords || []).map(k => k.toLowerCase()));
+      for (const q of (v.suchanfragen || []).slice(0, neu ? 2 : 1)) if (!kw.has(q.toLowerCase())){ tp.keywords = [...(tp.keywords || []), q]; kw.add(q.toLowerCase()); }
+      c.dauerhaft = neu ? `Neues Thema „${tp.name}“ angelegt, der stündliche Abruf sammelt ab jetzt mit.` : `„${tp.name}“ wird ab jetzt stündlich mit diesen Suchen gesammelt.`;
+      if (!c.committed) commit(); else persist();
+    }
     // Übernehmen: Thema anlegen/wählen, Gedanke (für Sammler und Ranking) und Wissens-Eintrag speichern
     function commit(){
       if (!c) return;
@@ -1905,6 +1953,54 @@ body.re-dragging [data-re].re-over{outline:2px solid #ffc163;box-shadow:0 0 0 6p
     $("gedText").value = ""; ged.aiFor = ""; vocabCache = null; phraseCache = null;
     chat.ask(text);
   });
+
+  // ---------- Spracheingabe (Web Speech API, Deutsch). Chrome, Edge und Safari (auch iPhone); sonst bleibt der Knopf weg ----------
+  const mic = (() => {
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const btn = $("gedMic"), input = $("gedText"), form = $("gedForm");
+    if (!SR) return { on: false };
+    btn.hidden = false;
+    let rec = null, finalText = "", base = "", sent = false;
+    function stop(send){
+      if (!rec) return;
+      sent = !send; try { rec.stop(); } catch {}
+    }
+    function done(){
+      rec = null; btn.classList.remove("live"); btn.setAttribute("aria-pressed", "false"); form.classList.remove("listening");
+      input.placeholder = chat.open ? "Weiter fragen oder verfeinern …" : "Frag die KI oder schreib einen Gedanken …";
+      const text = input.value.trim();
+      // nach einer Sprechpause automatisch fragen, wie bei einem Sprachassistenten
+      if (!sent && finalText.trim() && text && !ged.busy) form.requestSubmit();
+    }
+    function start(){
+      if (ged.busy) return;
+      closeSugg();
+      rec = new SR(); rec.lang = "de-DE"; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
+      base = input.value.trim(); finalText = ""; sent = false;
+      rec.onresult = e => {
+        let interim = "";
+        for (let i = e.resultIndex; i < e.results.length; i++){
+          const r = e.results[i];
+          if (r.isFinal) finalText += r[0].transcript; else interim += r[0].transcript;
+        }
+        input.value = [base, (finalText + interim).trim()].filter(Boolean).join(" ");
+        form.classList.add("typing"); clearTimeout(ged.typing); ged.typing = setTimeout(() => form.classList.remove("typing"), 700);
+      };
+      rec.onerror = e => {
+        if (e.error === "not-allowed" || e.error === "service-not-allowed") input.placeholder = "Mikrofon nicht erlaubt: im Browser freigeben";
+        else if (e.error === "no-speech") input.placeholder = "Nichts gehört, tipp aufs Mikrofon und sprich";
+        sent = true;
+      };
+      rec.onend = done;
+      try { rec.start(); } catch { rec = null; return; }
+      btn.classList.add("live"); btn.setAttribute("aria-pressed", "true"); form.classList.add("listening");
+      input.placeholder = "Ich höre zu …";
+    }
+    btn.addEventListener("click", () => rec ? stop(true) : start());
+    // Tippen während des Zuhörens beendet das Zuhören ohne automatisches Absenden
+    input.addEventListener("keydown", () => { if (rec) stop(false); });
+    return { on: true, start, stop };
+  })();
 
   // ---------- Wolke und Info-Welt ----------
   function cloudTerms(model){
