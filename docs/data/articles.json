@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T08:05:08Z",
+ "generatedAt": "2027-01-01T08:19:26Z",
  "articles": [
   {
    "id": "3f9e3497105e5558",
@@ -52,6 +52,21 @@
    "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
    "matched": [],
    "image": "https://media.mmo-champion.com/images/news/2026/december/thumb/wowweekly03.png"
+  },
+  {
+   "id": "583e8b89236c997f",
+   "title": "Tesla Model S und X: Neues Interface für beide Displays",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-model-s-model-x-neues-interface-displays",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2027-01-01T00:09:00Z",
+   "fetchedAt": "2027-01-01T08:19:26Z",
+   "summary": "Tesla gestaltet die Bedienoberfläche von Model S und Model X grundlegend um und verlagert die Fahrvisualisierung auf den zentralen Touchscreen.",
+   "via": "Suche: Tesla FSD",
+   "matched": [
+    "Tesla FSD"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.KqJIuGm3Bms92T3jkErlhw&pid=News"
   },
   {
    "id": "365e00e1b744c03e",
@@ -11605,21 +11620,6 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png"
-  },
-  {
-   "id": "0f33581cb5ef987f",
-   "title": "ANALYSE-FLASH: JPMorgan hebt Ziel für",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70445851-analyse-flash-jpmorgan-hebt-ziel-fuer-tesla-auf-385-dollar-neutral-016.htm",
-   "source": "FinanzNachrichten.de",
-   "topic": "aktien",
-   "published": "2026-12-21T23:05:00Z",
-   "fetchedAt": "2026-12-22T13:05:20Z",
-   "summary": "NEW YORK (dpa-AFX) - Die US-Bank JPMorgan hat das Kursziel für Tesla von 380 auf 385 US-Dollar angehoben, aber die Einstufung auf \"Neutral\" belassen. Er habe seine Absatz- und Gewinnschätzungen für da ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.acJDr68cYVcu8LcY0zXuJw&pid=News"
   }
  ]
 }
