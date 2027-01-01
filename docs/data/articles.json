@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T08:19:26Z",
+ "generatedAt": "2027-01-01T09:05:08Z",
  "articles": [
   {
    "id": "3f9e3497105e5558",
@@ -2365,6 +2365,21 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/79857d6b-5316-4204-aa6f-4f1606059644/AAABlfyvF84/AAABnSSvrFg/16x9-big/boerse-143.jpg?width=1920"
+  },
+  {
+   "id": "12adf42acfcd11f6",
+   "title": "So viel könnten 10.000 Dollar in Tesla bis 2035 wert sein",
+   "url": "https://www.aktien.news/so-viel-konnten-10000-dollar-in-tesla-bis-2035-wert-sein",
+   "source": "aktien.news",
+   "topic": "aktien",
+   "published": "2026-12-29T12:18:00Z",
+   "fetchedAt": "2027-01-01T09:05:08Z",
+   "summary": "The Motley Fool rechnet durch: Wird Optimus zum größten Geschäftsbereich, ergibt sich für Tesla-Anleger bis 2035 nur ein bescheidenes Plus.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.KrmuYlT_9cYVC975JoRxVQ&pid=News"
   },
   {
    "id": "51b3781ee0ec87b6",
@@ -7966,6 +7981,21 @@
    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH3WVRMCGPMA6JBS4AXJJDK/hi-france-is-taking-steps-towards-a-cbdc-pushing-for-an-eu-token2.jpg"
   },
   {
+   "id": "965d471fc4fb29dd",
+   "title": "Tesla Aktie: Model Y holt Europas Spitze zurück!",
+   "url": "https://www.boerse-express.com/news/articles/tesla-aktie-model-y-holt-europas-spitze-zurueck-974145",
+   "source": "Börse Express",
+   "topic": "aktien",
+   "published": "2026-12-23T10:25:00Z",
+   "fetchedAt": "2027-01-01T09:05:08Z",
+   "summary": "Europas Zulassungen steigen, während Teslas Inlandsabsatz in China nachgibt; Analysten schätzen die weltweiten Quartalsauslieferungen unterschiedlich ein.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.qzRl3cA4TTJxDR0wPIi-xg&pid=News"
+  },
+  {
    "id": "56a4bd1e41819eab",
    "title": "SpaceX: Drohnen in Ukraine nutzen Starlink unerlaubt",
    "url": "https://orf.at/stories/3451902/",
@@ -11591,35 +11621,6 @@
    ],
    "image": "https://www.finanznachrichten.de/content/g/fb.png",
    "imgTried": true
-  },
-  {
-   "id": "ca050d5ba77fbeac",
-   "title": "SpaceX: Das KI-Geschäft ist für die Aktie entscheidend",
-   "url": "https://www.onvista.de/news/2026/12-22-spacex-das-ki-geschaeft-ist-fuer-die-aktie-entscheidend-40338625-19-26596055",
-   "source": "onvista",
-   "topic": "spacex",
-   "published": "2026-12-21T23:10:00Z",
-   "fetchedAt": "2026-12-22T21:05:28Z",
-   "summary": "Spacex hat beim jüngsten Starship-Flug die erste Raketenstufe erfolgreich aufgefangen. Für die Bewertung der Aktie spielt die künstliche Intelligenz (KI) eine deutlich",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.onvista.de/og/onvista.png?v=2",
-   "imgTried": true
-  },
-  {
-   "id": "b9f3e5a20457ceac",
-   "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-   "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-21T23:08:15Z",
-   "fetchedAt": "2026-12-22T00:05:25Z",
-   "summary": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png"
   }
  ]
 }
