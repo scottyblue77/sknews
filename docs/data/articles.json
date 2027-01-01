@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:05:10Z",
+ "generatedAt": "2027-01-01T23:37:33Z",
  "articles": [
   {
    "id": "520935db1cd57c3e",
@@ -7003,6 +7003,21 @@
    "imgTried": true
   },
   {
+   "id": "292d30779756e9da",
+   "title": "Tesla-Prognose: Aktie könnte 2027 bei 350 Dollar enden",
+   "url": "https://www.aktien.news/tesla-prognose-aktie-konnte-2027-bei-350-dollar-enden",
+   "source": "aktien.news",
+   "topic": "aktien",
+   "published": "2026-12-24T16:00:00Z",
+   "fetchedAt": "2027-01-01T23:37:33Z",
+   "summary": "Der Motley-Fool-Analyst Daniel Sparks erwartet steigende Gewinne, aber einen fallenden Aktienkurs – sein Kursziel liegt bei 350 Dollar.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.UGtt1NmpOp1o-Or7GtDq6Q&pid=News"
+  },
+  {
    "id": "60f33be288a575e3",
    "title": "Tesla Aktie News: Tesla gewinnt am Donnerstagnachmittag",
    "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-20-05-2026-11202033",
@@ -11586,19 +11601,6 @@
     "Tesla Roadster"
    ],
    "image": "https://www.bing.com/th?id=ONUT.tWbLJ_SHUEwsaJ1sQG3RuQ&pid=News"
-  },
-  {
-   "id": "1e208be3457425a5",
-   "title": "Bonus Rolls from Talebound Fix - Patch 12.1.7 Hotfixes for December 21st",
-   "url": "https://www.wowhead.com/news=384320/bonus-rolls-from-talebound-fix-patch-12-1-7-hotfixes-for-december-21st",
-   "source": "wowhead.com",
-   "topic": "wow",
-   "published": "2026-12-22T01:19:52Z",
-   "fetchedAt": "2026-12-22T01:25:25Z",
-   "summary": "Blizzard has posted hotfixes today, which include a fix for Bonus Rolls from Talebound on the reset. Continue reading »",
-   "via": "https://www.wowhead.com/news/rss/retail",
-   "matched": [],
-   "image": "https://wow.zamimg.com/uploads/blog/images/56558-bonus-rolls-from-talebound-fix-patch-12-1-7-hotfixes-for-december-21st.jpg"
   }
  ]
 }
