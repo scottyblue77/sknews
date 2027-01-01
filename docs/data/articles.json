@@ -1,6 +1,19 @@
 {
- "generatedAt": "2027-01-01T16:05:09Z",
+ "generatedAt": "2027-01-01T17:05:10Z",
  "articles": [
+  {
+   "id": "4ac7635909cbca5f",
+   "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+   "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2027-01-01T16:14:13Z",
+   "fetchedAt": "2027-01-01T17:05:10Z",
+   "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19FKD0H29MGP4HDYDPGT90/hi-reimagining-bitcoin-mining-for-a-decentralized-future.jpg"
+  },
   {
    "id": "c1ad878e50e51cc1",
    "title": "Frühbucher im Vorteil?: Wann sich der Onlinekauf von Skipässen wirklich lohnt",
@@ -78,6 +91,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/2aad6115b357/w2884h1622x260y0/202612/52595aa3-54ea-4918-80c2-9546fa3abd5b/die-reform-der-grundsteuer.webp"
+  },
+  {
+   "id": "a20492cd85008a1e",
+   "title": "Tesla Cybercab wächst in Miami auf 300 Fahrzeuge",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-cybercab-miami-300-fahrzeuge",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2027-01-01T08:37:00Z",
+   "fetchedAt": "2027-01-01T17:05:10Z",
+   "summary": "Tesla baut seine Cybercab-Flotte in Miami kurz nach dem Start von 200 auf rund 300 Fahrzeuge aus. In den kommenden Monaten sollen Tausende weitere Fahrzeuge folgen, während bestehende Service-Center ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.fF2AIyW50_AcTfcfFxozuQ&pid=News"
   },
   {
    "id": "3f9e3497105e5558",
@@ -11577,36 +11605,6 @@
    ],
    "image": "https://www.n-tv.de/broker-vergleich/wp-content/uploads/sites/3/2025/03/sP-500.jpg.webp",
    "imgTried": true
-  },
-  {
-   "id": "28544d07909d22c1",
-   "title": "Märkte-Analysten: Bitcoin dürfte auch 2027 unter Druck bleiben",
-   "url": "https://www.msn.com/de-de/finanzen/allgemein/m%C3%A4rkte-analysten-bitcoin-d%C3%BCrfte-auch-2027-unter-druck-bleiben/ar-AA2k70Qu",
-   "source": "Reuters via MSN",
-   "topic": "crypto",
-   "published": "2026-12-22T00:56:55Z",
-   "fetchedAt": "2026-12-22T10:05:21Z",
-   "summary": "* Zins- und Sicherheitssorgen haben den Bitcoin-Kurs 2026 halbiert * Erholung erwartet - Banken senken trotzdem Kursziel * Experten: Weitere Rückgänge möglich - aber kein Einbruch New York/Paris/Hongk ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.XbaRpiB0POVhtHbj8CCHmA&pid=News"
-  },
-  {
-   "id": "ce1d4270c2667b5c",
-   "title": "Bitcoin: Lesen Sie hier aktuelle News und neueste Nachrichten von heute zu Bitcoin.",
-   "url": "https://www.wiwo.de/themen/bitcoin",
-   "source": "WirtschaftsWoche",
-   "topic": "crypto",
-   "published": "2026-12-22T00:51:00Z",
-   "fetchedAt": "2026-12-26T04:05:34Z",
-   "summary": "Lesen Sie hier aktuelle News und die neuesten deutschen Nachrichten von heute zur ältesten Kryptowährung Bitcoin (BTC).",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT._lXfxNiAQ5gXM383HwXQ0Q&pid=News"
   }
  ]
 }
