@@ -1,6 +1,19 @@
 {
- "generatedAt": "2027-01-01T11:05:08Z",
+ "generatedAt": "2027-01-01T12:05:08Z",
  "articles": [
+  {
+   "id": "a1845c532e06ba03",
+   "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+   "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2027-01-01T11:43:13Z",
+   "fetchedAt": "2027-01-01T12:05:08Z",
+   "summary": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg"
+  },
   {
    "id": "a74e28e192600e7f",
    "title": "Nach der Reform: Hat Ihre Stadt sich an der Grundsteuer bereichert?",
@@ -255,6 +268,21 @@
    "via": "https://www.faz.net/rss/aktuell/finanzen/",
    "matched": [],
    "image": "https://media0.faz.net/image/f930955cbadb/w7642h4299x0y17/202610/43601.0.2631431549/ein-anbieter-wirbt-auf-einer.webp"
+  },
+  {
+   "id": "61ea8f6e51e2c897",
+   "title": "WoW: Xal’atath schon jetzt bekämpfen? Neues Tool macht's möglich und sorgt für Diskussionen",
+   "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/wow-midnight-xalatath-bosskampf-1563626/",
+   "source": "PC Games",
+   "topic": "wow",
+   "published": "2026-12-31T14:30:00Z",
+   "fetchedAt": "2027-01-01T12:05:08Z",
+   "summary": "Xal’atath wartet schon jetzt auf euch: Ein WoW-Fan hat den geheimen Bosskampf als Browserspiel nachgebaut. Doch wie nah kommt er dem Original?",
+   "via": "Suche: World of Warcraft Midnight",
+   "matched": [
+    "World of Warcraft Midnight"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.QProumbKgRo4fQG6stH2cw&pid=News"
   },
   {
    "id": "1082f3d4eed41083",
@@ -11586,38 +11614,6 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.klm6GkWY5IZzKAuKs_0LKw&pid=News"
-  },
-  {
-   "id": "fd17963e81dd5d1a",
-   "title": "Tesla Aktie News: Tesla am Dienstagabend auf grünem Terrain",
-   "url": "https://www.finanzen.net/nachricht/aktien/tesla-aktie-kursbewegung-04-12-2026-14752043",
-   "source": "Finanzen",
-   "topic": "aktien",
-   "published": "2026-12-22T00:12:00Z",
-   "fetchedAt": "2026-12-22T21:05:28Z",
-   "summary": "Zu den Hoffnungsträgern des Tages zählt am Dienstagabend die Aktie von Tesla. Die Tesla-Aktie stieg im NASDAQ-Handel.",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "",
-   "imgTried": true
-  },
-  {
-   "id": "993cdeb2ccebd97b",
-   "title": "DAX steigt um 322 Punkte: Startet jetzt die Weihnachtsrally? Diese Börsentermine entscheiden!",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70445763-dax-steigt-um-322-punkte-startet-jetzt-die-weihnachtsrally-diese-boersentermine-entscheiden-268.htm",
-   "source": "FinanzNachrichten.de",
-   "topic": "aktien",
-   "published": "2026-12-22T00:02:00Z",
-   "fetchedAt": "2026-12-22T08:05:20Z",
-   "summary": "Anzeige / WerbungDAX nimmt die 26.000-Punkte-Marke ins VisierDer deutsche Leitindex ist mit deutlichen Kursgewinnen in die verkürzte Handelswoche gestartet. Am Montag legte der DAX um 322,09 Punkte be ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.finanznachrichten.de/content/g/fb.png",
-   "imgTried": true
   }
  ]
 }
