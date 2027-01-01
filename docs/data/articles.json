@@ -1,6 +1,19 @@
 {
- "generatedAt": "2027-01-01T19:05:10Z",
+ "generatedAt": "2027-01-01T20:05:09Z",
  "articles": [
+  {
+   "id": "520935db1cd57c3e",
+   "title": "Tesla seat patent reveals a quieter way to build cars faster",
+   "url": "https://www.teslarati.com/tesla-seat-patent-wiring-assembly/",
+   "source": "teslarati.com",
+   "topic": "tesla",
+   "published": "2027-01-01T20:05:05Z",
+   "fetchedAt": "2027-01-01T20:05:09Z",
+   "summary": "Tesla seat patent shows wiring built into the frame to save manufacturing time and cost The post Tesla seat patent reveals a quieter way to build cars faster appeared first on TESLARATI .",
+   "via": "https://www.teslarati.com/feed/",
+   "matched": [],
+   "image": "https://www.teslarati.com/wp-content/uploads/2027/01/tesla-seat-patent-integrated-electrical-distribution-conductors.jpg"
+  },
   {
    "id": "5cbf6451ffdc5cd9",
    "title": "Where crypto’s biggest predictions went wrong in 2026",
@@ -158,6 +171,21 @@
    "via": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
    "matched": [],
    "image": "https://images.tagesschau.de/image/6da952c9-3bdf-4b75-aca0-ebc3ebb0c0ef/AAABor0xFg8/AAABnSSvrFg/16x9-big/euro-muenzen-geldscheine-100.jpg?width=1920"
+  },
+  {
+   "id": "c93d65e66530c92d",
+   "title": "Tesla-Aktie: Schlechtestes Jahr seit 2022, obwohl Umsatz steigt. Warum?",
+   "url": "https://de.finance.yahoo.com/nachrichten/tesla-aktie-schlechtestes-jahr-seit-190851095.html",
+   "source": "Yahoo Finanzen",
+   "topic": "aktien",
+   "published": "2027-01-01T06:08:00Z",
+   "fetchedAt": "2027-01-01T20:05:09Z",
+   "summary": "Tesla-Aktie fiel 2026 um 13%, obwohl der Autoabsatz stieg. Erfahren Sie den Grund, was die Historie zeigt und welche Zahl Rekorde setzt.",
+   "via": "Suche: Tesla Aktie",
+   "matched": [
+    "Tesla Aktie"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.O-1Kcq60R-kZnXJWZESd7A&pid=News"
   },
   {
    "id": "820ff8bf76e17b85",
@@ -11571,37 +11599,6 @@
    "via": "https://www.wowhead.com/news/rss/retail",
    "matched": [],
    "image": "https://wow.zamimg.com/uploads/blog/images/56558-bonus-rolls-from-talebound-fix-patch-12-1-7-hotfixes-for-december-21st.jpg"
-  },
-  {
-   "id": "89b8bf058d09bc2e",
-   "title": "Bitcoin bleibt unter 45.000 US-Dollar: ETF-Abflüsse und Optionsverfall an Weihnachten im Fokus",
-   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/bitcoin-bleibt-unter-45-000-us-dollar-etf-abfl%C3%BCsse-und-optionsverfall-an-weihnachten-im-fokus/ar-AA2k7kSm",
-   "source": "finanzen.net via MSN",
-   "topic": "crypto",
-   "published": "2026-12-22T01:15:00Z",
-   "fetchedAt": "2026-12-23T00:05:19Z",
-   "summary": "Der Kryptomarkt bleibt am Dienstag unter Druck, während die US-Bitcoin-ETFs erneut Mittelabflüsse verzeichnen. Im Fokus stehen die PCE-Inflationsdaten am Mittwoch und der milliardenschwere Optionsverf ...",
-   "via": "Suche: Bitcoin",
-   "matched": [
-    "Bitcoin"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.KWeiA4xstrvIfIG0a-LKwg&pid=News"
-  },
-  {
-   "id": "6e85080499c18d81",
-   "title": "DAX - Bullen bleiben weiter am Drücker!",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70447247-dax-bullen-bleiben-weiter-am-druecker-271.htm",
-   "source": "FinanzNachrichten.de",
-   "topic": "aktien",
-   "published": "2026-12-22T01:11:00Z",
-   "fetchedAt": "2026-12-22T11:05:38Z",
-   "summary": "Werbung Im Durchschnitt erleiden 7 von 10 Kleinanlegern Verluste beim Handel mit Turbo-Zertifikaten. Turbo-Zertifikate sind hoch ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.finanznachrichten.de/content/g/fb.png",
-   "imgTried": true
   }
  ]
 }
