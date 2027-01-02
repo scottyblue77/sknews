@@ -1,6 +1,19 @@
 {
- "generatedAt": "2027-01-02T09:05:10Z",
+ "generatedAt": "2027-01-02T10:05:24Z",
  "articles": [
+  {
+   "id": "ae80161158d4da2e",
+   "title": "Neues vom Finanzplatz: J.P. Morgan nimmt 2026 von allen Banken am meisten im Kapitalmarktgeschäft ein",
+   "url": "https://www.faz.net/aktuell/finanzen/j-p-morgan-fuehrt-2026-das-investmentbanking-an-deutsche-bank-verpasst-top-10-accg-201814802.html",
+   "source": "faz.net",
+   "topic": "aktien",
+   "published": "2027-01-02T09:03:38Z",
+   "fetchedAt": "2027-01-02T10:05:24Z",
+   "summary": "Die Deutsche Bank schafft es nicht unter die Top Ten. Außerdem will UniCredit künftig zwei Mitglieder mit Deutschland-Erfahrung im Vorstand haben. Schon gehört, dass …?",
+   "via": "https://www.faz.net/rss/aktuell/finanzen/",
+   "matched": [],
+   "image": "https://media0.faz.net/image/90e6b2408c05/w3000h1687x0y156/202204/43600.0.848177699/jamie-dimon-vorstandschef-von.webp"
+  },
   {
    "id": "15fdb73dc72abab6",
    "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
@@ -40,6 +53,36 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MBAMH0WCNZG8HX3ASX1XVC4N/hi-china-own-ai1.jpg"
+  },
+  {
+   "id": "6efbfae3f1892347",
+   "title": "Gleichstellung: Frauenanteil in DAX-Vorständen erreicht Rekordhoch",
+   "url": "https://www.msn.com/de-ch/nachrichten/other/gleichstellung-frauenanteil-in-dax-vorst%C3%A4nden-erreicht-rekordhoch/ar-AA2kNy1y",
+   "source": "DER SPIEGEL via MSN",
+   "topic": "aktien",
+   "published": "2027-01-02T00:48:00Z",
+   "fetchedAt": "2027-01-02T10:05:24Z",
+   "summary": "In den Vorständen der Dax-Konzerne gibt es so viele Frauen wie nie – Männer bleiben jedoch in der Überzahl. In der zweiten Börsenliga sinkt der Frauenanteil in der Chefetage sogar.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.MxMLtKY7UdV8Aile_3VxhQ&pid=News"
+  },
+  {
+   "id": "5705a8d0adfad711",
+   "title": "Tesla Tap-to-Drive: Cybercab parkt per Fingertipp",
+   "url": "https://www.elektroquatsch.de/artikel/tesla-tap-to-drive-cybercab-parkt-per-fingertipp",
+   "source": "elektroquatsch",
+   "topic": "tesla",
+   "published": "2027-01-02T00:28:00Z",
+   "fetchedAt": "2027-01-02T10:05:24Z",
+   "summary": "Tesla will mit Tap-to-Drive die Bedienung des Cybercab vereinfachen: Ein Fingertipp auf das gewünschte Ziel soll künftig zum Fahren oder ...",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Cx_kkPW9a7FA33zVQYcXAA&pid=News"
   },
   {
    "id": "520935db1cd57c3e",
@@ -11566,51 +11609,6 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.dcJ2TPGMRSpYxU4bXzvmBw&pid=News"
-  },
-  {
-   "id": "38bf02171a02c138",
-   "title": "Starship-Test: Erstmals beide Raketenstufen aufgefangen",
-   "url": "https://www.watson.ch/international/raumfahrt/655808015-starship-test-erstmals-beide-raketenstufen-aufgefangen",
-   "source": "watson",
-   "topic": "spacex",
-   "published": "2026-12-22T08:28:00Z",
-   "fetchedAt": "2026-12-23T06:05:22Z",
-   "summary": "Bei einem Testflug der Riesen-Rakete Starship von SpaceX von Tech-Milliardär Elon Musk konnten erstmals beide Raketenstufen wieder aufgefangen werden.",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.pbeg5g2ssW4gkAueSofKHw&pid=News"
-  },
-  {
-   "id": "be7023e152d1650f",
-   "title": "Tesla: Hamburg will 100 Robotaxis auf die Straßen lassen",
-   "url": "https://www.spiegel.de/mobilitaet/tesla-hamburg-will-100-robotaxis-auf-die-strassen-lassen-a-f145a72c-1b0d-4c52-9a74-4af77707f033",
-   "source": "DER SPIEGEL",
-   "topic": "tesla",
-   "published": "2026-12-22T08:13:00Z",
-   "fetchedAt": "2026-12-23T06:05:22Z",
-   "summary": "Tesla könnte seinen Robotaxidienst bald in Europa anbieten: Der Konzern lotet nach SPIEGEL-Informationen einen Start in Hamburg aus. Die Hansestadt lockt weitere Betreiber und möchte München den Rang ...",
-   "via": "Suche: Tesla Cybercab",
-   "matched": [
-    "Tesla Cybercab"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.Celi-fTxQt2t_P1RIAZH0w&pid=News"
-  },
-  {
-   "id": "1152de9b9f0ca454",
-   "title": "Tesla: Assisted Driving ist in Deutschland zugelassen",
-   "url": "https://stadt-bremerhaven.de/tesla-assisted-driving-ist-in-deutschland-zugelassen/",
-   "source": "stadt bremerhaven",
-   "topic": "tesla",
-   "published": "2026-12-22T08:12:00Z",
-   "fetchedAt": "2026-12-23T16:05:24Z",
-   "summary": "Tesla darf sein Assisted Driving jetzt auch in Deutschland auf die Straße bringen. Die Zulassung ist laut Hersteller erteilt, das hat man ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.rdQCmFmzK7LaF8s9-vkxDQ&pid=News"
   }
  ]
 }
