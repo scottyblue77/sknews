@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T05:05:10Z",
+ "generatedAt": "2027-01-02T06:05:11Z",
  "articles": [
   {
    "id": "520935db1cd57c3e",
@@ -29,6 +29,21 @@
    ],
    "image": "",
    "imgTried": true
+  },
+  {
+   "id": "803d7737f070bd63",
+   "title": "Iberia startet ins Jubiläumsjahr mit neuen Kabinen und Starlink",
+   "url": "https://www.aerotelegraph.com/ticker/iberia-startet-ins-jubilaeumsjahr-mit-neuen-kabinen-und-starlink/lysecbx",
+   "source": "aeroTELEGRAPH",
+   "topic": "spacex",
+   "published": "2027-01-01T18:01:00Z",
+   "fetchedAt": "2027-01-02T06:05:11Z",
+   "summary": "Die spanische Nationalairline feiert 2027 ihr 100-jähriges Bestehen. Zum Auftakt lancierte Iberia in der Silvesternacht eine Werbekampagne mit Musik der Sängerin Rosalía und der Stimme des Schauspiele ...",
+   "via": "Suche: Starlink",
+   "matched": [
+    "Starlink"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.9AuVGl3ULyyWDwoxF8mdSw&pid=News"
   },
   {
    "id": "5cbf6451ffdc5cd9",
@@ -163,6 +178,21 @@
     "Ethereum"
    ],
    "image": "https://www.bing.com/th?id=ONUT.MYsHo85NDDz-bMFRZ3Mr0g&pid=News"
+  },
+  {
+   "id": "fe0f9f55932e8bfb",
+   "title": "Spitzenpositionen - Frauenanteil in Dax-Vorständen steigt auf Rekordhoch",
+   "url": "https://www.sueddeutsche.de/wirtschaft/spitzenpositionen-frauenanteil-in-dax-vorstaenden-steigt-auf-rekordhoch-dpa.urn-newsml-dpa-com-20090101-270102-930-230157",
+   "source": "Süddeutsche Zeitung",
+   "topic": "aktien",
+   "published": "2027-01-01T09:00:00Z",
+   "fetchedAt": "2027-01-02T06:05:11Z",
+   "summary": "Seit 2021 sind börsennotierte Unternehmen verpflichtet, mehr Frauen in die Chefetagen zu befördern. Bei den Dax-Konzernen hat das den gewünschten Effekt. Doch in der zweiten Reihe geht es rückwärts. M ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.hRfsZm2WzcwGrgXgwNLEvg&pid=News"
   },
   {
    "id": "a20492cd85008a1e",
@@ -11584,32 +11614,6 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.h8jMmSZXTwrFQjIQ_zLt-Q&pid=News"
-  },
-  {
-   "id": "11f16b98d5873cb1",
-   "title": "Ondo founder’s mother plans to hire new CEO after court victory",
-   "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph.com",
-   "topic": "crypto",
-   "published": "2026-12-22T07:55:40Z",
-   "fetchedAt": "2026-12-22T08:53:53Z",
-   "summary": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
-   "via": "https://cointelegraph.com/rss",
-   "matched": [],
-   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAE7FC3DFBN36R2ESMNT0DFY/giving-off-office-badge.jpg"
-  },
-  {
-   "id": "8a9268eb85e4b01b",
-   "title": "Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the public",
-   "url": "https://www.teslarati.com/tesla-robotaxi-hub-tampa-permit/",
-   "source": "teslarati.com",
-   "topic": "tesla",
-   "published": "2026-12-22T07:45:48Z",
-   "fetchedAt": "2026-12-22T08:05:20Z",
-   "summary": "Tesla plans a 48 stall private Robotaxi charging hub in Tampa, according to permit filings. The post Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the public appeared first on TESLARATI .",
-   "via": "https://www.teslarati.com/feed/",
-   "matched": [],
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-robotaxi-hub-tampa-48-stall-site-plan.jpg"
   }
  ]
 }
