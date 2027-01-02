@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T13:50:26Z",
+ "generatedAt": "2027-01-02T14:05:11Z",
  "articles": [
   {
    "id": "f145605b2c89c67c",
@@ -9945,6 +9945,22 @@
    "image": "https://www.bing.com/th?id=ONUT.szzdYFy0VsldZZBgtsGjrQ&pid=News"
   },
   {
+   "id": "e5d9cb95f4ec6b84",
+   "title": "Über Whatsapp teilen Über Facebook teilen Über Twitter teilen",
+   "url": "https://www.n-tv.de/broker-vergleich/kursprognosen/indizes/sp-500/",
+   "source": "n-tv Nachrichten",
+   "topic": "aktien",
+   "published": "2026-12-23T01:00:00Z",
+   "fetchedAt": "2027-01-02T14:05:11Z",
+   "summary": "Nach vier Gewinntagen schloss der S&P 500 am 22. Dezember bei 7.318,07 Punkten. Das entspricht einem Tagesminus von 0,42 %.",
+   "via": "Suche: S&P 500",
+   "matched": [
+    "S&P 500"
+   ],
+   "image": "https://www.n-tv.de/broker-vergleich/wp-content/uploads/sites/3/2025/03/sP-500.jpg.webp",
+   "imgTried": true
+  },
+  {
    "id": "99159d59d47eb5a4",
    "title": "Ukraine-Krieg - SpaceX: Starlink-Tempolimit in Ukraine teilweise aufgehoben",
    "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-spacex-starlink-tempolimit-in-ukraine-teilweise-aufgehoben-dpa.urn-newsml-dpa-com-20090101-261223-930-195561",
@@ -11585,21 +11601,6 @@
     "SpaceX Starship"
    ],
    "image": "https://www.bing.com/th?id=ONUT.hXRDiUQj4CpMZW6eunsEEQ&pid=News"
-  },
-  {
-   "id": "49ffd6afe3ab0cfa",
-   "title": "Der Börsen-TagDax ist vor Weihnachten gut drauf",
-   "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Dax-ist-vor-Weihnachten-gut-drauf-id31672961.html",
-   "source": "n-tv",
-   "topic": "aktien",
-   "published": "2026-12-22T09:38:00Z",
-   "fetchedAt": "2026-12-24T14:05:22Z",
-   "summary": "\"Die Rally kann unabhängig von den zugrunde liegenden Risiken stattfinden, das ist der Zauber der Weihnachtsrally\", kommentierte Ipek Ozkardeskaya von Swissquote. \"Unsere historische Auswertung seit 1 ...",
-   "via": "Suche: DAX",
-   "matched": [
-    "DAX"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.nf4pc3bDCT9f7aajjvIXeQ&pid=News"
   }
  ]
 }
