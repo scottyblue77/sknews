@@ -1,6 +1,19 @@
 {
- "generatedAt": "2027-01-02T08:05:09Z",
+ "generatedAt": "2027-01-02T09:05:10Z",
  "articles": [
+  {
+   "id": "15fdb73dc72abab6",
+   "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+   "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph.com",
+   "topic": "crypto",
+   "published": "2027-01-02T08:51:00Z",
+   "fetchedAt": "2027-01-02T09:05:10Z",
+   "summary": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher.",
+   "via": "https://cointelegraph.com/rss",
+   "matched": [],
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MBASDKNSVDZDKGWG38X0KPKV/hi-top-hacks-list.jpg"
+  },
   {
    "id": "cb183919de822a51",
    "title": "Watch Tesla FSD v15.2.1 handle LA downpours in nearly zero visibility",
@@ -983,7 +996,8 @@
    "summary": "Digitalwährungen im Fokus: So bewegen sich Bitcoin & Co. am Donnerstagvormittag.",
    "via": "Suche: Bitcoin",
    "matched": [
-    "Bitcoin"
+    "Bitcoin",
+    "Ethereum"
    ],
    "image": "",
    "imgTried": true
@@ -11597,21 +11611,6 @@
     "Tesla FSD"
    ],
    "image": "https://www.bing.com/th?id=ONUT.rdQCmFmzK7LaF8s9-vkxDQ&pid=News"
-  },
-  {
-   "id": "2c2b6f80ed4ba7bb",
-   "title": "40 Prozent Kurs-Chancen: Mit dieser Aktie setzt ihr auf den E-Auto-Boom ohne BYD-Risiko",
-   "url": "https://www.msn.com/de-de/auto/allgemein/40-prozent-kurs-chancen-mit-dieser-aktie-setzt-ihr-auf-den-e-auto-boom-ohne-byd-risiko/ar-AA2k8Tcd",
-   "source": "Business Insider Deutschland via MSN",
-   "topic": "aktien",
-   "published": "2026-12-22T08:00:09Z",
-   "fetchedAt": "2026-12-22T20:05:21Z",
-   "summary": "Wer an der Börse auf den Boom der Elektromobilität setzen will, muss nicht Tesla, BYD oder Volkswagen kaufen: Der niederländische Schnellladeanbieter Fastned profitiert vom gesamten Bestand an E-Autos ...",
-   "via": "Suche: Tesla Aktie",
-   "matched": [
-    "Tesla Aktie"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.3jzmMXa8dhj2Z7vxks7kuQ&pid=News"
   }
  ]
 }
