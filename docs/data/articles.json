@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T11:05:11Z",
+ "generatedAt": "2027-01-02T12:05:11Z",
  "articles": [
   {
    "id": "58468fe18d161431",
@@ -66,6 +66,36 @@
    "via": "https://cointelegraph.com/rss",
    "matched": [],
    "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MBAMH0WCNZG8HX3ASX1XVC4N/hi-china-own-ai1.jpg"
+  },
+  {
+   "id": "e6e2a9a3caa565fd",
+   "title": "Frauen in Dax-Vorständen: Frauenanteil in Dax-Vorständen steigt auf Rekordhoch",
+   "url": "https://www.msn.com/de-de/nachrichten/other/frauen-in-dax-vorst%C3%A4nden-frauenanteil-in-dax-vorst%C3%A4nden-steigt-auf-rekordhoch/ar-AA2kNyTh",
+   "source": "ZEIT ONLINE via MSN",
+   "topic": "aktien",
+   "published": "2027-01-02T03:24:07Z",
+   "fetchedAt": "2027-01-02T12:05:11Z",
+   "summary": "Etwa fünf Frauen mehr sitzen dieses Jahr in DAX-Vorständen. Im internationalen Vergleich steht Deutschland gut da. Im Vergleich zum gesetzlichen Ziel fehlt noch viel.",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.b2tuaaFwiYIiwtIIcswg1A&pid=News"
+  },
+  {
+   "id": "d55f104ab10b5070",
+   "title": "Wirtschaftsprüfer buhlen um diese Topmandate von DAX-Konzernen",
+   "url": "https://www.msn.com/de-de/finanzen/wirtschaft/wirtschaftspr%C3%BCfer-buhlen-um-diese-topmandate-von-dax-konzernen/ar-AA2kNVQW",
+   "source": "Handelsblatt via MSN",
+   "topic": "aktien",
+   "published": "2027-01-02T02:57:46Z",
+   "fetchedAt": "2027-01-02T12:05:11Z",
+   "summary": "Wirtschaftsprüfer buhlen um diese Topmandate von Dax-Konzernen ...",
+   "via": "Suche: DAX",
+   "matched": [
+    "DAX"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.cBNLL8mzzBEkIK4qyjjBSA&pid=News"
   },
   {
    "id": "8495d88f3802c86d",
@@ -211,6 +241,21 @@
     "Tesla Aktie"
    ],
    "image": "https://www.bing.com/th?id=ONUT.H3RzXgbmOyrzBlPgPHptFA&pid=News"
+  },
+  {
+   "id": "f48f26c4b621cf56",
+   "title": "Unfall im Schneesturm: Tesla kracht in Cybercab",
+   "url": "https://www.bild.de/news/ausland/unfall-im-schneesturm-tesla-kracht-in-cybercab-6b38cdb7a11b8fcd318525bd",
+   "source": "BILD.de",
+   "topic": "tesla",
+   "published": "2027-01-01T14:42:00Z",
+   "fetchedAt": "2027-01-02T12:05:11Z",
+   "summary": "Ein Cybercab-Testwagen ist in Nevada im Schneesturm schwer verunglückt. Der Testfahrer wurde leicht verletzt; ob das Auto autonom fuhr, ist unklar.",
+   "via": "Suche: Tesla Cybercab",
+   "matched": [
+    "Tesla Cybercab"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.rWgFGkEwCul7twvhPbTNJA&pid=News"
   },
   {
    "id": "c1ad878e50e51cc1",
@@ -11562,50 +11607,6 @@
     "DAX"
    ],
    "image": "https://www.bing.com/th?id=ONUT.ITw229scIoAVmYoKwrdOlw&pid=News"
-  },
-  {
-   "id": "a0ae1751b48fa03a",
-   "title": "SpaceX gelingt vollständiges Rückholen der Starship-Rakete",
-   "url": "https://www.br.de/nachrichten/meldung/spacex-gelingt-vollstaendiges-rueckholen-der-starship-rakete,300837377",
-   "source": "Bayerischer Rundfunk",
-   "topic": "spacex",
-   "published": "2026-12-22T09:01:00Z",
-   "fetchedAt": "2026-12-23T06:05:22Z",
-   "summary": "Starbase: Der US-Raumfahrtkonzern SpaceX meldet einen weiteren Erfolg mit seiner Starship-Rakete. Erstmals ist es gelungen, beide ... Mehr bei BR24 ...",
-   "via": "Suche: SpaceX Starship",
-   "matched": [
-    "SpaceX Starship"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.7OaTrsVI_vA20n4MiXjYWA&pid=News"
-  },
-  {
-   "id": "4f5464df9625a684",
-   "title": "99 Euro im Monat: Tesla Assisted Driving für Deutschland freigegeben",
-   "url": "https://www.auto-motor-und-sport.de/tech-zukunft/99-euro-im-monat-tesla-assisted-driving-vor-der-eu-freigabe/",
-   "source": "AUTO MOTOR UND SPORT",
-   "topic": "tesla",
-   "published": "2026-12-22T09:01:00Z",
-   "fetchedAt": "2026-12-29T12:05:28Z",
-   "summary": "Teslas Fahrassistenz hat im zuständigen EU-Fachausschuss eine Mehrheit erreicht. Für eine EU-weite Freigabe fehlen aber noch formale Schritte. Für deutsche Kunden sind außerdem technische Voraussetzun ...",
-   "via": "Suche: Tesla FSD",
-   "matched": [
-    "Tesla FSD"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.bdQwp93b39nH2R6xUcfb4Q&pid=News"
-  },
-  {
-   "id": "2771f2f4e4f73b8f",
-   "title": "WoW Hotfixes - December 21, 2026",
-   "url": "https://www.mmo-champion.com/content/14806-WoW-Hotfixes-December-21-2026",
-   "source": "mmo-champion.com",
-   "topic": "wow",
-   "published": "2026-12-22T08:49:00Z",
-   "fetchedAt": "2026-12-22T08:53:53Z",
-   "summary": "WoW Hotfixes - December 21, 2026 Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Housing [With weekly maintenance] Fixed an issue that sometimes caused decor to rotate when saving. Items [With weekly maintenance] Nebulous Voidcaches obtained from the Traveling Ra",
-   "via": "https://www.mmo-champion.com/external.php?do=rss&type=newcontent&sectionid=1&days=120&count=10",
-   "matched": [],
-   "image": "",
-   "imgTried": true
   }
  ]
 }
